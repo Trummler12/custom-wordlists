@@ -195,6 +195,10 @@ export const en: UIStrings = {
   sportType: {
     label: "Which sports to include",
   },
+  elementGroup: {
+    label: "Which element groups to include",
+    selectAll: "Select all groups",
+  },
   tierOrder: {
     label: "Order of the fame groups",
     toggle: (on) =>

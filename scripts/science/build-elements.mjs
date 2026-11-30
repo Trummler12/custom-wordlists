@@ -1,10 +1,10 @@
 // Fills data/topics/science/chemistry/elements.json with the names that
-// scripts/science/dump-element-names.mjs writes, and writes the elements' language
-// coverage page data (data/coverage/elements.json).
+// scripts/science/dump-element-names.mjs writes and the element groups, and writes the
+// elements' language coverage page data (data/coverage/elements.json).
 //
 //   node scripts/science/build-elements.mjs [--write]
 //
-// ONLY THE NAMES. Tier membership and the order within a tier are editorial —
+// NAMES AND GROUPS ONLY. Tier membership and the order within a tier are editorial —
 // they answer "what can a player draw of this?", which no source knows — so this
 // script never touches either. It walks the entries where they are and swaps each
 // one for a language map, which is what makes re-running it safe after the tiers
@@ -39,6 +39,14 @@
 // Chinese ends on `zh`, which is not reliably Simplified (iron is `鐵` there, the
 // Traditional form), so every name taken from it is reported rather than applied in
 // silence; one where `zh` and `zh-Hant` agree is one to look at twice.
+//
+// THE GROUPS (the ☑️ panel) follow from the atomic number, but metal / metalloid / nonmetal,
+// which no standard fixes, from data-raw/science/elements/element-categories.json (Vernon
+// 2013 for the metalloids, the RSC for 104-118). They are meant to split the table as a
+// periodic table's colours do, as the panel is a union: an element stays while any of its
+// groups is ticked, so a group inside another (the halogens inside the nonmetals) could
+// never be unticked. The borderline keeps both its classes (polonium, astatine, selenium;
+// tennessine and oganesson are metals by the RSC and in their columns too).
 import { readFile, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -48,6 +56,7 @@ import { LANG_SRC, NAME_LANGS, labelFor } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const DUMP = join(ROOT, "data-raw", "science", "elements", "element-names.json");
+const CATEGORIES = join(ROOT, "data-raw", "science", "elements", "element-categories.json");
 const TOPIC = join(ROOT, "data", "topics", "science", "chemistry", "elements.json");
 
 /** An entry's English name — its identity, whatever shape the entry has. */
@@ -63,6 +72,83 @@ const sameWord = (a, b) => a.toLowerCase() === b.toLowerCase();
 function capitalize(name) {
   const [first, ...rest] = Array.from(name);
   return first === undefined ? name : first.toUpperCase() + rest.join("");
+}
+
+const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
+const LANTHANIDES = new Set(range(57, 71));
+const ACTINIDES = new Set(range(89, 103));
+const ALKALI = new Set([3, 11, 19, 37, 55, 87]);
+const ALKALINE_EARTH = new Set([4, 12, 20, 38, 56, 88]);
+// Groups 3-12 without the f-block, whose ends (lutetium, lawrencium) group 3 also claims.
+const TRANSITION = new Set([...range(21, 30), ...range(39, 48), ...range(72, 80), ...range(104, 112)]);
+const HALOGENS = new Set([9, 17, 35, 53, 85, 117]);
+const NOBLE_GASES = new Set([2, 10, 18, 36, 54, 86, 118]);
+const COLUMNS = (z) => ALKALI.has(z) || ALKALINE_EARTH.has(z) || TRANSITION.has(z) || LANTHANIDES.has(z) || ACTINIDES.has(z);
+
+/** The groups in panel order: which atomic numbers each holds, given `cat(z)`, the element's
+ *  metal / metalloid / nonmetal classes. The last takes what no other one does. */
+const GROUPS = [
+  { id: "alkali-metals", wd: "Q19557", reason: { en: "alkali metals", de: "Alkalimetalle" }, test: (z) => ALKALI.has(z) },
+  { id: "alkaline-earth-metals", wd: "Q19563", reason: { en: "alkaline earth metals", de: "Erdalkalimetalle" }, test: (z) => ALKALINE_EARTH.has(z) },
+  { id: "transition-metals", wd: "Q19588", reason: { en: "transition metals", de: "Übergangsmetalle" }, test: (z) => TRANSITION.has(z) },
+  { id: "lanthanides", wd: "Q19569", reason: { en: "lanthanides", de: "Lanthanoide" }, test: (z) => LANTHANIDES.has(z) },
+  { id: "actinides", wd: "Q19577", reason: { en: "actinides", de: "Actinoide" }, test: (z) => ACTINIDES.has(z) },
+  {
+    id: "post-transition-metals",
+    wd: "Q19591",
+    reason: { en: "post-transition metals", de: "Metalle des p-Blocks" },
+    test: (z, cat) => cat(z).includes("metal") && !COLUMNS(z),
+  },
+  { id: "metalloids", wd: "Q19596", reason: { en: "metalloids", de: "Halbmetalle" }, test: (z, cat) => cat(z).includes("metalloid") },
+  {
+    id: "nonmetals",
+    wd: "Q19600",
+    reason: { en: "other nonmetals", de: "übrige Nichtmetalle" },
+    test: (z, cat) => cat(z).includes("nonmetal") && !HALOGENS.has(z) && !NOBLE_GASES.has(z),
+  },
+  { id: "halogens", wd: "Q19605", reason: { en: "halogens", de: "Halogene" }, test: (z) => HALOGENS.has(z) },
+  { id: "noble-gases", wd: "Q19609", reason: { en: "noble gases", de: "Edelgase" }, test: (z) => NOBLE_GASES.has(z) },
+];
+const UNCLASSIFIED = { id: "unclassified", reason: { en: "elements of unknown classification", de: "Elemente ohne Zuordnung" } };
+// Only made artificially: not found in nature. Technetium, promethium, neptunium and
+// plutonium occur in traces, so the line is 95. Wikidata's *synthetic element* class
+// disagrees (it has astatine, misses americium): not read.
+const SYNTHETIC = {
+  id: "synthetic-elements",
+  wd: "Q755992",
+  reason: { en: "synthetic elements (only made artificially)", de: "synthetische Elemente (nur künstlich hergestellt)" },
+  test: (z) => z >= 95,
+};
+
+/** The rules for `entries`, given each one's atomic number: the groups (☑️ panel) and the
+ *  synthetic elements (🚫 panel). A rule matches any language form of an entry, so an entry
+ *  outside it that carries a member's English name somewhere goes into its `except`. */
+function rulesFor(entries, numberOf, cat) {
+  const enOf = (e) => (typeof e === "string" ? e : e.en);
+  const formsOf = (e) => (typeof e === "string" ? [e] : Object.entries(e).filter(([k]) => k !== "?").map(([, v]) => v));
+  const ruleOf = (r, members, extra) => {
+    const own = new Set(members);
+    const except = entries.map(enOf).filter((en, i) => !own.has(en) && formsOf(entries[i]).some((f) => own.has(f)));
+    return {
+      id: r.id,
+      match: members.sort(),
+      ...(except.length ? { except: except.sort() } : {}),
+      count: true,
+      ...extra,
+      reason: r.reason,
+      ...(r.wd ? { wd: r.wd } : {}),
+    };
+  };
+  const membersOf = (test) => entries.filter((e) => test(numberOf(e), cat)).map(enOf);
+  const groups = GROUPS.map((g) => [g, membersOf(g.test)]);
+  const claimed = new Set(groups.flatMap(([, m]) => m));
+  const unclassified = entries.map(enOf).filter((en) => !claimed.has(en));
+  if (unclassified.length) groups.push([UNCLASSIFIED, unclassified]);
+  return {
+    omitted: [ruleOf(SYNTHETIC, membersOf(SYNTHETIC.test), {})],
+    omittable: groups.map(([g, m]) => ruleOf(g, m, { icon: "element-group" })),
+    counts: groups.map(([g, m]) => `${g.id} ${m.length}`).join(", "),
+  };
 }
 
 async function main() {
@@ -112,7 +198,14 @@ async function main() {
   group.tiers = group.tiers.map((tier) => tier.map(enrich));
   topic.languages = NAME_LANGS;
 
+  const categories = JSON.parse(await readFile(CATEGORIES, "utf8")).byAtomicNumber;
+  const numberOf = (e) => byName.get(englishOf(e).toLowerCase())?.atomicNumber;
+  const rules = rulesFor(group.tiers.flat(), numberOf, (z) => categories[z] ?? []);
+  group.omitted = rules.omitted;
+  group.omittable = rules.omittable;
+
   console.log(`build-elements: ${group.tiers.flat().length} entries, ${NAME_LANGS.length} languages`);
+  console.log(`  groups: ${rules.counts}; synthetic ${rules.omitted[0].match.length}`);
   if (fallbacks.length) console.log(`  zh fallback (${fallbacks.length}):\n    ${fallbacks.join("\n    ")}`);
   if (gaps.length) console.log(`  no name at all (${gaps.length}):\n    ${gaps.join("\n    ")}`);
   if (missing.length) {
@@ -121,9 +214,9 @@ async function main() {
     return;
   }
 
-  // Only the names are this script's; the tiers stay editorial.
+  // The names and groups are this script's; the tiers stay editorial.
   Object.assign(topic, {
-    generated: ["names"],
+    generated: ["names", "omissions"],
     dataOrigin: "Wikidata",
     filePaths: {
       "scripts/science/": ["dump-element-names.mjs", "build-elements.mjs"],

@@ -37,13 +37,15 @@ export const TOO_SHORT_RULE = "<";
  *  while it isn't, on (unticking it lets them in as they are). */
 export const SEPARATOR_RULE = "~sep";
 
-/** The icon whose rules form an INCLUDE control rather than a plain exclusion: overlapping,
- *  default-off, union — an entry is shown as soon as ANY of the rules covering it is ticked
- *  on (a language can be dead *and* historical, so ticking either brings it in). An entry no
- *  such rule covers is the base, shown until the base box (below) is switched off. Only the
- *  languages type panel uses it; coverage and sovereignty stay plain disjoint controls, so
- *  nothing else changes. */
+/** An icon whose rules form an INCLUDE control rather than a plain exclusion: union, an
+ *  entry is shown as soon as ANY of the rules covering it is out of force (a language can be
+ *  dead *and* historical, so ticking either brings it in). An entry no such rule covers is
+ *  the base, shown until the base box (below) is switched off. The element groups are all
+ *  `omittable` (ticked by default) and cover every element, so unticking all but the
+ *  halogens leaves the halogens. Coverage, sovereignty and the sports stay plain disjoint
+ *  controls. */
 export const INCLUDE_ICON = "language-type";
+export const INCLUDE_ICONS: ReadonlySet<string> = new Set([INCLUDE_ICON, "element-group"]);
 
 /** The reserved id of an INCLUDE control's base checkbox — the entries no rule covers
  *  ("living modern" for languages). Not declared in any file, toggled like a rule, but
@@ -56,9 +58,9 @@ export const BASE_RULE = "~base";
  *  so an untouched list stays capped; toggling it in the reader's choice lifts the cap. */
 export const EXTEND_RULE = "~extend";
 
-/** The INCLUDE-control rules a group carries (see `INCLUDE_ICON`), or none. */
+/** The INCLUDE-control rules a group carries (see `INCLUDE_ICONS`), or none. */
 export function includeRules(g: Group): Omission[] {
-  return allRules(g).filter((r) => r.icon === INCLUDE_ICON);
+  return allRules(g).filter((r) => r.icon !== undefined && INCLUDE_ICONS.has(r.icon));
 }
 
 // Memoized per entry object: an entry lives as long as the topic file it came
@@ -230,13 +232,17 @@ export function visibleGroup(
   // as ONE of the rules covering it is ticked on. It is handled apart from the plain rules
   // — an entry no include rule covers is the base, shown until its box is switched off.
   const incl = includeRules(g);
-  const rules = incl.length ? active.filter((r) => r.icon !== INCLUDE_ICON) : active;
+  const inclIds = new Set(incl.map((r) => r.id));
+  const rules = incl.length ? active.filter((r) => !inclIds.has(r.id)) : active;
   const baseOff = incl.length > 0 && toggled.includes(BASE_RULE);
+  // "Out of force" rather than "toggled", so an `omittable` include rule (shown by default)
+  // counts as ticked until the reader switches it off.
+  const inForce = new Set(active.map((r) => r.id));
   const included = (e: WordEntry): boolean => {
     if (incl.length === 0) return true;
     const forms = entryForms(e);
     const matched = incl.filter((r) => ruleMatches(r, forms));
-    return matched.length ? matched.some((r) => toggled.includes(r.id)) : !baseOff;
+    return matched.length ? matched.some((r) => !inForce.has(r.id)) : !baseOff;
   };
   // Over the entries as written (before `keep` prunes them), so an on-by-default
   // rule still reports how many it hides and which — the count and the tooltip.

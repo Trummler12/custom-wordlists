@@ -257,6 +257,36 @@ describe("INCLUDE control (union inclusion)", () => {
     expect(visibleGroup(langs(), [BASE_RULE, "constructed"]).words).toEqual(["Klingon"]);
     expect(visibleGroup(langs(), [BASE_RULE]).words).toEqual([]);
   });
+
+  it("serves every INCLUDE icon, not only the languages'", () => {
+    const g: Group = {
+      id: "elements",
+      title: "Elements",
+      words: ["Gold", "Fluorine"],
+      omitted: [rule("Fluorine", { id: "halogens", icon: "element-group" })],
+    };
+    expect(visibleGroup(g, []).words).toEqual(["Gold"]);
+    // Only the halogens: the base off, the rule ticked.
+    expect(visibleGroup(g, [BASE_RULE, "halogens"]).words).toEqual(["Fluorine"]);
+  });
+
+  it("shows an omittable include rule's members until it is switched off", () => {
+    const g: Group = {
+      id: "elements",
+      title: "Elements",
+      words: ["Gold", "Fluorine", "Polonium"],
+      omittable: [
+        rule(["Gold", "Polonium"], { id: "metals", icon: "element-group" }),
+        rule(["Fluorine"], { id: "halogens", icon: "element-group" }),
+        rule(["Polonium"], { id: "metalloids", icon: "element-group" }),
+      ],
+    };
+    expect(visibleGroup(g, []).words).toEqual(["Gold", "Fluorine", "Polonium"]);
+    expect(visibleGroup(g, ["halogens"]).words).toEqual(["Gold", "Polonium"]);
+    // A member of two groups stays while either is ticked.
+    expect(visibleGroup(g, ["metals"]).words).toEqual(["Fluorine", "Polonium"]);
+    expect(visibleGroup(g, ["metals", "metalloids"]).words).toEqual(["Fluorine"]);
+  });
 });
 
 describe("tierOrder (another order of the tiers)", () => {

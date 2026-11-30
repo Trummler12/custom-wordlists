@@ -16,6 +16,11 @@
     extend?: (ui: UIStrings) => string;
     /** The list's tier-order boxes (`tierOrderOptions`, "Southern before northern"). */
     tierOrder?: boolean;
+    /** Rules shown indented under another, as part of it: they take its new state when it
+     *  is flipped, and flip on their own as well. */
+    children?: Record<string, string[]>;
+    /** A box at the foot ticking every rule, or unticking them once all are ticked. */
+    selectAll?: (ui: UIStrings) => string;
   };
 
   /** One entry per rule icon that gets an inclusion panel. The ids in `groups` and
@@ -42,6 +47,11 @@
     "tier-order": {
       label: (ui) => ui.tierOrder.label,
       tierOrder: true,
+    },
+    "element-group": {
+      label: (ui) => ui.elementGroup.label,
+      children: { "transition-metals": ["lanthanides", "actinides"] },
+      selectAll: (ui) => ui.elementGroup.selectAll,
     },
   };
 </script>
@@ -96,13 +106,21 @@
   const notRec = $derived(new Set(cfg.notRecommended?.ids ?? []));
   const notRecId = (ruleId: string) => `notrec-${tid}-${ruleId}`;
   const notRecRules = $derived(rules.filter((r) => notRec.has(r.id)));
+  const childIds = $derived(new Set(Object.values(cfg.children ?? {}).flat()));
   const grouped = $derived.by(() => {
     const named = cfg.groups ?? [];
     const rest = rules.filter((r) => !named.flat().includes(r.id));
+    // Each child right under its parent, wherever the file lists it.
+    const withChildren = (list: Omission[]) =>
+      list
+        .filter((r) => !childIds.has(r.id))
+        .flatMap((r) => [r, ...(cfg.children?.[r.id] ?? []).map((c) => rules.find((x) => x.id === c)).filter((x): x is Omission => !!x)]);
     return [
       ...named.map((ids) => ids.map((i) => rules.find((r) => r.id === i)).filter((r): r is Omission => !!r)),
       rest,
-    ].filter((g) => g.length > 0);
+    ]
+      .map(withChildren)
+      .filter((g) => g.length > 0);
   });
 
   const countOf = (r: Omission) => (Array.isArray(r.match) ? r.match.length : 1);
@@ -116,11 +134,25 @@
   // tier-order box isn't a rule, so it reads as ticked once toggled.
   const included = (ruleId: string) => (group ? !selection.omitting(tid, group, ruleId) : liftedOn(ruleId));
   function toggle(ruleId: string): void {
-    if (group) return selection.toggleOmission(tid, group, ruleId);
+    if (group) {
+      const want = !included(ruleId);
+      selection.toggleOmission(tid, group, ruleId);
+      for (const c of cfg.children?.[ruleId] ?? []) {
+        if (rules.some((r) => r.id === c) && included(c) !== want) selection.toggleOmission(tid, group!, c);
+      }
+      return;
+    }
     const want = !liftedOn(ruleId);
     for (const t of holders(ruleId)) {
       if (settings.isToggled(t.tid, t.tid, ruleId) !== want) settings.toggleOmission(t.tid, t.tid, ruleId);
     }
+  }
+  // The foot box: ticked when every rule is, mixed when some are; from either of the
+  // others it ticks them all, from ticked it unticks them all.
+  const ticked = $derived(rules.filter((r) => included(r.id)).length);
+  function selectAll(): void {
+    const want = ticked < rules.length;
+    for (const r of rules) if (included(r.id) !== want) selection.toggleOmission(tid, group!, r.id);
   }
   // The button reads "on" once the reader has changed anything from the default: a rule
   // flipped, the base switched out, or the ruler's cap lifted.
@@ -134,7 +166,7 @@
 
 {#snippet box(ruleId: string, text: string, rule?: Omission, hover = lang.ui.languageType.toggle)}
   <li>
-    <label title={plain(hover(included(ruleId)))}>
+    <label class:child={childIds.has(ruleId)} title={plain(hover(included(ruleId)))}>
       <input type="checkbox" checked={included(ruleId)} onchange={() => toggle(ruleId)} />
       <span
         >{#if rule}<Msg text={lang.ui.omitted.upTo(countOf(rule))} />{" "}{/if}<Msg {text} /></span
@@ -195,6 +227,21 @@
             {/each}
           </ul>
         {/each}
+        {#if cfg.selectAll && rules.length > 1}
+          <ul>
+            <li>
+              <label>
+                <input
+                  type="checkbox"
+                  checked={ticked === rules.length}
+                  indeterminate={ticked > 0 && ticked < rules.length}
+                  onchange={selectAll}
+                />
+                <span><Msg text={cfg.selectAll(lang.ui)} /></span>
+              </label>
+            </li>
+          </ul>
+        {/if}
       </div>
     {/if}
     <!-- The 👎 notes: siblings of the panel, not children, so they overlay it (z-order) and
@@ -256,6 +303,10 @@
     align-items: baseline;
     gap: 0.45rem;
     cursor: pointer;
+  }
+  /* A part of the group above it (lanthanides under the transition metals). */
+  .inclusion-panel label.child {
+    margin-left: 1.2rem;
   }
   .thumb {
     margin-left: auto;

@@ -179,6 +179,14 @@ export interface TierOrderStrings {
   toggle: (on: boolean) => string;
 }
 
+/** The chemical elements' group panel. */
+export interface ElementGroupStrings {
+  /** Button aria-label and popup heading. */
+  label: string;
+  /** The foot box ticking (or unticking) every group. */
+  selectAll: string;
+}
+
 export interface SportTypeStrings {
   /** Button aria-label and popup heading. */
   label: string;
@@ -542,6 +550,7 @@ export interface UIStrings {
   languageType: LanguageTypeStrings;
   sportType: SportTypeStrings;
   tierOrder: TierOrderStrings;
+  elementGroup: ElementGroupStrings;
   sovereignty: SovereigntyStrings;
   language: LanguageStrings;
   settings: SettingsStrings;

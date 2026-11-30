@@ -6,7 +6,7 @@
   },
   "icon": "⚗️",
   "description": "The chemical elements. Fame tiers by what a player can draw of them, then by how current the name is where there is nothing to draw: tier 0 is the elements that are an everyday object themselves, tier 1 the ones a picture reaches with a second cue, tier 2 the familiar names nobody would recognize by sight, tier 3 the periodic table's remaining regulars, tier 4 the lanthanides, the actinides past uranium and the superheavy synthetics. Every cue is a thing rather than a word, so the ranking holds in each language the list is offered in.",
-  "generated": ["names"],
+  "generated": ["names","omissions"],
   "dataOrigin": "Wikidata",
   "filePaths": {
     "scripts/science/": ["dump-element-names.mjs","build-elements.mjs"],
@@ -16,6 +16,130 @@
   "sources": "Names: Wikidata, the 118 items with an atomic number that are instances of https://www.wikidata.org/wiki/Q11344 — see scripts/science/dump-element-names.mjs for the query",
   "lastUpdated": "2026-10-07",
   "lastChecked": "2026-10-07",
+  "omitted": [
+    {
+      "id": "synthetic-elements",
+      "match": ["Americium","Berkelium","Bohrium","Californium","Copernicium","Curium","Darmstadtium","Dubnium","Einsteinium","Fermium","Flerovium","Hassium","Lawrencium","Livermorium","Meitnerium","Mendelevium","Moscovium","Nihonium","Nobelium","Oganesson","Roentgenium","Rutherfordium","Seaborgium","Tennessine"],
+      "count": true,
+      "reason": {
+        "en": "synthetic elements (only made artificially)",
+        "de": "synthetische Elemente (nur künstlich hergestellt)"
+      },
+      "wd": "Q755992"
+    }
+  ],
+  "omittable": [
+    {
+      "id": "alkali-metals",
+      "match": ["Caesium","Francium","Lithium","Potassium","Rubidium","Sodium"],
+      "count": true,
+      "icon": "element-group",
+      "reason": {
+        "en": "alkali metals",
+        "de": "Alkalimetalle"
+      },
+      "wd": "Q19557"
+    },
+    {
+      "id": "alkaline-earth-metals",
+      "match": ["Barium","Beryllium","Calcium","Magnesium","Radium","Strontium"],
+      "count": true,
+      "icon": "element-group",
+      "reason": {
+        "en": "alkaline earth metals",
+        "de": "Erdalkalimetalle"
+      },
+      "wd": "Q19563"
+    },
+    {
+      "id": "transition-metals",
+      "match": ["Bohrium","Cadmium","Chromium","Cobalt","Copernicium","Copper","Darmstadtium","Dubnium","Gold","Hafnium","Hassium","Iridium","Iron","Manganese","Meitnerium","Mercury","Molybdenum","Nickel","Niobium","Osmium","Palladium","Platinum","Rhenium","Rhodium","Roentgenium","Ruthenium","Rutherfordium","Scandium","Seaborgium","Silver","Tantalum","Technetium","Titanium","Tungsten","Vanadium","Yttrium","Zinc","Zirconium"],
+      "count": true,
+      "icon": "element-group",
+      "reason": {
+        "en": "transition metals",
+        "de": "Übergangsmetalle"
+      },
+      "wd": "Q19588"
+    },
+    {
+      "id": "lanthanides",
+      "match": ["Cerium","Dysprosium","Erbium","Europium","Gadolinium","Holmium","Lanthanum","Lutetium","Neodymium","Praseodymium","Promethium","Samarium","Terbium","Thulium","Ytterbium"],
+      "count": true,
+      "icon": "element-group",
+      "reason": {
+        "en": "lanthanides",
+        "de": "Lanthanoide"
+      },
+      "wd": "Q19569"
+    },
+    {
+      "id": "actinides",
+      "match": ["Actinium","Americium","Berkelium","Californium","Curium","Einsteinium","Fermium","Lawrencium","Mendelevium","Neptunium","Nobelium","Plutonium","Protactinium","Thorium","Uranium"],
+      "count": true,
+      "icon": "element-group",
+      "reason": {
+        "en": "actinides",
+        "de": "Actinoide"
+      },
+      "wd": "Q19577"
+    },
+    {
+      "id": "post-transition-metals",
+      "match": ["Aluminium","Bismuth","Flerovium","Gallium","Indium","Lead","Livermorium","Moscovium","Nihonium","Oganesson","Polonium","Tennessine","Thallium","Tin"],
+      "count": true,
+      "icon": "element-group",
+      "reason": {
+        "en": "post-transition metals",
+        "de": "Metalle des p-Blocks"
+      },
+      "wd": "Q19591"
+    },
+    {
+      "id": "metalloids",
+      "match": ["Antimony","Arsenic","Astatine","Boron","Germanium","Polonium","Selenium","Silicon","Tellurium"],
+      "count": true,
+      "icon": "element-group",
+      "reason": {
+        "en": "metalloids",
+        "de": "Halbmetalle"
+      },
+      "wd": "Q19596"
+    },
+    {
+      "id": "nonmetals",
+      "match": ["Carbon","Hydrogen","Nitrogen","Oxygen","Phosphorus","Selenium","Sulfur"],
+      "count": true,
+      "icon": "element-group",
+      "reason": {
+        "en": "other nonmetals",
+        "de": "übrige Nichtmetalle"
+      },
+      "wd": "Q19600"
+    },
+    {
+      "id": "halogens",
+      "match": ["Astatine","Bromine","Chlorine","Fluorine","Iodine","Tennessine"],
+      "count": true,
+      "icon": "element-group",
+      "reason": {
+        "en": "halogens",
+        "de": "Halogene"
+      },
+      "wd": "Q19605"
+    },
+    {
+      "id": "noble-gases",
+      "match": ["Argon","Helium","Krypton","Neon","Oganesson","Radon","Xenon"],
+      "count": true,
+      "icon": "element-group",
+      "reason": {
+        "en": "noble gases",
+        "de": "Edelgase"
+      },
+      "wd": "Q19609"
+    }
+  ],
   "tiers": [
     [
       {"en":"Gold","es":"Oro","fr":"Or","it":"Oro","ja":"金","ko":"금","zh-Hans":"金","zh-Hant":"金","pt":"Ouro","ru":"Золото","tr":"Altın","pl":"Złoto","nl":"Goud","bg":"Злато","cs":"Zlato","da":"Guld","et":"Kuld","fi":"Kulta","el":"Χρυσός","he":"זהב","hu":"Arany","lv":"Zelts","mk":"Злато","no":"Gull","ro":"Aur","sr":"Злато","sk":"Zlato","sv":"Guld","tl":"Ginto"},

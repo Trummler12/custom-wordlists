@@ -204,6 +204,10 @@ export const de: UIStrings = {
   sportType: {
     label: "Welche Sportarten einbeziehen",
   },
+  elementGroup: {
+    label: "Welche Elementgruppen einbeziehen",
+    selectAll: "Alle Gruppen auswählen",
+  },
   tierOrder: {
     label: "Reihenfolge der Fame-Gruppen",
     toggle: (on) =>
