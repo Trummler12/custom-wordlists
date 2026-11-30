@@ -18,7 +18,7 @@ What Wikidata offers for the SpongeBob SquarePants topics, and how far it can se
 - ➕[Characters](#characters)
 - ➕[Locations](#locations)
 - ❌[Episodes](#episodes)
-- ✖️[Video Games](#video-games)
+- ➕[Video Games](#video-games)
 
 ## ➕Characters
 
@@ -59,7 +59,7 @@ SELECT DISTINCT ?item WHERE {
 **Definition:** [is a list of](https://www.wikidata.org/wiki/Property:P360): [television series episode](https://www.wikidata.org/wiki/Q21191270), [part of the series](https://www.wikidata.org/wiki/Property:P179): [SpongeBob SquarePants](https://www.wikidata.org/wiki/Q83279)  
 **Assessment:** Barely anyone knows individual Episodes’ Titles.
 
-## ✖Video Games
+## ➕Video Games
 
 **Associated List:** [SpongeBob SquarePants video games (Q1727636)](https://www.wikidata.org/wiki/Q1727636)  
 **Definition:** -  
@@ -67,5 +67,6 @@ SELECT DISTINCT ?item WHERE {
 
 **Check (2026-10-07):** 6 games via *part of the series* (P179) = SpongeBob SquarePants video games (Q1727636); the list still has no definition. Far fewer than the games released.  
 **Rating:** stays ✖️.
+**Recheck (2026-11-29, `_scripts/franchise-games.mjs`):** the English list article links 55 video games; 39 are tied to the franchise on Wikidata (P8345 / P179 / P144), 47 games in all. The 16 untied are guest appearances (Fortnite, Fall Guys, Brawl Stars, Nickelodeon Kart Racers 3, Just Dance), rightly without the tie. **Rating:** ➕ (was ✖️): every SpongeBob game with an article is in; games without one can't be checked this way.
 
 ## [to Navigation](#navigation)

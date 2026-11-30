@@ -18,7 +18,7 @@ What Wikidata offers for the The Simpsons topics, and how far it can serve as th
 - ➕[Characters](#characters)
 - ➕[Locations](#locations)
 - ❌[Episodes](#episodes)
-- ✖️[Video Games](#video-games)
+- ➕[Video Games](#video-games)
 
 ## ➕Characters
 
@@ -58,12 +58,13 @@ SELECT DISTINCT ?item WHERE {
 **Definition:** [is a list of](https://www.wikidata.org/wiki/Property:P360): [animated series episode](https://www.wikidata.org/wiki/Q116048824), [part of the series](https://www.wikidata.org/wiki/Property:P179): [The Simpsons](https://www.wikidata.org/wiki/Q886), [takes place in fictional universe](https://www.wikidata.org/wiki/Property:P1434): [The Simpsons universe](https://www.wikidata.org/wiki/Q61468436), [media franchise](https://www.wikidata.org/wiki/Property:P8345): [The Simpsons](https://www.wikidata.org/wiki/Q7764350)  
 **Assessment:** Barely anyone knows individual Episodes’ Titles.
 
-## ✖Video Games
+## ➕Video Games
 
 **Associated List:** [list of The Simpsons video games (Q2458013)](https://www.wikidata.org/wiki/Q2458013)  
 **Definition:** [is a list of](https://www.wikidata.org/wiki/Property:P360): [video game](https://www.wikidata.org/wiki/Q7889)  
 **Assessment:** List definition is incomplete
 
 **Check (2026-10-07):** The definition has no qualifier, so it matches every video game (178,131). 27 games are linked via *media franchise* (P8345) = The Simpsons (Q7764350); not yet compared with the real number.
+**Recheck (2026-11-29, `_scripts/franchise-games.mjs`):** the English list article links 32 video games; 24 are tied to the franchise on Wikidata (28 in all); the 8 untied are crossovers and guest appearances (Lego Dimensions, Fortnite, Disney Tsum Tsum, eFootball, Monopoly Go!). **Rating:** ➕ (was ✖️).
 
 ## [to Navigation](#navigation)

@@ -1,4 +1,5 @@
 // after the CREATE of the name items: resolve each by kanji (P1705) + kana (P1814) and link its bearers (P734 / P735)
+import "../ua.mjs";
 import { fileURLToPath } from "node:url"; import fs from "node:fs";
 const QS = fileURLToPath(new URL("../../_data/QuickStatements/backlog/", import.meta.url));
 const { a, P } = JSON.parse(fs.readFileSync("np3.json", "utf8"));

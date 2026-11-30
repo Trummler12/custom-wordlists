@@ -1,3 +1,4 @@
+import "../ua.mjs";
 import fs from "node:fs"; import { getJ, sleep, ents } from "./lib.mjs";
 const { a, P } = JSON.parse(fs.readFileSync("np2.json", "utf8")); P.forEach(p => p.match ??= []);
 const CK = "np3.ck.json"; const done = fs.existsSync(CK) ? JSON.parse(fs.readFileSync(CK, "utf8")) : {};

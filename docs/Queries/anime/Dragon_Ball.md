@@ -19,7 +19,7 @@ What Wikidata offers for the Dragon Ball topics, and how far it can serve as the
 - ✖️[Locations](#locations)
 - ❌[Episodes](#episodes)
 - ➕[Films](#films)
-- ✖️[Video Games](#video-games)
+- ➕[Video Games](#video-games)
 
 ## ➕Characters
 
@@ -69,6 +69,8 @@ Still: Toei's per-series pages other than *Super*'s render by script, and *Daima
 
 **Check (2026-10-07):** Only 6 fictional locations are linked; the definition has no qualifier and matches every fictional location (259 / 11,892).  
 **Rating:** stays ✖️.
+**Size (2026-11-29, `_scripts/dragonball-categories.mjs`):** the Dragon Ball Wiki's *Planets* tree holds 387 pages (Planet Vegeta, Namek, Beerus' Planet …, many from games and filler); the places on Earth sit in no single category. A topic would be the planets and realms of the manga and anime (canon first), modelled before any CREATE.
+**Debuts (2026-11-29):** most main places have items (Kame House Q11294814, Kami's Lookout, Korin Tower, Muscle Tower, Mount Paozu, Snake Way, King Kai's Planet, the Hyperbolic Time Chamber, Planet Namek Q436930, Planet Vegeta Q2261946 …), none with a first appearance; the wiki's location box has no debut field (Kame House: Planet, Ruler, Neighboring Regions), only the article text. Research: `_data/Prompts/Dragon_Ball_Locations_Debuts.md` (16 places, the chapter in the original 1–519 numbering, a page per row), for P4584 and the manga chapter as source, as for One Piece's places.
 
 ## ❌Episodes
 
@@ -86,12 +88,13 @@ Still: Toei's per-series pages other than *Super*'s render by script, and *Daima
 **Check (2026-11-03):** 24 films by the definition (P179 Q16515139), every one with an ANN ID and its Japanese date, from *Curse of the Blood Rubies* (1986) to *Super Hero* (2022). It holds the theatrical films, the specials *Bardock* and *The History of Trunks*, and the live-action *Dragonball Evolution*. Outside the series item, rightly: the unofficial *The Magic Begins* and the Korean *Ssawora Son Goku*; *A Hero's Legacy* (a TV special) and the *Dream 9* collaboration short. **Candidate rule:** `live-action` (omitted). **Fame:** no size; sitelinks are flat (12 to 26, Evolution 36), so the release order or box office (P2142) would have to be looked at.
 **Rating:** ➕ (was 🔵).
 
-## ✖Video Games
+## ➕Video Games
 
 **Associated List:** [list of Dragon Ball video games (Q371057)](https://www.wikidata.org/wiki/Q371057)  
 **Definition:** [is a list of](https://www.wikidata.org/wiki/Property:P360): [video game](https://www.wikidata.org/wiki/Q7889), [part of the series](https://www.wikidata.org/wiki/Property:P179): [Dragon Ball](https://www.wikidata.org/wiki/Q16515147), [takes place in fictional universe](https://www.wikidata.org/wiki/Property:P1434): [Dragon Ball universe](https://www.wikidata.org/wiki/Q3551230), [media franchise](https://www.wikidata.org/wiki/Property:P8345): [Dragon Ball](https://www.wikidata.org/wiki/Q2020)
 
 **Check (2026-10-07):** The definition's three qualifiers together match nothing; 20 games are linked via *media franchise* (P8345) or the series, far below the Dragon Ball games released.  
 **Rating:** ✖️ (was 🔵).
+**Recheck (2026-11-29, `_scripts/franchise-games.mjs`):** the English list article links 64 video games, of which 13 were tied to the franchise; 38 more carry Dragon Ball in their title (Budokai 1 to 3, Raging Blast, Xenoverse 3, Legends, Fusions, the Super Butōden series …): `2026-11-29_dragonball-onepiece-games-franchise.txt` gives them P8345 *Dragon Ball* (Q2020). The rest are crossovers (Jump Force, J-Stars, Battle Stadium D.O.N) and guest appearances. **Rating:** ➕ after the import (was ✖️).
 
 ## [to Navigation](#navigation)

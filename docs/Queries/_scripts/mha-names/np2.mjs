@@ -1,3 +1,4 @@
+import "../ua.mjs";
 import fs from "node:fs"; import { getJ, sleep, ents } from "./lib.mjs";
 const a = JSON.parse(fs.readFileSync("np1.json", "utf8"));
 const hira = s => s.replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));

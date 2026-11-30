@@ -35,3 +35,6 @@ SELECT DISTINCT ?item WHERE {
 **Rating:** ➕. The topic is *The Lord of the Rings*, so the novel's P1441 draws the line Wikidata can draw; the legendarium would add the Silmarillion. The list's definition should use *character* (Q95074).
 
 ## [to Navigation](#navigation)
+
+**Video games (2026-11-29, `_scripts/franchise-games.mjs`):** of the 45 games the English list article *List of Middle-earth video games* links, 5 are tied (P8345 / P179 / P144) to the novel or the franchise. Wikidata has no media-franchise item for Middle-earth to use as P8345 (only Jackson's film trilogy Q190214), and P144 *based on* would need the source per game (novel or films). Open: a franchise item, or P144 per game.
+**Franchise item (Trummler, 2026-11-29: yes):** *Middle-earth* (Q142330074, media franchise, P144 the three books, P1080 the legendarium, P170 Tolkien); `2026-11-29_middle-earth-franchise-links.txt` sets it as P8345 on the 26 untied games (the parodies *Bored of the Rings* and *The Boggit* left out), the game series, both film trilogies, *The Rings of Power* and the books.

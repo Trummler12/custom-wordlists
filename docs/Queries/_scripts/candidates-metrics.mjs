@@ -1,6 +1,7 @@
 // Fame metrics for the approved geography candidates: which property could give the tiers, how many members carry it, and how the probes rank.
 //
 //   node candidates-metrics.mjs            (all)   |   node candidates-metrics.mjs Waterfalls
+import "./ua.mjs";
 import { sparql, labels } from "./wd.mjs";
 
 const f = { fresh: true };

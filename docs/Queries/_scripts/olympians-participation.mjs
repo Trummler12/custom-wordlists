@@ -3,8 +3,9 @@
 // table (the results; flagbearer and coach roles follow in another), links the Games. Writes P1344 to the edition, matched by
 // its English label, with the Olympedia page as reference. Non-starters, coaches, flagbearers are listed, not written.
 //   node olympians-participation.mjs [min sitelinks = 20]
+import "./ua.mjs";
 import fs from "node:fs"; import { qlever } from "../_data/naruto/lib.mjs";
-const min = +(process.argv[2] || 20), T = new Date().toISOString().slice(0, 10);
+const min = +(process.argv[2] || 20), T = new Date().toLocaleDateString("sv-SE");
 const P = `PREFIX wd: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX wikibase: <http://wikiba.se/ontology#> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`;
 const ED = "VALUES ?k { wd:Q135976384 wd:Q137592217 }";   // the two edition classes (Summer / Winter Games editions)
 const people = await qlever(`${P} SELECT DISTINCT ?p ?o WHERE { ?p wdt:P8286 ?o ; wikibase:sitelinks ?s . FILTER(?s>=${min}) ?p wdt:P106/wdt:P279* wd:Q2066131 . FILTER NOT EXISTS { ${ED} ?p wdt:P1344/wdt:P361? ?x . ?x wdt:P361? ?ed . ?ed wdt:P31 ?k } }`);

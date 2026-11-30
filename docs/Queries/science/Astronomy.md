@@ -15,6 +15,7 @@ What Wikidata offers for the Astronomy topics, and how far it can serve as their
 ## Navigation
 
 [Science](../README.md#science)
+- [Selection options, all topics (2026-11-25; solid / worth considering / not supported)](#selection-options-all-topics-2026-11-25-solid--worth-considering--not-supported)
 - ☑️[Planets & Asteroids](#planets--asteroids)
 - ➕[Comets](#comets)
 - ➕[Exoplanets](#exoplanets)

@@ -3,6 +3,7 @@
 // people its model reaches and how many clear the athletes' floor (20 language Wikipedias).
 //
 //   node sports-structure.mjs        (needs ../_data/athlete-tiers.json for the Olympians)
+import "./ua.mjs";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";

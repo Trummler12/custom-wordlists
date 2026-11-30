@@ -48,12 +48,12 @@ const count = {};
 const has = (k) => [...items.values()].filter((it) => it[k].length).length;
 let noStart = 0, noEnd = 0, none = 0, startAfterEnd = 0, endFuture = 0, contDirect = 0, contCapital = 0, contNone = 0, multiCont = 0;
 const startC = {}, endC = {};
-const flagged = [];
+const flagged = [], undated = [];
 for (const [q, it] of items) {
   const s = it.P571.length ? Math.min(...it.P571) : it.P580.length ? Math.min(...it.P580) : null;
   const e = it.P576.length ? Math.max(...it.P576) : it.P582.length ? Math.max(...it.P582) : null;
-  if (s === null) noStart++;
-  if (e === null) noEnd++;
+  if (s === null) { noStart++; undated.push(`${q} no start`); }
+  if (e === null) { noEnd++; undated.push(`${q} no end`); }
   if (s === null && e === null) none++;
   if (s !== null) startC[century(s)] = (startC[century(s)] ?? 0) + 1;
   if (e !== null) endC[century(e)] = (endC[century(e)] ?? 0) + 1;
@@ -75,6 +75,7 @@ const out = {
   endCenturies: dist(endC),
   continents: { direct: contDirect, viaCapital: contCapital, none: contNone, multiple: multiCont },
   flagged: { startAfterEnd, endFuture, list: flagged },
+  undated,
 };
 if (args.includes("--json")) console.log(JSON.stringify(out, null, 2));
 else {

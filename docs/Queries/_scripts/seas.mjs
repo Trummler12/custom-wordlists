@@ -2,6 +2,7 @@
 // how the classes split (marginal sea, inland sea, bay, gulf, strait …), and probes a reader expects.
 //
 //   node seas.mjs
+import "./ua.mjs";
 import { sparql, labels } from "./wd.mjs";
 
 // The subclass closure joined with the members times out, so classes first, then members in blocks of classes.

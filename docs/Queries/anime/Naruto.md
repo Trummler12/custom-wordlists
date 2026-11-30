@@ -17,9 +17,13 @@ What Wikidata offers for a Naruto topic, and what it would take to make it the s
 [Anime](../README.md#anime)
 - ➕[Characters](#characters)
 - [Model (proposed)](#model-proposed)
-- [Decided](#decided-trummler-2026-11-16)
-- [Researched](#researched-2026-11-16)
+- [Decided (Trummler, 2026-11-16)](#decided-trummler-2026-11-16)
+- [Researched (2026-11-16)](#researched-2026-11-16)
+- [Abilities: jutsu (model proposed, 2026-11-17)](#abilities-jutsu-model-proposed-2026-11-17)
 - [Open](#open)
+- [Batches](#batches)
+- [Notability (2026-11-23)](#notability-2026-11-23)
+- [Next steps](#next-steps)
 
 ## ➕Characters
 
@@ -224,5 +228,7 @@ Following My Hero Academia and JoJo (`anime/My_Hero_Academia.md`, `anime/JoJo.md
 2. The five village items (CREATE), then the characters (CREATE, `_PREn`) with P5800, P551, P27, then the group links (`_POSTn_`).
 3. Attributes for the existing 117: missing ja / de labels, kana, village, narrative role.
 4. Locations, Affiliations and Abilities once their sources are known.
+
+**Verification pass (2026-11-27, `verify-batch.mjs` over every batch imported from 2026-11-23 on: 25 for Naruto and Attack on Titan):** all lines arrived; the two that didn't (a ja label with wiki ruby markup, an en alias with a double space) had been fixed on the items before.
 
 ## [to Navigation](#navigation)

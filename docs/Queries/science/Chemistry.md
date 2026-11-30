@@ -17,6 +17,7 @@ What Wikidata offers for the Chemistry topics, and how far it can serve as their
 [Science](../README.md#science)
 - ✅[Chemical Elements](#chemical-elements)
 - ➕[Substance Classes](#substance-classes)
+- [Selection options (2026-11-25, Trummler's list; graded solid / worth considering / not supported)](#selection-options-2026-11-25-trummlers-list-graded-solid--worth-considering--not-supported)
 - [Candidates](#candidates)
 
 ## ✅Chemical Elements

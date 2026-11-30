@@ -29,6 +29,8 @@ What Wikidata offers for the Physical Geography topics, and how far it can serve
 - ➕[Mountain Ranges](#mountain-ranges)
 - ➕[Waterfalls](#waterfalls)
 - ➕[National Parks](#national-parks)
+- [Inclusion groups by continent (2026-11-24)](#inclusion-groups-by-continent-2026-11-24)
+- [Groups to decide before release (2026-11-26, for the specs)](#groups-to-decide-before-release-2026-11-26-for-the-specs)
 - [Candidates](#candidates)
 
 ## ✅Continents
@@ -333,6 +335,7 @@ The topics are analysed and their bases clean; before they go into `_Build_Specs
 | National Parks | `archaeological-parks` `omitted` (Israel's) | class |
 
 - **Size versus fame:** where the tier measure is a size, a famous small entry sits low (Vesuvius 1,281 m, Table Mountain, the Thames). The Stars' answer fits here too: an *Always include* row *most famous* (Top 5 / 10 / 20 / 35 / 50 by sitelinks) beside the size tiers, for Mountains, Rivers, Lakes, Islands.
+- **Labels, rechecked after a complaint about municipalities (2026-11-29):** in the bracket sweeps of lakes, rivers, mountains, islands and ranges, 398 lines left a feature with the label of the place it lies in or that lies in it (uz *Moskva* for the river and the city, pms *Colorado* for river and state). For a river or lake the bare name usually is its name, so the line stands where the item has a description in that language to tell them apart; where it has none (most), `2026-11-29_geo-labels-fix.txt` sets the language's own full name (its Wikipedia title without bracket: *Lago Villarrica*, *Rio Ceará*) or keeps the bare name and adds the old bracket word as description (no bracket comes back).
 - **Labels:** disambiguation brackets swept per topic (`*-label-brackets.txt`, 2026-11-26); en / de labels where only `mul` held the name (Aconcagua, Denali, Menorca: `2026-11-26_geography-mul-labels.txt`).
 
 ## Candidates

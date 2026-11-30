@@ -17,8 +17,8 @@ What Wikidata offers for the Pokémon (Games) topics, and how far it can serve a
 [Gaming](../README.md#gaming)
 - ☑️[Pokémon](#pokémon)
 - ☑️[Abilities](#abilities)
-- ✖️[Items](#items)
-- ✖️[Moves](#moves)
+- ➕[Items](#items)
+- ➕[Moves](#moves)
 - ✖️[Characters](#characters)
 - ➕[Locations](#locations)
 - ➕[Video Games](#video-games)
@@ -298,21 +298,22 @@ Refs: this file, Pokémon => Forms: what exists, and how to group them; _scripts
 
 **Check (2026-10-07):** 314, unchanged.
 
-**Check (2026-11-11), against PokéAPI:** its 314 main-series abilities (374 with the spin-off and unused ones) are all on Wikidata. Labels PokéAPI has and Wikidata lacks (fr, es, ko, zh-hans, zh-hant about 310 each, de 81, it 78): `2026-11-11_pokemon-abilities-labels-1.txt` to `-3.txt` (**pending**, 1,710 lines). The generation of an ability wasn't on Wikidata: `2026-11-11_pokemon-abilities-generation-1.txt` to `-3.txt` (**pending**, 314 lines) add it as the species have it, *first appearance* (P4584) = the generation item, from PokéAPI; the mapping file above becomes a query.
+**Check (2026-11-11), against PokéAPI:** its 314 main-series abilities (374 with the spin-off and unused ones) are all on Wikidata. Labels PokéAPI has and Wikidata lacks (fr, es, ko, zh-hans, zh-hant about 310 each, de 81, it 78): `2026-11-11_pokemon-abilities-labels-1.txt` to `-3.txt` (imported, 1,710 lines). The generation of an ability wasn't on Wikidata: `2026-11-11_pokemon-abilities-generation-1.txt` to `-3.txt` (imported, 314 lines) add it as the species have it, *first appearance* (P4584) = the generation item, from PokéAPI; the mapping file above becomes a query.
 
-## ✖Items
+## ➕Items
 
 **Associated List:** -  
 **Definition:** -  
 **Assessment:** No list defined yet  
-**In our list so far:** 1396  
+**In our list so far:** 2104  
 **Query:** `"instance of (P31)" matching Value "Pokémon item (Q27302146)"`, "Include related values in the search" = true (otherwise only 22 results)  
-**Results:** 330  
-**Rating:**
+**Results:** 2408 (2026-11-29)  
+**Rating:** ➕ (was ✖️); ✅ once the two batches below are in.
 
-- **Unusable** for now:
-- all berries and several item classes seem to be missing;
-- needs extensive contributions before it can be used.
+**Check (2026-11-29), after the PRE13 CREATEs** (`_scripts/vs-topic.mjs data/topics/gaming/pokemon/items.json Q27302146 Q864`): 2,408 items, 2,401 tied to the franchise; 2,028 of our 2,104 entries found. The 76 others:
+- 17 Memories exist, but their class *Memory* (Q107605992) was an instance of *Pokémon item*, not a subclass, so they fell out of the query; and the Great, Ultra and Master Ball, Loaded Dice and Mirror Herb (older items) lacked franchise and universe: `2026-11-29_pokemon-items-completion.txt` (11 lines: *Memory* P279 *held item*, as the model has it, PokéAPI's "Held: …" text as source; P8345 / P1080 on the five). *Memory*'s P31 stays: *evolution stone* and *Poké Ball* use the same double pattern.
+- 53 had no item: PokéAPI files them as *unused*, which create.mjs left out, yet the games' own item lists hold them (Red Chain, Ride Pager, Z-Power Ring, Mina's petals, the Roto powers, the Mega accessories, the Let's Go pockets …), so by the rule of 2026-11-16 (in a game's code is enough) each gets one: `2026-11-29_pokemon-items-create-unused-in-games.txt` (`_data/pokemon-items/create-unused.mjs`, the create.mjs pipeline: names from the newest game's row, first generation, P1441 per game marked *cut content* where the game shows no icon; class *Pokémon item*, since their bag pocket isn't in the data, Ilima's Normalium Z a Z-Crystal). Matched live against Wikidata (wd-items.json predates the CREATEs) and by Japanese name: *Bike* is the *Bicycle* (Q142195285), alias in `labels/2026-11-29_pokemon-items-renamed-aliases.txt`.
+- Left: *god stone*, in no game's list (a dummy name in the data): an omission candidate for our list.
 
 **Check (2026-10-07):** 330 with subclasses (22 direct), unchanged.
 **Check (2026-11-11), against PokéAPI** (2,222 items in 55 categories; our list has 1,396): Wikidata types 330 as items, and they match only in a few categories: Mega Stones 92 of 92, Z-Crystals 29 of 29, machines 108 of 338, evolution items 25 of 40, balls 7 of 18; berries, healing items, held items (8 of 72), plates, memories, mints, mail and the rest have none. PokéAPI also counts game-internal sets that are hardly items of their own: 300 Dynamax Crystals, 222 TM materials, 81 picnic and 59 sandwich ingredients, 80 species candies, 27 data cards, 122 *unused*.
@@ -341,7 +342,7 @@ Refs: this file, Pokémon => Forms: what exists, and how to group them; _scripts
   - Five open points before the CREATEs: the four Ball items modelled as subclasses, the type link, doses vs. sizes, drops and fossils, and P1441 per game.
   - The items of the newer games, which PokéAPI lacks (Legends: Arceus, Legends: Z-A), and the Scarlet / Violet TM recipes: found: Serebii's list pages per game, read here by WebFetch when the batches are written (`_data/Prompts/done/Pokemon_Items_Newer_Games.md`); the names in other languages: `_data/Prompts/Pokemon_Items_Names_Coverage.md`.
 
-## ✖Moves
+## ➕Moves
 
 **Associated List:** -  
 **Definition:** -  
@@ -354,10 +355,10 @@ Refs: this file, Pokémon => Forms: what exists, and how to group them; _scripts
 **Check (2026-10-07):** 678 with subclasses (1 direct), unchanged.
 **Check (2026-11-11), against PokéAPI** (937 moves, the Shadow moves of *Colosseum* and *XD* included): 694 on Wikidata, matched by an en, de, fr or ja label (*Vise Grip* is still *Vice Grip* there, the name before Gen 6). Missing: **243**, nearly all of generations 7 to 9 (51, 106, 67), the 18 Shadow moves, the 19 Max Moves, Lucky Chant (Gen 4), Comeuppance and Spotlight (whose de labels other moves carry: *Vergeltung* is Revenge, *Spotlight* Follow Me). The existing items are typed by type class (*fire-type Pokémon move*) and damage class (*physical move*), carry a Bulbapedia ID (P4845, all 678), en and ja labels, the description *Pokémon move*; the generation classes (*moves of seventh generation of Pokémon* …) exist but are unused, and Gen 8 has none.
 - **Generation (Trummler, 2026-11-11: every Pokémon topic split by generation):** as the species carry it, *first appearance* (P4584) = the generation item (*first generation of Pokémon* Q27118928 … *ninth* Q111033398), the earliest only; every game a move appears in would be P1441 per game, which no Pokémon item does and no topic needs. PokéAPI gives the generation per move.
-- **Batches:** `2026-11-11_pokemon-moves-generation-1.txt` to `-3.txt` (**pending**, 675 lines, P4584 for the existing moves); `2026-11-11_pokemon-moves-create-1.txt` to `-6.txt` (**pending, CREATE, one after the other**, 41 items per part, 38 in the last; regenerated 2026-11-11 with P4584): labels in en, de, fr, es, it, ja, ko, zh-hans, zh-hant from PokéAPI, the two descriptions, the type class and the damage class with the PokéAPI move as reference, the Bulbapedia ID in its usual form (`<Name>_(move)`, not checkable by script since Bulbapedia refuses it). The Shadow moves get only the damage class (Wikidata has no *shadow-type* class). Then `2026-11-11_pokemon-moves-labels-1.txt` to `-3.txt` (**pending**, 1,342 label lines): the labels PokéAPI has where the existing moves have none (636 each in zh-hans and zh-hant, 20 de, 16 fr / es / ko) and *Vise Grip* as the en label with *Vice Grip* kept as alias.
+- **Batches:** `2026-11-11_pokemon-moves-generation-1.txt` to `-3.txt` (imported, 675 lines, P4584 for the existing moves); `2026-11-11_pokemon-moves-create-1.txt` to `-6.txt` (imported, CREATE, one after the other, 41 items per part, 38 in the last; regenerated 2026-11-11 with P4584): labels in en, de, fr, es, it, ja, ko, zh-hans, zh-hant from PokéAPI, the two descriptions, the type class and the damage class with the PokéAPI move as reference, the Bulbapedia ID in its usual form (`<Name>_(move)`, not checkable by script since Bulbapedia refuses it). The Shadow moves get only the damage class (Wikidata has no *shadow-type* class). Then `2026-11-11_pokemon-moves-labels-1.txt` to `-3.txt` (imported, 1,342 label lines): the labels PokéAPI has where the existing moves have none (636 each in zh-hans and zh-hant, 20 de, 16 fr / es / ko) and *Vise Grip* as the en label with *Vice Grip* kept as alias.
 - **Label differences (decided, Trummler 2026-11-13: whatever is officially correct):** re-measured from PokéAPI's `move_names.csv` against Wikidata's labels (SPARQL, 921 moves): 255 differences. Each checked against the wiki of its language, which names its pages by the current game names (Pokéwiki, Poképédia, WikiDex, the Korean Pokémon Fandom): the page under PokéAPI's name, the Wikidata label a redirect or missing, means PokéAPI is right; so for 206 (11 of them Spanish, where WikiDex files both names under one combined page and the Wikidata label is the older, truncated one). The rest: 24 fr labels differ by the apostrophe only (' against ’; Poképédia writes ', so they stay); Wikidata had *Ewige Nacht* and *Schwarzes Loch des Grauens* swapped between Never-Ending Nightmare and Black Hole Eclipse, and Korean *절대영도* (Sheer Cold) on Muddy Water and *객기* (Facade) on Chip Away; where the wiki names neither, its page decides (ko Brick Break *깨트리기*, PokéAPI *깨뜨리다*; fr Shift Gear *Change-Vitesse*, PokéAPI the truncated *Chgt Vitesse*; fr Grass Pledge *Aire d'Herbe*). Width variants (full-width digits in ja and ko) stay. Batch `2026-11-13_pokemon-moves-label-fixes.txt` (224 labels): the older official names (the truncated Spanish ones like *Picotazo Ven*, the Korean spellings before Gen 9 like *스웹*, German *Giftblick*) become aliases; English strings, typos and other moves' names don't. (Imported.)
 - **Former names (Trummler, 2026-11-13: model them, as the base for an `old` variant):** *official name* (P1448) allows *valid in period* (P1264), *start time* / *end time* and *applies to work*; the generations are items (*first generation of Pokémon* Q27118928 … *ninth* Q111033398, already the values of P4584). Model: each former name as P1448 in its language, with one P1264 per generation it was used in and P582 the release of the first game with the new name; the current name as P1448 with P580 that date. The generations come from the wiki of the language, which states them in its lead (Poképédia *Poing de Feu avant {{Jeu|EB}}*, WikiDex *llamado X antes de la novena generación*, Pokéwiki *Vor der achten Generation war der Name dieser Attacke …*, the Korean wiki *8세대까지의 명칭은 …*): from the move's first generation (Korean: none in Gen 1 and 3, which had no Korean release), up to the last generation before the change. Dates from the game items' P577 (Sword and Shield, Scarlet and Violet, X and Y, Legends: Z-A worldwide; Sun and Moon 2016-11-23 in Europe, 2016-11-18 in Korea; HeartGold / SoulSilver Europe); none where the switch game's regional date is missing on Wikidata (Black and White in Europe, Diamond and Pearl in Korea). Korean names changed with **Gen 9**, not Gen 7 as noted above. Batch `2026-11-13_pokemon-moves-former-names.txt` (277 lines: 143 former names, 132 current names, two older French names, *Poinglace* and *Prlvt Destin*, also as aliases). Left without P1448 (19): names the wiki doesn't mention at all, mostly truncations (*Veloc. Extrema*, *Mov. Espejo*, *DélugePlasma*), full-width spellings (*ＨＰ회복*), and four that look like typos rather than names (*Rayo Barbuja*, *Lame Ouinte*, *메지컬리프*, *드게인키스*); they stay aliases until a source shows them.
-- **Rating after the import:** ➕ (all 937 by class; the list reads P31/P279* *Pokémon move*).
+- **Rating after the import:** ➕ (all 937 by class; the list reads P31/P279* *Pokémon move*). **Rechecked 2026-11-28:** 921 items under *Pokémon move* (Q15141195) against PokéAPI's 938, of which 18 are Colosseum / XD shadow moves (ids from 10000): complete.
 
 ## ✖Characters
 
@@ -383,7 +384,7 @@ Refs: this file, Pokémon => Forms: what exists, and how to group them; _scripts
 
 **Check (2026-10-07):** 282 with subclasses (154 direct), unchanged.
 
-**Check (2026-11-11):** the region sits in *location* (P276) on 185 items (a few use P131, P361 or P706). Of the 66 without one, PokéAPI's location data names a single region for 41 (Paldea's towns, provinces and seas, Spikemuth, Verdanturf Town, Cerulean Cave, Cliff Edge Gate): batch `2026-11-11_pokemon-locations-region.txt` (**pending**, 41 lines). Left: the regions themselves (23), *Victory Road* and *Route 2*, which are one item for several regions. The region gives a generation by its games, which is the missing piece noted above.
+**Check (2026-11-11):** the region sits in *location* (P276) on 185 items (a few use P131, P361 or P706). Of the 66 without one, PokéAPI's location data names a single region for 41 (Paldea's towns, provinces and seas, Spikemuth, Verdanturf Town, Cerulean Cave, Cliff Edge Gate): batch `2026-11-11_pokemon-locations-region.txt` (imported, 41 lines). Left: the regions themselves (23), *Victory Road* and *Route 2*, which are one item for several regions. The region gives a generation by its games, which is the missing piece noted above.
 
 ## ➕Video Games
 
@@ -399,7 +400,7 @@ Refs: this file, Pokémon => Forms: what exists, and how to group them; _scripts
 
 **Decided (Trummler, 2026-11-06):** tiers by sales only: units sold, or for free games like Pokémon GO downloads or peak players, whichever reflects fame better. Core series, spin-offs, mobile games and DLC become rules that combine freely, not tier conditions. Wikidata has *units sold* (P2664) on 14 of the 102 (Legends: Arceus 14.8 million, Platinum 7.1 million); research `Pokemon_Game_Sales.md`. Bulbapedia's overview of 122 games marks the core series (`done/Pokemon_Games_List.md`).
 
-**Sales on Wikidata (2026-11-10):** the figures sit on the pair items (Scarlet and Violet, X and Y), so the 14 above undercount: 30 games carry P2664, the core pairs from Ruby and Sapphire on and the larger spin-offs, each with a quarterly series from Nintendo's IR reports and the latest in preferred rank (kept up by hand, last on 2026-09-20). Nintendo's IR lists as of 2026-09-30 (`ir/en/finance/software/`) are ahead by one quarter only, so no batch: a newer value needs the preferred rank moved, which QuickStatements can't do. Missing: Red and Blue, Yellow, Gold and Silver, Crystal, the N64 and GameCube spin-offs (Stadium, Snap, Colosseum) and the mobile games; Pokopia has its figures. A second research round (`_data/Prompts/done/Pokemon_Game_Sales.md`) found publisher pages only for Rescue Team DX and the core series as a whole: batch `2026-11-10_pokemon-sales.txt` (**pending**, 2 lines). The older games have no publisher page with a figure, so they stay without.
+**Sales on Wikidata (2026-11-10):** the figures sit on the pair items (Scarlet and Violet, X and Y), so the 14 above undercount: 30 games carry P2664, the core pairs from Ruby and Sapphire on and the larger spin-offs, each with a quarterly series from Nintendo's IR reports and the latest in preferred rank (kept up by hand, last on 2026-09-20). Nintendo's IR lists as of 2026-09-30 (`ir/en/finance/software/`) are ahead by one quarter only, so no batch: a newer value needs the preferred rank moved, which QuickStatements can't do. Missing: Red and Blue, Yellow, Gold and Silver, Crystal, the N64 and GameCube spin-offs (Stadium, Snap, Colosseum) and the mobile games; Pokopia has its figures. A second research round (`_data/Prompts/done/Pokemon_Game_Sales.md`) found publisher pages only for Rescue Team DX and the core series as a whole: batch `2026-11-10_pokemon-sales.txt` (imported, 2 lines). The older games have no publisher page with a figure, so they stay without.
 **Downloads:** Wikidata has no property for them (P2664 counts units sold), so Pokémon GO, TCG Pocket, Masters, Sleep and Quest can't hold their figures there; The Pokémon Company's press releases state them (press.pokemon.com, checked 2026-11-10: GO 500 million in 2016, TCG Pocket 150 million in 2025, Masters 10 million, Sleep 10 million, Quest 7.5 million). A property proposal or our own data, Trummler's call. Research: second prompt in `Pokemon_Game_Sales.md` for the missing boxed games.
 
 ## [to Navigation](#navigation)

@@ -3,6 +3,7 @@
 // Wikidata the build has to curate around (junk, duplicates, extinct plates, labels).
 //
 //   node continents.mjs [path to data-raw/geography/plates/structure.tsv]
+import "./ua.mjs";
 import { readFile } from "node:fs/promises";
 import { labels, sparql } from "./wd.mjs";
 

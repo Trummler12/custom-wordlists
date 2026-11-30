@@ -3,6 +3,7 @@
 // chain, invisible characters, disambiguators, Simplified Chinese read from `zh`).
 //
 //   node elements.mjs
+import "./ua.mjs";
 import { sparql } from "./wd.mjs";
 
 // The build's chains (scripts/lib/wikidata.mjs), without `mul`: no element is named there.

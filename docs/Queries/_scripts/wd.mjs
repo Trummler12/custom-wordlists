@@ -1,6 +1,7 @@
 // Shared Wikidata helpers for the query analysis: one SPARQL call with the identifying
 // User-Agent Wikidata asks for, retried on throttling, and a cache in ../_data/cache so a
 // re-run of an analysis costs no requests.
+import "./ua.mjs";
 import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";

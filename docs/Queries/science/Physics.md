@@ -16,6 +16,7 @@ What Wikidata offers for the SI Units topic, and how far it can serve as its sou
 
 [Science](../README.md#science)
 - ☑️[SI Units](#si-units)
+- [Selection options (2026-11-25)](#selection-options-2026-11-25)
 
 ## ☑SI Units
 

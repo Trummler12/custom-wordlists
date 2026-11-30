@@ -1,3 +1,4 @@
+import "../ua.mjs";
 import fs from "node:fs"; import { getJ, sleep, ents } from "./lib.mjs";
 const { P } = JSON.parse(fs.readFileSync("np3.json", "utf8"));
 const CK = "real.ck.json"; const done = fs.existsSync(CK) ? JSON.parse(fs.readFileSync(CK, "utf8")) : {};

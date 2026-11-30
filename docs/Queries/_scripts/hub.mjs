@@ -57,14 +57,20 @@ for (const [category, folder] of CATEGORIES) {
   for (const path of files) {
     const text = readFileSync(join(ROOT, path), "utf8").replace(/\r/g, "");
     // Only topic files: a working note beside them (PokemonAPI.md) has no navigation to rebuild.
-    const title = text.match(/^# Wikidata Query Analysis: (.+)$/m)?.[1];
+    // A first pass on a candidate or planned topic is titled plainly ("# Dota 2") and says so in its first line; the
+    // overview marks it "(candidate, date)" / "(planned, date)", as it used to by hand.
+    const full = text.match(/^# Wikidata Query Analysis: (.+)$/m)?.[1], plain = !full && text.match(/^# (.+)$/m)?.[1];
+    const title = full || plain;
     if (!title || !text.includes("## Navigation")) continue;
+    const intro = plain ? text.split("\n").slice(1, 6).join(" ") : "", date = intro.match(/\d{4}-\d\d-\d\d/)?.[0];
+    const tag = plain ? ` (${/^\s*Planned topic/m.test(intro) ? "planned" : "candidate"}${date ? `, ${date}` : ""})` : "";
     const navStart = text.indexOf("## Navigation");
     const sections = [...text.matchAll(/^## (.+)$/gm)]
       .map((m) => ({ heading: m[1], at: m.index }))
       .filter((s) => s.at > navStart && !/^\[to Navigation\]/.test(s.heading));
     // The file's own navigation, from its headings.
-    const back = text.slice(navStart).match(/^\[[^\]]+\]\(\.\.\/README\.md#[^)]*\)$/m)?.[0];
+    // the link back to the category (a plainly titled first pass has none yet: it gets one)
+    const back = text.slice(navStart).match(/^\[[^\]]+\]\(\.\.\/README\.md#[^)]*\)$/m)?.[0] || `[${category}](../README.md#${slug(category)})`;
     const nav = sections.map((s) => {
       const [, status = "", name] = s.heading.match(STATUS);
       return `- ${emoji(status)}[${name}](#${slug(s.heading)})`;
@@ -79,7 +85,7 @@ for (const [category, folder] of CATEGORIES) {
     writeFileSync(join(ROOT, path), fileRaw.includes("\r\n") ? rebuilt.replace(/\n/g, "\r\n") : rebuilt);
 
     cats.push(`  - [${title}](./${path}#navigation)`);
-    out.push(`- [${title}](./${path}#navigation)`);
+    out.push(`- [${title}](./${path}#navigation)${tag}`);
     for (const s of sections) {
       const [, status = "", name] = s.heading.match(STATUS);
       out.push(`  - ${emoji(status)}[${name}](./${path}#${slug(s.heading)})`);

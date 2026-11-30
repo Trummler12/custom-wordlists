@@ -1,3 +1,4 @@
+import "../ua.mjs";
 export const WH = { headers: { "User-Agent": "wordlists-analysis/1.0 (research script)" } };
 export const sleep = ms => new Promise(r => setTimeout(r, ms));
 export const getJ = async url => { for (let a = 0; a < 8; a++) { try { return JSON.parse(await (await fetch(url, WH)).text()); } catch {} await sleep(5000 * (a + 1)); } throw new Error(url); };

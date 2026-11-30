@@ -16,7 +16,7 @@ What Wikidata offers for the My Hero Academia topics, and how far it can serve a
 
 [Anime](../README.md#anime)
 - ➕[Characters](#characters)
-- ✖️[Quirks](#quirks)
+- ➕[Quirks](#quirks)
 - [Names: hero name and civil name](#names-hero-name-and-civil-name)
 - [Rules](#rules)
 
@@ -25,15 +25,15 @@ What Wikidata offers for the My Hero Academia topics, and how far it can serve a
 **Sources:** the official anime site `heroaca.com/character/chara_groupNN/NN-NN/` (125 pages: name, CV, birthday, height, Quirk, a short profile; the group in the URL: 01 Class 1-A, 02 Class 1-B, 03 other U.A. students, 04 U.A. teachers / pro heroes, 05 pro heroes, 06 villains, 09 Shiketsu, 10 Ketsubutsu, 11 police, 12 civilians, 14 One For All holders) and the *Vigilantes* anime site `vigilante-anime.com/character/` (46 entries, with English names, the civil name of the heroes and their Quirk).
 **Works:** manga Q18047903, anime Q63686324, universe Q104884320; *Vigilantes* manga Q106091435, anime Q131534559.
 **Batches:** 94 characters created 2026-11-11 (imported), `2026-11-11_mha-characters-links.txt` (imported). New:
-- `2026-11-11_mha-characters-attributes-1.txt` to `-3.txt` (**pending**, 294 lines): **role** by the site's group as *occupation* (P106), as the existing items have it: *superhero* (Q188784) for groups 04 and 05, the series' own *villain* (Q134970729, subclass of *fictional criminal*) for 06, *high school student* (Q15360275) for 01 to 03, 09, 10, *police officer* for 11, with the group page as source; birthday (P3150, the day item) and height (P2048, cm) from the character's page.
-- `2026-11-11_mha-vigilantes-create.txt` (**pending**, CREATE, 33): the *Vigilantes* characters without an item (Koichi Haimawari, Pop Step, Knuckle Duster …, the Three Sturm und Drang Brothers as a group), P1441 the *Vigilantes* manga and anime, English labels from the site; ja labels only where the site gives the full name. **Tensei Iida** is the Ingenium of *Vigilantes*; *Ingenium* is an alias of Tenya Ida (Q137204821) on Wikidata, rightly too (he takes the name later), so Tensei gets his own item.
-- `2026-11-11_mha-vigilantes-links.txt` (**pending**, 24 lines): the *Vigilantes* works on Eraser Head, All Might, Present Mic, Midnight, Fat Gum, Naomasa Tsukauchi and Stain; the civil names the site states as *birth name* (P1477): Fat Gum 豊満太志郎, All Might 八木俊典, Present Mic *Hizashi Yamada*, Midnight *Nemuri Kayama*; *Stendhal* as alias of Stain.
+- `2026-11-11_mha-characters-attributes-1.txt` to `-3.txt` (imported, 294 lines): **role** by the site's group as *occupation* (P106), as the existing items have it: *superhero* (Q188784) for groups 04 and 05, the series' own *villain* (Q134970729, subclass of *fictional criminal*) for 06, *high school student* (Q15360275) for 01 to 03, 09, 10, *police officer* for 11, with the group page as source; birthday (P3150, the day item) and height (P2048, cm) from the character's page.
+- `2026-11-11_mha-vigilantes-create.txt` (imported, CREATE, 33): the *Vigilantes* characters without an item (Koichi Haimawari, Pop Step, Knuckle Duster …, the Three Sturm und Drang Brothers as a group), P1441 the *Vigilantes* manga and anime, English labels from the site; ja labels only where the site gives the full name. **Tensei Iida** is the Ingenium of *Vigilantes*; *Ingenium* is an alias of Tenya Ida (Q137204821) on Wikidata, rightly too (he takes the name later), so Tensei gets his own item.
+- `2026-11-11_mha-vigilantes-links.txt` (imported, 24 lines): the *Vigilantes* works on Eraser Head, All Might, Present Mic, Midnight, Fat Gum, Naomasa Tsukauchi and Stain; the civil names the site states as *birth name* (P1477): Fat Gum 豊満太志郎, All Might 八木俊典, Present Mic *Hizashi Yamada*, Midnight *Nemuri Kayama*; *Stendhal* as alias of Stain.
 
-## ✖️Quirks
+## ➕Quirks
 
 **On Wikidata:** no *Quirk* class (Q1247910 is a disambiguation page); 11 characters carry P2563 with generic powers (*superhuman speed*, *pyrokinesis*), which stay.
 **Model:** as for JoJo's Stands (`anime/JoJo.md`): a class *Quirk*, P279 *superpower*, P1080 the universe; each Quirk an item, P1441 manga and anime; its user links it by P2563.
-**Batches:** `2026-11-11_mha-quirks-create-1.txt` (the class first) and `-2.txt` (**pending, CREATE, one after the other**, 109 items): ja name from the page (with the ruby reading as alias, *無重力* => ゼログラビティ), en name from the English release. One For All and All For One are Quirks as well as names (All For One also a character item). **Follow-up:** `2026-11-11_mha-quirk-users.txt` (224 lines: P31 *Quirk* Q142113697 on each Quirk and P2563 from each user) (both need the new QIDs; data: `_data/mha/mha5.json` per page with group, birthday, height, Quirks; `qen.tsv` the en Quirk names; `vig.json` the Vigilantes site); One For All goes to its nine holders, and the holders' own Quirks (Float, Blackwhip …) to each.
+**Batches:** `2026-11-11_mha-quirks-create-1.txt` (the class first) and `-2.txt` (imported, CREATE, 109 items; 129 under *Quirk* on 2026-11-28): ja name from the page (with the ruby reading as alias, *無重力* => ゼログラビティ), en name from the English release. One For All and All For One are Quirks as well as names (All For One also a character item). **Follow-up:** `2026-11-11_mha-quirk-users.txt` (224 lines: P31 *Quirk* Q142113697 on each Quirk and P2563 from each user) (both need the new QIDs; data: `_data/mha/mha5.json` per page with group, birthday, height, Quirks; `qen.tsv` the en Quirk names; `vig.json` the Vigilantes site); One For All goes to its nine holders, and the holders' own Quirks (Float, Blackwhip …) to each.
 
 ## Names: hero name and civil name
 

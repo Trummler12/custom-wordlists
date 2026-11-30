@@ -23,6 +23,8 @@ Use the relative File Paths/Links provided on the Items listed in the [Overview 
   - [My Hero Academia](./anime/My_Hero_Academia.md#navigation)
   - [Naruto](./anime/Naruto.md#navigation)
   - [Pokémon (Anime)](./anime/Pokemon.md#navigation)
+  - [Demon Slayer: Kimetsu no Yaiba](./anime/Demon_Slayer.md#navigation)
+  - [Digimon](./anime/Digimon.md#navigation)
   - [Candidates](#candidates-1)
 - [Comics](#comics):
   - [DC](./comics/DC.md#navigation)
@@ -40,6 +42,13 @@ Use the relative File Paths/Links provided on the Items listed in the [Overview 
   - [League of Legends](./gaming/League_of_Legends.md#navigation)
   - [Pokémon (Games)](./gaming/Pokemon.md#navigation)
   - [Video Games](./gaming/Video_Games.md#navigation)
+  - [Dota 2](./gaming/Dota_2.md#navigation)
+  - [Genshin Impact](./gaming/Genshin_Impact.md#navigation)
+  - [Minecraft](./gaming/Minecraft.md#navigation)
+  - [Overwatch](./gaming/Overwatch.md#navigation)
+  - [Valorant](./gaming/Valorant.md#navigation)
+  - [Super Mario](./gaming/Super_Mario.md#navigation)
+  - [The Legend of Zelda](./gaming/The_Legend_of_Zelda.md#navigation)
   - [Candidates](#candidates-4)
 - [Geography](#geography):
   - [Human Geography](./geography/Human.md#navigation)
@@ -73,7 +82,7 @@ Use the relative File Paths/Links provided on the Items listed in the [Overview 
 ### Animation
 
 - [South Park](./animation/South_Park.md#navigation)
-  - ✖️[Characters](./animation/South_Park.md#characters)
+  - ➕[Characters](./animation/South_Park.md#characters)
   - ✖️[Families](./animation/South_Park.md#families)
   - ❌[Episodes](./animation/South_Park.md#episodes)
   - ➕[Video Games](./animation/South_Park.md#video-games)
@@ -81,12 +90,12 @@ Use the relative File Paths/Links provided on the Items listed in the [Overview 
   - ➕[Characters](./animation/SpongeBob.md#characters)
   - ➕[Locations](./animation/SpongeBob.md#locations)
   - ❌[Episodes](./animation/SpongeBob.md#episodes)
-  - ✖️[Video Games](./animation/SpongeBob.md#video-games)
+  - ➕[Video Games](./animation/SpongeBob.md#video-games)
 - [The Simpsons](./animation/The_Simpsons.md#navigation)
   - ➕[Characters](./animation/The_Simpsons.md#characters)
   - ➕[Locations](./animation/The_Simpsons.md#locations)
   - ❌[Episodes](./animation/The_Simpsons.md#episodes)
-  - ✖️[Video Games](./animation/The_Simpsons.md#video-games)
+  - ➕[Video Games](./animation/The_Simpsons.md#video-games)
 
 #### Candidates
 
@@ -94,7 +103,7 @@ Fullest character lists per franchise (2026-11-06, `_data/Prompts/done/Character
 
 - Family Guy: Fandom 1,077 bit characters; Wikidata 97 (19 from 5)
 - Futurama: Fandom 848; Wikidata 125 (15 from 5)
-- Rick and Morty: Fandom 1,083; Wikidata 15 (6 from 5)
+- Rick and Morty: Fandom 1,083; Wikidata 15 (6 from 5). Checked 2026-11-29: adultswim.com has no open character list (403); the fan-made rickandmortyapi.com (826 characters with their episodes) stops at season 5 (51 of the 91 episodes Wikidata has), so it is no base; 11 items carry P1441 the series.
 - Avatar: The Last Airbender: Fandom 1,097; Wikidata 60 (19 from 5)
 - Gravity Falls: Fandom 342; Wikidata 26 (4 from 5)
 - Looney Tunes: Fandom 571; Wikidata 86 (38 from 5)
@@ -105,31 +114,47 @@ Fullest character lists per franchise (2026-11-06, `_data/Prompts/done/Character
 
 - [Attack on Titan](./anime/Attack_on_Titan.md#navigation)
   - ➕[Characters](./anime/Attack_on_Titan.md#characters)
-  - ➕[Other topics](./anime/Attack_on_Titan.md#other-topics) (organisations, places, the Nine Titans, families, ranks)
+  - [Other topics](./anime/Attack_on_Titan.md#other-topics)
+  - [Model (proposed)](./anime/Attack_on_Titan.md#model-proposed)
+  - [Batches](./anime/Attack_on_Titan.md#batches)
+  - [Decided (Trummler, 2026-11-20)](./anime/Attack_on_Titan.md#decided-trummler-2026-11-20)
+  - [Open](./anime/Attack_on_Titan.md#open)
 - [Dragon Ball](./anime/Dragon_Ball.md#navigation)
   - ➕[Characters](./anime/Dragon_Ball.md#characters)
   - ✖️[Locations](./anime/Dragon_Ball.md#locations)
   - ❌[Episodes](./anime/Dragon_Ball.md#episodes)
   - ➕[Films](./anime/Dragon_Ball.md#films)
-  - ✖️[Video Games](./anime/Dragon_Ball.md#video-games)
+  - ➕[Video Games](./anime/Dragon_Ball.md#video-games)
 - [One Piece](./anime/One_Piece.md#navigation)
   - ➕[Characters](./anime/One_Piece.md#characters)
   - ✖️[Animals/Species/Races](./anime/One_Piece.md#animalsspeciesraces)
   - ✖️[Affiliations](./anime/One_Piece.md#affiliations)
-  - ✖️[Devil Fruits](./anime/One_Piece.md#devil-fruits)
+  - ➕[Devil Fruits](./anime/One_Piece.md#devil-fruits)
   - ✖️[Locations](./anime/One_Piece.md#locations)
-  - ✖️[Islands](./anime/One_Piece.md#islands)
+  - ➕[Islands](./anime/One_Piece.md#islands)
   - ❌[Episodes](./anime/One_Piece.md#episodes)
   - ➕[Films](./anime/One_Piece.md#films)
-  - ✖️[Video Games](./anime/One_Piece.md#video-games)
+  - ➕[Video Games](./anime/One_Piece.md#video-games)
 - [JoJo's Bizarre Adventure](./anime/JoJo.md#navigation)
+  - ➕[Model: Parts and anime seasons](./anime/JoJo.md#model-parts-and-anime-seasons)
   - ➕[Characters](./anime/JoJo.md#characters)
-  - ✖️[Stands](./anime/JoJo.md#stands)
+  - ➕[Stands](./anime/JoJo.md#stands)
+  - [Rules](./anime/JoJo.md#rules)
 - [My Hero Academia](./anime/My_Hero_Academia.md#navigation)
   - ➕[Characters](./anime/My_Hero_Academia.md#characters)
-  - ✖️[Quirks](./anime/My_Hero_Academia.md#quirks)
+  - ➕[Quirks](./anime/My_Hero_Academia.md#quirks)
+  - [Names: hero name and civil name](./anime/My_Hero_Academia.md#names-hero-name-and-civil-name)
+  - [Rules](./anime/My_Hero_Academia.md#rules)
 - [Naruto](./anime/Naruto.md#navigation)
-  - ➕[Characters](./anime/Naruto.md#characters) (with locations, affiliations and jutsu)
+  - ➕[Characters](./anime/Naruto.md#characters)
+  - [Model (proposed)](./anime/Naruto.md#model-proposed)
+  - [Decided (Trummler, 2026-11-16)](./anime/Naruto.md#decided-trummler-2026-11-16)
+  - [Researched (2026-11-16)](./anime/Naruto.md#researched-2026-11-16)
+  - [Abilities: jutsu (model proposed, 2026-11-17)](./anime/Naruto.md#abilities-jutsu-model-proposed-2026-11-17)
+  - [Open](./anime/Naruto.md#open)
+  - [Batches](./anime/Naruto.md#batches)
+  - [Notability (2026-11-23)](./anime/Naruto.md#notability-2026-11-23)
+  - [Next steps](./anime/Naruto.md#next-steps)
 - [Pokémon (Anime)](./anime/Pokemon.md#navigation)
   - ✖️[Characters](./anime/Pokemon.md#characters)
   - ➕[Locations](./anime/Pokemon.md#locations)
@@ -137,18 +162,25 @@ Fullest character lists per franchise (2026-11-06, `_data/Prompts/done/Character
   - ✖️[Openings (theme songs)](./anime/Pokemon.md#openings-theme-songs)
   - ➕[Films](./anime/Pokemon.md#films)
   - ➕[Video Games](./anime/Pokemon.md#video-games)
+- [Demon Slayer: Kimetsu no Yaiba](./anime/Demon_Slayer.md#navigation) (candidate, 2026-11-29)
+  - [Sources](./anime/Demon_Slayer.md#sources)
+  - ➕[Characters](./anime/Demon_Slayer.md#characters)
+  - ➕[Affiliations](./anime/Demon_Slayer.md#affiliations)
+- [Digimon](./anime/Digimon.md#navigation) (candidate, 2026-11-29)
+  - [Sources](./anime/Digimon.md#sources)
+  - ➕[Digimon (species)](./anime/Digimon.md#digimon-species)
 
 #### Candidates
 
 - Naruto: official 488 (narutop99), Fandom 1,458; Wikidata 172 (65 from 5). **First analysis: [Naruto.md](./anime/Naruto.md)** (2026-11-16): the poll site's data files give all 488 with ja / en name, kana, village and a fame group; 117 have an item (all 17 leads, 62 of 88 *main*, 38 of the 383 others); a topic since 2026-11-16 (Characters, Locations, Affiliations, Abilities; all 488, the official grouping as *narrative role*).
 - Attack on Titan: official *Character Encyclopedia FINAL* (guidebook, 2021: 197 characters with a wiki page + 160 minor), Fandom 215; Wikidata 43 (33 characters). **First analysis: [Attack_on_Titan.md](./anime/Attack_on_Titan.md)** (2026-11-20); scope open.
-- Demon Slayer: Fandom 156; Wikidata 17 (3 from 5)
-- My Hero Academia: official about 40 (heroaca.com), Fandom 468; Wikidata 34 (4 from 5). **Now a topic file: [My_Hero_Academia.md](./anime/My_Hero_Academia.md).** **2026-11-11:** heroaca.com has 125 character pages (`/character/chara_groupNN/NN-NN/`, Japanese, names as text); 31 have an item (some only as the real name: Endeavor as *Enji Todoroki*, Hawks as *Keigo Takami*), 94 don't. Batches `2026-11-11_mha-characters-create-1.txt` and `-2.txt` (**pending, CREATE, one after the other**, 47 each: en label, the page's ja name, P31 *fictional human* or *character* for Nezu, Nomu and Gigantomachia, P1441 the anime Q63686324 and the manga Q18047903 with the page as source), `2026-11-11_mha-characters-links.txt` (**pending**, 3 lines). The en labels are the usual romanizations and hero names of the English release, not from the page.
+- Demon Slayer: Fandom 156; Wikidata 17 (3 from 5). **First analysis: [Demon_Slayer.md](./anime/Demon_Slayer.md)** (2026-11-29): official character pages in Japanese (93 names) and English (Aniplex); 17 characters created, the Hashira complete.
+- My Hero Academia: official about 40 (heroaca.com), Fandom 468; Wikidata 34 (4 from 5). **Now a topic file: [My_Hero_Academia.md](./anime/My_Hero_Academia.md).** **2026-11-11:** heroaca.com has 125 character pages (`/character/chara_groupNN/NN-NN/`, Japanese, names as text); 31 have an item (some only as the real name: Endeavor as *Enji Todoroki*, Hawks as *Keigo Takami*), 94 don't. Batches `2026-11-11_mha-characters-create-1.txt` and `-2.txt` (**pending, CREATE, one after the other**, 47 each: en label, the page's ja name, P31 *fictional human* or *character* for Nezu, Nomu and Gigantomachia, P1441 the anime Q63686324 and the manga Q18047903 with the page as source), `2026-11-11_mha-characters-links.txt` (imported, 3 lines). The en labels are the usual romanizations and hero names of the English release, not from the page.
 - Sailor Moon: none found; Wikidata 58 (19 from 5)
 - Death Note: Fandom about 100; Wikidata 29 (10 from 5)
-- Digimon: official about 1,000 (digimon.net), Wikimon 1,652; Wikidata 1315 (51 from 5)
+- Digimon: official about 1,000 (digimon.net), Wikimon 1,652; Wikidata 1315 (51 from 5). **First analysis: [Digimon.md](./anime/Digimon.md)** (2026-11-29): the Reference Book lists 1,326 in five languages; 1,202 match, levels consistent; ko / zh labels batch; 124 missing.
 - Yu-Gi-Oh!: Fandom 3,630; Wikidata 518 (10 from 5)
-- JoJo's Bizarre Adventure: official about 50, JoJo Wiki about 500; Wikidata 41 (13 from 5). **Now a topic file: [JoJo.md](./anime/JoJo.md).** **2026-11-11:** the official portal (`jojo-portal.com/en/anime/<season>/character/NN/`, Japanese names as text) has pages for the anime seasons *Stardust Crusaders* (32, its enemies under their Stand names), *Diamond Is Unbreakable* (33), *Golden Wind* (29) and *Steel Ball Run* (16); parts 1, 2 and 6 have none. Of the 74 characters of the last three, 54 had no item: `2026-11-11_jojo-characters-create.txt` (**pending**, CREATE, 439 lines: en label, the page's ja name and nickname as alias, P1441 the anime season and the manga part with the page as source), `2026-11-11_jojo-characters-edit.txt` (**pending**, 18 lines: Keicho Nijimura and Ghiaccio were bare items, Yuya Fungami and Melone lacked the part, Trish Una the ja label).
+- JoJo's Bizarre Adventure: official about 50, JoJo Wiki about 500; Wikidata 41 (13 from 5). **Now a topic file: [JoJo.md](./anime/JoJo.md).** **2026-11-11:** the official portal (`jojo-portal.com/en/anime/<season>/character/NN/`, Japanese names as text) has pages for the anime seasons *Stardust Crusaders* (32, its enemies under their Stand names), *Diamond Is Unbreakable* (33), *Golden Wind* (29) and *Steel Ball Run* (16); parts 1, 2 and 6 have none. Of the 74 characters of the last three, 54 had no item: `2026-11-11_jojo-characters-create.txt` (imported, CREATE, 439 lines: en label, the page's ja name and nickname as alias, P1441 the anime season and the manga part with the page as source), `2026-11-11_jojo-characters-edit.txt` (imported, 18 lines: Keicho Nijimura and Ghiaccio were bare items, Yuya Fungami and Melone lacked the part, Trish Una the ja label).
 - Studio Ghibli: official 24 works, Fandom 109; Wikidata 65 (7 from 5)
 
 ### Comics
@@ -184,21 +216,23 @@ Fullest character lists per franchise (2026-11-06, `_data/Prompts/done/Character
 
 #### Candidates
 
-- Pixar
-- DreamWorks Animation: Fandom 1,165
-- Marvel Cinematic Universe: official about 1,200 (marvel.com, all comics), Fandom 9,390
-- Star Trek: Memory Alpha 2,536 individuals
-- James Bond: Fandom about 100 (a status category)
-- Game of Thrones: A Wiki of Ice and Fire about 2,000
-- Jurassic Park: Fandom 575
-- Doctor Who: Tardis Wiki 122 (a narrow category)
+Wikidata counts (2026-11-29): characters tied to the franchise item by P8345, P1080, P1441 or a work of it; *from 5* = with 5 or more sitelinks.
+
+- Pixar (Wikidata: none tied to the studio item; Disney.md covers Pixar's films)
+- DreamWorks Animation: Fandom 1,165; Wikidata: none tied to the studio item (its characters hang on their films)
+- Marvel Cinematic Universe: official about 1,200 (marvel.com, all comics), Fandom 9,390; Wikidata 473 (75 from 5)
+- Star Trek: Memory Alpha 2,536 individuals; Wikidata 419 (87 from 5)
+- James Bond: Fandom about 100 (a status category); Wikidata 51 (19 from 5)
+- Game of Thrones: A Wiki of Ice and Fire about 2,000; Wikidata 117 tied to the show, 227 to the novels (52 from 5)
+- Jurassic Park: Fandom 575; Wikidata 8 (6 from 5)
+- Doctor Who: Tardis Wiki 122 (a narrow category); Wikidata 214 (78 from 5)
 
 ### Gaming
 
 - [Apex Legends](./gaming/Apex_Legends.md#navigation)
-  - ✖️[Legends](./gaming/Apex_Legends.md#legends)
+  - ➕[Legends](./gaming/Apex_Legends.md#legends)
   - ✖️[Characters](./gaming/Apex_Legends.md#characters)
-  - ✖️[Weapons](./gaming/Apex_Legends.md#weapons)
+  - ✅[Weapons](./gaming/Apex_Legends.md#weapons)
 - [League of Legends](./gaming/League_of_Legends.md#navigation)
   - ➕[Champions](./gaming/League_of_Legends.md#champions)
   - ❓[Legacy Champions](./gaming/League_of_Legends.md#legacy-champions)
@@ -206,21 +240,39 @@ Fullest character lists per franchise (2026-11-06, `_data/Prompts/done/Character
 - [Pokémon (Games)](./gaming/Pokemon.md#navigation)
   - ☑️[Pokémon](./gaming/Pokemon.md#pokémon)
   - ☑️[Abilities](./gaming/Pokemon.md#abilities)
-  - ✖️[Items](./gaming/Pokemon.md#items)
-  - ✖️[Moves](./gaming/Pokemon.md#moves)
+  - ➕[Items](./gaming/Pokemon.md#items)
+  - ➕[Moves](./gaming/Pokemon.md#moves)
   - ✖️[Characters](./gaming/Pokemon.md#characters)
   - ➕[Locations](./gaming/Pokemon.md#locations)
   - ➕[Video Games](./gaming/Pokemon.md#video-games)
 - [Video Games](./gaming/Video_Games.md#navigation)
   - ✖️[Characters](./gaming/Video_Games.md#characters)
+- [Dota 2](./gaming/Dota_2.md#navigation) (candidate, 2026-11-29)
+  - ✅[Heroes](./gaming/Dota_2.md#heroes)
+- [Genshin Impact](./gaming/Genshin_Impact.md#navigation) (candidate, 2026-11-29)
+  - ✅[Characters](./gaming/Genshin_Impact.md#characters)
+- [Minecraft](./gaming/Minecraft.md#navigation) (planned, 2026-11-28)
+  - [Sources](./gaming/Minecraft.md#sources)
+  - ➕[Mobs](./gaming/Minecraft.md#mobs)
+  - ✖️[Blocks, Items, Biomes](./gaming/Minecraft.md#blocks-items-biomes)
+  - [Model: what Wikidata can hold](./gaming/Minecraft.md#model-what-wikidata-can-hold)
+- [Overwatch](./gaming/Overwatch.md#navigation) (candidate, 2026-11-29)
+  - ✅[Heroes](./gaming/Overwatch.md#heroes)
+- [Valorant](./gaming/Valorant.md#navigation) (candidate, 2026-11-29)
+  - ✅[Agents](./gaming/Valorant.md#agents)
+- [Super Mario](./gaming/Super_Mario.md#navigation) (candidate, 2026-11-29)
+  - [Sources](./gaming/Super_Mario.md#sources)
+  - ✖️[Characters](./gaming/Super_Mario.md#characters)
+- [The Legend of Zelda](./gaming/The_Legend_of_Zelda.md#navigation) (candidate, 2026-11-29)
+  - [Sources](./gaming/The_Legend_of_Zelda.md#sources)
+  - ✖️[Characters](./gaming/The_Legend_of_Zelda.md#characters)
 
 #### Candidates
 
-- Super Mario: Super Mario Wiki 441 playable, about 1,000
-- The Legend of Zelda: Zelda Wiki 1,000+
-- Minecraft: official 9 mobs only
+- Super Mario: Super Mario Wiki 441 playable, about 1,000. **First analysis: [Super_Mario.md](./gaming/Super_Mario.md)** (2026-11-29): the wiki's list by first appearance (2,892 characters, 211 with an item).
+- The Legend of Zelda: Zelda Wiki 1,000+. **First analysis: [The_Legend_of_Zelda.md](./gaming/The_Legend_of_Zelda.md)** (2026-11-29): 2,276 character pages with their games by code; 61 first appearances added.
 - Sonic the Hedgehog: Fandom 46 game characters (an index)
-- Super Smash Bros.: official roster 89, complete (`smashbros.com/assets_v2/data/fighter.json`, 84 entries with the Pokémon Trainer and the Mii Fighters as one each). 2026-11-11: Wikidata linked 46 to *Super Smash Bros. Ultimate* (Q54093632) by P1441; batch `2026-11-11_smash-ultimate-fighters.txt` (**pending**, 37 lines, each fighter's official page as source) adds the rest, `2026-11-11_smash-dark-pit-create.txt` (**pending**, CREATE) the one without an item, Dark Pit. Left as they are: Zero Suit Samus (a form of Samus), Luma (with Rosalina). Then the roster reads as P1441 Ultimate filtered by the official list; Ultimate's 157 P1441 also hold assist trophies, stages and items
+- Super Smash Bros.: official roster 89, complete (`smashbros.com/assets_v2/data/fighter.json`, 84 entries with the Pokémon Trainer and the Mii Fighters as one each). 2026-11-11: Wikidata linked 46 to *Super Smash Bros. Ultimate* (Q54093632) by P1441; batch `2026-11-11_smash-ultimate-fighters.txt` (imported, 37 lines, each fighter's official page as source) adds the rest, `2026-11-11_smash-dark-pit-create.txt` (imported, CREATE) the one without an item, Dark Pit. Left as they are: Zero Suit Samus (a form of Samus), Luma (with Rosalina). Then the roster reads as P1441 Ultimate filtered by the official list; Ultimate's 157 P1441 also hold assist trophies, stages and items
 - Overwatch: Fandom 55 heroes
 - Dota 2: Fandom 127 heroes
 - Valorant: Fandom 31 agents
@@ -238,6 +290,7 @@ Fullest character lists per franchise (2026-11-06, `_data/Prompts/done/Character
   - ✅[Languages](./geography/Human.md#languages)
   - ➕[World Heritage Sites](./geography/Human.md#world-heritage-sites)
   - ➕[Currencies](./geography/Human.md#currencies)
+  - [Open question for the Geography focus: Street View coverage on Wikidata](./geography/Human.md#open-question-for-the-geography-focus-street-view-coverage-on-wikidata)
 - [Physical Geography](./geography/Physical.md#navigation)
   - ✅[Continents](./geography/Physical.md#continents)
   - ➕[Oceans & Seas](./geography/Physical.md#oceans--seas)
@@ -250,7 +303,9 @@ Fullest character lists per franchise (2026-11-06, `_data/Prompts/done/Character
   - ➕[Volcanoes](./geography/Physical.md#volcanoes)
   - ➕[Mountain Ranges](./geography/Physical.md#mountain-ranges)
   - ➕[Waterfalls](./geography/Physical.md#waterfalls)
-  - ✖️[National Parks](./geography/Physical.md#national-parks)
+  - ➕[National Parks](./geography/Physical.md#national-parks)
+  - [Inclusion groups by continent (2026-11-24)](./geography/Physical.md#inclusion-groups-by-continent-2026-11-24)
+  - [Groups to decide before release (2026-11-26, for the specs)](./geography/Physical.md#groups-to-decide-before-release-2026-11-26-for-the-specs)
   - [Candidates](./geography/Physical.md#candidates)
 
 #### Candidates
@@ -263,11 +318,15 @@ Fullest character lists per franchise (2026-11-06, `_data/Prompts/done/Character
 - [Chemistry](./science/Chemistry.md#navigation)
   - ✅[Chemical Elements](./science/Chemistry.md#chemical-elements)
   - ➕[Substance Classes](./science/Chemistry.md#substance-classes)
+  - [Selection options (2026-11-25, Trummler's list; graded solid / worth considering / not supported)](./science/Chemistry.md#selection-options-2026-11-25-trummlers-list-graded-solid--worth-considering--not-supported)
+  - [Candidates](./science/Chemistry.md#candidates)
 - [Biology](./science/Biology.md#navigation)
   - ➕[Organs & Organelles](./science/Biology.md#organs--organelles)
+  - [Selection options (2026-11-25, Trummler's list)](./science/Biology.md#selection-options-2026-11-25-trummlers-list)
   - ➕[Human Bones](./science/Biology.md#human-bones)
   - [Candidates](./science/Biology.md#candidates)
 - [Astronomy](./science/Astronomy.md#navigation)
+  - [Selection options, all topics (2026-11-25; solid / worth considering / not supported)](./science/Astronomy.md#selection-options-all-topics-2026-11-25-solid--worth-considering--not-supported)
   - ☑️[Planets & Asteroids](./science/Astronomy.md#planets--asteroids)
   - ➕[Comets](./science/Astronomy.md#comets)
   - ➕[Exoplanets](./science/Astronomy.md#exoplanets)
@@ -277,8 +336,10 @@ Fullest character lists per franchise (2026-11-06, `_data/Prompts/done/Character
   - ❓[Deep-Sky Objects](./science/Astronomy.md#deep-sky-objects)
 - [Geology](./science/Geology.md#navigation)
   - ☑️[Minerals](./science/Geology.md#minerals)
+  - [Selection options (2026-11-25)](./science/Geology.md#selection-options-2026-11-25)
 - [Physics](./science/Physics.md#navigation)
   - ☑️[SI Units](./science/Physics.md#si-units)
+  - [Selection options (2026-11-25)](./science/Physics.md#selection-options-2026-11-25)
 
 #### Candidates
 

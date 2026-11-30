@@ -18,12 +18,12 @@ What Wikidata offers for the One Piece topics, and how far it can serve as their
 - ➕[Characters](#characters)
 - ✖️[Animals/Species/Races](#animalsspeciesraces)
 - ✖️[Affiliations](#affiliations)
-- ✖️[Devil Fruits](#devil-fruits)
+- ➕[Devil Fruits](#devil-fruits)
 - ✖️[Locations](#locations)
-- ✖️[Islands](#islands)
+- ➕[Islands](#islands)
 - ❌[Episodes](#episodes)
 - ➕[Films](#films)
-- ✖️[Video Games](#video-games)
+- ➕[Video Games](#video-games)
 
 ## ➕Characters
 
@@ -43,13 +43,22 @@ What Wikidata offers for the One Piece topics, and how far it can serve as their
 **Definition:** -  
 **Assessment:** No lists defined yet
 
+**State (2026-11-28):** the races exist only as classes on the characters (fish-man 31, giant 43, mink 24, merfolk 24, dwarf 20, …); a topic of races would list those classes. Islands: 7 items typed *fictional island* (Dressrosa …), crews: 31 *group of fictional characters* (Kid Pirates …), against hundreds in the One Piece Wiki's categories (organised by sub-categories: Pirate Crews, Islands by sea, Kingdoms). Model first, as for Naruto and Attack on Titan (an official guidebook, the *Vivre Card* databook, as the reference beside the wiki).
+**Sizes (2026-11-28, `_scripts/onepiece-categories.mjs`, the wiki's category trees):** Pirate Crews 138 pages, Islands 209, Kingdoms 61, against 31 crews and 7 islands on Wikidata. Before any CREATE: canon or filler per entry (the wiki's infobox), the first chapter as the reference, and which of them a reader would draw (an island topic by arc, a crew topic by fame).
+**Batch (Trummler, 2026-11-29: an item each, conventional classes):** `2026-11-29_onepiece-places.txt` (`_scripts/onepiece-places.mjs` reads the Island / Crew Boxes, `onepiece-places-batch.mjs` builds): the 205 canon islands, kingdoms and crews with a debut chapter; 178 created, 27 completed (Fish-Man Island is Q11172470; *geography of One Piece* only carries the name as alias). Classes as on Wikidata: *fictional island*, *fictional country* (kingdoms; Dressrosa both), *group of fictional characters* (crews); P1080, P8345, P1441 the manga (and the anime where the box names an episode), every statement sourced to the manga, debut chapter and page (primary-source rule); en label the page title without its bracket, ja the box's name, romanisation and English variants as aliases; 54 crews get their captain (P488). **Next:** the 147 non-canon ones (films, games, filler arcs: the work itself as the source) and the 9 canon ones known from the anime only.
+**Second pass (2026-11-29):** `2026-11-29_onepiece-places-2.txt` (`onepiece-places-batch.mjs <places.json> works`): 126 islands, kingdoms and crews that are non-canon or have no manga chapter, each sourced to its debut work as the box's `first` names it: a film, game or special by its item (P248), an anime episode as the anime + P958 "episode N" (episodes past 8 have no item), a TV special likewise, an SBS by its volume item + P958 "SBS", a spin-off manga (*Chopperman*, *One Piece Party*, *Chin Piece*) with its chapter; P1441 that work; 15 captains. The three handheld games looked missing by the wiki's titles yet have items under their romanised ones (*Niji no Shima Densetsu* Q3882546, *Treasure Wars* Q3882549, *Big Secret Treasure of the Seven Phantom Islands* Q3882552, found by platform): `2026-11-29_onepiece-debut-works-create_PRE2.txt` completes them (ja title, publisher, developer, genre, franchise, the wiki's title as alias) and creates the three works that had none: the *Vivre Card* databook, the novels *Law: The Hour of Kikoku* and *ZORO* (facts from Japanese Wikipedia's ONE PIECE article with ISBNs, ONE PIECE.com for Kikoku). The 10 entries that debut in those three wait in `backlog/2026-11-29_onepiece-places-3_POST2_.txt` (specs `_data/onepiece/places-3-specs.txt`). **Left out:** 18 without a debut in their box, and debuts in live shows (Premier Show: 13), *ONE PIECE magazine* issues (6), exhibitions and attractions, which have no item to cite.
+
 ## ✖Affiliations
 
 **Associated List:** -  
 **Definition:** -  
 **Assessment:** No list defined yet
 
-## ✖Devil Fruits
+**Check (2026-11-29):** the One Piece Wiki's *Organization Box* is on 114 pages (`onepiece-places.mjs <out> organizations`, data `_data/onepiece/organizations.json`): 87 with a debut chapter, 23 non-canon; 28 of them are blood families by the wiki's *Families* tree (Charlotte, Vinsmoke, the Wano clans, the World Noble families), the rest organizations (Marines, Cipher Pol and its units, the Revolutionary Army, SWORD, the Gorgon Sisters' Kuja …; gangs named "family", as the Franky Family, stay organizations). Real companies on the wiki (Bandai, Funimation) have no debut and drop out.
+**Batches (2026-11-29, `onepiece-places-batch.mjs … organizations`, the places model):** `2026-11-29_onepiece-organizations.txt` (76 created, 10 completed: P31 *fictional organization* Q14623646 or *fictional family* Q15331236, P1441, P1080, P8345, every statement sourced to the debut chapter and page; the Four Emperors and nine more existing items get what they lack) and `-2.txt` (16 non-canon or anime-only, sourced to their debut work: films, games, episodes, the Vivre Card, the novel *ZORO* for the Nazawa Family). Left out: 4 without a debut, debuts in the Premier Show, an attraction and a Kyoto tie-in.
+**Rating:** ➕ once imported (was ✖️).
+
+## ➕Devil Fruits
 
 **Associated List:** -  
 **Definition:** -  
@@ -71,12 +80,17 @@ What Wikidata offers for the One Piece topics, and how far it can serve as their
 
 **Check (2026-10-07):** 18 fictional locations are linked.  
 **Rating:** stays ✖️.
+**Check (2026-11-29):** the towns, buildings, seas and bases use the same *Island Box* as the islands: of its 415 pages, 183 sit in none of the island, kingdom or crew trees (`onepiece-places.mjs <out> locations`, data `_data/onepiece/locations.json`): Cocoyasi Village, Arlong Park, Alubarna, Impel Down, the Marine bases (G-1 to G-8, the numbered branches), the Calm Belt, All Blue …; 135 with a debut chapter, 47 non-canon.
+**Batches (2026-11-29, the places model):** `2026-11-29_onepiece-locations.txt` (120 created, 5 completed: Impel Down, Water 7, Amazon Lily, Mary Geoise, Loguetown) with P31 *fictional location* (Q3895768), every statement sourced to the debut chapter; `-2.txt` (42 non-canon or anime-only, sourced to their film, game, episode or novel: *Unlimited Adventure* alone holds 8). Left out: Cactus Saloon, Meshi and Sapoten Graveyard (their names match five items at once), and debuts in shows, attractions and tie-ins without an item. **Next:** P131 / P706, the island each lies on (the box's region field), once the items exist.
+**Rating:** ➕ once imported (was ✖️).
 
-## ✖Islands
+## ➕Islands
 
 **Associated List:** -  
 **Definition:** -  
 **Assessment:** No list defined yet
+
+**Check (2026-11-29, after the imports):** of the wiki's 401 island, kingdom and crew pages, 342 now have an item (205 canon with their debut chapter, 126 non-canon or anime-only with their debut work, 10 from the Vivre Card and the novels, the non-canon Goat Island as a retry); the batches are described under *Animals/Species/Races* above. Left: 18 pages without a debut and the live shows, magazine issues and attractions, which have no item to cite. **Rating:** ➕ (was ✖️).
 
 ## ❌Episodes
 
@@ -94,12 +108,13 @@ What Wikidata offers for the One Piece topics, and how far it can serve as their
 **Check (2026-11-03):** 10 films by the definition (P179 Q4431905), against 17 on the One Piece Wiki (`onepiece.fandom.com/wiki/Category:One_Piece_Movies`). Batch `2026-11-03_one-piece-films.txt` (14 commands, imported and verified 2026-11-03) adds the link to *Clockwork Island Adventure*, *Chopper's Kingdom*, *Episode of Chopper Plus*, *3D: Mugiwara Chase*, *Film: Red* and the announced *God Valley* and *Baad*. **Candidate rule:** `upcoming` (omitted): a film dated in the future (2027, 2029). TV specials (*Heart of Gold*) stay out, as Wikidata has them.
 **Rating:** ➕ (was 🔵).
 
-## ✖Video Games
+## ➕Video Games
 
 **Associated List:** [list of One Piece video games (Q2628654)](https://www.wikidata.org/wiki/Q2628654)  
 **Definition:** [is a list of](https://www.wikidata.org/wiki/Property:P360): [video game](https://www.wikidata.org/wiki/Q7889), [part of the series](https://www.wikidata.org/wiki/Property:P179): [One Piece](https://www.wikidata.org/wiki/Q13199126)
 
 **Check (2026-10-07):** 16 games are linked (via P179 to the series or *media franchise* P8345 = One Piece, Q673), far below the One Piece games released.  
 **Rating:** ✖️ (was 🔵).
+**Recheck (2026-11-29):** of the 35 video games the English list links, 7 were tied to the franchise; 15 more named after it (Grand Battle, Unlimited, Burning Blood, World Seeker, Bounty Rush …) get P8345 *One Piece* (Q673) in `2026-11-29_dragonball-onepiece-games-franchise.txt`. **Rating:** ➕ after the import (was ✖️).
 
 ## [to Navigation](#navigation)

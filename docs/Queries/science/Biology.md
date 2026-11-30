@@ -16,6 +16,7 @@ What Wikidata offers for the Biology topics, and how far it can serve as their s
 
 [Science](../README.md#science)
 - ➕[Organs & Organelles](#organs--organelles)
+- [Selection options (2026-11-25, Trummler's list)](#selection-options-2026-11-25-trummlers-list)
 - ➕[Human Bones](#human-bones)
 - [Candidates](#candidates)
 

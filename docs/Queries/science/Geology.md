@@ -16,6 +16,7 @@ What Wikidata offers for the Minerals topic, and how far it can serve as its sou
 
 [Science](../README.md#science)
 - ☑️[Minerals](#minerals)
+- [Selection options (2026-11-25)](#selection-options-2026-11-25)
 
 ## ☑Minerals
 

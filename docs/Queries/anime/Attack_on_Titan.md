@@ -18,6 +18,8 @@ What Wikidata offers for an *Attack on Titan* topic, and what it would take to m
 - ➕[Characters](#characters)
 - [Other topics](#other-topics)
 - [Model (proposed)](#model-proposed)
+- [Batches](#batches)
+- [Decided (Trummler, 2026-11-20)](#decided-trummler-2026-11-20)
 - [Open](#open)
 
 ## ➕Characters
@@ -84,3 +86,5 @@ Same pattern as Naruto, adjusted to the manga-first wiki:
 
 1. **Done (2026-11-24):** minor characters (POST8), the Nine Titans (PRE9 / POST9), names in de / fr / es / it from the language wikis; the encyclopedia's unnamed minor characters have no page there.
 2. **Titan classes (checked 2026-11-24, nothing to add):** the wiki has no page for *Pure Titan* (a redirect to *Titan*) nor for *Intelligent Titan*, so neither has a source of its own: the pure Titans stay P31 *Titan*, the *Abnormal* ("an uncommon type of Pure Titan") P279 *Titan*, the shifters' powers under *Nine Titans*.
+
+**Verification pass (2026-11-27, `verify-batch.mjs` over every batch imported from 2026-11-23 on: 25 for Naruto and Attack on Titan):** all lines arrived; the two that didn't (a ja label with wiki ruby markup, an en alias with a double space) had been fixed on the items before.

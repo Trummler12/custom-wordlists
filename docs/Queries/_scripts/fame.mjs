@@ -3,6 +3,7 @@
 // plus how far the two rankings agree (Spearman's rho).
 //
 //   node fame.mjs <QID>... [--from <file with QIDs>]
+import "./ua.mjs";
 import { readFileSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";

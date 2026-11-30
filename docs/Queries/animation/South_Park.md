@@ -15,12 +15,12 @@ What Wikidata offers for the South Park topics, and how far it can serve as thei
 ## Navigation
 
 [Animation](../README.md#animation)
-- ✖️[Characters](#characters)
+- ➕[Characters](#characters)
 - ✖️[Families](#families)
 - ❌[Episodes](#episodes)
 - ➕[Video Games](#video-games)
 
-## ✖Characters
+## ➕Characters
 
 **Associated List:** [list of South Park characters (Q47226)](https://www.wikidata.org/wiki/Q47226)  
 **Definition:** [is a list of](https://www.wikidata.org/wiki/Property:P360): [character](https://www.wikidata.org/wiki/Q95074), [present in work](https://www.wikidata.org/wiki/Property:P1441): [South Park](https://www.wikidata.org/wiki/Q16538)
@@ -61,7 +61,7 @@ What Wikidata offers for the South Park topics, and how far it can serve as thei
 | `2026-10-10_southpark-present-in-work.txt` | 2 | P1441 *South Park* on Mr. Hankey and ManBearPig; **imported** |
 | `2026-10-10_southpark-characters-create.txt` | 64 | eight characters (Harrison Yates Q141686910, Strong Woman Q141686912, Alphonse Mephesto Q141686914, Nichole Daniels Q141686915, Dougie O'Connell Q141686917, Tuong Lu Kim Q141686919, the Goth Kids Q141686920 as *group of fictional characters*, Darryl Weathers Q141686921): label, description, aliases, P31, P1441, P1080, P4584, each referenced to its official page; **imported** |
 | `2026-10-10_southpark-present-in-work-2.txt` | 12 | P1441 and P1080 *South Park* on the six unlinked characters above; **imported** |
-| `2026-10-10_southpark-portrayals.txt` | 9 | Santa Claus created as the show's character (P1074 the legendary one, first appearance the 1995 short); P1074 on Saddam Hussein and Satan (see Portrayals below); **pending** |
+| `2026-10-10_southpark-portrayals.txt` | 9 | Santa Claus created as the show's character (P1074 the legendary one, first appearance the 1995 short); P1074 on Saddam Hussein and Satan (see Portrayals below); **imported** (checked 2026-10-20) |
 
 **Check after the imports (2026-10-10):** 146 items linked, 83 of our 136 match (`_data/southpark-run3.txt`); tiers 1 to 3 at 55 of 57 (Shelly by spelling, Santa until the portrayals batch). Mephesto's label had meanwhile been moved to `mul` by another editor, so `southpark.mjs` now reads labels and aliases in `en` and `mul`.
 
@@ -69,7 +69,7 @@ What Wikidata offers for the South Park topics, and how far it can serve as thei
 
 - **Already so:** Jesus (Q49138) and God (Q4088979) with P1074; Satan (Q49139, P1074 missing, only *based on*) and Saddam Hussein (Q47889, P1074 missing): both added by the batch above. No real human carries P1441 South Park.
 - **Missing:** Santa (in the batch). Not in our list, so not batched: the show's Al Gore, Donald Trump, Elon Musk, Steve Jobs and Jared Fogle, whose fan-wiki IDs (P6262 `southpark:…`) sit on the real people's items instead; and three episodes name the real Michael Jackson, Charles Manson and John Edward as *characters*. Fixing those means a portrayal item each and moving the statements, a removal batch of its own.
-- **A conflation:** *Damien Thorn* (Q166150) is the Antichrist of *The Omen* and carries P1441 South Park too; the show's Damien would be an item of its own (P1074 or *based on* the Omen's). A split, not an addition; left for now.
+- **A conflation:** *Damien Thorn* (Q166150) is the Antichrist of *The Omen* and carries P1441 South Park too; the show's Damien would be an item of its own (P1074 or *based on* the Omen's). A split, not an addition: `2026-11-27_southpark-damien-split.txt` creates the show's Damien (P144 *based on* Q166150, first episode *Damien*, the official page as source) and takes P1441 *South Park* and P1080 *South Park universe* off the Omen's item.
 
 **Name forms (2026-10-12):** how a query would get the three forms of an entry: `pref` = the label (*Eric Cartman*), `long` = the full name (*Eric Theodore Cartman*), `short` = what the character is called (*Cartman*, *Kyle*). Checked against how Wikidata models names:
 
@@ -79,6 +79,11 @@ What Wikidata offers for the South Park topics, and how far it can serve as thei
 - **Batches (2026-10-12, agreed with Trummler):** each statement referenced to the character's official page (the infobox gives the full name, e.g. *Kenneth "Kenny" McCormick*, *Sir Ike Moesha Broflovski*; the text uses the short form). Part 1 (`2026-10-12_southpark-name-forms-1-family-names.txt`, 36 lines) creates the family names Stotch, Broflovski, Testaburger, Tweak, Pirrup and Gerblanski. Part 2 (`…-2-names.txt`, 55 lines) adds P1813 to 28 characters, P1449 *Butters*, *Pip* and *Chef*, removes the given names *Stan*, *Kenny* and *Chef*, adds Kenneth (1), Leopold's ordinal, Ike (1) and Moesha (2), Phillip, Harrison and Mary, and 14 family names that already have an item. Part 3 (`…-3-family-names-linked.txt`, 15 lines, after Parts 1 and 2) puts the new family names on Butters, Stephen, Linda, Kyle (replacing the family item), Gerald, Sheila, Ike, Wendy, Tweek, Pip and Ned, adds P1813 *Darryl*, and gives Sharon's *Marsh* the role *married name* and her birth name *Sharon Kimble* a reference. An optional fourth file (`…-4-unsourced-middle-names.txt`, 4 removals) drops Stan's *David*, Butters' and Clyde's *James* and Tweek's *William*: unreferenced, and found neither on the official pages nor in the fan wiki's infoboxes.
 - **Research (2026-10-12, settled):** Gemini (`_data/Prompts/done/South_Park_Name_Forms.md`), each answer checked. Confirmed: Sharon's maiden name *Kimble* is spoken in *My Future Self n' Me* (Q375402; "Mom, your maiden name is Kimble", per the fan wiki's script); Kenny is *Dr. Kenneth McCormick* in *Post COVID*; the official episode page of *White People Renovating Houses* spells *Darryl* (his own page mostly *Darrel*); *Gerblanski*. No source for the middle names Wikidata holds (Stan's *David*, Butters' and Clyde's *James*, Tweek's *William*): neither page names them. Not settled, so left out: *Mr. Kim* appears only in the script's stage directions, the dialogue says *Lu Kim* or *Mr. Lu Kim*; *PC Principal* is *Peter Charles* officially and *Peter "PC Principal" Charles* in the fan wiki, which hints at *Charles* as his family name, but no official source says so. Two spellings for PR #39's list: *Ned Gerblanski* (ours *Gerblansky*) and *Jimmy Valmer* (Wikidata's label still *Volmer*).
 - **Check after the imports (2026-10-20):** all four name-form files and the portrayals batch are on Wikidata: P1813 on the tier 1 to 3 characters, Butters, Pip and Chef by P1449, the new family names on their characters (Kyle's family item replaced), Sharon's *married name* and *Sharon Kimble*, the four unsourced middle names gone. `southpark.mjs` (`_data/southpark-run4.txt`): 148 items linked, 84 of our 136 match, tiers 1 to 3 at 56 of 57 (only Shelly, a spelling question for PR #39).
+
+**Tiers 5 to 8 (2026-11-27, `_scripts/southpark-minor-create.mjs`):** of the 45 missing there, the official wiki has a page for 27: `2026-11-27_southpark-minor-characters-create.txt` creates 25 (label from the page title, P31 *animated character* or for the Emo Kids, Vampire Kids and Underpants Gnomes *group of fictional characters*, P1441 and P1080 *South Park*, P4584 the first episode where the page names one, all referenced to the page) and links Henrietta Biggle and Kevin Mephesto, which had items without the link. No official page for the other 18 (the Thompsons, Peter Mullen, Chantal, Estella, Pocket, Craig's Gang, …): they stay without. DogPoo is *Dog Poo Petuski* (a spelling question, as Shelly). Tier 4, the Coon and Friends personas, waits for a model: they are alter egos of existing characters, and Wikidata has neither items for them nor a property in use for "alter ego of" (checked 2026-11-28); question drafted in `_data/Wikidata/South_Park_Personas.md`.
+**P1080 corrected (2026-11-27):** *from narrative universe* belongs to *South Park universe* (Q101199114, on 129 characters), not to the show (Q16538); the October batches had the show on 15 characters: `2026-11-27_southpark-universe-fix.txt` moves them, with their page as source, and the new batches use the universe.
+
+**Check after the imports (2026-11-29, `_data/southpark-run5.txt`):** 175 items linked; 110 of our 136 match. Tiers 1 to 3 at 56 of 57 (Shelly, a spelling question), tier 5 at 12 of 12, tier 6 at 11 of 12. The rest: tier 4 are the superhero personas (The Coon, Mosquito, …: the open persona question, `_data/Wikidata/South_Park_Personas.md`), tiers 7 and 8 characters without an official page, plus spellings for PR #39 (our *Vamp Kids* is the official *Vampire Kids*, *DogPoo* is *Dog Poo Petuski*). **Rating:** ➕ (was ✖️): every character with an official page is on Wikidata.
 
 ## ✖Families
 

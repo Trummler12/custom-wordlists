@@ -4,6 +4,7 @@
 // the population filter times out on the server.
 //
 //   node cities.mjs
+import "./ua.mjs";
 import { sparql } from "./wd.mjs";
 
 const settleCls = new Set((await sparql(`SELECT DISTINCT ?t WHERE { ?t wdt:P279* wd:Q486972 }`)).map((r) => r.t));

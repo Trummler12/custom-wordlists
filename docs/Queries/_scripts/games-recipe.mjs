@@ -3,6 +3,7 @@
 // current, and which P641 values are no sport (events, classes) for the exclusion list.
 //
 //   node games-recipe.mjs
+import "./ua.mjs";
 import { labels, sparql } from "./wd.mjs";
 
 const SERIES = {
@@ -16,7 +17,7 @@ const SERIES = {
   "Asian Games winter": "Q818463",
 };
 const LINKS = ["P31", "P179", "P3450", "P361"];
-const today = new Date().toISOString().slice(0, 10);
+const today = new Date().toLocaleDateString("sv-SE");
 const SPORT = "Q349";
 
 for (const [name, q] of Object.entries(SERIES)) {
