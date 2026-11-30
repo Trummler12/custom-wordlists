@@ -15,8 +15,8 @@
   },
   "languages": ["en","de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],
   "sources": "Entries & names: Wikidata, the parts (P527) of https://www.wikidata.org/wiki/Q1073260, https://www.wikidata.org/wiki/Q1378760, https://www.wikidata.org/wiki/Q1131585, https://www.wikidata.org/wiki/Q1145852, https://www.wikidata.org/wiki/Q1145862, https://www.wikidata.org/wiki/Q1145944 (see scripts/science/class-topics.mjs)",
-  "lastUpdated": "2026-11-27",
-  "lastChecked": "2026-11-27",
+  "lastUpdated": "2026-11-30",
+  "lastChecked": "2026-11-30",
   "tiers": [
     [
       {"en":"Zhuque","de":"Roter Vogel","es":"Suzaku","fr":"Oiseau vermillon","it":"Uccello Vermiglio","ja":"朱雀","ko":"주작","zh-Hans":"朱雀","zh-Hant":"朱雀","pt":"Pássaro Vermelho","ru":"Красная птица","tr":"Vermilyon Kuşu","pl":"Zhu Que","fi":"Punainen lintu","mk":"Циноберна Птица","no":"Den røde fugl","ro":"Pasărea Roșie","sr":"Vermilionska ptica","?":["nl","bg","cs","da","et","el","he","hu","lv","sk","sv","tl"]},
@@ -26,11 +26,11 @@
     ],
 
     [
-      {"en":"Hairy Head","fr":"Mao","ja":"昴宿","ko":"묘수","zh-Hans":"昴宿","zh-Hant":"昴宿","pt":"Chefe Peluda","?":["de","es","it","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Hairy Head","es":"Pléyades (astronomía china)","fr":"Mao","ja":"昴宿","ko":"묘수","zh-Hans":"昴宿","zh-Hant":"昴宿","pt":"Chefe Peluda","?":["de","it","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Stomach","fr":"Wei","ja":"胃宿","ko":"위수","zh-Hans":"胃宿","pt":"Estômago","?":["de","es","it","zh-Hant","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Ox","fr":"Niu","ja":"牛宿","ko":"우수","zh-Hans":"牛宿","zh-Hant":"牛宿","mk":"Вол","?":["de","es","it","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","no","ro","sr","sk","sv","tl"]},
       {"en":"Wings","fr":"Yi","ja":"翼宿","ko":"익수","zh-Hans":"翼宿","zh-Hant":"翼宿","pt":"Asas","?":["de","es","it","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
-      {"en":"Bond","fr":"Lou","ja":"婁宿","ko":"누수","zh-Hans":"娄宿","zh-Hant":"婁宿","pt":"Vínculo","?":["de","es","it","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Bond","es":"Recolectora (astronomía china)","fr":"Lou","ja":"婁宿","ko":"누수","zh-Hans":"娄宿","zh-Hant":"婁宿","pt":"Vínculo","?":["de","it","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Winnowing Basket","fr":"Ji","ja":"箕宿","ko":"기수","zh-Hans":"箕宿","zh-Hant":"箕宿","pt":"Cesto de despalhar","mk":"Сито","?":["de","es","it","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","no","ro","sr","sk","sv","tl"]},
       {"en":"Root","fr":"Di","ja":"氐宿","ko":"저수","zh-Hans":"氐宿","zh-Hant":"氐宿","pt":"Raiz","?":["de","es","it","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Girl","fr":"Xunu","ja":"女宿","ko":"여수","zh-Hans":"女宿","zh-Hant":"女宿","pt":"Garota","mk":"Девојка","?":["de","es","it","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","no","ro","sr","sk","sv","tl"]},

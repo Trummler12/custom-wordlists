@@ -1006,6 +1006,12 @@
           "alias": true
         }
       ],
+      "es": [
+        {
+          "name": "Pléyades (astronomía china)",
+          "pref": true
+        }
+      ],
       "fr": [
         {
           "name": "Mao",
@@ -1410,6 +1416,12 @@
       "en": [
         {
           "name": "Bond",
+          "pref": true
+        }
+      ],
+      "es": [
+        {
+          "name": "Recolectora (astronomía china)",
           "pref": true
         }
       ],
