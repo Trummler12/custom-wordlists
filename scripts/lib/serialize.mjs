@@ -41,6 +41,8 @@ const TOPIC_KEYS = [
   "tiers",
   "tierConditions",
   "rulerTooltip",
+  "tierOrder",
+  "tierOrderOptions",
   "extendFrom",
   "inheritsUpwards",
   "skipInherit",

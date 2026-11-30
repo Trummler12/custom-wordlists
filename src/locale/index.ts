@@ -171,6 +171,14 @@ export interface LanguageTypeStrings {
 
 /** The Olympic sports' inclusion panel (☑️): the rule labels come from the data, so
  *  only the heading is here. */
+/** The ✅ panel of a list whose tiers can be reordered ("Southern before northern"). */
+export interface TierOrderStrings {
+  /** Button aria-label and popup heading; the boxes' labels come from the topic file. */
+  label: string;
+  /** A box's hover, on whether it is ticked: it reorders the list rather than adding to it. */
+  toggle: (on: boolean) => string;
+}
+
 export interface SportTypeStrings {
   /** Button aria-label and popup heading. */
   label: string;
@@ -533,6 +541,7 @@ export interface UIStrings {
   coverage: CoverageStrings;
   languageType: LanguageTypeStrings;
   sportType: SportTypeStrings;
+  tierOrder: TierOrderStrings;
   sovereignty: SovereigntyStrings;
   language: LanguageStrings;
   settings: SettingsStrings;

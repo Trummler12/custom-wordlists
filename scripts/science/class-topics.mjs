@@ -40,6 +40,8 @@ const CHINESE_CONSTELLATION = "Q1074076";
 const discovered = (it) => (it.statements?.discovered?.length ? Math.min(...it.statements.discovered) : undefined);
 const former = (it) => it.in.includes("former");
 
+const SOUTH_FIRST = { en: "Southern before northern", de: "Südliche vor nördlichen" };
+
 const CONSTELLATIONS = {
   folder: "astronomy/constellations",
   category: { title: { en: "Constellations", de: "Sternbilder" }, icon: "✨" },
@@ -63,8 +65,9 @@ export const CLASS_TOPICS = {
     // Below it sit strays (Sah, Yakana); at it, exactly the IAU's 88 and 30 former ones.
     minSitelinks: 5,
     sources: "tiers 2 and 3: Ptolemy's groups, Almagest (G. J. Toomer's translation, 1984, pp. 341-399)",
-    // Each condition is cumulative: the hover names only the lowest tier brought in.
-    // Argo Navis, former but Ptolemy's, stays with Ptolemy's southern ones.
+    // The hover reads "Selected: <condition>"; "down to" counts in the order shown, so a
+    // condition stays right with tiers 2 and 3 swapped. Argo Navis, former but Ptolemy's,
+    // stays with Ptolemy's southern ones.
     tiers: [
       {
         condition: { en: "The twelve constellations of the zodiac", de: "Die zwölf Sternbilder des Tierkreises" },
@@ -72,22 +75,32 @@ export const CLASS_TOPICS = {
       },
       {
         condition: {
-          en: "The zodiac and Ptolemy's northern constellations",
-          de: "Der Tierkreis und die nördlichen Sternbilder des Ptolemäus",
+          en: "Down to Ptolemy's northern constellations",
+          de: "Bis einschliesslich der nördlichen Sternbilder des Ptolemäus",
         },
         test: (it) => PTOLEMY_NORTH.has(it.qid),
       },
       {
-        condition: { en: "All 48 of Ptolemy's constellations", de: "Alle 48 Sternbilder des Ptolemäus" },
+        condition: {
+          en: "Down to Ptolemy's southern constellations",
+          de: "Bis einschliesslich der südlichen Sternbilder des Ptolemäus",
+        },
         test: (it) => PTOLEMY_SOUTH.has(it.qid),
       },
       {
-        condition: { en: "Ptolemy's and those named before 1650", de: "Die des Ptolemäus und die vor 1650 benannten" },
+        condition: {
+          en: "Down to the constellations named before 1650",
+          de: "Bis einschliesslich der vor 1650 benannten Sternbilder",
+        },
         test: (it) => !former(it) && discovered(it) < 1650,
       },
       { condition: { en: "All 88 of the IAU", de: "Alle 88 der IAU" }, test: (it) => !former(it) },
-      { condition: { en: "Also the former constellations", de: "Dazu die ehemaligen Sternbilder" }, test: () => true },
+      {
+        condition: { en: "All 88 of the IAU and the former ones", de: "Alle 88 der IAU und die ehemaligen" },
+        test: () => true,
+      },
     ],
+    tierOrderOptions: [{ id: "south-first", label: SOUTH_FIRST, order: [0, 2, 1, 3, 4, 5] }],
     rulerTooltip: {
       text: { en: "{condition}", de: "{condition}" },
       empty: {
@@ -117,7 +130,7 @@ export const CLASS_TOPICS = {
     order: 2,
     icon: "🐉",
     description:
-      "The traditional Chinese sky: the Four Symbols, the Twenty-Eight Mansions, the Three Enclosures and the asterisms of each enclosure.",
+      "The traditional Chinese sky: the Four Symbols, the Twenty-Eight Mansions, the Three Enclosures and the asterisms of each enclosure; with the south first, also the southern asterisms.",
     // No floor: only what these groups list comes in, so no stray can.
     partsOf: {
       fourSymbols: "Q1073260",
@@ -126,40 +139,49 @@ export const CLASS_TOPICS = {
       purpleForbidden: "Q1145852",
       heavenlyMarket: "Q1145862",
       supremePalace: "Q1145944",
+      southern: "Q11638415",
     },
     statements: { instanceOf: { prop: "P31" } },
     tiers: [
       { condition: { en: "The Four Symbols", de: "Die Vier Symbole" }, test: (it) => it.in.includes("fourSymbols") },
       {
-        condition: { en: "The Four Symbols and the 28 Mansions", de: "Die Vier Symbole und die 28 Mondhäuser" },
+        condition: { en: "Down to the 28 Mansions", de: "Bis einschliesslich der 28 Mondhäuser" },
         test: (it) => it.in.includes("mansions"),
       },
       {
-        condition: { en: "Also the Three Enclosures", de: "Dazu die Drei Einfriedungen" },
+        condition: { en: "Down to the Three Enclosures", de: "Bis einschliesslich der Drei Einfriedungen" },
         test: (it) => it.in.includes("enclosures"),
       },
       {
+        condition: { en: "Down to the southern asterisms", de: "Bis einschliesslich der südlichen Asterismen" },
+        test: (it) => it.in.includes("southern"),
+      },
+      {
         condition: {
-          en: "Also the asterisms of the Purple Forbidden Enclosure",
-          de: "Dazu die Asterismen der Purpurnen Verbotenen Einfriedung",
+          en: "Down to the asterisms of the Purple Forbidden Enclosure",
+          de: "Bis einschliesslich der Asterismen der Purpurnen Verbotenen Einfriedung",
         },
         test: (it) => it.in.includes("purpleForbidden"),
       },
       {
         condition: {
-          en: "Also the asterisms of the Heavenly Market Enclosure",
-          de: "Dazu die Asterismen der Einfriedung des Himmlischen Marktes",
+          en: "Down to the asterisms of the Heavenly Market Enclosure",
+          de: "Bis einschliesslich der Asterismen der Einfriedung des Himmlischen Marktes",
         },
         test: (it) => it.in.includes("heavenlyMarket"),
       },
       {
         condition: {
-          en: "Also the asterisms of the Supreme Palace Enclosure",
-          de: "Dazu die Asterismen der Einfriedung des Höchsten Palastes",
+          en: "Down to the asterisms of the Supreme Palace Enclosure",
+          de: "Bis einschliesslich der Asterismen der Einfriedung des Höchsten Palastes",
         },
         test: () => true,
       },
     ],
+    // The southern asterisms (late Ming) are no part of the traditional divisions: out until
+    // the reader puts the south first, then in before the enclosures' asterisms.
+    tierOrder: [0, 1, 2, 4, 5, 6],
+    tierOrderOptions: [{ id: "south-first", label: SOUTH_FIRST, order: [0, 1, 2, 3, 4, 5, 6] }],
     rulerTooltip: {
       text: { en: "{condition}", de: "{condition}" },
       empty: {

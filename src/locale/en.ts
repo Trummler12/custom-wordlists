@@ -195,6 +195,13 @@ export const en: UIStrings = {
   sportType: {
     label: "Which sports to include",
   },
+  tierOrder: {
+    label: "Order of the fame groups",
+    toggle: (on) =>
+      on
+        ? "Ticked: the fame groups are in this order. Untick for the usual one."
+        : "Tick to put the fame groups in this order.",
+  },
   sovereignty: {
     label: "Sovereignty & recognition",
     wiki: "https://en.wikipedia.org/wiki/List_of_states_with_limited_recognition",

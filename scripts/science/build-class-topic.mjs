@@ -118,6 +118,8 @@ async function main() {
     tiers,
     tierConditions: cfg.tiers.map((t) => t.condition),
     ...(cfg.rulerTooltip ? { rulerTooltip: cfg.rulerTooltip } : {}),
+    ...(cfg.tierOrder ? { tierOrder: cfg.tierOrder } : {}),
+    ...(cfg.tierOrderOptions ? { tierOrderOptions: cfg.tierOrderOptions } : {}),
   };
   // A rebuild that changes nothing keeps its dates.
   if (old && serializeTopic({ ...old, lastUpdated: topic.lastUpdated, lastChecked: topic.lastChecked }) !== serializeTopic(topic)) {

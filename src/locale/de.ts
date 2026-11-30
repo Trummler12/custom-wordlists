@@ -204,6 +204,13 @@ export const de: UIStrings = {
   sportType: {
     label: "Welche Sportarten einbeziehen",
   },
+  tierOrder: {
+    label: "Reihenfolge der Fame-Gruppen",
+    toggle: (on) =>
+      on
+        ? "Angehakt: die Fame-Gruppen stehen in dieser Reihenfolge. Abwählen für die übliche."
+        : "Anhaken, um die Fame-Gruppen in diese Reihenfolge zu bringen.",
+  },
   sovereignty: {
     label: "Souveränität & Anerkennung",
     wiki: "https://de.wikipedia.org/wiki/Liste_der_Gebiete_mit_begrenzter_Anerkennung_als_Staat",

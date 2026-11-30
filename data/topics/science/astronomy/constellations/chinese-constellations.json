@@ -6,7 +6,7 @@
   },
   "icon": "🐉",
   "order": 2,
-  "description": "The traditional Chinese sky: the Four Symbols, the Twenty-Eight Mansions, the Three Enclosures and the asterisms of each enclosure.",
+  "description": "The traditional Chinese sky: the Four Symbols, the Twenty-Eight Mansions, the Three Enclosures and the asterisms of each enclosure; with the south first, also the southern asterisms.",
   "generated": "fully",
   "dataOrigin": "Wikidata",
   "filePaths": {
@@ -14,7 +14,7 @@
     "data-raw/science/": "astronomy/constellations/"
   },
   "languages": ["en","de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],
-  "sources": "Entries & names: Wikidata, the parts (P527) of https://www.wikidata.org/wiki/Q1073260, https://www.wikidata.org/wiki/Q1378760, https://www.wikidata.org/wiki/Q1131585, https://www.wikidata.org/wiki/Q1145852, https://www.wikidata.org/wiki/Q1145862, https://www.wikidata.org/wiki/Q1145944 (see scripts/science/class-topics.mjs)",
+  "sources": "Entries & names: Wikidata, the parts (P527) of https://www.wikidata.org/wiki/Q1073260, https://www.wikidata.org/wiki/Q1378760, https://www.wikidata.org/wiki/Q1131585, https://www.wikidata.org/wiki/Q1145852, https://www.wikidata.org/wiki/Q1145862, https://www.wikidata.org/wiki/Q1145944, https://www.wikidata.org/wiki/Q11638415 (see scripts/science/class-topics.mjs)",
   "lastUpdated": "2026-11-30",
   "lastChecked": "2026-11-30",
   "tiers": [
@@ -61,6 +61,8 @@
       {"en":"Heavenly Market enclosure","es":"Mercado Celeste","fr":"Tianshi","ja":"天市垣","ko":"천시원","zh-Hans":"天市垣","zh-Hant":"天市垣","pt":"Mercado Celestial","ru":"Небосвод Небесного рынка","mk":"Небесно Пазариште","?":["de","it","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","no","ro","sr","sk","sv","tl"]},
       {"en":"Supreme Palace enclosure","es":"Palacio Supremo","ja":"太微垣","ko":"태미원","zh-Hans":"太微垣","zh-Hant":"太微垣","pt":"Supremo Palácio","ru":"Небосвод Верховного дворца","?":["de","fr","it","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]}
     ],
+
+    [],
 
     [
       {"en":"Big Dipper","de":"Großer Wagen","es":"El Carro","fr":"Grande Casserole","it":"Grande Carro","ja":"北斗七星","ko":"북두칠성","zh-Hans":"北斗七星","zh-Hant":"北斗七星","pt":"Grande Carro","ru":"Большой Ковш","tr":"Büyük Kepçe","pl":"Wielki Wóz","nl":"Steelpan","cs":"Velký vůz","da":"Karlsvognen","et":"Suur Vanker (asterism)","fi":"Otava","he":"העגלה הגדולה","mk":"Голема Кола","no":"Karlsvognen","ro":"Carul Mare","sr":"Велика кола","sk":"Veľký voz","sv":"Karlavagnen","tl":"Malaking Pangsawsaw","?":["bg","el","hu","lv"]},
@@ -151,14 +153,17 @@
   ],
   "tierConditions": [
     {"en":"The Four Symbols","de":"Die Vier Symbole"},
-    {"en":"The Four Symbols and the 28 Mansions","de":"Die Vier Symbole und die 28 Mondhäuser"},
-    {"en":"Also the Three Enclosures","de":"Dazu die Drei Einfriedungen"},
-    {"en":"Also the asterisms of the Purple Forbidden Enclosure","de":"Dazu die Asterismen der Purpurnen Verbotenen Einfriedung"},
-    {"en":"Also the asterisms of the Heavenly Market Enclosure","de":"Dazu die Asterismen der Einfriedung des Himmlischen Marktes"},
-    {"en":"Also the asterisms of the Supreme Palace Enclosure","de":"Dazu die Asterismen der Einfriedung des Höchsten Palastes"}
+    {"en":"Down to the 28 Mansions","de":"Bis einschliesslich der 28 Mondhäuser"},
+    {"en":"Down to the Three Enclosures","de":"Bis einschliesslich der Drei Einfriedungen"},
+    {"en":"Down to the southern asterisms","de":"Bis einschliesslich der südlichen Asterismen"},
+    {"en":"Down to the asterisms of the Purple Forbidden Enclosure","de":"Bis einschliesslich der Asterismen der Purpurnen Verbotenen Einfriedung"},
+    {"en":"Down to the asterisms of the Heavenly Market Enclosure","de":"Bis einschliesslich der Asterismen der Einfriedung des Himmlischen Marktes"},
+    {"en":"Down to the asterisms of the Supreme Palace Enclosure","de":"Bis einschliesslich der Asterismen der Einfriedung des Höchsten Palastes"}
   ],
   "rulerTooltip": {
     "text": {"en":"{condition}","de":"{condition}"},
     "empty": {"en":"Ordered by division: the symbols, the mansions, the enclosures, the enclosures' asterisms.","de":"Nach Gliederung geordnet: Symbole, Mondhäuser, Einfriedungen, die Asterismen der Einfriedungen."}
-  }
+  },
+  "tierOrder": [0,1,2,4,5,6],
+  "tierOrderOptions": [{"id":"south-first","label":{"en":"Southern before northern","de":"Südliche vor nördlichen"},"order":[0,1,2,3,4,5,6]}]
 }

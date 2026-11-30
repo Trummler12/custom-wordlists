@@ -35,6 +35,8 @@ function normalizedGroups(data: Topic): Group[] {
       ...(data.tierConditions ? { tierConditions: data.tierConditions } : {}),
       ...(data.rulerTooltip ? { rulerTooltip: data.rulerTooltip } : {}),
       ...(data.extendFrom !== undefined ? { extendFrom: data.extendFrom } : {}),
+      ...(data.tierOrder ? { tierOrder: data.tierOrder } : {}),
+      ...(data.tierOrderOptions ? { tierOrderOptions: data.tierOrderOptions } : {}),
     };
     synthGroups.set(data, (cached = [g]));
   }
@@ -238,6 +240,7 @@ class TopicsState {
       const ids = [...allRules(g).map((o) => o.id), UNKNOWN_RULE];
       if (includeRules(g).length) ids.push(BASE_RULE);
       if (g.extendFrom != null) ids.push(EXTEND_RULE);
+      for (const o of g.tierOrderOptions ?? []) ids.push(o.id);
       return visibleGroup(g, settings.toggledFor(t.id, g.id, ids), code);
     });
   }

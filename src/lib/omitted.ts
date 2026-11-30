@@ -218,7 +218,8 @@ export function visibleGroup(
   // A capped ruler (extendFrom) also gives this group something to do, even with no rule
   // and no gap — so it can't take the cheap "nothing applies" exit.
   const capped = g.extendFrom != null && !!g.tiers && !toggled.includes(EXTEND_RULE);
-  if (!declared && unknown === 0 && !capped) {
+  const order = g.tiers ? tierOrderOf(g, toggled) : undefined;
+  if (!declared && unknown === 0 && !capped && !order) {
     byKey.set(key, g);
     return g;
   }
@@ -249,8 +250,15 @@ export function visibleGroup(
   // on brings its own entries, and needs no stand-in.
   const standIns = rules.map((r) => r.as).filter((a): a is WordEntry => a !== undefined);
 
+  // The tier order goes first, so the ruler cap below and the stand-ins' last tier both
+  // count in the order the reader sees.
+  const ordered = <T>(a: T[] | undefined) => (order && a ? order.map((i) => a[i]) : a);
   const base: Group = g.tiers
-    ? { ...g, tiers: appendToLast(g.tiers.map(keep), standIns) }
+    ? {
+        ...g,
+        tiers: appendToLast(ordered(g.tiers)!.map(keep), standIns),
+        ...(g.tierConditions ? { tierConditions: ordered(g.tierConditions)! } : {}),
+      }
     : { ...g, words: [...keep(g.words ?? []), ...standIns] };
   // A capped ruler drops the tiers past `extendFrom` — the less-famous tail the reader
   // has not asked for — so the ruler, the counts and the output all bottom out there,
@@ -259,12 +267,18 @@ export function visibleGroup(
   const view: Group = {
     ...base,
     ...(capped && base.tiers ? { tiers: cap(base.tiers)! } : {}),
-    unknownByTier: cap(byTier)!,
+    unknownByTier: cap(ordered(byTier))!,
     ...(base.tierConditions ? { tierConditions: cap(base.tierConditions)! } : {}),
     ...(summary ? { omissionSummary: summary } : {}),
   };
   byKey.set(key, view);
   return view;
+}
+
+/** The tier order in force: the first option the reader ticked, else the list's own;
+ *  undefined for the file order. */
+function tierOrderOf(g: Group, toggled: readonly string[]): number[] | undefined {
+  return g.tierOrderOptions?.find((o) => toggled.includes(o.id))?.order ?? g.tierOrder;
 }
 
 /** How many entries have no name in `lang`, one number per tier.

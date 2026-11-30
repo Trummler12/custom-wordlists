@@ -15,8 +15,8 @@
   },
   "languages": ["en","de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],
   "sources": "Entries & names: Wikidata, the instances of https://www.wikidata.org/wiki/Q8928, https://www.wikidata.org/wiki/Q4193029, https://www.wikidata.org/wiki/Q1620914 with at least 5 sitelinks (see scripts/science/class-topics.mjs); tiers 2 and 3: Ptolemy's groups, Almagest (G. J. Toomer's translation, 1984, pp. 341-399)",
-  "lastUpdated": "2026-11-27",
-  "lastChecked": "2026-11-27",
+  "lastUpdated": "2026-11-30",
+  "lastChecked": "2026-11-30",
   "tiers": [
     [
       {"en":"Gemini","de":"Zwillinge","es":"Géminis","fr":"Gémeaux","it":"Gemelli","ja":"ふたご座","ko":"쌍둥이자리","zh-Hans":"双子座","zh-Hant":"雙子座","ru":"Близнецы","pl":"Bliźnięta","nl":"Tweelingen","bg":"Близнаци","cs":"Blíženci","da":"Tvillingerne","et":"Kaksikud","fi":"Kaksoset","el":"Δίδυμοι","he":"תאומים","hu":"Ikrek","lv":"Dvīņi","mk":"Близнаци","no":"Tvillingene","ro":"Gemenii","sr":"Близанци","sk":"Blíženci","sv":"Tvillingarna","?":["tl"]},
@@ -156,14 +156,15 @@
   ],
   "tierConditions": [
     {"en":"The twelve constellations of the zodiac","de":"Die zwölf Sternbilder des Tierkreises"},
-    {"en":"The zodiac and Ptolemy's northern constellations","de":"Der Tierkreis und die nördlichen Sternbilder des Ptolemäus"},
-    {"en":"All 48 of Ptolemy's constellations","de":"Alle 48 Sternbilder des Ptolemäus"},
-    {"en":"Ptolemy's and those named before 1650","de":"Die des Ptolemäus und die vor 1650 benannten"},
+    {"en":"Down to Ptolemy's northern constellations","de":"Bis einschliesslich der nördlichen Sternbilder des Ptolemäus"},
+    {"en":"Down to Ptolemy's southern constellations","de":"Bis einschliesslich der südlichen Sternbilder des Ptolemäus"},
+    {"en":"Down to the constellations named before 1650","de":"Bis einschliesslich der vor 1650 benannten Sternbilder"},
     {"en":"All 88 of the IAU","de":"Alle 88 der IAU"},
-    {"en":"Also the former constellations","de":"Dazu die ehemaligen Sternbilder"}
+    {"en":"All 88 of the IAU and the former ones","de":"Alle 88 der IAU und die ehemaligen"}
   ],
   "rulerTooltip": {
     "text": {"en":"{condition}","de":"{condition}"},
     "empty": {"en":"Ordered by age: the zodiac, Ptolemy's, the modern ones, the former ones.","de":"Nach Alter geordnet: Tierkreis, die des Ptolemäus, die neuzeitlichen, die ehemaligen."}
-  }
+  },
+  "tierOrderOptions": [{"id":"south-first","label":{"en":"Southern before northern","de":"Südliche vor nördlichen"},"order":[0,2,1,3,4,5]}]
 }

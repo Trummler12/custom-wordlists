@@ -353,6 +353,21 @@ async function main() {
       }
     }
 
+    // 4a'. a tier order names existing tiers only; an option's id is toggled like a rule's,
+    //      so it must not be one.
+    const orders = [
+      ...(topic.tierOrder ? [["tierOrder", topic.tierOrder]] : []),
+      ...(topic.tierOrderOptions ?? []).map((o) => [`tierOrderOptions "${o.id}"`, o.order]),
+    ];
+    for (const [what, order] of orders) {
+      if (!topic.tiers) errors.push(`${rel}: ${what} without tiers`);
+      else if (order.some((i) => i >= topic.tiers.length)) errors.push(`${rel}: ${what} names a tier past the last (${topic.tiers.length})`);
+    }
+    const ruleIds = new Set([...(topic.omitted ?? []), ...(topic.omittable ?? [])].map((r) => r.id));
+    for (const o of topic.tierOrderOptions ?? []) {
+      if (ruleIds.has(o.id)) errors.push(`${rel}: tierOrderOptions "${o.id}" shares its id with a rule`);
+    }
+
     // 4b. an entry that says it has no name in a language it does have one in.
     //     Harmless to render — an own key wins — but it means a name was filled in
     //     and the `?` beside it was left behind, and only a warning can say so.

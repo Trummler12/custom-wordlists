@@ -4421,6 +4421,33 @@
       ]
     }
   },
+  "Q10866852": {
+    "name": "Q10866852",
+    "sitelinks": 3,
+    "wikipedias": 3,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "三角形",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "三角形",
+          "pref": true
+        }
+      ]
+    }
+  },
   "Q10878706": {
     "name": "Nine Ministers",
     "sitelinks": 3,
@@ -4842,6 +4869,33 @@
       "zh-hant": [
         {
           "name": "勢",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q10908873": {
+    "name": "Q10908873",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "南船",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "南船",
           "pref": true
         }
       ]
@@ -5345,6 +5399,31 @@
       ]
     }
   },
+  "Q10942083": {
+    "name": "Q10942083",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "夹白",
+          "pref": true
+        },
+        {
+          "name": "夹白 (星官)",
+          "alias": true
+        }
+      ]
+    }
+  },
   "Q10942725": {
     "name": "Female Protocol",
     "sitelinks": 3,
@@ -5373,6 +5452,64 @@
       "zh-hant": [
         {
           "name": "女史",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q10944494": {
+    "name": "Q10944494",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "孔雀",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "孔雀",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q10959023": {
+    "name": "Q10959023",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "小斗",
+          "pref": true
+        },
+        {
+          "name": "小斗 (星官)",
+          "alias": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "小斗",
           "pref": true
         }
       ]
@@ -5619,6 +5756,31 @@
       ]
     }
   },
+  "Q11066178": {
+    "name": "Q11066178",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "异雀",
+          "pref": true
+        },
+        {
+          "name": "异雀 (星官)",
+          "alias": true
+        }
+      ]
+    }
+  },
   "Q11071163": {
     "name": "Maids-in-waiting",
     "sitelinks": 3,
@@ -5802,6 +5964,137 @@
       "zh-hant": [
         {
           "name": "柱史",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q11129773": {
+    "name": "Q11129773",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "水委",
+          "pref": true
+        },
+        {
+          "name": "水委 (星官)",
+          "alias": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "水委",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q11150603": {
+    "name": "Q11150603",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "海山",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "海山",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q11151165": {
+    "name": "Q11151165",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "海石",
+          "pref": true
+        },
+        {
+          "name": "海石 (星官)",
+          "alias": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "海石",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q11174110": {
+    "name": "Q11174110",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "鸟喙",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q11174653": {
+    "name": "Q11174653",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "鹤",
           "pref": true
         }
       ]
@@ -6117,6 +6410,64 @@
       ]
     }
   },
+  "Q17032904": {
+    "name": "Q17032904",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "附白",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "附白",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q17033910": {
+    "name": "Q17033910",
+    "sitelinks": 3,
+    "wikipedias": 3,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "ja": [
+        {
+          "name": "馬腹",
+          "pref": true
+        },
+        {
+          "name": "馬腸",
+          "alias": true
+        }
+      ],
+      "zh": [
+        {
+          "name": "马腹",
+          "pref": true
+        }
+      ]
+    }
+  },
   "Q17034221": {
     "name": "Hidden Virtue",
     "sitelinks": 4,
@@ -6177,6 +6528,33 @@
       ]
     }
   },
+  "Q17040510": {
+    "name": "Q17040510",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "金鱼",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "金魚",
+          "pref": true
+        }
+      ]
+    }
+  },
   "Q17041401": {
     "name": "Commodity Market",
     "sitelinks": 2,
@@ -6205,6 +6583,93 @@
       "zh-hant": [
         {
           "name": "車肆",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q17060027": {
+    "name": "Q17060027",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh-cn": [
+        {
+          "name": "蛇尾",
+          "pref": true
+        }
+      ],
+      "zh": [
+        {
+          "name": "蛇尾",
+          "pref": true
+        }
+      ],
+      "zh-tw": [
+        {
+          "name": "蛇尾",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q17060098": {
+    "name": "Q17060098",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "蛇首",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "蛇首",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q17060396": {
+    "name": "Q17060396",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "蜜蜂",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "蜜蜂",
           "pref": true
         }
       ]
@@ -6249,6 +6714,54 @@
       ]
     }
   },
+  "Q17061964": {
+    "name": "Q17061964",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "ja": [
+        {
+          "name": "馬尾",
+          "pref": true
+        }
+      ],
+      "zh": [
+        {
+          "name": "马尾",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q17064995": {
+    "name": "Q17064995",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "飞鱼",
+          "pref": true
+        }
+      ]
+    }
+  },
   "Q17066482": {
     "name": "Prime Minister",
     "sitelinks": 2,
@@ -6277,6 +6790,33 @@
       "zh-hant": [
         {
           "name": "相",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q24841222": {
+    "name": "Q24841222",
+    "sitelinks": 2,
+    "wikipedias": 2,
+    "in": [
+      "southern"
+    ],
+    "statements": {
+      "instanceOf": [
+        "Q1074076"
+      ]
+    },
+    "names": {
+      "zh": [
+        {
+          "name": "蛇腹",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "蛇腹",
           "pref": true
         }
       ]

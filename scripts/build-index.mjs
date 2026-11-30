@@ -40,7 +40,9 @@ function countWords(topic) {
     };
     const kept = (list) => list.filter((e) => !covered(e)).length;
     if (group.words) n += kept(group.words);
-    if (group.tiers) for (const tier of group.tiers) n += kept(tier);
+    // Only the tiers the default order shows (a skipped tier waits for its option).
+    const tiers = group.tiers && group.tierOrder ? group.tierOrder.map((i) => group.tiers[i]) : group.tiers;
+    if (tiers) for (const tier of tiers) n += kept(tier);
     n += rules.filter((r) => r.as !== undefined).length;
   }
   return n;
@@ -73,6 +75,8 @@ function controlsOf(topic) {
     if (omit) entry.omit = true;
     (out[rule.icon] ??= []).push(entry);
   }
+  // The tier-order boxes ride along as one more control, so a category can lift them.
+  for (const o of topic.tierOrderOptions ?? []) (out["tier-order"] ??= []).push({ id: o.id, label: o.label });
   return out;
 }
 

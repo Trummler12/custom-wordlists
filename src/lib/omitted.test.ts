@@ -259,6 +259,38 @@ describe("INCLUDE control (union inclusion)", () => {
   });
 });
 
+describe("tierOrder (another order of the tiers)", () => {
+  const sky = (): Group => ({
+    id: "sky",
+    title: "Sky",
+    tiers: [["Leo"], ["Lyra"], ["Crux"], ["Fornax"]],
+    tierConditions: ["zodiac", "north", "south", "modern"],
+    tierOrderOptions: [{ id: "south-first", label: "Southern first", order: [0, 2, 1, 3] }],
+  });
+
+  it("keeps the file order until the option is ticked", () => {
+    expect(visibleGroup(sky(), []).tiers).toEqual([["Leo"], ["Lyra"], ["Crux"], ["Fornax"]]);
+  });
+
+  it("reorders the tiers and their conditions together", () => {
+    const v = visibleGroup(sky(), ["south-first"]);
+    expect(v.tiers).toEqual([["Leo"], ["Crux"], ["Lyra"], ["Fornax"]]);
+    expect(v.tierConditions).toEqual(["zodiac", "south", "north", "modern"]);
+  });
+
+  it("leaves out a tier the default order skips, until an option names it", () => {
+    const g: Group = { ...sky(), tierOrder: [0, 1, 3], tierOrderOptions: [{ id: "all", label: "All", order: [0, 2, 1, 3] }] };
+    expect(visibleGroup(g, []).tiers).toEqual([["Leo"], ["Lyra"], ["Fornax"]]);
+    expect(visibleGroup(g, []).tierConditions).toEqual(["zodiac", "north", "modern"]);
+    expect(visibleGroup(g, ["all"]).tiers).toEqual([["Leo"], ["Crux"], ["Lyra"], ["Fornax"]]);
+  });
+
+  it("caps the ruler after reordering", () => {
+    const g: Group = { ...sky(), extendFrom: 2 };
+    expect(visibleGroup(g, ["south-first"]).tiers).toEqual([["Leo"], ["Crux"]]);
+  });
+});
+
 describe("extendFrom (a capped fame ruler)", () => {
   const g = (): Group => ({
     id: "languages",

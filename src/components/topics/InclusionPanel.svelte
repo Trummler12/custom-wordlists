@@ -14,6 +14,8 @@
     base?: (ui: UIStrings) => string;
     /** A box lifting a capped ruler (`extendFrom`) to the whole list. */
     extend?: (ui: UIStrings) => string;
+    /** The list's tier-order boxes (`tierOrderOptions`, "Southern before northern"). */
+    tierOrder?: boolean;
   };
 
   /** One entry per rule icon that gets an inclusion panel. The ids in `groups` and
@@ -37,6 +39,10 @@
     "sport-type": {
       label: (ui) => ui.sportType.label,
     },
+    "tier-order": {
+      label: (ui) => ui.tierOrder.label,
+      tierOrder: true,
+    },
   };
 </script>
 
@@ -44,8 +50,9 @@
   import { placement, rowPopup } from "../shared/placement";
   import { plain } from "../../locale/html/plain";
   import { allRules, BASE_RULE, EXTEND_RULE, isOnByDefault } from "../../lib/omitted";
-  import type { Group, Omission } from "../../lib/types";
-  import { resolveReason } from "../../lib/words";
+  import type { Group, LocalizedString, Omission } from "../../lib/types";
+  import { resolveReason, resolveStr } from "../../lib/words";
+  import { settings } from "../../state/settings.svelte";
   import Msg from "../../locale/html/Msg.svelte";
   import { lang } from "../../state/lang.svelte";
   import { overlays } from "../../state/overlays.svelte";
@@ -57,11 +64,28 @@
   // icon, ticked = in the list. So an `omitted` rule starts unticked and an `omittable` one
   // ticked, and the rules filter exactly as in the 🚫 panel (the languages' overlapping
   // types filter by union, which lib/omitted.ts handles, not this panel).
-  let { tid, group, icon }: { tid: string; group: Group; icon: string } = $props();
+  //
+  // On a category row (`lifted`, no group) it holds only the tier-order boxes of every
+  // topic below that carries them, read from the manifest like the Geoguessr panel: a box
+  // reads ticked when most of its carriers have it, and ticking it sets them all.
+  type Option = { id: string; label?: LocalizedString };
+  let {
+    tid,
+    group,
+    icon,
+    lifted,
+  }: { tid: string; group?: Group; icon: string; lifted?: { tid: string; options: Option[] }[] } = $props();
 
   const cfg = $derived(PANELS[icon]);
-  const rules = $derived(allRules(group).filter((r) => r.icon === icon));
-  const id = $derived(`${icon}-${tid}-${group.id}`);
+  const rules = $derived(group ? allRules(group).filter((r) => r.icon === icon) : []);
+  const id = $derived(lifted ? `${icon}-cat-${tid}` : `${icon}-${tid}-${group?.id}`);
+  const options = $derived.by((): Option[] => {
+    if (!cfg.tierOrder) return [];
+    if (!lifted) return group?.tierOrderOptions ?? [];
+    const seen = new Map<string, Option>();
+    for (const t of lifted) for (const o of t.options) if (!seen.has(o.id)) seen.set(o.id, o);
+    return [...seen.values()];
+  });
   const open = $derived(overlays.inclusionPanel === id);
   const label = $derived(cfg.label(lang.ui));
 
@@ -82,21 +106,36 @@
   });
 
   const countOf = (r: Omission) => (Array.isArray(r.match) ? r.match.length : 1);
-  // "Included" is the mirror of `omitting`, which reports whether a rule is hiding.
-  const included = (ruleId: string) => !selection.omitting(tid, group, ruleId);
+  // A flat topic's group id equals its topic id, so a carrier's key is (tid, tid, option).
+  const holders = (optionId: string) => (lifted ?? []).filter((t) => t.options.some((o) => o.id === optionId));
+  const liftedOn = (optionId: string) => {
+    const hs = holders(optionId);
+    return hs.length > 0 && hs.filter((t) => settings.isToggled(t.tid, t.tid, optionId)).length * 2 >= hs.length;
+  };
+  // "Included" is the mirror of `omitting`, which reports whether a rule is hiding; a
+  // tier-order box isn't a rule, so it reads as ticked once toggled.
+  const included = (ruleId: string) => (group ? !selection.omitting(tid, group, ruleId) : liftedOn(ruleId));
+  function toggle(ruleId: string): void {
+    if (group) return selection.toggleOmission(tid, group, ruleId);
+    const want = !liftedOn(ruleId);
+    for (const t of holders(ruleId)) {
+      if (settings.isToggled(t.tid, t.tid, ruleId) !== want) settings.toggleOmission(t.tid, t.tid, ruleId);
+    }
+  }
   // The button reads "on" once the reader has changed anything from the default: a rule
   // flipped, the base switched out, or the ruler's cap lifted.
   const active = $derived(
-    rules.some((r) => included(r.id) === isOnByDefault(group, r)) ||
+    rules.some((r) => !!group && included(r.id) === isOnByDefault(group, r)) ||
       (!!cfg.base && !included(BASE_RULE)) ||
-      (!!cfg.extend && group.extendFrom != null && included(EXTEND_RULE)),
+      (!!cfg.extend && group?.extendFrom != null && included(EXTEND_RULE)) ||
+      options.some((o) => included(o.id)),
   );
 </script>
 
-{#snippet box(ruleId: string, text: string, rule?: Omission)}
+{#snippet box(ruleId: string, text: string, rule?: Omission, hover = lang.ui.languageType.toggle)}
   <li>
-    <label title={plain(lang.ui.languageType.toggle(included(ruleId)))}>
-      <input type="checkbox" checked={included(ruleId)} onchange={() => selection.toggleOmission(tid, group, ruleId)} />
+    <label title={plain(hover(included(ruleId)))}>
+      <input type="checkbox" checked={included(ruleId)} onchange={() => toggle(ruleId)} />
       <span
         >{#if rule}<Msg text={lang.ui.omitted.upTo(countOf(rule))} />{" "}{/if}<Msg {text} /></span
       >
@@ -111,7 +150,7 @@
   </li>
 {/snippet}
 
-{#if rules.length > 0}
+{#if rules.length > 0 || options.length > 0}
   <div class="inclusion-host">
     <button
       type="button"
@@ -139,8 +178,15 @@
         <!-- The ruler-range box, right under the base rather than at the foot: most rules
              may live below the capped floor, so without it ticking one below would move
              the count by nothing. -->
-        {#if cfg.extend && group.extendFrom != null}
+        {#if cfg.extend && group?.extendFrom != null}
           <ul>{@render box(EXTEND_RULE, cfg.extend(lang.ui))}</ul>
+        {/if}
+        {#if options.length > 0}
+          <ul>
+            {#each options as o (o.id)}
+              {@render box(o.id, o.label ? resolveStr(o.label, lang.uiLang) : o.id, undefined, lang.ui.tierOrder.toggle)}
+            {/each}
+          </ul>
         {/if}
         {#each grouped as g, gi (gi)}
           <ul>

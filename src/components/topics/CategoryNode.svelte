@@ -18,6 +18,7 @@
   import CoveragePanel from "./CoveragePanel.svelte";
   import SecondaryMark from "./SecondaryMark.svelte";
   import SovereigntyMatrix from "./SovereigntyMatrix.svelte";
+  import InclusionPanel from "./InclusionPanel.svelte";
   import TopicRow from "./TopicRow.svelte";
 
   let { node }: { node: CatNode } = $props();
@@ -64,6 +65,9 @@
   const sovTargets = $derived(
     liftedFor("sovereignty").map((t) => ({ tid: t.id, rules: sovRules(t.controls!["sovereignty"]) })),
   );
+  // The tier-order boxes: one box here ticks it in every carrier below. Each topic keeps its
+  // own too, and its own ruler: the cultures' tiers match only in tendency.
+  const tierOrderTargets = $derived(liftedFor("tier-order").map((t) => ({ tid: t.id, options: t.controls!["tier-order"] })));
 
   // The 🚧 / 📅 a category wears for the flagged topics in it, on the deepest row still
   // on screen: collapsed, it speaks for everything below; open, only for its own topics,
@@ -186,6 +190,9 @@
   {/if}
   {#if sovTargets.length > 0}
     <SovereigntyMatrix id={`sovereignty-${id}`} targets={sovTargets} />
+  {/if}
+  {#if tierOrderTargets.length > 0}
+    <InclusionPanel tid={id} icon="tier-order" lifted={tierOrderTargets} />
   {/if}
   <!-- The ratio alone, since it reads the same in every language; the sentence it
        stands for is a hover away. The row needs the width for its controls. -->

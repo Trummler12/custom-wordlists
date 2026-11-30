@@ -79,6 +79,17 @@ export interface IconControl {
    *  inverse of a shown-by-default (`omittable`) cell. Absent on the common
    *  shown-by-default rule. */
   omit?: boolean;
+  /** A tier-order option's box label (the `tier-order` control, from `tierOrderOptions`). */
+  label?: LocalizedString;
+}
+
+/** Another order of a list's tiers, behind a box the reader ticks: "Southern before
+ *  northern" puts Ptolemy's southern constellations before his northern ones. `order`
+ *  names the tiers by index, top first; a tier it leaves out is out of the list. */
+export interface TierOrderOption {
+  id: string;
+  label: LocalizedString;
+  order: number[];
 }
 
 /** Optional display metadata for a category node (from a `_category.json`). */
@@ -279,6 +290,12 @@ export interface Group {
    *  ≥ 1M speakers until the reader lifts the cap (the reserved `EXTEND_RULE` toggle, see
    *  lib/omitted). Absent means the whole list is always reachable. */
   extendFrom?: number;
+  /** The order the tiers are shown in, by index, top first, where it isn't their file
+   *  order: a tier left out is out of the list until an option names it (the Chinese
+   *  southern asterisms). Ruler, conditions and counts all follow it. */
+  tierOrder?: number[];
+  /** Other orders the reader can switch to, the first ticked one in force. */
+  tierOrderOptions?: TierOrderOption[];
   /** Present only on a SYNTHESIZED group (assembled by `topics.groupsOf` for an
    *  inheritsUpwards topic): the contributor groups it was merged from, kept so a
    *  later per-contributor view (⚙️/✂️) can regroup without the merge being
@@ -375,6 +392,9 @@ export interface Topic {
   rulerTooltip?: RulerTooltip;
   /** How many top tiers the ruler reaches by default — see `Group.extendFrom`. */
   extendFrom?: number;
+  /** See `Group.tierOrder` and `Group.tierOrderOptions`. */
+  tierOrder?: number[];
+  tierOrderOptions?: TierOrderOption[];
   /** How many levels up this leaf's list is also shown, merged with the same-named
    *  leaves it meets there into one synthesized topic. `1` = the parent level (each
    *  `<continent>/countries.json` meets the others one level up, under Human). `2`
