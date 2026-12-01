@@ -372,6 +372,21 @@ export interface CoveragePageStrings {
   /** The table view's lead paragraph: where the data comes from and what the table shows.
    *  Carries a [Wikidata](url) link, so it renders through html/Msg. */
   lead: string;
+  /** The ℹ️ after the lead: what each cell sign means, the core states first, then the
+   *  special cases. `{br}` breaks, shown as newlines in a plain `title`. */
+  legend: string;
+  /** The ℹ️'s aria-label. */
+  legendLabel: string;
+  /** A cell's hover beyond its sign: the candidate to check (an article title, the `mul`
+   *  label, the aliases, or a label carrying a disambiguator). */
+  cellHover: {
+    title: (title: string) => string;
+    mul: (mul: string) => string;
+    aliases: (aliases: string) => string;
+    label: (label: string) => string;
+  };
+  /** The hover on the name of a row framed for its non-Latin `mul` label. */
+  foreignMulRow: (mul: string) => string;
   /** The "how to help" notes: a heading and four points — add a listed label, add a
    *  language not listed at all (links to the gadget preferences), the protection
    *  caveat, and the note that this table is a manual dump that may lag Wikidata.

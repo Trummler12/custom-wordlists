@@ -2,13 +2,10 @@
 // the URL language's missing labels first — and clicking a column header re-sorts by it.
 // Pure and tested; the page just holds the SortState and renders sortItems' output.
 
-export interface SortableItem {
-  qid: string;
-  /** Absent when Wikidata has no label in any covered language — such rows sort as "". */
-  name?: string;
-  num?: number;
-  miss?: string[];
-}
+import { type CoverageItem, cellState, gapCount, needsWork, rankOf } from "./states";
+
+/** A row as the sort reads it; a missing `name` sorts as "". */
+export type SortableItem = CoverageItem;
 
 /** A sortable column: the name column, the numeric column, or a language code. */
 export type SortKey = "name" | "num" | (string & {});
@@ -19,8 +16,10 @@ export interface SortState {
   dir: SortDir;
 }
 
-const missingCount = (it: SortableItem) => it.miss?.length ?? 0;
-const isMissing = (it: SortableItem, lang: string) => it.miss?.includes(lang) ?? false;
+// "Missing" now means any cell that asks for work (states.ts), and a language column ranks
+// its cells by how much: ✗ and ¿ first, a clean label last.
+const missingCount = gapCount;
+const isMissing = (it: SortableItem, lang: string) => needsWork(cellState(it, lang));
 
 /** The direction a column takes on its first click: names A→Z, everything else "most
  *  first" — the largest number, or the missing labels on top. */
@@ -51,7 +50,7 @@ function criteria(state: SortState): Criterion[] {
   const lang = state.key;
   const signedGaps = (i: SortableItem) => (isMissing(i, lang) ? missingCount(i) : -missingCount(i));
   const flip: SortDir = state.dir === "desc" ? "asc" : "desc";
-  return [{ of: (i) => (isMissing(i, lang) ? 1 : 0), dir: state.dir }, { of: signedGaps, dir: flip }, byNum, byName, byId];
+  return [{ of: (i) => rankOf(i, lang), dir: state.dir }, { of: signedGaps, dir: flip }, byNum, byName, byId];
 }
 
 const cmp = (a: number | string, b: number | string): number =>

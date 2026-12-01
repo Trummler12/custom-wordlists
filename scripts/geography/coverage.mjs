@@ -1,6 +1,6 @@
 // The slim per-topic dataset the "Language Coverage" contribution page (strand W1)
-// reads: for every source entity, which content languages Wikidata already carries a
-// LABEL for, so a reader can spot and fill the gaps. Written to data/coverage/ — outside
+// reads: for every source entity and content language, the state of its LABEL there, so a
+// reader can spot and fill the gaps. Written to data/coverage/ — outside
 // data/topics/, so validate-data ignores it, and shipped to dist by the existing data/
 // copy in vite.config. Carries no date: the payload is then byte-deterministic from the
 // dump alone (a no-op build:data leaves it untouched), and the page sources its "as of"
@@ -8,11 +8,33 @@
 
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
+import { LATIN_LANGS, mulOf, titleConfirms, titleOf } from "../lib/wikidata.mjs";
 
-// A content tag is "covered" only when its LANG_SRC chain resolves to an rdfs:label — a
-// `pref` term. An alias or a bare code is not a label, so an alias-only entry reads as a
-// gap the reader is invited to fill, matching the page's "has a label" wording.
-const hasLabel = (names, chain) => chain.some((src) => names?.[src]?.some((t) => t.pref));
+// A label ending in a disambiguator in brackets, ASCII or full-width (*Pool (bilard)*).
+const BRACKETED = /[(（][^()（）]*[)）]\s*$/;
+const LATIN = /\p{Script=Latin}/u;
+
+/** One cell's state, the first that applies (see src/coverage/states.ts for the page's
+ *  side): a label, bracketed or not; else the `mul` label confirmed by the article (the
+ *  builds' fallback, the same functions); else an alias; else the article title as a
+ *  candidate; else `mul` as a suggestion, in a Latin-script language only, and marked when
+ *  it is itself written in another script; else nothing. Returns `[field, value?]`, with
+ *  no field for a plain label. A label is an rdfs:label (`pref`) down the LANG_SRC chain:
+ *  an alias or a bare code is none. */
+function cellOf(entry, tag, chain) {
+  const terms = chain.flatMap((src) => entry.names?.[src] ?? []);
+  const label = terms.find((t) => t.pref)?.name;
+  if (label) return BRACKETED.test(label) ? ["d", label] : [];
+  const mul = mulOf(entry);
+  const latin = LATIN_LANGS.has(tag);
+  const title = titleOf(entry, tag);
+  if (latin && titleConfirms(title, mul)) return ["o"];
+  const aliases = terms.filter((t) => t.alias).map((t) => t.name);
+  if (aliases.length) return ["a", aliases];
+  if (title) return ["t", title];
+  if (mul && latin) return [LATIN.test(mul) ? "m" : "q"];
+  return ["miss"];
+}
 
 // Column-1 display name: an English short form (P1813) where the dump carries one, else
 // the leading English pref label the dump already put first, else the `mul` label (Oslo has
@@ -34,8 +56,20 @@ export function coverageData(topic, dump, nameLangs, langSrc, numericKey) {
   const items = Object.entries(dump).map(([qid, entry]) => {
     const item = { qid, name: displayName(entry) };
     if (numericKey && entry[numericKey] != null) item.num = entry[numericKey];
-    const miss = nameLangs.filter((l) => !hasLabel(entry.names, langSrc[l]));
-    if (miss.length) item.miss = miss; // store the gaps, not the (98–99%) hits — far smaller
+    // The exceptions only, never the (mostly) plain labels: lists for the states with
+    // nothing to show, `{ tag: value }` for those whose hover shows something.
+    const cells = {};
+    for (const l of nameLangs) {
+      const [field, value] = cellOf(entry, l, langSrc[l]);
+      if (!field) continue;
+      if (value === undefined) (cells[field] ??= []).push(l);
+      else (cells[field] ??= {})[l] = value;
+    }
+    for (const f of ["miss", "o", "t", "a", "m", "q", "d"]) if (cells[f]) item[f] = cells[f];
+    // The `mul` label for the hover of "?" / "¿", and for the row mark when it is written in
+    // a non-Latin script (it then concerns every Latin-script language of the item).
+    const mul = mulOf(entry);
+    if (mul && (item.m || item.q || !LATIN.test(mul))) item.mul = mul;
     return item;
   });
   return { meta: { topic, numeric: numericKey ?? null, langs: nameLangs }, items };

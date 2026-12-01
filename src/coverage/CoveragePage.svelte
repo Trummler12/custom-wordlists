@@ -16,12 +16,7 @@
   import { plainText } from "../locale/html/markup";
   import SiteFooter from "../components/layout/SiteFooter.svelte";
 
-  interface CoverageItem {
-    qid: string;
-    name?: string; // absent when Wikidata has no label in any covered language
-    num?: number;
-    miss?: string[];
-  }
+  import { type CoverageItem, cellState, foreignMul, hoverValue, SIGN } from "./states";
   interface Coverage {
     meta: { topic: string; numeric: string | null; langs: string[] };
     items: CoverageItem[];
@@ -135,7 +130,18 @@
 
   const wikidata = (qid: string) => `https://www.wikidata.org/wiki/${qid}`;
   const topicHref = (t: string) => `${base}coverage/${t}`;
-  const covered = (item: CoverageItem, lang: string) => !item.miss?.includes(lang);
+  // The name's hover: the full name (the cell may cut it off), and on a row framed for its
+  // non-Latin `mul` label, why.
+  const nameHover = (item: CoverageItem) => {
+    const name = item.name ?? item.qid;
+    return foreignMul(item) ? `${name}\n${plain(ui.foreignMulRow(item.mul ?? ""))}` : name;
+  };
+
+  // A cell's hover: the language, then the candidate it offers to check, if any.
+  function cellHover(item: CoverageItem, lang: string): string {
+    const h = hoverValue(item, lang);
+    return h ? `${langTitle(lang)}\n${ui.cellHover[h.kind](h.value)}` : langTitle(lang);
+  }
 
   // Clicking a header sorts by it: a new column takes its natural first direction, the
   // active one flips. Any re-sort returns to the first page.
@@ -286,7 +292,11 @@
   <div class="wrap" style:--lang-count={displayLangs.length}>
   <main>
     <h1><Msg text={ui.title} /> — {topicName}</h1>
-    <p class="lead"><Msg text={ui.lead} /></p>
+    <p class="lead">
+      <Msg text={ui.lead} />
+      <!-- A button only so a keyboard reaches the hover; it does nothing on click. -->
+      <button type="button" class="legend" aria-label={plain(ui.legendLabel)} title={plainText(ui.legend, "\n")}>ℹ️</button>
+    </p>
     <details class="notes">
       <summary><Msg text={ui.notesTitle} /></summary>
       <ul>
@@ -362,14 +372,15 @@
         </thead>
         <tbody>
           {#each pageItems as item (item.qid)}
-            <tr class:landed={item.qid === landed}>
+            <tr class:landed={item.qid === landed} class:foreign-mul={foreignMul(item)}>
               <th class="item" scope="row">
-                <a href={wikidata(item.qid)} target="_blank" rel="noopener noreferrer" title={item.name ?? item.qid} class:noname={!item.name}>{item.name ?? item.qid}</a>
+                <a href={wikidata(item.qid)} target="_blank" rel="noopener noreferrer" title={nameHover(item)} class:noname={!item.name}>{item.name ?? item.qid}</a>
               </th>
               {#if data.meta.numeric}<td class="num">{item.num?.toLocaleString() ?? "—"}</td>{/if}
               {#each displayLangs as lang (lang)}
-                <td class="cell" class:has={covered(item, lang)} class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && !isOfficial(lang)}>
-                  {covered(item, lang) ? "✓" : "✗"}
+                {@const state = cellState(item, lang)}
+                <td class="cell {state}" title={cellHover(item, lang)} class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && !isOfficial(lang)}>
+                  {SIGN[state]}
                 </td>
               {/each}
             </tr>
@@ -653,12 +664,53 @@
     /* Keep the marks as plain text, never colour-font emoji, so they stay white. */
     font-variant-emoji: text;
   }
-  .cell.has {
-    background: var(--fill-in); /* solid green, white mark on top */
+  /* One fill per state, from how much work the cell takes (green: none, through yellow and
+     orange, to red), plus the special cases off that scale. The sign carries the meaning,
+     so the table reads without the colours. Every sign is white, the fills dark enough for it. */
+  .cell.label {
+    background: var(--fill-in);
   }
-  .cell:not(.has) {
-    background: var(--fill-out); /* solid red, same weight of mark, for symmetry */
+  .cell.mul {
+    background: var(--fill-mul);
+  }
+  .cell.title {
+    background: var(--fill-title);
+  }
+  .cell.suggest {
+    background: var(--fill-suggest);
+  }
+  .cell.none {
+    background: var(--fill-out);
     font-size: smaller;
+  }
+  .cell.alias {
+    background: var(--fill-alias);
+  }
+  .cell.foreign {
+    background: var(--fill-foreign);
+  }
+  /* A label that is there (green) but carries a disambiguator (yellow, Wikipedia's mark for
+     a link to a disambiguation page), split along the diagonal. */
+  .cell.bracket {
+    background: linear-gradient(to bottom right, var(--fill-in) 50%, var(--fill-title) 50%);
+  }
+  /* A non-Latin `mul` concerns the whole item: the row is framed in purple, drawn as inset
+     shadows on its cells so nothing shifts (a border would add width). */
+  tr.foreign-mul > * {
+    box-shadow: inset 0 2px 0 var(--fill-foreign), inset 0 -2px 0 var(--fill-foreign);
+  }
+  tr.foreign-mul > :first-child {
+    box-shadow: inset 2px 2px 0 var(--fill-foreign), inset 0 -2px 0 var(--fill-foreign);
+  }
+  tr.foreign-mul > :last-child {
+    box-shadow: inset -2px 2px 0 var(--fill-foreign), inset 0 -2px 0 var(--fill-foreign);
+  }
+  .legend {
+    cursor: help;
+    font-size: smaller;
+    background: none;
+    border: none;
+    padding: 0;
   }
   .noname {
     font-style: italic; /* a bare Q-id: Wikidata has no label in any of these languages */
