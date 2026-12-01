@@ -1,8 +1,8 @@
 {
   "id": "chinese-constellations",
   "title": {
-    "short": {"en":"Chinese","de":"Chinesisch"},
-    "long": {"en":"Chinese Constellations","de":"Chinesische Sternbilder"}
+    "short": {"en":"Chinese","de":"Chinesisch","es":"Chinas","fr":"Chinoises","it":"Cinesi","ja":"中国","ko":"중국","zh-Hans":"中国","zh-Hant":"中國","pt":"Chinesas","ru":"Китайские","tr":"Çin","pl":"Chińskie","nl":"Chinese","bg":"Китайски","cs":"Čínská","da":"Kinesiske","et":"Hiina","fi":"Kiinalaiset","el":"Κινεζικοί","he":"סיניות","hu":"Kínai","lv":"Ķīniešu","mk":"Кинески","no":"Kinesiske","ro":"Chinezești","sr":"Кинеска","sk":"Čínske","sv":"Kinesiska","tl":"Tsino"},
+    "long": {"en":"Chinese Constellations","de":"Chinesische Sternbilder","es":"Constelaciones chinas","fr":"Constellations chinoises","it":"Costellazioni cinesi","ja":"中国の星官","ko":"중국 별자리","zh-Hans":"中国星官","zh-Hant":"中國星官","pt":"Constelações chinesas","ru":"Китайские созвездия","tr":"Çin takımyıldızları","pl":"Chińskie gwiazdozbiory","nl":"Chinese sterrenbeelden","bg":"Китайски съзвездия","cs":"Čínská souhvězdí","da":"Kinesiske stjernebilleder","et":"Hiina tähtkujud","fi":"Kiinalaiset tähdistöt","el":"Κινεζικοί αστερισμοί","he":"קבוצות כוכבים סיניות","hu":"Kínai csillagképek","lv":"Ķīniešu zvaigznāji","mk":"Кинески соѕвездија","no":"Kinesiske stjernebilder","ro":"Constelații chinezești","sr":"Кинеска сазвежђа","sk":"Čínske súhvezdia","sv":"Kinesiska stjärnbilder","tl":"Mga Konstelasyong Tsino"}
   },
   "icon": "🐉",
   "order": 2,
@@ -15,8 +15,8 @@
   },
   "languages": ["en","de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],
   "sources": "Entries & names: Wikidata, the parts (P527) of https://www.wikidata.org/wiki/Q1073260, https://www.wikidata.org/wiki/Q1378760, https://www.wikidata.org/wiki/Q1131585, https://www.wikidata.org/wiki/Q1145852, https://www.wikidata.org/wiki/Q1145862, https://www.wikidata.org/wiki/Q1145944, https://www.wikidata.org/wiki/Q11638415 (see scripts/science/class-topics.mjs)",
-  "lastUpdated": "2026-11-30",
-  "lastChecked": "2026-11-30",
+  "lastUpdated": "2026-12-01",
+  "lastChecked": "2026-12-01",
   "tiers": [
     [
       {"en":"Zhuque","de":"Roter Vogel","es":"Suzaku","fr":"Oiseau vermillon","it":"Uccello Vermiglio","ja":"朱雀","ko":"주작","zh-Hans":"朱雀","zh-Hant":"朱雀","pt":"Pássaro Vermelho","ru":"Красная птица","tr":"Vermilyon Kuşu","pl":"Zhu Que","fi":"Punainen lintu","mk":"Циноберна Птица","no":"Den røde fugl","ro":"Pasărea Roșie","sr":"Vermilionska ptica","?":["nl","bg","cs","da","et","el","he","hu","lv","sk","sv","tl"]},

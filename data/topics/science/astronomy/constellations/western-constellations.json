@@ -1,8 +1,8 @@
 {
   "id": "western-constellations",
   "title": {
-    "short": {"en":"Western","de":"Westlich"},
-    "long": {"en":"Western Constellations","de":"Westliche Sternbilder"}
+    "short": {"en":"Western","de":"Westlich","es":"Occidentales","fr":"Occidentales","it":"Occidentali","ja":"西洋","ko":"서양","zh-Hans":"西方","zh-Hant":"西方","pt":"Ocidentais","ru":"Западные","tr":"Batı","pl":"Zachodnie","nl":"Westerse","bg":"Западни","cs":"Západní","da":"Vestlige","et":"Lääne","fi":"Länsimaiset","el":"Δυτικοί","he":"מערביות","hu":"Nyugati","lv":"Rietumu","mk":"Западни","no":"Vestlige","ro":"Occidentale","sr":"Западна","sk":"Západné","sv":"Västerländska","tl":"Kanluranin"},
+    "long": {"en":"Western Constellations","de":"Westliche Sternbilder","es":"Constelaciones occidentales","fr":"Constellations occidentales","it":"Costellazioni occidentali","ja":"西洋の星座","ko":"서양 별자리","zh-Hans":"西方星座","zh-Hant":"西方星座","pt":"Constelações ocidentais","ru":"Западные созвездия","tr":"Batı takımyıldızları","pl":"Zachodnie gwiazdozbiory","nl":"Westerse sterrenbeelden","bg":"Западни съзвездия","cs":"Západní souhvězdí","da":"Vestlige stjernebilleder","et":"Lääne tähtkujud","fi":"Länsimaiset tähdistöt","el":"Δυτικοί αστερισμοί","he":"קבוצות כוכבים מערביות","hu":"Nyugati csillagképek","lv":"Rietumu zvaigznāji","mk":"Западни соѕвездија","no":"Vestlige stjernebilder","ro":"Constelații occidentale","sr":"Западна сазвежђа","sk":"Západné súhvezdia","sv":"Västerländska stjärnbilder","tl":"Mga Kanluraning Konstelasyon"}
   },
   "icon": "♈",
   "order": 1,
@@ -15,8 +15,8 @@
   },
   "languages": ["en","de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],
   "sources": "Entries & names: Wikidata, the instances of https://www.wikidata.org/wiki/Q8928, https://www.wikidata.org/wiki/Q4193029, https://www.wikidata.org/wiki/Q1620914 with at least 5 sitelinks (see scripts/science/class-topics.mjs); tiers 2 and 3: Ptolemy's groups, Almagest (G. J. Toomer's translation, 1984, pp. 341-399)",
-  "lastUpdated": "2026-11-30",
-  "lastChecked": "2026-11-30",
+  "lastUpdated": "2026-12-01",
+  "lastChecked": "2026-12-01",
   "tiers": [
     [
       {"en":"Gemini","de":"Zwillinge","es":"Géminis","fr":"Gémeaux","it":"Gemelli","ja":"ふたご座","ko":"쌍둥이자리","zh-Hans":"双子座","zh-Hant":"雙子座","ru":"Близнецы","pl":"Bliźnięta","nl":"Tweelingen","bg":"Близнаци","cs":"Blíženci","da":"Tvillingerne","et":"Kaksikud","fi":"Kaksoset","el":"Δίδυμοι","he":"תאומים","hu":"Ikrek","lv":"Dvīņi","mk":"Близнаци","no":"Tvillingene","ro":"Gemenii","sr":"Близанци","sk":"Blíženci","sv":"Tvillingarna","?":["tl"]},

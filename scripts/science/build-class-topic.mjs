@@ -7,10 +7,10 @@
 // THE WHOLE FILE IS GENERATED: membership, tiers, rules and names, per the topic's entry in
 // class-topics.mjs. The one hand input beside the dump is the visible exclusion list
 // data-raw/science/<folder>/<topic>-excluded.json ({ Q…: why }), for what the members hold
-// that is no entry of the topic. The title and icon are only seeded from the config: once
-// the file exists they are kept, so translations added by hand survive a rebuild. The same
-// for the folder's _category.json: written from the config's `category` (its own title, or
-// the labels of its `qid`) only while there is none.
+// that is no entry of the topic. A title already in the file wins over the config's, language
+// by language, so a translation fixed by hand survives a rebuild, and the config only adds
+// the languages the file lacks; the icon is only seeded. The same for the folder's
+// _category.json, from the config's `category` (its own title, or the labels of its `qid`).
 //
 // AN ITEM WITH NO ENGLISH LABEL IS LEFT OUT and reported: English is an entry's identity.
 //
@@ -28,6 +28,17 @@ import { LANG_SRC, NAME_LANGS, labelFor } from "../lib/wikidata.mjs";
 import { CLASS_TOPICS } from "./class-topics.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
+
+/** A title from the file, its gaps filled from the config: per language for a flat title,
+ *  per form for a `{ short, long }` one. */
+function fillTitle(old, seed) {
+  if (!old) return seed;
+  if (!seed) return old;
+  if (typeof old.short === "object" || typeof seed.short === "object") {
+    return { short: fillTitle(old.short, seed.short), long: fillTitle(old.long, seed.long) };
+  }
+  return { ...seed, ...old };
+}
 
 const readJson = async (path) => JSON.parse(await readFile(path, "utf8"));
 const link = (qs) => Object.values(qs).map((q) => `https://www.wikidata.org/wiki/${q}`).join(", ");
@@ -99,7 +110,7 @@ async function main() {
     : `the parts (P527) of ${link(cfg.partsOf)}${floor}`;
   const topic = {
     id,
-    title: old?.title ?? cfg.title,
+    title: fillTitle(old?.title, cfg.title),
     icon: old?.icon ?? cfg.icon,
     ...(cfg.order ? { order: cfg.order } : {}),
     description: cfg.description,
@@ -148,13 +159,15 @@ async function main() {
     await writeFile(path, serializeTopic(topic), "utf8");
     const catPath = join(dir, "_category.json");
     const cat = await readJson(catPath).catch(() => null);
-    if (!cat && cfg.category) {
-      const title =
+    if (cfg.category) {
+      const seed =
         cfg.category.title ??
         Object.fromEntries(
           NAME_LANGS.map((tag) => [tag, labelFor(dump.category?.names, tag)]).filter(([, v]) => v).map(([t, v]) => [t, capitalize(v)]),
         );
-      await writeFile(catPath, serializeCategory({ title, ...(cfg.category.icon ? { icon: cfg.category.icon } : {}) }), "utf8");
+      const next = { ...cat, title: fillTitle(cat?.title, seed) };
+      if (!cat && cfg.category.icon) next.icon = cfg.category.icon;
+      if (serializeCategory(next) !== (cat && serializeCategory(cat))) await writeFile(catPath, serializeCategory(next), "utf8");
     }
   }
   await writeCoverage(ROOT, id, coverage, NAME_LANGS, LANG_SRC, "wikipedias", write);

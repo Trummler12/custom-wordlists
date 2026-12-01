@@ -1,7 +1,35 @@
 {
   "title": {
     "en": "Constellations",
-    "de": "Sternbilder"
+    "de": "Sternbilder",
+    "es": "Constelaciones",
+    "fr": "Constellations",
+    "it": "Costellazioni",
+    "ja": "星座",
+    "ko": "별자리",
+    "zh-Hans": "星座",
+    "zh-Hant": "星座",
+    "pt": "Constelações",
+    "ru": "Созвездия",
+    "tr": "Takımyıldızlar",
+    "pl": "Gwiazdozbiory",
+    "nl": "Sterrenbeelden",
+    "bg": "Съзвездия",
+    "cs": "Souhvězdí",
+    "da": "Stjernebilleder",
+    "et": "Tähtkujud",
+    "fi": "Tähdistöt",
+    "el": "Αστερισμοί",
+    "he": "קבוצות כוכבים",
+    "hu": "Csillagképek",
+    "lv": "Zvaigznāji",
+    "mk": "Соѕвездија",
+    "no": "Stjernebilder",
+    "ro": "Constelații",
+    "sr": "Сазвежђа",
+    "sk": "Súhvezdia",
+    "sv": "Stjärnbilder",
+    "tl": "Mga Konstelasyon"
   },
   "icon": "✨"
 }

@@ -42,17 +42,52 @@ const former = (it) => it.in.includes("former");
 
 const SOUTH_FIRST = { en: "Southern before northern", de: "Südliche vor nördlichen" };
 
+// The titles start from the labels of *constellation* (Q8928) and *Chinese constellation*
+// (Q1074076), put into the plural. A short title stands under the category's, so it is
+// the adjective alone, inflected as it would be before the noun where a language does so.
 const CONSTELLATIONS = {
   folder: "astronomy/constellations",
-  category: { title: { en: "Constellations", de: "Sternbilder" }, icon: "✨" },
+  category: {
+    title: {
+      en: "Constellations", de: "Sternbilder", es: "Constelaciones", fr: "Constellations",
+      it: "Costellazioni", ja: "星座", ko: "별자리", "zh-Hans": "星座", "zh-Hant": "星座",
+      pt: "Constelações", ru: "Созвездия", tr: "Takımyıldızlar", pl: "Gwiazdozbiory",
+      nl: "Sterrenbeelden", bg: "Съзвездия", cs: "Souhvězdí", da: "Stjernebilleder",
+      et: "Tähtkujud", fi: "Tähdistöt", el: "Αστερισμοί", he: "קבוצות כוכבים",
+      hu: "Csillagképek", lv: "Zvaigznāji", mk: "Соѕвездија", no: "Stjernebilder",
+      ro: "Constelații", sr: "Сазвежђа", sk: "Súhvezdia", sv: "Stjärnbilder",
+      tl: "Mga Konstelasyon",
+    },
+    icon: "✨",
+  },
 };
 
 export const CLASS_TOPICS = {
   "western-constellations": {
     ...CONSTELLATIONS,
     title: {
-      short: { en: "Western", de: "Westlich" },
-      long: { en: "Western Constellations", de: "Westliche Sternbilder" },
+      short: {
+        en: "Western", de: "Westlich", es: "Occidentales", fr: "Occidentales",
+        it: "Occidentali", ja: "西洋", ko: "서양", "zh-Hans": "西方", "zh-Hant": "西方",
+        pt: "Ocidentais", ru: "Западные", tr: "Batı", pl: "Zachodnie", nl: "Westerse",
+        bg: "Западни", cs: "Západní", da: "Vestlige", et: "Lääne", fi: "Länsimaiset",
+        el: "Δυτικοί", he: "מערביות", hu: "Nyugati", lv: "Rietumu", mk: "Западни",
+        no: "Vestlige", ro: "Occidentale", sr: "Западна", sk: "Západné",
+        sv: "Västerländska", tl: "Kanluranin",
+      },
+      long: {
+        en: "Western Constellations", de: "Westliche Sternbilder",
+        es: "Constelaciones occidentales", fr: "Constellations occidentales",
+        it: "Costellazioni occidentali", ja: "西洋の星座", ko: "서양 별자리",
+        "zh-Hans": "西方星座", "zh-Hant": "西方星座", pt: "Constelações ocidentais",
+        ru: "Западные созвездия", tr: "Batı takımyıldızları", pl: "Zachodnie gwiazdozbiory",
+        nl: "Westerse sterrenbeelden", bg: "Западни съзвездия", cs: "Západní souhvězdí",
+        da: "Vestlige stjernebilleder", et: "Lääne tähtkujud", fi: "Länsimaiset tähdistöt",
+        el: "Δυτικοί αστερισμοί", he: "קבוצות כוכבים מערביות", hu: "Nyugati csillagképek",
+        lv: "Rietumu zvaigznāji", mk: "Западни соѕвездија", no: "Vestlige stjernebilder",
+        ro: "Constelații occidentale", sr: "Западна сазвежђа", sk: "Západné súhvezdia",
+        sv: "Västerländska stjärnbilder", tl: "Mga Kanluraning Konstelasyon",
+      },
     },
     order: 1,
     icon: "♈",
@@ -124,8 +159,27 @@ export const CLASS_TOPICS = {
   "chinese-constellations": {
     ...CONSTELLATIONS,
     title: {
-      short: { en: "Chinese", de: "Chinesisch" },
-      long: { en: "Chinese Constellations", de: "Chinesische Sternbilder" },
+      short: {
+        en: "Chinese", de: "Chinesisch", es: "Chinas", fr: "Chinoises", it: "Cinesi",
+        ja: "中国", ko: "중국", "zh-Hans": "中国", "zh-Hant": "中國", pt: "Chinesas",
+        ru: "Китайские", tr: "Çin", pl: "Chińskie", nl: "Chinese", bg: "Китайски",
+        cs: "Čínská", da: "Kinesiske", et: "Hiina", fi: "Kiinalaiset", el: "Κινεζικοί",
+        he: "סיניות", hu: "Kínai", lv: "Ķīniešu", mk: "Кинески", no: "Kinesiske",
+        ro: "Chinezești", sr: "Кинеска", sk: "Čínske", sv: "Kinesiska", tl: "Tsino",
+      },
+      long: {
+        en: "Chinese Constellations", de: "Chinesische Sternbilder",
+        es: "Constelaciones chinas", fr: "Constellations chinoises",
+        it: "Costellazioni cinesi", ja: "中国の星官", ko: "중국 별자리",
+        "zh-Hans": "中国星官", "zh-Hant": "中國星官", pt: "Constelações chinesas",
+        ru: "Китайские созвездия", tr: "Çin takımyıldızları", pl: "Chińskie gwiazdozbiory",
+        nl: "Chinese sterrenbeelden", bg: "Китайски съзвездия", cs: "Čínská souhvězdí",
+        da: "Kinesiske stjernebilleder", et: "Hiina tähtkujud", fi: "Kiinalaiset tähdistöt",
+        el: "Κινεζικοί αστερισμοί", he: "קבוצות כוכבים סיניות", hu: "Kínai csillagképek",
+        lv: "Ķīniešu zvaigznāji", mk: "Кинески соѕвездија", no: "Kinesiske stjernebilder",
+        ro: "Constelații chinezești", sr: "Кинеска сазвежђа", sk: "Čínske súhvezdia",
+        sv: "Kinesiska stjärnbilder", tl: "Mga Konstelasyong Tsino",
+      },
     },
     order: 2,
     icon: "🐉",

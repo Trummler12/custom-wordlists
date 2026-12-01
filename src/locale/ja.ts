@@ -325,4 +325,15 @@ export const ja: LocaleDict = {
   sportType: {
     label: "含める競技",
   },
+  elementGroup: {
+    label: "含める元素の分類",
+    selectAll: "すべての分類を選択",
+  },
+  tierOrder: {
+    label: "知名度グループの順序",
+    toggle: (on) =>
+      on
+        ? "選択中：知名度グループはこの順序です。外すと通常の順序に戻ります。"
+        : "チェックすると知名度グループをこの順序にします。",
+  },
 };

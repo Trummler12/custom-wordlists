@@ -325,4 +325,15 @@ export const ko: LocaleDict = {
   sportType: {
     label: "포함할 종목",
   },
+  elementGroup: {
+    label: "포함할 원소 분류",
+    selectAll: "모든 분류 선택",
+  },
+  tierOrder: {
+    label: "인지도 그룹 순서",
+    toggle: (on) =>
+      on
+        ? "선택됨: 인지도 그룹이 이 순서로 정렬됩니다. 해제하면 기본 순서로 돌아갑니다."
+        : "선택하면 인지도 그룹을 이 순서로 정렬합니다.",
+  },
 };

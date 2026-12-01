@@ -335,4 +335,15 @@ export const fr: LocaleDict = {
   sportType: {
     label: "Quels sports inclure",
   },
+  elementGroup: {
+    label: "Quels groupes d'éléments inclure",
+    selectAll: "Sélectionner tous les groupes",
+  },
+  tierOrder: {
+    label: "Ordre des groupes de notoriété",
+    toggle: (on) =>
+      on
+        ? "Coché : les groupes de notoriété suivent cet ordre. Décochez pour l'ordre habituel."
+        : "Cochez pour mettre les groupes de notoriété dans cet ordre.",
+  },
 };

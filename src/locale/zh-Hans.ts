@@ -325,4 +325,15 @@ export const zhHans: LocaleDict = {
   sportType: {
     label: "要包含哪些运动项目",
   },
+  elementGroup: {
+    label: "要包含哪些元素类别",
+    selectAll: "选择全部类别",
+  },
+  tierOrder: {
+    label: "知名度分组的顺序",
+    toggle: (on) =>
+      on
+        ? "已选择：知名度分组按此顺序排列。取消勾选即恢复默认顺序。"
+        : "勾选即可将知名度分组按此顺序排列。",
+  },
 };
