@@ -444,6 +444,14 @@
         {
           "name": "Klingonese",
           "alias": true
+        },
+        {
+          "name": "tlh",
+          "alias": true
+        },
+        {
+          "name": "tlhIngan Hol",
+          "alias": true
         }
       ],
       "en-ca": [
@@ -4367,11 +4375,11 @@
           "pref": true
         },
         {
-          "name": "lukongo",
+          "name": "Kingwana",
           "alias": true
         },
         {
-          "name": "luswayiri",
+          "name": "Western Swahili",
           "alias": true
         }
       ],
@@ -4395,8 +4403,16 @@
       ],
       "fr": [
         {
-          "name": "swahili du Congo",
+          "name": "Swahili du Congo",
           "pref": true
+        },
+        {
+          "name": "Kingwana",
+          "alias": true
+        },
+        {
+          "name": "Swahili de l'Ouest",
+          "alias": true
         }
       ],
       "hu": [
@@ -13987,6 +14003,24 @@
           "name": "kho",
           "alias": true
         }
+      ],
+      "zh": [
+        {
+          "name": "和阗塞语",
+          "pref": true
+        }
+      ],
+      "zh-cn": [
+        {
+          "name": "和阗塞语",
+          "pref": true
+        }
+      ],
+      "zh-tw": [
+        {
+          "name": "和闐塞語",
+          "pref": true
+        }
       ]
     }
   },
@@ -21469,6 +21503,10 @@
         {
           "name": "Сомалийски език",
           "pref": true
+        },
+        {
+          "name": "сомалийски",
+          "short": true
         }
       ],
       "cs": [
@@ -32608,7 +32646,8 @@
       "en": [
         {
           "name": "Afrikaans",
-          "pref": true
+          "pref": true,
+          "alias": true
         },
         {
           "name": "African language",
@@ -50484,12 +50523,6 @@
           "pref": true
         }
       ],
-      "tr": [
-        {
-          "name": "dba",
-          "alias": true
-        }
-      ],
       "zh": [
         {
           "name": "班吉梅语",
@@ -58792,11 +58825,11 @@
           "pref": true
         },
         {
-          "name": "Pennsylvánská němčina",
+          "name": "pennsylvánská němčina",
           "alias": true
         },
         {
-          "name": "Pensylvánská holandština",
+          "name": "pensylvánská holandština",
           "alias": true
         }
       ],
@@ -66401,7 +66434,7 @@
       ],
       "he": [
         {
-          "name": "טויוקה (שפה)",
+          "name": "טויוקה",
           "pref": true
         }
       ],
@@ -71000,7 +71033,7 @@
       ],
       "ro": [
         {
-          "name": "germană joasă",
+          "name": "germană de jos",
           "pref": true
         },
         {
@@ -87375,7 +87408,8 @@
       "en": [
         {
           "name": "Akan",
-          "pref": true
+          "pref": true,
+          "alias": true
         },
         {
           "name": "Akan language",
@@ -87734,6 +87768,12 @@
       "ja": [
         {
           "name": "フーパ語",
+          "pref": true
+        }
+      ],
+      "ko": [
+        {
+          "name": "후파어",
           "pref": true
         }
       ],
@@ -113775,6 +113815,12 @@
           "pref": true
         }
       ],
+      "nn": [
+        {
+          "name": "dioula",
+          "pref": true
+        }
+      ],
       "pl": [
         {
           "name": "Język diula",
@@ -113805,8 +113851,12 @@
       ],
       "ru": [
         {
-          "name": "Дьюла",
+          "name": "дьюла",
           "pref": true
+        },
+        {
+          "name": "дьюла (язык)",
+          "alias": true
         }
       ],
       "sk": [
@@ -121341,6 +121391,244 @@
       ]
     }
   },
+  "Q33077": {
+    "name": "Comorian",
+    "users": 700000,
+    "names": {
+      "bg": [
+        {
+          "name": "Коморски език",
+          "pref": true
+        }
+      ],
+      "cs": [
+        {
+          "name": "Komorština",
+          "pref": true
+        }
+      ],
+      "de": [
+        {
+          "name": "Komorisch",
+          "pref": true
+        },
+        {
+          "name": "komorische Sprache",
+          "alias": true
+        }
+      ],
+      "el": [
+        {
+          "name": "Κομοριανή γλώσσα",
+          "pref": true
+        }
+      ],
+      "en": [
+        {
+          "name": "Comorian",
+          "pref": true
+        },
+        {
+          "name": "Comorian language",
+          "alias": true
+        }
+      ],
+      "es": [
+        {
+          "name": "comorense",
+          "pref": true
+        },
+        {
+          "name": "comorano",
+          "alias": true
+        },
+        {
+          "name": "Idioma comorano",
+          "alias": true
+        },
+        {
+          "name": "Idioma comorense",
+          "alias": true
+        }
+      ],
+      "fi": [
+        {
+          "name": "komori",
+          "pref": true
+        },
+        {
+          "name": "komorin kieli",
+          "alias": true
+        }
+      ],
+      "fr": [
+        {
+          "name": "comorien",
+          "pref": true
+        },
+        {
+          "name": "Shikomor",
+          "alias": true
+        },
+        {
+          "name": "Shikomori",
+          "alias": true
+        },
+        {
+          "name": "Shimasiwa",
+          "alias": true
+        }
+      ],
+      "he": [
+        {
+          "name": "קומורית",
+          "pref": true
+        },
+        {
+          "name": "shimasiwa",
+          "alias": true
+        },
+        {
+          "name": "שיקומורי",
+          "alias": true
+        }
+      ],
+      "hu": [
+        {
+          "name": "comorei",
+          "pref": true
+        },
+        {
+          "name": "comorei nyelv",
+          "alias": true
+        }
+      ],
+      "it": [
+        {
+          "name": "comoriano",
+          "pref": true
+        },
+        {
+          "name": "lingua comoriana",
+          "alias": true
+        }
+      ],
+      "ja": [
+        {
+          "name": "コモロ語",
+          "pref": true
+        }
+      ],
+      "ko": [
+        {
+          "name": "코모로어",
+          "pref": true
+        },
+        {
+          "name": "시코모르어",
+          "alias": true
+        }
+      ],
+      "mk": [
+        {
+          "name": "Коморски јазик",
+          "pref": true
+        }
+      ],
+      "nb": [
+        {
+          "name": "komorisk",
+          "pref": true
+        },
+        {
+          "name": "Komorisk språk",
+          "alias": true
+        }
+      ],
+      "nl": [
+        {
+          "name": "Komorees",
+          "pref": true
+        },
+        {
+          "name": "Comorees",
+          "alias": true
+        }
+      ],
+      "nn": [
+        {
+          "name": "Komorisk",
+          "pref": true
+        }
+      ],
+      "pl": [
+        {
+          "name": "Język komoryjski",
+          "pref": true
+        },
+        {
+          "name": "Język komorski",
+          "alias": true
+        }
+      ],
+      "pt": [
+        {
+          "name": "Língua comoriana",
+          "pref": true
+        },
+        {
+          "name": "Língua comorana",
+          "alias": true
+        },
+        {
+          "name": "Shikomor",
+          "alias": true
+        }
+      ],
+      "ru": [
+        {
+          "name": "Коморский язык",
+          "pref": true
+        }
+      ],
+      "sk": [
+        {
+          "name": "Komorština",
+          "pref": true
+        }
+      ],
+      "sv": [
+        {
+          "name": "Komoriska",
+          "pref": true
+        },
+        {
+          "name": "Shikomor",
+          "alias": true
+        },
+        {
+          "name": "Shimasiwa",
+          "alias": true
+        }
+      ],
+      "tr": [
+        {
+          "name": "Komorca",
+          "pref": true
+        },
+        {
+          "name": "Shikomor",
+          "alias": true
+        }
+      ],
+      "zh": [
+        {
+          "name": "科摩罗语",
+          "pref": true
+        }
+      ]
+    }
+  },
   "Q3307894": {
     "name": "Hmong",
     "users": 8400000,
@@ -123798,10 +124086,6 @@
         {
           "name": "banjaresische Sprache",
           "alias": true
-        },
-        {
-          "name": "bjn",
-          "alias": true
         }
       ],
       "el": [
@@ -123825,10 +124109,6 @@
         },
         {
           "name": "Banjarese language",
-          "alias": true
-        },
-        {
-          "name": "bjn",
           "alias": true
         }
       ],
@@ -123864,10 +124144,6 @@
         {
           "name": "banjar",
           "pref": true
-        },
-        {
-          "name": "bjn",
-          "alias": true
         }
       ],
       "he": [
@@ -123925,10 +124201,6 @@
         },
         {
           "name": "Banjarese language",
-          "alias": true
-        },
-        {
-          "name": "bjn",
           "alias": true
         }
       ],
@@ -124006,10 +124278,6 @@
         {
           "name": "Banjar",
           "pref": true
-        },
-        {
-          "name": "bjn",
-          "alias": true
         }
       ],
       "zh": [
@@ -127610,17 +127878,13 @@
           "pref": true
         },
         {
-          "name": "Bamanankan",
-          "alias": true
-        },
-        {
           "name": "Bambara",
           "alias": true
         }
       ],
       "da": [
         {
-          "name": "Bambara",
+          "name": "bambara",
           "pref": true
         }
       ],
@@ -127632,10 +127896,6 @@
         {
           "name": "Bamana",
           "alias": true
-        },
-        {
-          "name": "Bamanankan",
-          "alias": true
         }
       ],
       "en": [
@@ -127645,10 +127905,6 @@
         },
         {
           "name": "Bamana",
-          "alias": true
-        },
-        {
-          "name": "Bamanankan",
           "alias": true
         },
         {
@@ -127674,10 +127930,6 @@
         {
           "name": "bambara",
           "pref": true
-        },
-        {
-          "name": "Bamanankan",
-          "alias": true
         },
         {
           "name": "idioma bambara",
@@ -127711,10 +127963,6 @@
         },
         {
           "name": "Bamanan",
-          "alias": true
-        },
-        {
-          "name": "Bamanankan",
           "alias": true
         },
         {
@@ -127907,10 +128155,6 @@
         },
         {
           "name": "bam",
-          "alias": true
-        },
-        {
-          "name": "Bamanankan",
           "alias": true
         }
       ],
@@ -128670,6 +128914,12 @@
     "name": "Benue–Congo",
     "users": 380000000,
     "names": {
+      "da": [
+        {
+          "name": "benue-kongo",
+          "pref": true
+        }
+      ],
       "de": [
         {
           "name": "Benue-Kongo-Sprachen",
@@ -144803,7 +145053,7 @@
       ],
       "es": [
         {
-          "name": "Idioma khalaj (túrquico)",
+          "name": "Idioma khalaj",
           "pref": true
         }
       ],
@@ -144958,7 +145208,7 @@
       ],
       "da": [
         {
-          "name": "Gagausisk (sprog)",
+          "name": "gagausisk",
           "pref": true
         }
       ],
@@ -145997,6 +146247,34 @@
         {
           "name": "Lambadi",
           "pref": true
+        },
+        {
+          "name": "Banjara",
+          "alias": true
+        },
+        {
+          "name": "Banjari",
+          "alias": true
+        },
+        {
+          "name": "Gorboli",
+          "alias": true
+        },
+        {
+          "name": "Gormati",
+          "alias": true
+        },
+        {
+          "name": "Gourmati",
+          "alias": true
+        },
+        {
+          "name": "Lamani",
+          "alias": true
+        },
+        {
+          "name": "Lubhani",
+          "alias": true
         }
       ],
       "en-ca": [
@@ -149401,7 +149679,7 @@
   },
   "Q33537": {
     "name": "Lakota",
-    "users": 2000,
+    "users": 10000,
     "code": "lkt",
     "names": {
       "cs": [
@@ -190900,6 +191178,12 @@
     "users": 7000000,
     "code": "tum",
     "names": {
+      "cs": [
+        {
+          "name": "Tumbukština",
+          "pref": true
+        }
+      ],
       "de": [
         {
           "name": "Tumbuka",
@@ -196232,7 +196516,7 @@
       ],
       "it": [
         {
-          "name": "yaghnobī́",
+          "name": "jaġnobī",
           "pref": true
         },
         {
@@ -203147,7 +203431,7 @@
           "pref": true
         },
         {
-          "name": "Bwile language",
+          "name": "Langue Bwile",
           "alias": true
         }
       ],
@@ -205095,8 +205379,12 @@
       ],
       "ru": [
         {
-          "name": "Боно (язык)",
+          "name": "боно",
           "pref": true
+        },
+        {
+          "name": "боно (язык)",
+          "alias": true
         }
       ],
       "tr": [
@@ -211331,6 +211619,14 @@
         },
         {
           "name": "Fârsi-ye Irâni",
+          "alias": true
+        },
+        {
+          "name": "Iranian dialect",
+          "alias": true
+        },
+        {
+          "name": "Iranian language",
           "alias": true
         },
         {
@@ -230024,8 +230320,12 @@
       ],
       "ru": [
         {
-          "name": "Лоби (язык)",
+          "name": "лоби",
           "pref": true
+        },
+        {
+          "name": "лоби (язык)",
+          "alias": true
         }
       ],
       "tr": [
@@ -239066,7 +239366,7 @@
   },
   "Q36179": {
     "name": "Nara",
-    "users": 80000,
+    "users": 850000,
     "code": "nrb",
     "names": {
       "cs": [
@@ -242018,7 +242318,7 @@
           "pref": true
         },
         {
-          "name": "Malajámština",
+          "name": "malajámština",
           "alias": true
         }
       ],
@@ -243459,7 +243759,7 @@
       ],
       "ru": [
         {
-          "name": "Нзима",
+          "name": "нзима",
           "pref": true
         }
       ],
@@ -257626,7 +257926,7 @@
       ],
       "fr": [
         {
-          "name": "nrebele",
+          "name": "ndébélé du Sud",
           "pref": true
         },
         {
@@ -278125,9 +278425,25 @@
           "pref": true
         }
       ],
+      "en-us": [
+        {
+          "name": "Toromono",
+          "pref": true
+        },
+        {
+          "name": "Toromono language",
+          "alias": true
+        }
+      ],
       "fr": [
         {
           "name": "toromona",
+          "pref": true
+        }
+      ],
+      "it": [
+        {
+          "name": "Toromono",
           "pref": true
         }
       ],
@@ -278140,6 +278456,12 @@
       "mk": [
         {
           "name": "Торомонски јазик",
+          "pref": true
+        }
+      ],
+      "pl": [
+        {
+          "name": "Toromono",
           "pref": true
         }
       ],
@@ -281418,10 +281740,6 @@
           "alias": true
         },
         {
-          "name": "nihongo",
-          "alias": true
-        },
-        {
           "name": "nippon",
           "alias": true
         }
@@ -281524,10 +281842,6 @@
         {
           "name": "japansk språk",
           "alias": true
-        },
-        {
-          "name": "nihongo",
-          "alias": true
         }
       ],
       "nl": [
@@ -281592,10 +281906,6 @@
         {
           "name": "língua nipônica",
           "alias": true
-        },
-        {
-          "name": "nihongo",
-          "alias": true
         }
       ],
       "pt-br": [
@@ -281631,10 +281941,6 @@
         },
         {
           "name": "limba japoneză",
-          "alias": true
-        },
-        {
-          "name": "nihongo",
           "alias": true
         }
       ],
@@ -281699,10 +282005,6 @@
         {
           "name": "japanska språket",
           "alias": true
-        },
-        {
-          "name": "nihongo",
-          "alias": true
         }
       ],
       "tl": [
@@ -281763,19 +282065,11 @@
           "pref": true
         },
         {
-          "name": "日文",
-          "alias": true
-        },
-        {
           "name": "日本文",
           "alias": true
         },
         {
           "name": "日本話",
-          "alias": true
-        },
-        {
-          "name": "日本語",
           "alias": true
         }
       ],
@@ -281783,10 +282077,6 @@
         {
           "name": "日语",
           "pref": true
-        },
-        {
-          "name": "日文",
-          "alias": true
         },
         {
           "name": "日本语",
@@ -281799,10 +282089,6 @@
           "pref": true
         },
         {
-          "name": "日文",
-          "alias": true
-        },
-        {
           "name": "日本语",
           "alias": true
         }
@@ -281811,52 +282097,24 @@
         {
           "name": "日語",
           "pref": true
-        },
-        {
-          "name": "日文",
-          "alias": true
-        },
-        {
-          "name": "日本語",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "日語",
           "pref": true
-        },
-        {
-          "name": "日文",
-          "alias": true
-        },
-        {
-          "name": "日本語",
-          "alias": true
         }
       ],
       "zh-mo": [
         {
           "name": "日語",
           "pref": true
-        },
-        {
-          "name": "日文",
-          "alias": true
-        },
-        {
-          "name": "日本語",
-          "alias": true
         }
       ],
       "zh-my": [
         {
           "name": "日语",
           "pref": true
-        },
-        {
-          "name": "日文",
-          "alias": true
         },
         {
           "name": "日本语",
@@ -281869,10 +282127,6 @@
           "pref": true
         },
         {
-          "name": "日文",
-          "alias": true
-        },
-        {
           "name": "日本语",
           "alias": true
         }
@@ -281881,14 +282135,6 @@
         {
           "name": "日語",
           "pref": true
-        },
-        {
-          "name": "日文",
-          "alias": true
-        },
-        {
-          "name": "日本語",
-          "alias": true
         }
       ]
     }
@@ -282082,7 +282328,7 @@
       ],
       "he": [
         {
-          "name": "דקוטה (שפה)",
+          "name": "דקוטה",
           "pref": true
         }
       ],
@@ -284635,6 +284881,16 @@
         },
         {
           "name": "Irakiska arabiska",
+          "alias": true
+        }
+      ],
+      "tl": [
+        {
+          "name": "Ërëbing Erakin",
+          "pref": true
+        },
+        {
+          "name": "Ërëbing Eraki",
           "alias": true
         }
       ],
@@ -294070,7 +294326,7 @@
       ],
       "nb": [
         {
-          "name": "Bilen (språk)",
+          "name": "Bilen",
           "pref": true
         }
       ],
@@ -297080,7 +297336,7 @@
       ],
       "ru": [
         {
-          "name": "Кавескар",
+          "name": "кавескар",
           "pref": true
         }
       ],
@@ -299103,7 +299359,7 @@
     }
   },
   "Q56592": {
-    "name": "Saʽidi Arabic",
+    "name": "Sa'idi Arabic",
     "users": 22400000,
     "code": "aec",
     "names": {
@@ -299133,12 +299389,8 @@
       ],
       "en": [
         {
-          "name": "Saʽidi Arabic",
+          "name": "Sa'idi Arabic",
           "pref": true
-        },
-        {
-          "name": "Saidi Arabic",
-          "alias": true
         },
         {
           "name": "Upper Egyptian Arabic",
@@ -301396,7 +301648,7 @@
       ],
       "ru": [
         {
-          "name": "Дасанеч (язык)",
+          "name": "Дасанеч",
           "pref": true
         }
       ],
@@ -327607,8 +327859,12 @@
       ],
       "fr": [
         {
-          "name": "amba",
+          "name": "Amba",
           "pref": true
+        },
+        {
+          "name": "langue amba",
+          "alias": true
         }
       ],
       "ja": [
@@ -329169,7 +329425,7 @@
       ],
       "ru": [
         {
-          "name": "Мале (язык)",
+          "name": "Мале",
           "pref": true
         }
       ],
@@ -332976,19 +333232,11 @@
           "pref": true
         },
         {
-          "name": "Frühmittelhochdeutsch",
-          "alias": true
-        },
-        {
           "name": "Mhd.",
           "alias": true
         },
         {
           "name": "mittelhochdeutsche Sprache",
-          "alias": true
-        },
-        {
-          "name": "Spätmittelhochdeutsch",
           "alias": true
         }
       ],
@@ -335683,6 +335931,10 @@
         {
           "name": "Armenian",
           "pref": true
+        },
+        {
+          "name": "armenian",
+          "alias": true
         },
         {
           "name": "Armenian language",
@@ -338462,6 +338714,10 @@
           "alias": true
         },
         {
+          "name": "Luxembourgeois",
+          "alias": true
+        },
+        {
           "name": "Luxembourgish language",
           "alias": true
         },
@@ -340607,7 +340863,7 @@
       ],
       "zh-hant": [
         {
-          "name": "愛沙尼亞語",
+          "name": "愛沙尼亞文",
           "pref": true
         }
       ],
@@ -343111,14 +343367,6 @@
           "alias": true
         },
         {
-          "name": "Iranian",
-          "alias": true
-        },
-        {
-          "name": "Iranian language",
-          "alias": true
-        },
-        {
           "name": "Persian language",
           "alias": true
         }
@@ -344848,12 +345096,8 @@
       ],
       "nn": [
         {
-          "name": "mandarinspråk",
-          "pref": true
-        },
-        {
           "name": "mandarin",
-          "alias": true
+          "pref": true
         },
         {
           "name": "mandarinkinesisk",
@@ -350189,6 +350433,10 @@
           "pref": true
         },
         {
+          "name": "azerbaijani",
+          "alias": true
+        },
+        {
           "name": "Azerbaijani language",
           "alias": true
         },
@@ -352440,6 +352688,10 @@
         {
           "name": "velština",
           "pref": true
+        },
+        {
+          "name": "waleština",
+          "alias": true
         }
       ],
       "da": [

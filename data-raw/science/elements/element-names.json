@@ -901,10 +901,6 @@
           "alias": true
         },
         {
-          "name": "₄Be",
-          "alias": true
-        },
-        {
           "name": "element 4",
           "alias": true
         }
@@ -929,10 +925,6 @@
         {
           "name": "béryllium",
           "pref": true
-        },
-        {
-          "name": "₄Be",
-          "alias": true
         },
         {
           "name": "élément 4",
@@ -1155,10 +1147,6 @@
           "pref": true
         },
         {
-          "name": "₄Be",
-          "alias": true
-        },
-        {
           "name": "grunnstoff 4",
           "alias": true
         }
@@ -1189,7 +1177,7 @@
       ],
       "tl": [
         {
-          "name": "Berilyo",
+          "name": "berilyo",
           "pref": true
         }
       ]
@@ -3171,10 +3159,6 @@
         {
           "name": "element 11",
           "alias": true
-        },
-        {
-          "name": "11Na",
-          "alias": true
         }
       ],
       "de": [
@@ -3193,10 +3177,6 @@
         {
           "name": "sodium",
           "pref": true
-        },
-        {
-          "name": "11Na",
-          "alias": true
         },
         {
           "name": "élément 11",
@@ -3432,10 +3412,6 @@
         },
         {
           "name": "grunnstoff 11",
-          "alias": true
-        },
-        {
-          "name": "11Na",
           "alias": true
         }
       ],
@@ -4103,10 +4079,6 @@
         {
           "name": "element 14",
           "alias": true
-        },
-        {
-          "name": "14Si",
-          "alias": true
         }
       ],
       "de": [
@@ -4132,10 +4104,6 @@
         },
         {
           "name": "élément 14",
-          "alias": true
-        },
-        {
-          "name": "14Si",
           "alias": true
         }
       ],
@@ -4303,7 +4271,7 @@
           "pref": true
         },
         {
-          "name": "Silicium",
+          "name": "silicium",
           "alias": true
         }
       ],
@@ -4367,10 +4335,6 @@
         {
           "name": "grunnstoff 14",
           "alias": true
-        },
-        {
-          "name": "Silisium",
-          "alias": true
         }
       ],
       "nn": [
@@ -4380,10 +4344,6 @@
         },
         {
           "name": "grunnstoff 14",
-          "alias": true
-        },
-        {
-          "name": "14Si",
           "alias": true
         }
       ],
@@ -6737,10 +6697,6 @@
           "pref": true
         },
         {
-          "name": "22Ti",
-          "alias": true
-        },
-        {
           "name": "element 22",
           "alias": true
         }
@@ -6769,10 +6725,6 @@
         {
           "name": "titane",
           "pref": true
-        },
-        {
-          "name": "22Ti",
-          "alias": true
         },
         {
           "name": "élément 22",
@@ -6907,10 +6859,6 @@
         {
           "name": "titan",
           "pref": true
-        },
-        {
-          "name": "Ti",
-          "alias": true
         }
       ],
       "da": [
@@ -6973,10 +6921,6 @@
         {
           "name": "grunnstoff 22",
           "alias": true
-        },
-        {
-          "name": "Titan (grunnstoff)",
-          "alias": true
         }
       ],
       "nn": [
@@ -6986,10 +6930,6 @@
         },
         {
           "name": "grunnstoff 22",
-          "alias": true
-        },
-        {
-          "name": "22Ti",
           "alias": true
         }
       ],
@@ -7019,7 +6959,7 @@
       ],
       "tl": [
         {
-          "name": "Titanyo",
+          "name": "titanyo",
           "pref": true
         }
       ]
@@ -7037,14 +6977,6 @@
         {
           "name": "element 23",
           "alias": true
-        },
-        {
-          "name": "23V",
-          "alias": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "de": [
@@ -7055,20 +6987,12 @@
         {
           "name": "Vanadin",
           "alias": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "vanadio",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "fr": [
@@ -7077,15 +7001,7 @@
           "pref": true
         },
         {
-          "name": "23V",
-          "alias": true
-        },
-        {
           "name": "élément 23",
-          "alias": true
-        },
-        {
-          "name": "V",
           "alias": true
         }
       ],
@@ -7093,10 +7009,6 @@
         {
           "name": "vanadio",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "ja": [
@@ -7111,40 +7023,24 @@
         {
           "name": "ヴァナジウム",
           "alias": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "바나듐",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "zh-hans": [
         {
           "name": "钒",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "zh-cn": [
         {
           "name": "钒",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "zh": [
@@ -7155,40 +7051,24 @@
         {
           "name": "钒",
           "alias": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "釩",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "釩",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "釩",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "pt": [
@@ -7198,10 +7078,6 @@
         },
         {
           "name": "elemento 23",
-          "alias": true
-        },
-        {
-          "name": "V",
           "alias": true
         }
       ],
@@ -7213,20 +7089,12 @@
         {
           "name": "elemento 23",
           "alias": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "ru": [
         {
           "name": "ванадий",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "tr": [
@@ -7237,104 +7105,60 @@
         {
           "name": "element 23",
           "alias": true
-        },
-        {
-          "name": "23V",
-          "alias": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "wanad",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "vanadium",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "ванадий",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "vanad",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "vanadium",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "et": [
         {
           "name": "vanaadium",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "vanadiini",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "βανάδιο",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "ונדיום",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "hu": [
@@ -7345,30 +7169,18 @@
         {
           "name": "szineny",
           "alias": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "vanādijs",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "ванадиум",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "nb": [
@@ -7377,15 +7189,7 @@
           "pref": true
         },
         {
-          "name": "Vanadium",
-          "alias": true
-        },
-        {
           "name": "grunnstoff 23",
-          "alias": true
-        },
-        {
-          "name": "V",
           "alias": true
         }
       ],
@@ -7395,15 +7199,7 @@
           "pref": true
         },
         {
-          "name": "23V",
-          "alias": true
-        },
-        {
           "name": "grunnstoff 23",
-          "alias": true
-        },
-        {
-          "name": "V",
           "alias": true
         }
       ],
@@ -7411,50 +7207,30 @@
         {
           "name": "vanadiu",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "ванадијум",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "vanád",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "vanadin",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ],
       "tl": [
         {
-          "name": "Banadyo",
+          "name": "banadyo",
           "pref": true
-        },
-        {
-          "name": "V",
-          "alias": true
         }
       ]
     }
@@ -10909,15 +10685,7 @@
           "pref": true
         },
         {
-          "name": "As",
-          "alias": true
-        },
-        {
           "name": "element 33",
-          "alias": true
-        },
-        {
-          "name": "33As",
           "alias": true
         }
       ],
@@ -10925,20 +10693,12 @@
         {
           "name": "Arsen",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "arsénico",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         },
         {
           "name": "arsenico",
@@ -10951,14 +10711,6 @@
           "pref": true
         },
         {
-          "name": "As",
-          "alias": true
-        },
-        {
-          "name": "33As",
-          "alias": true
-        },
-        {
           "name": "élément 33",
           "alias": true
         }
@@ -10967,20 +10719,12 @@
         {
           "name": "arsenico",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "ヒ素",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         },
         {
           "name": "砒素",
@@ -10995,80 +10739,48 @@
         {
           "name": "비소",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "zh-hans": [
         {
           "name": "砷",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "zh-cn": [
         {
           "name": "砷",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "zh": [
         {
           "name": "砷",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "砷",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "砷",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "砷",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "pt": [
         {
           "name": "arsénio",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         },
         {
           "name": "elemento 33",
@@ -11085,10 +10797,6 @@
           "pref": true
         },
         {
-          "name": "As",
-          "alias": true
-        },
-        {
           "name": "elemento 33",
           "alias": true
         },
@@ -11101,20 +10809,12 @@
         {
           "name": "мышьяк",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "tr": [
         {
           "name": "arsenik",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         },
         {
           "name": "zırnık",
@@ -11129,20 +10829,12 @@
         {
           "name": "arsen",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "arseen",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         },
         {
           "name": "arsenicum",
@@ -11153,80 +10845,48 @@
         {
           "name": "арсен",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "arsen",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "arsen",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "et": [
         {
-          "name": "Arseen",
+          "name": "arseen",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "arseeni",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "αρσενικό",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "ארסן",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "hu": [
         {
           "name": "arzén",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         },
         {
           "name": "mireny",
@@ -11241,52 +10901,24 @@
         {
           "name": "arsēns",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "арсен",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "arsen",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
-        },
-        {
-          "name": "Arsen",
-          "alias": true
-        },
-        {
-          "name": "og oksidet kalles vit-arsenik",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "arsen",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
-        },
-        {
-          "name": "33As",
-          "alias": true
         },
         {
           "name": "grunnstoff 33",
@@ -11297,50 +10929,30 @@
         {
           "name": "arsen",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "арсен",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "sk": [
         {
-          "name": "Arzén",
+          "name": "arzén",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "arsenik",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         }
       ],
       "tl": [
         {
           "name": "arseniko",
           "pref": true
-        },
-        {
-          "name": "As",
-          "alias": true
         },
         {
           "name": "arsenic",
@@ -11359,15 +10971,7 @@
           "pref": true
         },
         {
-          "name": "Se",
-          "alias": true
-        },
-        {
           "name": "element 34",
-          "alias": true
-        },
-        {
-          "name": "34Se",
           "alias": true
         }
       ],
@@ -11375,20 +10979,12 @@
         {
           "name": "Selen",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "selenio",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "fr": [
@@ -11401,14 +10997,6 @@
           "alias": true
         },
         {
-          "name": "Se",
-          "alias": true
-        },
-        {
-          "name": "34Se",
-          "alias": true
-        },
-        {
           "name": "selenium",
           "alias": true
         }
@@ -11417,10 +11005,6 @@
         {
           "name": "selenio",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "ja": [
@@ -11431,20 +11015,12 @@
         {
           "name": "セレニウム",
           "alias": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "셀레늄",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         },
         {
           "name": "셀렌",
@@ -11455,60 +11031,36 @@
         {
           "name": "硒",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "zh-cn": [
         {
           "name": "硒",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "zh": [
         {
           "name": "硒",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "硒",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "硒",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "硒",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "pt": [
@@ -11521,10 +11073,6 @@
           "alias": true
         },
         {
-          "name": "Se",
-          "alias": true
-        },
-        {
           "name": "elemento 34",
           "alias": true
         }
@@ -11533,10 +11081,6 @@
         {
           "name": "selênio",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         },
         {
           "name": "elemento 34",
@@ -11551,40 +11095,24 @@
         {
           "name": "селен",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "tr": [
         {
-          "name": "Selenyum",
+          "name": "selenyum",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "selen",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "seleen",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         },
         {
           "name": "selenium",
@@ -11595,80 +11123,48 @@
         {
           "name": "селен",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "selen",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "selen",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "et": [
         {
           "name": "seleen",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "seleeni",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "σελήνιο",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "סלניום",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "hu": [
         {
           "name": "szelén",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         },
         {
           "name": "reteny",
@@ -11679,48 +11175,24 @@
         {
           "name": "selēns",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "селен",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "selen",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
-        },
-        {
-          "name": "Selen",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "selen",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
-        },
-        {
-          "name": "34Se",
-          "alias": true
         },
         {
           "name": "grunnstoff 34",
@@ -11731,50 +11203,30 @@
         {
           "name": "seleniu",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "селен",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "sk": [
         {
-          "name": "Selén",
+          "name": "selén",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "selen",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         }
       ],
       "tl": [
         {
           "name": "selenium",
           "pref": true
-        },
-        {
-          "name": "Se",
-          "alias": true
         },
         {
           "name": "selenio",
@@ -12639,15 +12091,7 @@
           "pref": true
         },
         {
-          "name": "Rb",
-          "alias": true
-        },
-        {
           "name": "element 37",
-          "alias": true
-        },
-        {
-          "name": "37Rb",
           "alias": true
         }
       ],
@@ -12655,34 +12099,18 @@
         {
           "name": "Rubidium",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "rubidio",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "fr": [
         {
           "name": "rubidium",
           "pref": true
-        },
-        {
-          "name": "37Rb",
-          "alias": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         },
         {
           "name": "élément 37",
@@ -12693,70 +12121,42 @@
         {
           "name": "rubidio",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "ルビジウム",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "루비듐",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "zh-hans": [
         {
           "name": "铷",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "zh": [
         {
           "name": "銣",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "銣",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "銣",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "zh-hk": [
@@ -12773,10 +12173,6 @@
         {
           "name": "elemento 37",
           "alias": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "pt-br": [
@@ -12787,174 +12183,102 @@
         {
           "name": "elemento 37",
           "alias": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "ru": [
         {
           "name": "рубидий",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "tr": [
         {
           "name": "rubidyum",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "rubid",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "rubidium",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "рубидий",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "rubidium",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "rubidium",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "et": [
         {
           "name": "rubiidium",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "rubidium",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "ρουβίδιο",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "רובידיום",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "hu": [
         {
           "name": "rubídium",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "rubīdijs",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "рубидиум",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "rubidium",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "rubidium",
           "pref": true
-        },
-        {
-          "name": "37Rb",
-          "alias": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         },
         {
           "name": "grunnstoff 37",
@@ -12965,50 +12289,30 @@
         {
           "name": "rubidiu",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "рубидијум",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "rubídium",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "rubidium",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         }
       ],
       "tl": [
         {
           "name": "rubidium",
           "pref": true
-        },
-        {
-          "name": "Rb",
-          "alias": true
         },
         {
           "name": "rubidio",
@@ -13029,34 +12333,18 @@
         {
           "name": "element 38",
           "alias": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
-        },
-        {
-          "name": "38Sr",
-          "alias": true
         }
       ],
       "de": [
         {
           "name": "Strontium",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "estroncio",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "fr": [
@@ -13065,15 +12353,7 @@
           "pref": true
         },
         {
-          "name": "Sr",
-          "alias": true
-        },
-        {
           "name": "élément 38",
-          "alias": true
-        },
-        {
-          "name": "38Sr",
           "alias": true
         }
       ],
@@ -13081,40 +12361,24 @@
         {
           "name": "stronzio",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "ストロンチウム",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "스트론튬",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "zh-hans": [
         {
           "name": "锶",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "zh": [
@@ -13124,10 +12388,6 @@
         },
         {
           "name": "鎴",
-          "alias": true
-        },
-        {
-          "name": "Sr",
           "alias": true
         }
       ],
@@ -13139,20 +12399,12 @@
         {
           "name": "鎴",
           "alias": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "鍶",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "zh-hk": [
@@ -13167,10 +12419,6 @@
           "pref": true
         },
         {
-          "name": "Sr",
-          "alias": true
-        },
-        {
           "name": "elemento 38",
           "alias": true
         }
@@ -13181,10 +12429,6 @@
           "pref": true
         },
         {
-          "name": "Sr",
-          "alias": true
-        },
-        {
           "name": "elemento 38",
           "alias": true
         }
@@ -13193,110 +12437,66 @@
         {
           "name": "стронций",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "tr": [
         {
           "name": "stronsiyum",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "stront",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "strontium",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "стронций",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "stroncium",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "strontium",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "et": [
         {
           "name": "strontsium",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "strontium",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "στρόντιο",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "סטרונציום",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "hu": [
@@ -13307,40 +12507,24 @@
         {
           "name": "pirany",
           "alias": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "stroncijs",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "стронциум",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "strontium",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "nn": [
@@ -13351,64 +12535,36 @@
         {
           "name": "grunnstoff 38",
           "alias": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
-        },
-        {
-          "name": "38Sr",
-          "alias": true
         }
       ],
       "ro": [
         {
           "name": "stronțiu",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "стронцијум",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "stroncium",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "strontium",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         }
       ],
       "tl": [
         {
           "name": "estronsiyo",
           "pref": true
-        },
-        {
-          "name": "Sr",
-          "alias": true
         },
         {
           "name": "strontium",
@@ -13429,48 +12585,24 @@
         {
           "name": "element 39",
           "alias": true
-        },
-        {
-          "name": "Y",
-          "alias": true
-        },
-        {
-          "name": "39Y",
-          "alias": true
         }
       ],
       "de": [
         {
           "name": "Yttrium",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "itrio",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "fr": [
         {
           "name": "yttrium",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
-        },
-        {
-          "name": "39Y",
-          "alias": true
         },
         {
           "name": "élément 39",
@@ -13481,80 +12613,48 @@
         {
           "name": "ittrio",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "イットリウム",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "이트륨",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "zh-hans": [
         {
           "name": "钇",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "zh": [
         {
           "name": "釔",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "釔",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "釔",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "釔",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "pt": [
@@ -13564,10 +12664,6 @@
         },
         {
           "name": "elemento 39",
-          "alias": true
-        },
-        {
-          "name": "Y",
           "alias": true
         }
       ],
@@ -13579,20 +12675,12 @@
         {
           "name": "elemento 39",
           "alias": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "ru": [
         {
           "name": "иттрий",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "tr": [
@@ -13603,104 +12691,60 @@
         {
           "name": "element 39",
           "alias": true
-        },
-        {
-          "name": "Y",
-          "alias": true
-        },
-        {
-          "name": "39Y",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "itr",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "yttrium",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "итрий",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "yttrium",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "yttrium",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "et": [
         {
           "name": "ütrium",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "yttrium",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "ύττριο",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "איטריום",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "hu": [
@@ -13711,44 +12755,24 @@
         {
           "name": "pikeny",
           "alias": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "itrijs",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "итриум",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "yttrium",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
-        },
-        {
-          "name": "Yttrium",
-          "alias": true
         }
       ],
       "nn": [
@@ -13759,64 +12783,36 @@
         {
           "name": "grunnstoff 39",
           "alias": true
-        },
-        {
-          "name": "Y",
-          "alias": true
-        },
-        {
-          "name": "39Y",
-          "alias": true
         }
       ],
       "ro": [
         {
           "name": "ytriu",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "итријум",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "ytrium",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "yttrium",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         }
       ],
       "tl": [
         {
           "name": "yttrium",
           "pref": true
-        },
-        {
-          "name": "Y",
-          "alias": true
         },
         {
           "name": "itrio",
@@ -14413,10 +13409,6 @@
           "alias": true
         },
         {
-          "name": "42Mo",
-          "alias": true
-        },
-        {
           "name": "elemental molybdenum",
           "alias": true
         }
@@ -14431,10 +13423,6 @@
         {
           "name": "molibdeno",
           "pref": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ],
       "fr": [
@@ -14455,10 +13443,6 @@
           "alias": true
         },
         {
-          "name": "42Mo",
-          "alias": true
-        },
-        {
           "name": "atome de molybdène",
           "alias": true
         }
@@ -14467,10 +13451,6 @@
         {
           "name": "molibdeno",
           "pref": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ],
       "ja": [
@@ -14480,10 +13460,6 @@
         },
         {
           "name": "水鉛",
-          "alias": true
-        },
-        {
-          "name": "Mo",
           "alias": true
         }
       ],
@@ -14501,10 +13477,6 @@
         {
           "name": "钼",
           "pref": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ],
       "zh-cn": [
@@ -14531,20 +13503,12 @@
         {
           "name": "鉬",
           "pref": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "鉬",
           "pref": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ],
       "zh-hk": [
@@ -14565,10 +13529,6 @@
         {
           "name": "elemento 42",
           "alias": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ],
       "pt-br": [
@@ -14583,10 +13543,6 @@
         {
           "name": "elemento 42",
           "alias": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ],
       "ru": [
@@ -14597,12 +13553,8 @@
       ],
       "tr": [
         {
-          "name": "Molibden",
+          "name": "molibden",
           "pref": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ],
       "pl": [
@@ -14615,10 +13567,6 @@
         {
           "name": "molybdeen",
           "pref": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ],
       "bg": [
@@ -14641,7 +13589,7 @@
       ],
       "et": [
         {
-          "name": "Molübdeen",
+          "name": "molübdeen",
           "pref": true
         }
       ],
@@ -14655,10 +13603,6 @@
         {
           "name": "μολυβδαίνιο",
           "pref": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ],
       "he": [
@@ -14671,10 +13615,6 @@
         {
           "name": "molibdén",
           "pref": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         },
         {
           "name": "ólany",
@@ -14697,20 +13637,12 @@
         {
           "name": "molybden",
           "pref": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "molybden",
           "pref": true
-        },
-        {
-          "name": "42Mo",
-          "alias": true
         },
         {
           "name": "grunnstoff 42",
@@ -14749,10 +13681,6 @@
         {
           "name": "molybdenum",
           "alias": true
-        },
-        {
-          "name": "Mo",
-          "alias": true
         }
       ]
     }
@@ -14775,19 +13703,11 @@
           "alias": true
         },
         {
-          "name": "Tc",
-          "alias": true
-        },
-        {
           "name": "masurium",
           "alias": true
         },
         {
           "name": "eka-manganese",
-          "alias": true
-        },
-        {
-          "name": "43Tc",
           "alias": true
         }
       ],
@@ -14795,20 +13715,12 @@
         {
           "name": "Technetium",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "tecnecio",
           "pref": true
-        },
-        {
-          "name": "tc",
-          "alias": true
         }
       ],
       "fr": [
@@ -14825,19 +13737,11 @@
           "alias": true
         },
         {
-          "name": "Tc",
-          "alias": true
-        },
-        {
           "name": "masurium",
           "alias": true
         },
         {
           "name": "technetium",
-          "alias": true
-        },
-        {
-          "name": "43Tc",
           "alias": true
         },
         {
@@ -14853,10 +13757,6 @@
         {
           "name": "tecneto",
           "alias": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "ja": [
@@ -14867,60 +13767,36 @@
         {
           "name": "テクネシウム",
           "alias": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "테크네튬",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "zh-hans": [
         {
           "name": "锝",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "zh-cn": [
         {
           "name": "锝",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "zh-sg": [
         {
           "name": "锝",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "zh-my": [
         {
           "name": "锝",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "zh": [
@@ -14931,50 +13807,30 @@
         {
           "name": "锝",
           "alias": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "鎝",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "鎝",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "鍀",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "zh-mo": [
         {
           "name": "鍀",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "pt": [
@@ -14985,10 +13841,6 @@
         {
           "name": "elemento 43",
           "alias": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "pt-br": [
@@ -14998,10 +13850,6 @@
         },
         {
           "name": "elemento 43",
-          "alias": true
-        },
-        {
-          "name": "Tc",
           "alias": true
         }
       ],
@@ -15017,160 +13865,96 @@
         {
           "name": "мазурий",
           "alias": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "tr": [
         {
-          "name": "Teknesyum",
+          "name": "teknesyum",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "technet",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "technetium",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "технеций",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "technecium",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "technetium",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "et": [
         {
-          "name": "Tehneetsium",
+          "name": "tehneetsium",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "teknetium",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "τεχνήτιο",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "טכנציום",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "hu": [
         {
           "name": "technécium",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "tehnēcijs",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "технециум",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "technetium",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "technetium",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         },
         {
           "name": "teknetium",
@@ -15183,20 +13967,12 @@
         {
           "name": "teknesium",
           "alias": true
-        },
-        {
-          "name": "43Tc",
-          "alias": true
         }
       ],
       "ro": [
         {
           "name": "technețiu",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "sr": [
@@ -15207,30 +13983,18 @@
         {
           "name": "елемент 43",
           "alias": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "technécium",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "teknetium",
           "pref": true
-        },
-        {
-          "name": "Tc",
-          "alias": true
         }
       ],
       "tl": [
@@ -15240,10 +14004,6 @@
         },
         {
           "name": "tecnecio",
-          "alias": true
-        },
-        {
-          "name": "Tc",
           "alias": true
         }
       ]
@@ -15259,19 +14019,11 @@
           "pref": true
         },
         {
-          "name": "Ru",
-          "alias": true
-        },
-        {
           "name": "element 44",
           "alias": true
         },
         {
           "name": "vestium",
-          "alias": true
-        },
-        {
-          "name": "44Ru",
           "alias": true
         }
       ],
@@ -15279,34 +14031,18 @@
         {
           "name": "Ruthenium",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "rutenio",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "fr": [
         {
           "name": "ruthénium",
           "pref": true
-        },
-        {
-          "name": "44Ru",
-          "alias": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         },
         {
           "name": "vestium",
@@ -15325,90 +14061,54 @@
         {
           "name": "rutenio",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "ルテニウム",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "루테늄",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "zh-hans": [
         {
           "name": "钌",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "zh": [
         {
           "name": "釕",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "釕",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "釕",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "釕",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "pt": [
         {
           "name": "ruténio",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         },
         {
           "name": "elemento 44",
@@ -15425,10 +14125,6 @@
           "pref": true
         },
         {
-          "name": "Ru",
-          "alias": true
-        },
-        {
           "name": "elemento 44",
           "alias": true
         }
@@ -15437,150 +14133,90 @@
         {
           "name": "рутений",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "tr": [
         {
-          "name": "Rutenyum",
+          "name": "rutenyum",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "ruten",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "ruthenium",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "рутений",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "ruthenium",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "ruthenium",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "et": [
         {
-          "name": "Ruteenium",
+          "name": "ruteenium",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "rutenium",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "ρουθήνιο",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "רותניום",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "hu": [
         {
           "name": "ruténium",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "rutēnijs",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "рутениум",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "ruthenium",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "nn": [
@@ -15589,19 +14225,11 @@
           "pref": true
         },
         {
-          "name": "Ru",
-          "alias": true
-        },
-        {
           "name": "grunnstoff 44",
           "alias": true
         },
         {
           "name": "vestium",
-          "alias": true
-        },
-        {
-          "name": "44Ru",
           "alias": true
         }
       ],
@@ -15609,50 +14237,30 @@
         {
           "name": "ruteniu",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "рутенијум",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "ruténium",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "rutenium",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         }
       ],
       "tl": [
         {
           "name": "ruthenium",
           "pref": true
-        },
-        {
-          "name": "Ru",
-          "alias": true
         },
         {
           "name": "rutenio",
@@ -17927,14 +16535,6 @@
         {
           "name": "element 52",
           "alias": true
-        },
-        {
-          "name": "Te",
-          "alias": true
-        },
-        {
-          "name": "52Te",
-          "alias": true
         }
       ],
       "de": [
@@ -17945,20 +16545,12 @@
         {
           "name": "Tellurium",
           "alias": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "telurio",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         },
         {
           "name": "teluro",
@@ -17973,90 +16565,48 @@
         {
           "name": "élément 52",
           "alias": true
-        },
-        {
-          "name": "Te",
-          "alias": true
-        },
-        {
-          "name": "52Te",
-          "alias": true
         }
       ],
       "it": [
         {
           "name": "tellurio",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "テルル",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "텔루륨",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "zh-hans": [
         {
           "name": "碲",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "zh": [
         {
           "name": "碲",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "碲",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "碲",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
-        }
-      ],
-      "zh-hk": [
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "pt": [
@@ -18066,10 +16616,6 @@
         },
         {
           "name": "elemento 52",
-          "alias": true
-        },
-        {
-          "name": "Te",
           "alias": true
         }
       ],
@@ -18081,120 +16627,72 @@
         {
           "name": "elemento 52",
           "alias": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "ru": [
         {
           "name": "теллур",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "tr": [
         {
-          "name": "Tellür",
+          "name": "tellür",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "tellur",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "telluur",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "телур",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "tellur",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "tellur",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "et": [
         {
-          "name": "Telluur",
+          "name": "telluur",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "telluuri",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "τελλούριο",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "טלור",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "hu": [
@@ -18205,58 +16703,30 @@
         {
           "name": "irany",
           "alias": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "telūrs",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "телур",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "tellur",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
-        },
-        {
-          "name": "Tellur",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "tellur",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
-        },
-        {
-          "name": "52Te",
-          "alias": true
         },
         {
           "name": "grunnstoff 52",
@@ -18275,45 +16745,29 @@
         {
           "name": "telur",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "телур",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "telúr",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "tellur",
           "pref": true
-        },
-        {
-          "name": "Te",
-          "alias": true
         }
       ],
       "tl": [
         {
-          "name": "Teluryo",
+          "name": "teluryo",
           "pref": true
         }
       ]
@@ -18331,24 +16785,12 @@
         {
           "name": "element 53",
           "alias": true
-        },
-        {
-          "name": "₅₃I",
-          "alias": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "de": [
         {
           "name": "Iod",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         },
         {
           "name": "Jod",
@@ -18363,24 +16805,12 @@
         {
           "name": "iodo",
           "alias": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "fr": [
         {
           "name": "iode",
           "pref": true
-        },
-        {
-          "name": "53I",
-          "alias": true
-        },
-        {
-          "name": "I",
-          "alias": true
         },
         {
           "name": "élément 53",
@@ -18391,20 +16821,12 @@
         {
           "name": "iodio",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "ヨウ素",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         },
         {
           "name": "沃度",
@@ -18429,10 +16851,6 @@
           "pref": true
         },
         {
-          "name": "I",
-          "alias": true
-        },
-        {
           "name": "옥소",
           "alias": true
         },
@@ -18445,70 +16863,42 @@
         {
           "name": "碘",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "zh-cn": [
         {
           "name": "碘",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "zh": [
         {
           "name": "碘",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "碘",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "碘",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "碘",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "pt": [
         {
           "name": "iodo",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         },
         {
           "name": "elemento 53",
@@ -18521,10 +16911,6 @@
           "pref": true
         },
         {
-          "name": "I",
-          "alias": true
-        },
-        {
           "name": "elemento 53",
           "alias": true
         }
@@ -18533,10 +16919,6 @@
         {
           "name": "иод",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "tr": [
@@ -18547,24 +16929,12 @@
         {
           "name": "element 53",
           "alias": true
-        },
-        {
-          "name": "53I",
-          "alias": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "jod",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "nl": [
@@ -18575,30 +16945,18 @@
         {
           "name": "jodium",
           "alias": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "йод",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "jod",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         },
         {
           "name": "jód",
@@ -18609,50 +16967,30 @@
         {
           "name": "jod",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "et": [
         {
           "name": "jood",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "jodi",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "ιώδιο",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "יוד",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "hu": [
@@ -18665,10 +17003,6 @@
           "alias": true
         },
         {
-          "name": "I",
-          "alias": true
-        },
-        {
           "name": "iblany",
           "alias": true
         }
@@ -18677,34 +17011,18 @@
         {
           "name": "jods",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "јод",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "jod",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
-        },
-        {
-          "name": "Jod",
-          "alias": true
         }
       ],
       "nn": [
@@ -18714,14 +17032,6 @@
         },
         {
           "name": "grunnstoff 53",
-          "alias": true
-        },
-        {
-          "name": "53I",
-          "alias": true
-        },
-        {
-          "name": "I",
           "alias": true
         }
       ],
@@ -18733,24 +17043,12 @@
         {
           "name": "elementul 53",
           "alias": true
-        },
-        {
-          "name": "₅₃I",
-          "alias": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "јод",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         },
         {
           "name": "елемент 53",
@@ -18761,30 +17059,18 @@
         {
           "name": "jód",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "jod",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ],
       "tl": [
         {
-          "name": "Yodo",
+          "name": "yodo",
           "pref": true
-        },
-        {
-          "name": "I",
-          "alias": true
         }
       ]
     }
@@ -18799,14 +17085,6 @@
           "pref": true
         },
         {
-          "name": "Xe",
-          "alias": true
-        },
-        {
-          "name": "54Xe",
-          "alias": true
-        },
-        {
           "name": "element 54",
           "alias": true
         }
@@ -18815,20 +17093,12 @@
         {
           "name": "Xenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "xenón",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         },
         {
           "name": "xenon",
@@ -18839,14 +17109,6 @@
         {
           "name": "xénon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
-        },
-        {
-          "name": "54Xe",
-          "alias": true
         },
         {
           "name": "xenon",
@@ -18863,10 +17125,6 @@
           "pref": true
         },
         {
-          "name": "Xe",
-          "alias": true
-        },
-        {
           "name": "xenon",
           "alias": true
         }
@@ -18875,20 +17133,12 @@
         {
           "name": "キセノン",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "제논",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         },
         {
           "name": "크세논",
@@ -18899,30 +17149,18 @@
         {
           "name": "氙",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "氙",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "氙",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "pt": [
@@ -18932,10 +17170,6 @@
         },
         {
           "name": "elemento 54",
-          "alias": true
-        },
-        {
-          "name": "Xe",
           "alias": true
         }
       ],
@@ -18947,178 +17181,102 @@
         {
           "name": "elemento 54",
           "alias": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "ru": [
         {
           "name": "ксенон",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "tr": [
         {
-          "name": "Ksenon",
+          "name": "ksenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "ksenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "xenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "ксенон",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "xenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "xenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "et": [
         {
-          "name": "Ksenoon",
+          "name": "ksenoon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "ksenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "ξένο",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "קסנון",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "hu": [
         {
           "name": "xenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "ksenons",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "ксенон",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "xenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
-        },
-        {
-          "name": "Xenon",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "xenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
-        },
-        {
-          "name": "54Xe",
-          "alias": true
         },
         {
           "name": "grunnstoff 54",
@@ -19129,50 +17287,30 @@
         {
           "name": "xenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "ксенон",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "xenón",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "xenon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ],
       "tl": [
         {
-          "name": "Henon",
+          "name": "henon",
           "pref": true
-        },
-        {
-          "name": "Xe",
-          "alias": true
         }
       ]
     }
@@ -21683,34 +19821,18 @@
         {
           "name": "element 62",
           "alias": true
-        },
-        {
-          "name": "62Sm",
-          "alias": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "de": [
         {
           "name": "Samarium",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "samario",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "fr": [
@@ -21721,74 +19843,42 @@
         {
           "name": "élément 62",
           "alias": true
-        },
-        {
-          "name": "62Sm",
-          "alias": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "it": [
         {
           "name": "samario",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "サマリウム",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "사마륨",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "zh": [
         {
           "name": "钐",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "釤",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "釤",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "pt": [
@@ -21798,10 +19888,6 @@
         },
         {
           "name": "elemento 62",
-          "alias": true
-        },
-        {
-          "name": "Sm",
           "alias": true
         }
       ],
@@ -21813,160 +19899,96 @@
         {
           "name": "elemento 62",
           "alias": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "ru": [
         {
           "name": "самарий",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "tr": [
         {
-          "name": "Samaryum",
+          "name": "samaryum",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "samar",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "samarium",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "самарий",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "samarium",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "samarium",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "et": [
         {
-          "name": "Samaarium",
+          "name": "samaarium",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "samarium",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "σαμάριο",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "סמריום",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "hu": [
         {
           "name": "szamárium",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "samārijs",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "самариум",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "samarium",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "nn": [
@@ -21975,15 +19997,7 @@
           "pref": true
         },
         {
-          "name": "62Sm",
-          "alias": true
-        },
-        {
           "name": "grunnstoff 62",
-          "alias": true
-        },
-        {
-          "name": "Sm",
           "alias": true
         }
       ],
@@ -21991,45 +20005,29 @@
         {
           "name": "samariu",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "самаријум",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "samárium",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "samarium",
           "pref": true
-        },
-        {
-          "name": "Sm",
-          "alias": true
         }
       ],
       "tl": [
         {
-          "name": "Samaryo",
+          "name": "samaryo",
           "pref": true
         }
       ]
@@ -23837,14 +21835,6 @@
           "pref": true
         },
         {
-          "name": "Er",
-          "alias": true
-        },
-        {
-          "name": "68Er",
-          "alias": true
-        },
-        {
           "name": "element 68",
           "alias": true
         }
@@ -23853,34 +21843,18 @@
         {
           "name": "Erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "erbio",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "fr": [
         {
           "name": "erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
-        },
-        {
-          "name": "68Er",
-          "alias": true
         },
         {
           "name": "élément 68",
@@ -23891,100 +21865,60 @@
         {
           "name": "erbio",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "エルビウム",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "어븀",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "zh-hans": [
         {
           "name": "铒",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "zh-cn": [
         {
           "name": "铒",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "zh": [
         {
           "name": "鉺",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "鉺",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "鉺",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "鉺",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "pt": [
         {
           "name": "érbio",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         },
         {
           "name": "elemento 68",
@@ -23997,10 +21931,6 @@
           "pref": true
         },
         {
-          "name": "Er",
-          "alias": true
-        },
-        {
           "name": "elemento 68",
           "alias": true
         }
@@ -24009,120 +21939,72 @@
         {
           "name": "эрбий",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "tr": [
         {
-          "name": "Erbiyum",
+          "name": "erbiyum",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "erb",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "ербий",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "et": [
         {
-          "name": "Erbium",
+          "name": "erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "έρβιο",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "ארביום",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "hu": [
         {
           "name": "erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         },
         {
           "name": "erbeny",
@@ -24133,48 +22015,24 @@
         {
           "name": "erbijs",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "ербиум",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
-        },
-        {
-          "name": "Erbium",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
-        },
-        {
-          "name": "68Er",
-          "alias": true
         },
         {
           "name": "grunnstoff 68",
@@ -24185,45 +22043,29 @@
         {
           "name": "erbiu",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "ербијум",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "erbium",
           "pref": true
-        },
-        {
-          "name": "Er",
-          "alias": true
         }
       ],
       "tl": [
         {
-          "name": "Erbiyo",
+          "name": "erbiyo",
           "pref": true
         }
       ]
@@ -24239,15 +22081,7 @@
           "pref": true
         },
         {
-          "name": "Tm",
-          "alias": true
-        },
-        {
           "name": "element 69",
-          "alias": true
-        },
-        {
-          "name": "69Tm",
           "alias": true
         }
       ],
@@ -24255,20 +22089,12 @@
         {
           "name": "Thulium",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "tulio",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "fr": [
@@ -24277,15 +22103,7 @@
           "pref": true
         },
         {
-          "name": "Tm",
-          "alias": true
-        },
-        {
           "name": "élément 69",
-          "alias": true
-        },
-        {
-          "name": "69Tm",
           "alias": true
         }
       ],
@@ -24293,30 +22111,18 @@
         {
           "name": "tulio",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "ツリウム",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "툴륨",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "zh-hans": [
@@ -24329,50 +22135,30 @@
         {
           "name": "銩",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "銩",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "銩",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "銩",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "pt": [
         {
           "name": "túlio",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         },
         {
           "name": "elemento 69",
@@ -24385,10 +22171,6 @@
           "pref": true
         },
         {
-          "name": "Tm",
-          "alias": true
-        },
-        {
           "name": "elemento 69",
           "alias": true
         }
@@ -24397,154 +22179,90 @@
         {
           "name": "тулий",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "tr": [
         {
-          "name": "Tulyum",
+          "name": "tulyum",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "tul",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "thulium",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "тулий",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "thulium",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "thulium",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "et": [
         {
-          "name": "Tuulium",
+          "name": "tuulium",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "tulium",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "θούλιο",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "תוליום",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "hu": [
         {
           "name": "túlium",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "tūlijs",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "тулиум",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "thulium",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
-        },
-        {
-          "name": "Thulium",
-          "alias": true
         }
       ],
       "nn": [
@@ -24553,15 +22271,7 @@
           "pref": true
         },
         {
-          "name": "Tm",
-          "alias": true
-        },
-        {
           "name": "grunnstoff 69",
-          "alias": true
-        },
-        {
-          "name": "69Tm",
           "alias": true
         }
       ],
@@ -24569,45 +22279,29 @@
         {
           "name": "tuliu",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "тулијум",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "túlium",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "tulium",
           "pref": true
-        },
-        {
-          "name": "Tm",
-          "alias": true
         }
       ],
       "tl": [
         {
-          "name": "Tulyo",
+          "name": "tulyo",
           "pref": true
         }
       ]
@@ -25033,19 +22727,11 @@
           "alias": true
         },
         {
-          "name": "Lu",
-          "alias": true
-        },
-        {
           "name": "cassiopeium",
           "alias": true
         },
         {
           "name": "lutecium",
-          "alias": true
-        },
-        {
-          "name": "71Lu",
           "alias": true
         },
         {
@@ -25063,10 +22749,6 @@
           "alias": true
         },
         {
-          "name": "Lu",
-          "alias": true
-        },
-        {
           "name": "Kassiopeium",
           "alias": true
         }
@@ -25075,10 +22757,6 @@
         {
           "name": "lutecio",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "fr": [
@@ -25087,15 +22765,7 @@
           "pref": true
         },
         {
-          "name": "Lu",
-          "alias": true
-        },
-        {
           "name": "élément 71",
-          "alias": true
-        },
-        {
-          "name": "71Lu",
           "alias": true
         },
         {
@@ -25111,70 +22781,42 @@
         {
           "name": "lutezio",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "ルテチウム",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "루테튬",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "zh": [
         {
           "name": "镥",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "鎦",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "鎦",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "pt": [
         {
           "name": "lutécio",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         },
         {
           "name": "elemento 71",
@@ -25187,10 +22829,6 @@
           "pref": true
         },
         {
-          "name": "Lu",
-          "alias": true
-        },
-        {
           "name": "elemento 71",
           "alias": true
         }
@@ -25199,168 +22837,96 @@
         {
           "name": "лютеций",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "tr": [
         {
           "name": "lutesyum",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "lutet",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "lutetium",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "лутеций",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "lutecium",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "lutetium",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "et": [
         {
           "name": "luteetsium",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "lutetium",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "λουτήτιο",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "לוטציום",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "hu": [
         {
           "name": "lutécium",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "lutēcijs",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "лутециум",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "lutetium",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
-        },
-        {
-          "name": "Lutetium",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "lutetium",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
-        },
-        {
-          "name": "71Lu",
-          "alias": true
         },
         {
           "name": "grunnstoff 71",
@@ -25371,45 +22937,29 @@
         {
           "name": "lutețiu",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "лутецијум",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "lutécium",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "lutetium",
           "pref": true
-        },
-        {
-          "name": "Lu",
-          "alias": true
         }
       ],
       "tl": [
         {
-          "name": "Lutesyo",
+          "name": "lutesyo",
           "pref": true
         }
       ]
@@ -25425,19 +22975,11 @@
           "pref": true
         },
         {
-          "name": "72Hf",
-          "alias": true
-        },
-        {
           "name": "celtium",
           "alias": true
         },
         {
           "name": "element 72",
-          "alias": true
-        },
-        {
-          "name": "Hf",
           "alias": true
         }
       ],
@@ -25445,20 +22987,12 @@
         {
           "name": "Hafnium",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "hafnio",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "fr": [
@@ -25467,15 +23001,7 @@
           "pref": true
         },
         {
-          "name": "72Hf",
-          "alias": true
-        },
-        {
           "name": "élément 72",
-          "alias": true
-        },
-        {
-          "name": "Hf",
           "alias": true
         }
       ],
@@ -25483,90 +23009,54 @@
         {
           "name": "afnio",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "ja": [
         {
           "name": "ハフニウム",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "ko": [
         {
           "name": "하프늄",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "zh-hans": [
         {
           "name": "铪",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "zh-cn": [
         {
           "name": "铪",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "zh": [
         {
           "name": "鉿",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "鉿",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "鉿",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "鉿",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "pt": [
@@ -25576,10 +23066,6 @@
         },
         {
           "name": "céltio",
-          "alias": true
-        },
-        {
-          "name": "Hf",
           "alias": true
         },
         {
@@ -25593,10 +23079,6 @@
           "pref": true
         },
         {
-          "name": "Hf",
-          "alias": true
-        },
-        {
           "name": "elemento 72",
           "alias": true
         }
@@ -25605,154 +23087,90 @@
         {
           "name": "гафний",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "tr": [
         {
           "name": "hafniyum",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "hafn",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "hafnium",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "bg": [
         {
           "name": "хафний",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "cs": [
         {
           "name": "hafnium",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "hafnium",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "et": [
         {
           "name": "hafnium",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "hafnium",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "el": [
         {
           "name": "άφνιο",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "he": [
         {
           "name": "הפניום",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "hu": [
         {
           "name": "hafnium",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "hafnijs",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "mk": [
         {
           "name": "хафниум",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "nb": [
         {
           "name": "hafnium",
           "pref": true
-        },
-        {
-          "name": "Hafnium",
-          "alias": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "nn": [
@@ -25761,15 +23179,7 @@
           "pref": true
         },
         {
-          "name": "72Hf",
-          "alias": true
-        },
-        {
           "name": "grunnstoff 72",
-          "alias": true
-        },
-        {
-          "name": "Hf",
           "alias": true
         }
       ],
@@ -25777,45 +23187,29 @@
         {
           "name": "hafniu",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "sr": [
         {
           "name": "хафнијум",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "sk": [
         {
           "name": "hafnium",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "hafnium",
           "pref": true
-        },
-        {
-          "name": "Hf",
-          "alias": true
         }
       ],
       "tl": [
         {
-          "name": "Hapniyo",
+          "name": "hapniyo",
           "pref": true
         }
       ]
@@ -28379,10 +25773,6 @@
         {
           "name": "element 81",
           "alias": true
-        },
-        {
-          "name": "81Tl",
-          "alias": true
         }
       ],
       "de": [
@@ -28408,10 +25798,6 @@
         },
         {
           "name": "élément 81",
-          "alias": true
-        },
-        {
-          "name": "81Tl",
           "alias": true
         }
       ],
@@ -28577,24 +25963,12 @@
         {
           "name": "thallium",
           "pref": true
-        },
-        {
-          "name": "Thallium",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "thallium",
           "pref": true
-        },
-        {
-          "name": "⁸¹Tl",
-          "alias": true
-        },
-        {
-          "name": "81Tl",
-          "alias": true
         },
         {
           "name": "grunnstoff 81",
@@ -28627,7 +26001,7 @@
       ],
       "tl": [
         {
-          "name": "Talyo",
+          "name": "talyo",
           "pref": true
         }
       ]
@@ -31409,15 +28783,7 @@
           "pref": true
         },
         {
-          "name": "90Th",
-          "alias": true
-        },
-        {
           "name": "element 90",
-          "alias": true
-        },
-        {
-          "name": "Th",
           "alias": true
         }
       ],
@@ -31425,34 +28791,18 @@
         {
           "name": "Thorium",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "torio",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "fr": [
         {
           "name": "thorium",
           "pref": true
-        },
-        {
-          "name": "90Th",
-          "alias": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         },
         {
           "name": "élément 90",
@@ -31463,10 +28813,6 @@
         {
           "name": "torio",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "ja": [
@@ -31509,30 +28855,18 @@
         {
           "name": "钍",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "釷",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "釷",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "zh-hk": [
@@ -31555,10 +28889,6 @@
         {
           "name": "elemento 90",
           "alias": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "pt-br": [
@@ -31568,10 +28898,6 @@
         },
         {
           "name": "elemento 90",
-          "alias": true
-        },
-        {
-          "name": "Th",
           "alias": true
         }
       ],
@@ -31585,30 +28911,18 @@
         {
           "name": "toryum",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "pl": [
         {
           "name": "tor",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "nl": [
         {
           "name": "thorium",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "bg": [
@@ -31621,40 +28935,24 @@
         {
           "name": "thorium",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "thorium",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "et": [
         {
           "name": "toorium",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "fi": [
         {
           "name": "torium",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "el": [
@@ -31673,20 +28971,12 @@
         {
           "name": "tórium",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "lv": [
         {
           "name": "torijs",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "mk": [
@@ -31699,28 +28989,12 @@
         {
           "name": "thorium",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "thorium",
           "pref": true
-        },
-        {
-          "name": "90Th",
-          "alias": true
-        },
-        {
-          "name": "⁹⁰Th",
-          "alias": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         },
         {
           "name": "grunnstoff 90",
@@ -31733,11 +29007,7 @@
           "pref": true
         },
         {
-          "name": "Thoriu",
-          "alias": true
-        },
-        {
-          "name": "Th",
+          "name": "thoriu",
           "alias": true
         }
       ],
@@ -31751,25 +29021,17 @@
         {
           "name": "tórium",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "sv": [
         {
           "name": "torium",
           "pref": true
-        },
-        {
-          "name": "Th",
-          "alias": true
         }
       ],
       "tl": [
         {
-          "name": "Toryo",
+          "name": "toryo",
           "pref": true
         }
       ]
@@ -32099,10 +29361,6 @@
         {
           "name": "element 92",
           "alias": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "de": [
@@ -32119,20 +29377,12 @@
         {
           "name": "elemento 92",
           "alias": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "fr": [
         {
           "name": "uranium",
           "pref": true
-        },
-        {
-          "name": "92U",
-          "alias": true
         },
         {
           "name": "élément 92",
@@ -32143,10 +29393,6 @@
         {
           "name": "uranio",
           "pref": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "ja": [
@@ -32199,20 +29445,12 @@
         {
           "name": "鈾",
           "pref": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "鈾",
           "pref": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "zh-hk": [
@@ -32235,10 +29473,6 @@
         {
           "name": "elemento 92",
           "alias": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "pt-br": [
@@ -32249,20 +29483,12 @@
         {
           "name": "elemento 92",
           "alias": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "ru": [
         {
           "name": "уран",
           "pref": true
-        },
-        {
-          "name": "уран (элемент)",
-          "alias": true
         }
       ],
       "tr": [
@@ -32275,10 +29501,6 @@
         {
           "name": "uran",
           "pref": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "nl": [
@@ -32301,10 +29523,6 @@
         {
           "name": "uran",
           "pref": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "da": [
@@ -32343,10 +29561,6 @@
           "pref": true
         },
         {
-          "name": "U",
-          "alias": true
-        },
-        {
           "name": "sárgany",
           "alias": true
         }
@@ -32367,24 +29581,12 @@
         {
           "name": "uran",
           "pref": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "nn": [
         {
           "name": "uran",
           "pref": true
-        },
-        {
-          "name": "92U",
-          "alias": true
-        },
-        {
-          "name": "U",
-          "alias": true
         },
         {
           "name": "grunnstoff 92",
@@ -32395,10 +29597,6 @@
         {
           "name": "uraniu",
           "pref": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "sr": [
@@ -32411,10 +29609,6 @@
         {
           "name": "urán",
           "pref": true
-        },
-        {
-          "name": "U",
-          "alias": true
         }
       ],
       "sv": [
@@ -32425,7 +29619,7 @@
       ],
       "tl": [
         {
-          "name": "Uranyo",
+          "name": "uranyo",
           "pref": true
         }
       ]
@@ -32979,50 +30173,30 @@
         {
           "name": "element 95",
           "alias": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "de": [
         {
           "name": "Americium",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "americio",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "fr": [
         {
           "name": "américium",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "it": [
         {
           "name": "americio",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "ja": [
@@ -33069,30 +30243,18 @@
         {
           "name": "鋂",
           "alias": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "鋂",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "鋂",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "zh-hk": [
@@ -33113,10 +30275,6 @@
           "pref": true
         },
         {
-          "name": "Am",
-          "alias": true
-        },
-        {
           "name": "elemento 95",
           "alias": true
         }
@@ -33125,10 +30283,6 @@
         {
           "name": "amerício",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         },
         {
           "name": "elemento 95",
@@ -33151,10 +30305,6 @@
         {
           "name": "ameryk",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "nl": [
@@ -33173,10 +30323,6 @@
         {
           "name": "americium",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "da": [
@@ -33213,10 +30359,6 @@
         {
           "name": "amerícium",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "lv": [
@@ -33235,14 +30377,6 @@
         {
           "name": "americium",
           "pref": true
-        },
-        {
-          "name": "Americium",
-          "alias": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "nn": [
@@ -33251,19 +30385,7 @@
           "pref": true
         },
         {
-          "name": "95Am",
-          "alias": true
-        },
-        {
-          "name": "Am",
-          "alias": true
-        },
-        {
           "name": "grunnstoff 95",
-          "alias": true
-        },
-        {
-          "name": "₉₅Am",
           "alias": true
         }
       ],
@@ -33271,10 +30393,6 @@
         {
           "name": "americiu",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "sr": [
@@ -33287,10 +30405,6 @@
         {
           "name": "amerícium",
           "pref": true
-        },
-        {
-          "name": "Am",
-          "alias": true
         }
       ],
       "sv": [
@@ -33301,7 +30415,7 @@
       ],
       "tl": [
         {
-          "name": "Amerisyo",
+          "name": "amerisyo",
           "pref": true
         }
       ]
@@ -33319,50 +30433,30 @@
         {
           "name": "element 96",
           "alias": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "de": [
         {
           "name": "Curium",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "curio",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "fr": [
         {
           "name": "curium",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "it": [
         {
           "name": "curio",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "ja": [
@@ -33405,30 +30499,18 @@
         {
           "name": "锔",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "鋦",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "鋦",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "zh-hk": [
@@ -33449,10 +30531,6 @@
           "pref": true
         },
         {
-          "name": "Cm",
-          "alias": true
-        },
-        {
           "name": "elemento 96",
           "alias": true
         }
@@ -33461,10 +30539,6 @@
         {
           "name": "cúrio",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         },
         {
           "name": "elemento 96",
@@ -33487,10 +30561,6 @@
         {
           "name": "kiur",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "nl": [
@@ -33509,10 +30579,6 @@
         {
           "name": "curium",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "da": [
@@ -33549,10 +30615,6 @@
         {
           "name": "kűrium",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "lv": [
@@ -33571,10 +30633,6 @@
         {
           "name": "curium",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "nn": [
@@ -33585,24 +30643,12 @@
         {
           "name": "grunnstoff 96",
           "alias": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
-        },
-        {
-          "name": "96Cm",
-          "alias": true
         }
       ],
       "ro": [
         {
           "name": "curiu",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "sr": [
@@ -33615,10 +30661,6 @@
         {
           "name": "curium",
           "pref": true
-        },
-        {
-          "name": "Cm",
-          "alias": true
         }
       ],
       "sv": [
@@ -33629,7 +30671,7 @@
       ],
       "tl": [
         {
-          "name": "Kuryo",
+          "name": "kuryo",
           "pref": true
         }
       ]
@@ -35981,23 +33023,7 @@
           "alias": true
         },
         {
-          "name": "Rf",
-          "alias": true
-        },
-        {
-          "name": "Unq",
-          "alias": true
-        },
-        {
           "name": "kurchatovium",
-          "alias": true
-        },
-        {
-          "name": "unnilquadium",
-          "alias": true
-        },
-        {
-          "name": "Ku",
           "alias": true
         }
       ],
@@ -36005,24 +33031,12 @@
         {
           "name": "Rutherfordium",
           "pref": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
         }
       ],
       "es": [
         {
           "name": "rutherfordio",
           "pref": true
-        },
-        {
-          "name": "Ku",
-          "alias": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
         },
         {
           "name": "kurchatovio",
@@ -36036,14 +33050,6 @@
         },
         {
           "name": "kourchatovium",
-          "alias": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
-        },
-        {
-          "name": "Ku",
           "alias": true
         },
         {
@@ -36062,14 +33068,6 @@
         },
         {
           "name": "kurciatovio",
-          "alias": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
-        },
-        {
-          "name": "Unq",
           "alias": true
         },
         {
@@ -36141,30 +33139,18 @@
         {
           "name": "鑪",
           "pref": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "鑪",
           "pref": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "鑪",
           "pref": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
         }
       ],
       "zh-hk": [
@@ -36189,10 +33175,6 @@
           "alias": true
         },
         {
-          "name": "Rf",
-          "alias": true
-        },
-        {
           "name": "eka-háfnio",
           "alias": true
         },
@@ -36205,10 +33187,6 @@
         {
           "name": "rutherfórdio",
           "pref": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
         },
         {
           "name": "elemento 104",
@@ -36239,10 +33217,6 @@
         {
           "name": "kurczatow",
           "alias": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
         }
       ],
       "nl": [
@@ -36261,10 +33235,6 @@
         {
           "name": "rutherfordium",
           "pref": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
         }
       ],
       "da": [
@@ -36307,19 +33277,11 @@
           "alias": true
         },
         {
-          "name": "Rf",
-          "alias": true
-        },
-        {
           "name": "kurcsatóvium",
           "alias": true
         },
         {
           "name": "rutherfordium",
-          "alias": true
-        },
-        {
-          "name": "Ku",
           "alias": true
         },
         {
@@ -36331,10 +33293,6 @@
         {
           "name": "rezerfordijs",
           "pref": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
         },
         {
           "name": "kurčatovijs",
@@ -36351,14 +33309,6 @@
         {
           "name": "rutherfordium",
           "pref": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
-        },
-        {
-          "name": "Rutherfordium",
-          "alias": true
         }
       ],
       "nn": [
@@ -36371,27 +33321,7 @@
           "alias": true
         },
         {
-          "name": "Rf",
-          "alias": true
-        },
-        {
-          "name": "Unq",
-          "alias": true
-        },
-        {
           "name": "kurchatovium",
-          "alias": true
-        },
-        {
-          "name": "unnilquadium",
-          "alias": true
-        },
-        {
-          "name": "Ku",
-          "alias": true
-        },
-        {
-          "name": "104Rf",
           "alias": true
         }
       ],
@@ -36399,10 +33329,6 @@
         {
           "name": "rutherfordiu",
           "pref": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
         }
       ],
       "sr": [
@@ -36415,10 +33341,6 @@
         {
           "name": "rutherfordium",
           "pref": true
-        },
-        {
-          "name": "Rf",
-          "alias": true
         }
       ],
       "sv": [
@@ -36429,7 +33351,7 @@
       ],
       "tl": [
         {
-          "name": "Ruterpordiyo",
+          "name": "ruterpordiyo",
           "pref": true
         }
       ]

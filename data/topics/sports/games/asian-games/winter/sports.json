@@ -15,12 +15,12 @@
     "Sports & names: Wikidata, the sport (P641) of every event that is part of an edition of the Asian Winter Games — https://www.wikidata.org/wiki/Q818463 (see scripts/sports/dump-games-sports.mjs)",
     "Tiers: how many language editions of Wikipedia have an article on the sport, from its Wikidata sitelinks — https://www.wikidata.org/wiki/Help:Sitelinks"
   ],
-  "lastUpdated": "2026-11-10",
-  "lastChecked": "2026-11-10",
+  "lastUpdated": "2026-12-01",
+  "lastChecked": "2026-12-01",
   "omitted": [
     {
       "id": "discontinued",
-      "match": ["Bandy","Ski jumping","Ski orienteering"],
+      "match": ["Bandy","Ski orienteering"],
       "count": true,
       "icon": "sport-type",
       "reason": "games.discontinued"
@@ -29,7 +29,7 @@
   "omittable": [
     {
       "id": "child-discipline",
-      "match": ["Cross-country skiing"],
+      "match": ["Cross-country skiing","Ski jumping"],
       "count": true,
       "icon": "sport-type",
       "reason": "games.childDiscipline"

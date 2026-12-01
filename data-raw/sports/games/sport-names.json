@@ -1,7 +1,7 @@
 {
   "Q542": {
     "name": "athletics",
-    "wikipedias": 133,
+    "wikipedias": 134,
     "lists": [
       "asian-games/summer",
       "commonwealth-games",
@@ -758,7 +758,8 @@
       "1984-07-28 olympia/summer"
     ],
     "parents": [
-      "Q212434"
+      "Q212434",
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -1482,6 +1483,9 @@
       "2026-09-19 asian-games/summer",
       "2028-07-14 olympia/summer"
     ],
+    "parents": [
+      "Q877517"
+    ],
     "names": {
       "en": [
         {
@@ -1850,6 +1854,9 @@
     ],
     "demonstrations": [
       "1896-04-06 olympia/summer"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -2706,7 +2713,8 @@
       "2028-07-14 olympia/summer"
     ],
     "parents": [
-      "Q212434"
+      "Q212434",
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -3789,7 +3797,7 @@
   },
   "Q5369": {
     "name": "baseball",
-    "wikipedias": 143,
+    "wikipedias": 144,
     "lists": [
       "asian-games/summer",
       "olympia/summer",
@@ -4113,7 +4121,7 @@
   },
   "Q5372": {
     "name": "basketball",
-    "wikipedias": 198,
+    "wikipedias": 199,
     "lists": [
       "asian-games/summer",
       "commonwealth-games",
@@ -4184,6 +4192,9 @@
     "demonstrations": [
       "1904-07-01 olympia/summer",
       "1924-05-04 olympia/summer"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -4506,7 +4517,7 @@
   },
   "Q5375": {
     "name": "cricket",
-    "wikipedias": 148,
+    "wikipedias": 149,
     "lists": [
       "asian-games/summer",
       "commonwealth-games",
@@ -4521,6 +4532,9 @@
       "2023-09-23 asian-games/summer",
       "2026-09-19 asian-games/summer",
       "2028-07-14 olympia/summer"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -4795,7 +4809,8 @@
       "2028-07-14 olympia/summer"
     ],
     "parents": [
-      "Q212434"
+      "Q212434",
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -5032,7 +5047,7 @@
   },
   "Q5378": {
     "name": "rugby",
-    "wikipedias": 129,
+    "wikipedias": 130,
     "lists": [
       "asian-games/summer",
       "commonwealth-games",
@@ -6173,7 +6188,8 @@
     ],
     "parents": [
       "Q212434",
-      "Q61065"
+      "Q61065",
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -6441,6 +6457,7 @@
       "2003-02-01 asian-games/winter",
       "2011-01-30 asian-games/winter",
       "2014-02-07 olympia/winter",
+      "2017-02-19 asian-games/winter",
       "2022-02-04 olympia/winter",
       "2026-02-06 olympia/winter",
       "2030-02-01 olympia/winter"
@@ -6774,6 +6791,10 @@
         {
           "name": "competitive diving",
           "alias": true
+        },
+        {
+          "name": "diving",
+          "alias": true
         }
       ],
       "de": [
@@ -7071,6 +7092,9 @@
     ],
     "demonstrations": [
       "1952-07-19 olympia/summer"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -8384,7 +8408,7 @@
   },
   "Q11413": {
     "name": "go",
-    "wikipedias": 121,
+    "wikipedias": 122,
     "lists": [
       "asian-games/summer"
     ],
@@ -9153,7 +9177,7 @@
   },
   "Q11420": {
     "name": "judo",
-    "wikipedias": 132,
+    "wikipedias": 134,
     "lists": [
       "asian-games/summer",
       "commonwealth-games",
@@ -9769,9 +9793,12 @@
     "name": "climbing",
     "wikipedias": 47,
     "lists": [
-      "olympia/summer"
+      "olympia/summer",
+      "world-games"
     ],
     "editions": [
+      "2009-07-16 world-games",
+      "2013-07-25 world-games",
       "2028-07-14 olympia/summer"
     ],
     "parents": [
@@ -10796,7 +10823,7 @@
   },
   "Q32112": {
     "name": "boxing",
-    "wikipedias": 137,
+    "wikipedias": 138,
     "lists": [
       "asian-games/summer",
       "commonwealth-games",
@@ -19016,12 +19043,8 @@
       ],
       "fi": [
         {
-          "name": "Sambo",
+          "name": "sambo",
           "pref": true
-        },
-        {
-          "name": "Combat Sambo",
-          "alias": true
         }
       ],
       "el": [
@@ -19535,7 +19558,7 @@
   },
   "Q114466": {
     "name": "mixed martial arts",
-    "wikipedias": 75,
+    "wikipedias": 76,
     "lists": [
       "asian-games/summer"
     ],
@@ -21996,6 +22019,9 @@
       "2025-08-07 world-games",
       "2026-09-19 asian-games/summer",
       "2028-07-14 olympia/summer"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -26197,6 +26223,9 @@
       "2026-09-19 asian-games/summer",
       "2028-07-14 olympia/summer"
     ],
+    "parents": [
+      "Q877517"
+    ],
     "names": {
       "en": [
         {
@@ -27681,7 +27710,8 @@
       "2018-03-09 paralympics/winter",
       "2022-02-04 olympia/winter",
       "2025-02-07 asian-games/winter",
-      "2026-02-06 olympia/winter"
+      "2026-02-06 olympia/winter",
+      "2030-02-01 olympia/winter"
     ],
     "parents": [
       "Q204686",
@@ -28062,7 +28092,7 @@
   },
   "Q178678": {
     "name": "kickboxing",
-    "wikipedias": 71,
+    "wikipedias": 70,
     "lists": [
       "world-games"
     ],
@@ -29686,6 +29716,9 @@
     "demonstrations": [
       "1952-02-14 olympia/winter"
     ],
+    "parents": [
+      "Q877517"
+    ],
     "names": {
       "en": [
         {
@@ -30646,6 +30679,9 @@
       "2025-08-07 world-games",
       "2028-07-14 olympia/summer"
     ],
+    "parents": [
+      "Q877517"
+    ],
     "names": {
       "en": [
         {
@@ -31281,7 +31317,8 @@
       "2022-02-04 olympia/winter",
       "2022-03-04 paralympics/winter",
       "2025-02-07 asian-games/winter",
-      "2026-02-06 olympia/winter"
+      "2026-02-06 olympia/winter",
+      "2030-02-01 olympia/winter"
     ],
     "parents": [
       "Q130949",
@@ -31977,6 +32014,9 @@
       "2018-08-18 asian-games/summer",
       "2023-09-23 asian-games/summer",
       "2026-09-19 asian-games/summer"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -33177,6 +33217,14 @@
         {
           "name": "échiquier des éléphants",
           "alias": true
+        },
+        {
+          "name": "Cờ tướng",
+          "alias": true
+        },
+        {
+          "name": "Co tưong",
+          "alias": true
         }
       ],
       "it": [
@@ -33954,6 +34002,9 @@
       "1920-04-20 olympia/summer",
       "1928-07-28 olympia/summer"
     ],
+    "parents": [
+      "Q877517"
+    ],
     "names": {
       "en": [
         {
@@ -34608,12 +34659,15 @@
   },
   "Q193387": {
     "name": "croquet",
-    "wikipedias": 46,
+    "wikipedias": 47,
     "lists": [
       "olympia/summer"
     ],
     "editions": [
       "1900-05-14 olympia/summer"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -35213,7 +35267,8 @@
       "2010-02-12 olympia/winter",
       "2014-02-07 olympia/winter",
       "2022-02-04 olympia/winter",
-      "2026-02-06 olympia/winter"
+      "2026-02-06 olympia/winter",
+      "2030-02-01 olympia/winter"
     ],
     "parents": [
       "Q212434",
@@ -37985,6 +38040,9 @@
     "demonstrations": [
       "1904-07-01 olympia/summer"
     ],
+    "parents": [
+      "Q877517"
+    ],
     "names": {
       "en": [
         {
@@ -39710,6 +39768,9 @@
       "2018-04-04 commonwealth-games",
       "2022-07-28 commonwealth-games",
       "2026-07-23 commonwealth-games"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -45629,6 +45690,14 @@
         {
           "name": "MTB",
           "alias": true
+        },
+        {
+          "name": "trail-riding",
+          "alias": true
+        },
+        {
+          "name": "all-mountain",
+          "alias": true
         }
       ],
       "de": [
@@ -45874,6 +45943,16 @@
         }
       ],
       "nb": [
+        {
+          "name": "stisykling",
+          "pref": true
+        },
+        {
+          "name": "teknisk sykling",
+          "alias": true
+        }
+      ],
+      "nn": [
         {
           "name": "stisykling",
           "pref": true
@@ -47626,7 +47705,8 @@
       "2024-08-28 paralympics/summer"
     ],
     "parents": [
-      "Q814517"
+      "Q814517",
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -48123,7 +48203,8 @@
       "2025-08-07 world-games"
     ],
     "parents": [
-      "Q213934"
+      "Q213934",
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -48924,10 +49005,6 @@
           "alias": true
         },
         {
-          "name": "現代武道",
-          "alias": true
-        },
-        {
           "name": "格技",
           "alias": true
         }
@@ -49159,6 +49236,9 @@
       "2013-07-25 world-games",
       "2022-07-07 world-games",
       "2025-08-07 world-games"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -51061,7 +51141,7 @@
   },
   "Q852989": {
     "name": "bouldering",
-    "wikipedias": 31,
+    "wikipedias": 32,
     "lists": [
       "world-games"
     ],
@@ -51299,7 +51379,7 @@
       ],
       "de": [
         {
-          "name": "Canne (Kampfsport)",
+          "name": "Canne",
           "pref": true
         },
         {
@@ -51760,6 +51840,354 @@
       ]
     }
   },
+  "Q877517": {
+    "name": "ball game",
+    "wikipedias": 42,
+    "lists": [
+      "olympia/summer"
+    ],
+    "editions": [
+      "1924-05-04 olympia/summer"
+    ],
+    "names": {
+      "en": [
+        {
+          "name": "ball game",
+          "pref": true
+        },
+        {
+          "name": "ball sport",
+          "alias": true
+        }
+      ],
+      "de": [
+        {
+          "name": "Ball- und Kugelsportart",
+          "pref": true
+        },
+        {
+          "name": "Kugel- und Ballsportart",
+          "alias": true
+        },
+        {
+          "name": "Ball- und Kugelsport",
+          "alias": true
+        },
+        {
+          "name": "Kugel- und Ballsport",
+          "alias": true
+        },
+        {
+          "name": "Ball- und Kugelsportarten",
+          "alias": true
+        },
+        {
+          "name": "Kugel- und Ballsportarten",
+          "alias": true
+        }
+      ],
+      "es": [
+        {
+          "name": "deporte de pelota",
+          "pref": true
+        },
+        {
+          "name": "deportes de pelota",
+          "alias": true
+        },
+        {
+          "name": "juego de pelota",
+          "alias": true
+        }
+      ],
+      "fr": [
+        {
+          "name": "jeu de balle",
+          "pref": true
+        }
+      ],
+      "it": [
+        {
+          "name": "sport con la palla",
+          "pref": true
+        },
+        {
+          "name": "gioco con la palla",
+          "alias": true
+        }
+      ],
+      "ja": [
+        {
+          "name": "球技",
+          "pref": true
+        },
+        {
+          "name": "ボールスポーツ",
+          "alias": true
+        },
+        {
+          "name": "ボールゲーム",
+          "alias": true
+        }
+      ],
+      "ko": [
+        {
+          "name": "구기",
+          "pref": true
+        },
+        {
+          "name": "구기 종목",
+          "alias": true
+        },
+        {
+          "name": "구기종목",
+          "alias": true
+        },
+        {
+          "name": "구기 스포츠",
+          "alias": true
+        }
+      ],
+      "zh-hans": [
+        {
+          "name": "球类运动",
+          "pref": true
+        }
+      ],
+      "zh-cn": [
+        {
+          "name": "球类运动",
+          "pref": true
+        }
+      ],
+      "zh": [
+        {
+          "name": "球類運動",
+          "pref": true
+        },
+        {
+          "name": "打波",
+          "alias": true
+        },
+        {
+          "name": "打球",
+          "alias": true
+        },
+        {
+          "name": "球類",
+          "alias": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "球類運動",
+          "pref": true
+        }
+      ],
+      "zh-tw": [
+        {
+          "name": "球類運動",
+          "pref": true
+        }
+      ],
+      "zh-hk": [
+        {
+          "name": "球類運動",
+          "pref": true
+        }
+      ],
+      "pt": [
+        {
+          "name": "jogo de bola",
+          "pref": true
+        }
+      ],
+      "ru": [
+        {
+          "name": "игра с мячом",
+          "pref": true
+        }
+      ],
+      "tr": [
+        {
+          "name": "top oyunu",
+          "pref": true
+        },
+        {
+          "name": "topla oynanan oyun",
+          "alias": true
+        },
+        {
+          "name": "top sporu",
+          "alias": true
+        }
+      ],
+      "pl": [
+        {
+          "name": "gry wykorzystujące piłkę",
+          "pref": true
+        }
+      ],
+      "nl": [
+        {
+          "name": "balsport",
+          "pref": true
+        },
+        {
+          "name": "balspel",
+          "alias": true
+        }
+      ],
+      "bg": [
+        {
+          "name": "Игра с топка",
+          "pref": true
+        }
+      ],
+      "cs": [
+        {
+          "name": "míčová hra",
+          "pref": true
+        },
+        {
+          "name": "míčový sport",
+          "alias": true
+        },
+        {
+          "name": "míčové sporty",
+          "alias": true
+        },
+        {
+          "name": "míčové hry",
+          "alias": true
+        }
+      ],
+      "da": [
+        {
+          "name": "boldspil",
+          "pref": true
+        }
+      ],
+      "et": [
+        {
+          "name": "pallimäng",
+          "pref": true
+        },
+        {
+          "name": "pallimängud",
+          "alias": true
+        }
+      ],
+      "fi": [
+        {
+          "name": "pallopeli",
+          "pref": true
+        },
+        {
+          "name": "palloilulaji",
+          "alias": true
+        },
+        {
+          "name": "pallopelit",
+          "alias": true
+        },
+        {
+          "name": "palloilulajit",
+          "alias": true
+        },
+        {
+          "name": "palloilu",
+          "alias": true
+        }
+      ],
+      "el": [
+        {
+          "name": "παιχνίδια μπάλας",
+          "pref": true
+        }
+      ],
+      "he": [
+        {
+          "name": "משחקי כדור",
+          "pref": true
+        },
+        {
+          "name": "משחק כדור",
+          "alias": true
+        }
+      ],
+      "hu": [
+        {
+          "name": "labdajáték",
+          "pref": true
+        }
+      ],
+      "lv": [
+        {
+          "name": "spēle ar bumbu",
+          "pref": true
+        },
+        {
+          "name": "bumbu spēle",
+          "alias": true
+        }
+      ],
+      "mk": [
+        {
+          "name": "игра со топка",
+          "pref": true
+        }
+      ],
+      "nb": [
+        {
+          "name": "ballsport",
+          "pref": true
+        },
+        {
+          "name": "ballspill",
+          "alias": true
+        }
+      ],
+      "nn": [
+        {
+          "name": "Ballsport",
+          "pref": true
+        }
+      ],
+      "ro": [
+        {
+          "name": "Sport cu minge",
+          "pref": true
+        }
+      ],
+      "sr": [
+        {
+          "name": "игра лоптом",
+          "pref": true
+        }
+      ],
+      "sk": [
+        {
+          "name": "loptová hra",
+          "pref": true
+        },
+        {
+          "name": "Loptové hry",
+          "alias": true
+        }
+      ],
+      "sv": [
+        {
+          "name": "bollsport",
+          "pref": true
+        },
+        {
+          "name": "bollidrott",
+          "alias": true
+        }
+      ]
+    }
+  },
   "Q884250": {
     "name": "para association football",
     "wikipedias": 8,
@@ -51927,6 +52355,9 @@
     ],
     "demonstrations": [
       "1900-05-14 olympia/summer"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -52230,13 +52661,19 @@
     ],
     "editions": [
       "1930-08-16 commonwealth-games",
+      "1934-08-04 commonwealth-games",
       "1968-11-04 paralympics/summer",
+      "1970-07-16 commonwealth-games",
       "1972-08-02 paralympics/summer",
+      "1974-01-24 commonwealth-games",
       "1976-08-04 paralympics/summer",
+      "1978-08-03 commonwealth-games",
       "1980-06-21 paralympics/summer",
       "1984-01-01 paralympics/summer",
+      "1986-07-24 commonwealth-games",
       "1988-10-15 paralympics/summer",
       "1992-09-01 paralympics/summer",
+      "1994-08-18 commonwealth-games",
       "1996-08-16 paralympics/summer",
       "2000-10-18 paralympics/summer",
       "2002-07-25 commonwealth-games",
@@ -53644,6 +54081,7 @@
     "editions": [
       "2005-07-14 world-games",
       "2013-07-25 world-games",
+      "2017-07-20 world-games",
       "2022-07-07 world-games",
       "2025-08-07 world-games"
     ],
@@ -56137,6 +56575,7 @@
     ],
     "editions": [
       "1981-07-25 world-games",
+      "1985-07-25 world-games",
       "2001-08-16 world-games",
       "2005-07-14 world-games",
       "2009-07-16 world-games",
@@ -56340,6 +56779,9 @@
     ],
     "editions": [
       "2001-08-16 world-games"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -57481,6 +57923,9 @@
     "demonstrations": [
       "1952-07-19 olympia/summer"
     ],
+    "parents": [
+      "Q877517"
+    ],
     "names": {
       "en": [
         {
@@ -57854,10 +58299,6 @@
         {
           "name": "nopeuslasku",
           "pref": true
-        },
-        {
-          "name": "Nopeuslaskija",
-          "alias": true
         }
       ],
       "he": [
@@ -58169,6 +58610,111 @@
         },
         {
           "name": "utehandboll",
+          "alias": true
+        }
+      ]
+    }
+  },
+  "Q1410068": {
+    "name": "fire-fighting sport",
+    "wikipedias": 10,
+    "lists": [
+      "olympia/summer"
+    ],
+    "editions": [
+      "1900-05-14 olympia/summer"
+    ],
+    "demonstrations": [
+      "1900-05-14 olympia/summer"
+    ],
+    "names": {
+      "en": [
+        {
+          "name": "fire-fighting sport",
+          "pref": true
+        },
+        {
+          "name": "fire sport",
+          "alias": true
+        }
+      ],
+      "de": [
+        {
+          "name": "Feuerwehrsport",
+          "pref": true
+        },
+        {
+          "name": "Feuerwehrwettkäpfe",
+          "alias": true
+        },
+        {
+          "name": "Feuerwehrsportwettkämpfe",
+          "alias": true
+        }
+      ],
+      "es": [
+        {
+          "name": "Deportes en el fuego",
+          "pref": true
+        },
+        {
+          "name": "Deporte en llamas",
+          "alias": true
+        },
+        {
+          "name": "Deporte de bomberos",
+          "alias": true
+        }
+      ],
+      "fr": [
+        {
+          "name": "lutte contre l'incendie",
+          "pref": true
+        }
+      ],
+      "ru": [
+        {
+          "name": "пожарно-прикладной спорт",
+          "pref": true
+        },
+        {
+          "name": "пожарно-спасательный спорт",
+          "alias": true
+        }
+      ],
+      "pl": [
+        {
+          "name": "Sport pożarniczy",
+          "pref": true
+        }
+      ],
+      "nl": [
+        {
+          "name": "brandweersport",
+          "pref": true
+        }
+      ],
+      "cs": [
+        {
+          "name": "požární sport",
+          "pref": true
+        },
+        {
+          "name": "hasičský sport",
+          "alias": true
+        }
+      ],
+      "ro": [
+        {
+          "name": "sport de stingere a incendiilor",
+          "pref": true
+        },
+        {
+          "name": "stingerea incendiilor",
+          "alias": true
+        },
+        {
+          "name": "Concursuri profesionale ale serviciilor pentru situații de urgență",
           "alias": true
         }
       ]
@@ -58762,6 +59308,9 @@
       "2018-08-18 asian-games/summer",
       "2023-09-23 asian-games/summer",
       "2026-09-19 asian-games/summer"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -59460,6 +60009,9 @@
     ],
     "editions": [
       "2026-09-19 asian-games/summer"
+    ],
+    "parents": [
+      "Q877517"
     ],
     "names": {
       "en": [
@@ -60218,7 +60770,8 @@
       "world-games"
     ],
     "editions": [
-      "2013-07-25 world-games"
+      "2013-07-25 world-games",
+      "2022-07-07 world-games"
     ],
     "names": {
       "en": [
@@ -63960,7 +64513,7 @@
   },
   "Q3285658": {
     "name": "boccia",
-    "wikipedias": 41,
+    "wikipedias": 42,
     "lists": [
       "paralympics/summer"
     ],
@@ -67671,6 +68224,9 @@
     "editions": [
       "2026-09-19 asian-games/summer"
     ],
+    "parents": [
+      "Q877517"
+    ],
     "names": {
       "en": [
         {
@@ -68130,9 +68686,74 @@
           "pref": true
         }
       ],
+      "fi": [
+        {
+          "name": "drone racing",
+          "pref": true
+        }
+      ],
       "he": [
         {
           "name": "מרוצי רחפנים",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q25377085": {
+    "name": "Swedish Gymnastics",
+    "wikipedias": 3,
+    "lists": [
+      "olympia/summer"
+    ],
+    "editions": [
+      "1948-07-29 olympia/summer"
+    ],
+    "parents": [
+      "Q43450"
+    ],
+    "names": {
+      "en": [
+        {
+          "name": "Swedish Gymnastics",
+          "pref": true
+        }
+      ],
+      "fr": [
+        {
+          "name": "Gymnastique suédoise",
+          "pref": true
+        }
+      ],
+      "ja": [
+        {
+          "name": "スウェーデン体操",
+          "pref": true
+        }
+      ],
+      "da": [
+        {
+          "name": "svensk gymnastik",
+          "pref": true
+        },
+        {
+          "name": "den lingske gymnastik",
+          "alias": true
+        },
+        {
+          "name": "Lingske gymnastik",
+          "alias": true
+        }
+      ],
+      "fi": [
+        {
+          "name": "Ruotsalainen voimistelu",
+          "pref": true
+        }
+      ],
+      "sv": [
+        {
+          "name": "Linggymnastik",
           "pref": true
         }
       ]

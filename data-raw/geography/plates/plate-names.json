@@ -9364,65 +9364,6 @@
       ]
     }
   },
-  "Q5120147": {
-    "name": "Cimmerian Plate",
-    "names": {
-      "en": [
-        {
-          "name": "Cimmerian Plate",
-          "pref": true
-        }
-      ],
-      "ru": [
-        {
-          "name": "Киммерийская плита",
-          "pref": true
-        }
-      ],
-      "fr": [
-        {
-          "name": "plaque cimmérienne",
-          "pref": true
-        }
-      ],
-      "hu": [
-        {
-          "name": "Kimmériai lemez",
-          "pref": true
-        }
-      ],
-      "zh-hant": [
-        {
-          "name": "基梅里板塊",
-          "pref": true
-        }
-      ],
-      "zh-cn": [
-        {
-          "name": "基梅里板块",
-          "pref": true
-        }
-      ],
-      "ja": [
-        {
-          "name": "キンメリアプレート",
-          "pref": true
-        }
-      ],
-      "it": [
-        {
-          "name": "Placca cimmeriana",
-          "pref": true
-        }
-      ],
-      "fi": [
-        {
-          "name": "Kimmerian laatta",
-          "pref": true
-        }
-      ]
-    }
-  },
   "Q5361664": {
     "name": "North Galapagos Microplate",
     "names": {
@@ -9463,29 +9404,6 @@
       "ru": [
         {
           "name": "Тимано-Печорская плита",
-          "pref": true
-        }
-      ]
-    }
-  },
-  "Q13542800": {
-    "name": "Baltic plate",
-    "names": {
-      "en": [
-        {
-          "name": "Baltic plate",
-          "pref": true
-        }
-      ],
-      "ja": [
-        {
-          "name": "バルトプレート",
-          "pref": true
-        }
-      ],
-      "it": [
-        {
-          "name": "Placca baltica",
           "pref": true
         }
       ]
@@ -9615,6 +9533,29 @@
       ]
     }
   },
+  "Q13542800": {
+    "name": "Baltic plate",
+    "names": {
+      "en": [
+        {
+          "name": "Baltic plate",
+          "pref": true
+        }
+      ],
+      "ja": [
+        {
+          "name": "バルトプレート",
+          "pref": true
+        }
+      ],
+      "it": [
+        {
+          "name": "Placca baltica",
+          "pref": true
+        }
+      ]
+    }
+  },
   "Q5074185": {
     "name": "Charcot Plate",
     "names": {
@@ -9633,6 +9574,65 @@
       "zh": [
         {
           "name": "夏科板塊",
+          "pref": true
+        }
+      ]
+    }
+  },
+  "Q5120147": {
+    "name": "Cimmerian Plate",
+    "names": {
+      "en": [
+        {
+          "name": "Cimmerian Plate",
+          "pref": true
+        }
+      ],
+      "ru": [
+        {
+          "name": "Киммерийская плита",
+          "pref": true
+        }
+      ],
+      "fr": [
+        {
+          "name": "plaque cimmérienne",
+          "pref": true
+        }
+      ],
+      "hu": [
+        {
+          "name": "Kimmériai lemez",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "基梅里板塊",
+          "pref": true
+        }
+      ],
+      "zh-cn": [
+        {
+          "name": "基梅里板块",
+          "pref": true
+        }
+      ],
+      "ja": [
+        {
+          "name": "キンメリアプレート",
+          "pref": true
+        }
+      ],
+      "it": [
+        {
+          "name": "Placca cimmeriana",
+          "pref": true
+        }
+      ],
+      "fi": [
+        {
+          "name": "Kimmerian laatta",
           "pref": true
         }
       ]
