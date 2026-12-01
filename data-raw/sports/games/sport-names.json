@@ -369,6 +369,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sport of athletics",
+      "de": "Leichtathletik",
+      "es": "Atletismo",
+      "fr": "Athlétisme",
+      "it": "Atletica leggera",
+      "ja": "陸上競技",
+      "ko": "육상 경기",
+      "zh-Hans": "田径",
+      "zh-Hant": "田径",
+      "pt": "Atletismo",
+      "ru": "Лёгкая атлетика",
+      "tr": "Atletizm",
+      "pl": "Lekkoatletyka",
+      "nl": "Atletiek",
+      "bg": "Лека атлетика",
+      "cs": "Atletika",
+      "da": "Atletik",
+      "et": "Kergejõustik",
+      "fi": "Yleisurheilu",
+      "el": "Στίβος",
+      "he": "אתלטיקה",
+      "hu": "Atlétika",
+      "lv": "Vieglatlētika",
+      "mk": "Атлетика",
+      "no": "Friidrett",
+      "ro": "Atletism",
+      "sr": "Атлетика",
+      "sk": "Atletika",
+      "sv": "Friidrott",
+      "tl": "Atletiks"
     }
   },
   "Q718": {
@@ -703,6 +735,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Chess",
+      "de": "Schach",
+      "es": "Ajedrez",
+      "fr": "Échecs",
+      "it": "Scacchi",
+      "ja": "チェス",
+      "ko": "체스",
+      "zh-Hans": "國際象棋",
+      "zh-Hant": "國際象棋",
+      "pt": "Xadrez",
+      "ru": "Шахматы",
+      "tr": "Satranç",
+      "pl": "Szachy",
+      "nl": "Schaken",
+      "bg": "Шахмат",
+      "cs": "Šachy",
+      "da": "Skak",
+      "et": "Male",
+      "fi": "Shakki",
+      "el": "Σκάκι",
+      "he": "שחמט",
+      "hu": "Sakk",
+      "lv": "Šahs",
+      "mk": "Шах",
+      "no": "Sjakk",
+      "ro": "Șah",
+      "sr": "Шах",
+      "sk": "Šach (hra)",
+      "sv": "Schack",
+      "tl": "Ahedres"
     }
   },
   "Q847": {
@@ -1092,6 +1156,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Tennis",
+      "de": "Tennis",
+      "es": "Tenis",
+      "fr": "Tennis",
+      "it": "Tennis",
+      "ja": "テニス",
+      "ko": "테니스",
+      "zh-Hans": "网球",
+      "zh-Hant": "网球",
+      "pt": "Ténis",
+      "ru": "Теннис",
+      "tr": "Tenis",
+      "pl": "Tenis",
+      "nl": "Tennis",
+      "bg": "Тенис",
+      "cs": "Tenis",
+      "da": "Tennis",
+      "et": "Tennis",
+      "fi": "Tennis",
+      "el": "Αντισφαίριση",
+      "he": "טניס",
+      "hu": "Tenisz",
+      "lv": "Teniss",
+      "mk": "Тенис",
+      "no": "Tennis",
+      "ro": "Tenis",
+      "sr": "Тенис",
+      "sk": "Tenis",
+      "sv": "Tennis",
+      "tl": "Tennis"
     }
   },
   "Q1455": {
@@ -1433,6 +1529,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Field hockey",
+      "de": "Hockey",
+      "es": "Hockey sobre césped",
+      "fr": "Hockey sur gazon",
+      "it": "Hockey su prato",
+      "ja": "フィールドホッケー",
+      "ko": "필드하키",
+      "zh-Hans": "草地曲棍球",
+      "zh-Hant": "草地曲棍球",
+      "pt": "Hóquei em campo",
+      "ru": "Хоккей на траве",
+      "tr": "Çim hokeyi",
+      "pl": "Hokej na trawie",
+      "nl": "Hockey",
+      "bg": "Хокей на трева",
+      "cs": "Pozemní hokej",
+      "da": "Hockey",
+      "et": "Maahoki",
+      "fi": "Maahockey",
+      "el": "Χόκεϊ επί χόρτου",
+      "he": "הוקי שדה",
+      "hu": "Gyeplabda",
+      "lv": "Lauka hokejs",
+      "mk": "Хокеј на трева",
+      "no": "Landhockey",
+      "ro": "Hochei pe iarbă",
+      "sr": "Хокеј на трави",
+      "sk": "Pozemný hokej",
+      "sv": "Landhockey"
     }
   },
   "Q1734": {
@@ -1783,6 +1910,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Volleyball",
+      "de": "Volleyball",
+      "es": "Voleibol",
+      "fr": "Volley-ball",
+      "it": "Pallavolo",
+      "ja": "バレーボール",
+      "ko": "배구",
+      "zh-Hans": "排球",
+      "zh-Hant": "排球",
+      "pt": "Voleibol",
+      "ru": "Волейбол",
+      "tr": "Voleybol",
+      "pl": "Piłka siatkowa",
+      "nl": "Volleybal",
+      "bg": "Волейбол",
+      "cs": "Volejbal",
+      "da": "Volleyball",
+      "et": "Võrkpall",
+      "fi": "Lentopallo",
+      "el": "Πετοσφαίριση",
+      "he": "כדורעף",
+      "hu": "Röplabda",
+      "lv": "Volejbols",
+      "mk": "Одбојка",
+      "no": "Volleyball",
+      "ro": "Volei",
+      "sr": "Одбојка",
+      "sk": "Volejbal",
+      "sv": "Volleyboll",
+      "tl": "Volleyball"
     }
   },
   "Q2736": {
@@ -2283,6 +2442,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Association football",
+      "de": "Fußball",
+      "es": "Fútbol",
+      "fr": "Football",
+      "it": "Calcio (sport)",
+      "ja": "サッカー",
+      "ko": "축구",
+      "zh-Hans": "足球",
+      "zh-Hant": "足球",
+      "pt": "Futebol",
+      "ru": "Футбол",
+      "tr": "Futbol",
+      "pl": "Piłka nożna",
+      "nl": "Voetbal",
+      "bg": "Футбол",
+      "cs": "Fotbal",
+      "da": "Fodbold",
+      "et": "Jalgpall",
+      "fi": "Jalkapallo",
+      "el": "Ποδόσφαιρο",
+      "he": "כדורגל",
+      "hu": "Labdarúgás",
+      "lv": "Futbols",
+      "mk": "Фудбал",
+      "no": "Fotball",
+      "ro": "Fotbal",
+      "sr": "Фудбал",
+      "sk": "Futbal",
+      "sv": "Fotboll",
+      "tl": "Futbol"
     }
   },
   "Q3609": {
@@ -2663,6 +2854,34 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Road bicycle racing",
+      "de": "Straßenradsport",
+      "es": "Ciclismo en carretera",
+      "fr": "Cyclisme sur route",
+      "it": "Ciclismo su strada",
+      "ja": "ロードレース (自転車競技)",
+      "ko": "도로 자전거 경기",
+      "zh-Hans": "公路自行车赛",
+      "zh-Hant": "公路自行车赛",
+      "pt": "Ciclismo de estrada",
+      "ru": "Шоссейный велоспорт",
+      "tr": "Yol bisikleti yarışı",
+      "pl": "Kolarstwo szosowe",
+      "nl": "Wegwielrennen",
+      "cs": "Silniční cyklistika",
+      "da": "Landevejscykling",
+      "et": "Maanteesõit",
+      "fi": "Maantiepyöräily",
+      "he": "אופני כביש (ספורט)",
+      "hu": "Országútikerékpár-versenyzés",
+      "lv": "Šosejas riteņbraukšana",
+      "mk": "Друмски велосипедизам",
+      "no": "Landeveissykling",
+      "ro": "Ciclism rutier",
+      "sr": "Друмски бициклизам",
+      "sv": "Landsvägscykling"
     }
   },
   "Q3930": {
@@ -3156,7 +3375,45 @@
           "name": "pingpong",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "🏓",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Table tennis",
+      "de": "Tischtennis",
+      "es": "Tenis de mesa",
+      "fr": "Tennis de table",
+      "it": "Tennistavolo",
+      "ja": "卓球",
+      "ko": "탁구",
+      "zh-Hans": "乒乓球",
+      "zh-Hant": "乒乓球",
+      "pt": "Tênis de mesa",
+      "ru": "Настольный теннис",
+      "tr": "Masa tenisi",
+      "pl": "Tenis stołowy",
+      "nl": "Tafeltennis",
+      "bg": "Тенис на маса",
+      "cs": "Stolní tenis",
+      "da": "Bordtennis",
+      "et": "Lauatennis",
+      "fi": "Pöytätennis",
+      "el": "Επιτραπέζια αντισφαίριση",
+      "he": "טניס שולחן",
+      "hu": "Asztalitenisz",
+      "lv": "Galda teniss",
+      "mk": "Пинг-понг",
+      "no": "Bordtennis",
+      "ro": "Tenis de masă",
+      "sr": "Стони тенис",
+      "sk": "Stolný tenis",
+      "sv": "Bordtennis",
+      "tl": "Pingpong"
     }
   },
   "Q4543": {
@@ -3514,6 +3771,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Beach volleyball",
+      "de": "Beachvolleyball",
+      "es": "Voleibol de playa",
+      "fr": "Beach-volley",
+      "it": "Beach volley",
+      "ja": "ビーチバレーボール",
+      "ko": "비치발리볼",
+      "zh-Hans": "沙滩排球",
+      "zh-Hant": "沙滩排球",
+      "pt": "Voleibol de praia",
+      "ru": "Пляжный волейбол",
+      "tr": "Plaj voleybolu",
+      "pl": "Siatkówka plażowa",
+      "nl": "Beachvolleybal",
+      "bg": "Плажен волейбол",
+      "cs": "Plážový volejbal",
+      "da": "Beachvolley",
+      "et": "Rannavõrkpall",
+      "fi": "Rantalentopallo",
+      "el": "Μπιτς βόλεϊ",
+      "he": "כדורעף חופים",
+      "hu": "Strandröplabda",
+      "lv": "Pludmales volejbols",
+      "mk": "Одбојка на песок",
+      "no": "Sandvolleyball",
+      "ro": "Volei de plajă",
+      "sr": "Одбојка на песку",
+      "sv": "Beachvolleyboll"
     }
   },
   "Q5367": {
@@ -3793,6 +4080,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Motorsport",
+      "de": "Motorsport",
+      "es": "Deportes de motor",
+      "fr": "Sport mécanique",
+      "it": "Sport motoristico",
+      "ja": "モータースポーツ",
+      "ko": "모터스포츠",
+      "zh-Hans": "動力運動",
+      "zh-Hant": "動力運動",
+      "pt": "Esporte a motor",
+      "ru": "Моторные виды спорта",
+      "tr": "Motor sporları",
+      "pl": "Sport motorowy",
+      "cs": "Motoristický sport",
+      "da": "Motorsport",
+      "et": "Mootorisport",
+      "fi": "Moottoriurheilu",
+      "he": "ספורט מוטורי",
+      "lv": "Motoru sports",
+      "no": "Motorsport",
+      "ro": "Sport cu motor",
+      "sr": "Мото-спорт",
+      "sv": "Motorsport"
     }
   },
   "Q5369": {
@@ -4117,6 +4429,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Baseball",
+      "de": "Baseball",
+      "es": "Béisbol",
+      "fr": "Baseball",
+      "it": "Baseball",
+      "ja": "野球",
+      "ko": "야구",
+      "zh-Hans": "棒球",
+      "zh-Hant": "棒球",
+      "pt": "Basebol",
+      "ru": "Бейсбол",
+      "tr": "Beyzbol",
+      "pl": "Baseball",
+      "nl": "Honkbal",
+      "bg": "Бейзбол",
+      "cs": "Baseball",
+      "da": "Baseball",
+      "et": "Pesapall",
+      "fi": "Baseball",
+      "el": "Μπέιζμπολ",
+      "he": "בייסבול",
+      "hu": "Baseball",
+      "lv": "Beisbols",
+      "mk": "Бејзбол",
+      "no": "Baseball",
+      "ro": "Baseball",
+      "sr": "Бејзбол",
+      "sk": "Bejzbal",
+      "sv": "Baseboll",
+      "tl": "Beysbol"
     }
   },
   "Q5372": {
@@ -4513,6 +4857,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Basketball",
+      "de": "Basketball",
+      "es": "Baloncesto",
+      "fr": "Basket-ball",
+      "it": "Pallacanestro",
+      "ja": "バスケットボール",
+      "ko": "농구",
+      "zh-Hans": "篮球",
+      "zh-Hant": "篮球",
+      "pt": "Basquetebol",
+      "ru": "Баскетбол",
+      "tr": "Basketbol",
+      "pl": "Koszykówka",
+      "nl": "Basketbal",
+      "bg": "Баскетбол",
+      "cs": "Basketbal",
+      "da": "Basketball",
+      "et": "Korvpall",
+      "fi": "Koripallo",
+      "el": "Καλαθοσφαίριση",
+      "he": "כדורסל",
+      "hu": "Kosárlabda",
+      "lv": "Basketbols",
+      "mk": "Кошарка",
+      "no": "Basketball",
+      "ro": "Baschet",
+      "sr": "Кошарка",
+      "sk": "Basketbal",
+      "sv": "Basket",
+      "tl": "Basketbol"
     }
   },
   "Q5375": {
@@ -4778,7 +5154,45 @@
           "name": "Kriket",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "cricket",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Cricket",
+      "de": "Cricket",
+      "es": "Críquet",
+      "fr": "Cricket",
+      "it": "Cricket",
+      "ja": "クリケット",
+      "ko": "크리켓",
+      "zh-Hans": "板球",
+      "zh-Hant": "板球",
+      "pt": "Críquete",
+      "ru": "Крикет",
+      "tr": "Kriket",
+      "pl": "Krykiet",
+      "nl": "Cricket",
+      "bg": "Крикет",
+      "cs": "Kriket",
+      "da": "Cricket",
+      "et": "Kriket",
+      "fi": "Kriketti",
+      "el": "Κρίκετ",
+      "he": "קריקט",
+      "hu": "Krikett",
+      "lv": "Krikets",
+      "mk": "Крикет",
+      "no": "Cricket",
+      "ro": "Crichet",
+      "sr": "Крикет",
+      "sk": "Kriket",
+      "sv": "Cricket",
+      "tl": "Kriket"
     }
   },
   "Q5377": {
@@ -5043,6 +5457,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Golf",
+      "de": "Golf (Sport)",
+      "es": "Golf",
+      "fr": "Golf",
+      "it": "Golf",
+      "ja": "ゴルフ",
+      "ko": "골프",
+      "zh-Hans": "高爾夫球",
+      "zh-Hant": "高爾夫球",
+      "pt": "Golfe",
+      "ru": "Гольф",
+      "tr": "Golf",
+      "pl": "Golf",
+      "nl": "Golf (sport)",
+      "bg": "Голф",
+      "cs": "Golf",
+      "da": "Golf",
+      "et": "Golf",
+      "fi": "Golf",
+      "el": "Γκολφ",
+      "he": "גולף",
+      "hu": "Golf",
+      "lv": "Golfs",
+      "mk": "Голф",
+      "no": "Golf",
+      "ro": "Golf (sport)",
+      "sr": "Голф",
+      "sk": "Golf",
+      "sv": "Golf",
+      "tl": "Golf"
     }
   },
   "Q5378": {
@@ -5343,6 +5789,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Rugby football",
+      "de": "Rugby",
+      "es": "Rugby",
+      "fr": "Rugby (sport)",
+      "it": "Rugby",
+      "ja": "ラグビーフットボール",
+      "ko": "럭비",
+      "zh-Hans": "橄欖球類運動",
+      "zh-Hant": "橄欖球類運動",
+      "pt": "Rugby",
+      "ru": "Регби-футбол",
+      "tr": "Ragbi",
+      "pl": "Rugby (sport)",
+      "nl": "Rugby (balspel)",
+      "bg": "Ръгби",
+      "cs": "Ragby",
+      "da": "Rugby",
+      "et": "Ragbi",
+      "fi": "Rugby",
+      "el": "Ράγκμπι",
+      "he": "רוגבי",
+      "hu": "Rögbi",
+      "lv": "Regbijs",
+      "mk": "Рагби",
+      "no": "Rugby (sport)",
+      "ro": "Rugby",
+      "sr": "Рагби",
+      "sk": "Ragby (skupina hier)",
+      "sv": "Rugby",
+      "tl": "Rugbi"
     }
   },
   "Q5849": {
@@ -5769,6 +6247,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Rugby union",
+      "de": "Rugby Union",
+      "es": "Rugby union",
+      "fr": "Rugby à XV",
+      "it": "Rugby a 15",
+      "ja": "ラグビーユニオン",
+      "ko": "럭비 유니언",
+      "zh-Hans": "橄欖球",
+      "zh-Hant": "橄欖球",
+      "pt": "Rugby union",
+      "ru": "Регби",
+      "tr": "Ragbi birliği",
+      "pl": "Rugby union",
+      "nl": "Rugby union",
+      "cs": "Rugby union",
+      "da": "Rugby union",
+      "fi": "Rugby union",
+      "el": "Ράγκμπι γιούνιον",
+      "no": "Rugby union",
+      "ro": "Rugby union",
+      "sr": "Рагби јунион",
+      "sk": "Ragby (Rugby Union)",
+      "sv": "Rugby union"
     }
   },
   "Q7291": {
@@ -6122,7 +6625,45 @@
           "name": "badminton",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "badminton",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Badminton",
+      "de": "Badminton",
+      "es": "Bádminton",
+      "fr": "Badminton",
+      "it": "Badminton",
+      "ja": "バドミントン",
+      "ko": "배드민턴",
+      "zh-Hans": "羽毛球",
+      "zh-Hant": "羽毛球",
+      "pt": "Badmínton",
+      "ru": "Бадминтон",
+      "tr": "Badminton",
+      "pl": "Badminton",
+      "nl": "Badminton",
+      "bg": "Бадминтон",
+      "cs": "Badminton",
+      "da": "Badminton",
+      "et": "Sulgpall",
+      "fi": "Sulkapallo",
+      "el": "Αντιπτέριση",
+      "he": "בדמינטון",
+      "hu": "Tollaslabda",
+      "lv": "Badmintons",
+      "mk": "Бадминтон",
+      "no": "Badminton",
+      "ro": "Badminton",
+      "sr": "Бадминтон",
+      "sk": "Bedminton",
+      "sv": "Badminton",
+      "tl": "Badminton"
     }
   },
   "Q7707": {
@@ -6422,6 +6963,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Water polo",
+      "de": "Wasserball",
+      "es": "Waterpolo",
+      "fr": "Water-polo",
+      "it": "Pallanuoto",
+      "ja": "水球",
+      "ko": "수구",
+      "zh-Hans": "水球",
+      "zh-Hant": "水球",
+      "pt": "Polo aquático",
+      "ru": "Водное поло",
+      "tr": "Sutopu",
+      "pl": "Piłka wodna",
+      "nl": "Waterpolo",
+      "bg": "Водна топка",
+      "cs": "Vodní pólo",
+      "da": "Vandpolo",
+      "et": "Veepall",
+      "fi": "Vesipallo",
+      "el": "Υδατοσφαίριση",
+      "he": "כדורמים",
+      "hu": "Vízilabda",
+      "lv": "Ūdenspolo",
+      "mk": "Ватерполо",
+      "no": "Vannpolo",
+      "ro": "Polo pe apă",
+      "sr": "Ватерполо",
+      "sk": "Vodné pólo",
+      "sv": "Vattenpolo",
+      "tl": "Water polo"
     }
   },
   "Q7718": {
@@ -6705,6 +7278,36 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ski jumping",
+      "de": "Skispringen",
+      "es": "Salto de esquí",
+      "fr": "Saut à ski",
+      "it": "Salto con gli sci",
+      "ja": "スキージャンプ",
+      "ko": "스키점프",
+      "zh-Hans": "跳台滑雪",
+      "zh-Hant": "跳台滑雪",
+      "pt": "Salto de esqui",
+      "ru": "Прыжки на лыжах с трамплина",
+      "tr": "Kayakla atlama",
+      "pl": "Skoki narciarskie",
+      "nl": "Schansspringen",
+      "bg": "Ски скокове",
+      "cs": "Skoky na lyžích",
+      "da": "Skihop",
+      "et": "Suusahüpped",
+      "fi": "Mäkihyppy",
+      "el": "Άλμα με σκι",
+      "he": "קפיצות סקי",
+      "hu": "Síugrás",
+      "lv": "Tramplīnlēkšana",
+      "mk": "Скијачки скокови",
+      "no": "Skihopping",
+      "ro": "Sărituri cu schiurile",
+      "sr": "Скијашки скокови",
+      "sv": "Backhoppning"
     }
   },
   "Q7735": {
@@ -7045,6 +7648,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Diving (sport)",
+      "de": "Wasserspringen",
+      "es": "Salto (natación)",
+      "fr": "Plongeon",
+      "it": "Tuffi",
+      "ja": "飛込競技",
+      "ko": "다이빙",
+      "zh-Hans": "跳水",
+      "zh-Hant": "跳水",
+      "pt": "Salto ornamental",
+      "ru": "Прыжки в воду",
+      "tr": "Atlama (su sporu)",
+      "pl": "Skoki do wody",
+      "nl": "Schoonspringen",
+      "bg": "Скок във вода",
+      "cs": "Skoky do vody",
+      "da": "Udspring",
+      "et": "Vettehüpped",
+      "fi": "Uimahypyt",
+      "el": "Καταδύσεις",
+      "he": "קפיצה למים",
+      "hu": "Műugrás és toronyugrás",
+      "lv": "Daiļlēkšana",
+      "mk": "Скокови во вода",
+      "no": "Stuping",
+      "ro": "Sărituri în apă",
+      "sr": "Скокови у воду",
+      "sk": "Skoky do vody",
+      "sv": "Simhopp"
     }
   },
   "Q8418": {
@@ -7371,6 +8005,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Handball",
+      "de": "Handball",
+      "es": "Balonmano",
+      "fr": "Handball",
+      "it": "Pallamano",
+      "ja": "ハンドボール",
+      "ko": "핸드볼",
+      "zh-Hans": "手球",
+      "zh-Hant": "手球",
+      "pt": "Andebol",
+      "ru": "Гандбол",
+      "tr": "Hentbol",
+      "pl": "Piłka ręczna",
+      "nl": "Handbal",
+      "bg": "Хандбал",
+      "cs": "Házená",
+      "da": "Håndbold",
+      "et": "Käsipall",
+      "fi": "Käsipallo",
+      "el": "Χειροσφαίριση",
+      "he": "כדוריד",
+      "hu": "Kézilabda",
+      "lv": "Rokasbumba",
+      "mk": "Ракомет",
+      "no": "Håndball",
+      "ro": "Handbal",
+      "sr": "Рукомет",
+      "sk": "Hádzaná (7 hráčov)",
+      "sv": "Handboll"
     }
   },
   "Q8421": {
@@ -7653,6 +8318,28 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Aeronautics",
+      "de": "Aeronautik",
+      "es": "Aeronáutica",
+      "fr": "Aéronautique",
+      "it": "Aeronautica",
+      "ja": "航空工学",
+      "ko": "항공공학",
+      "zh-Hans": "航空工程",
+      "zh-Hant": "航空工程",
+      "pt": "Aeronáutica",
+      "pl": "Aeronautyka",
+      "nl": "Aviatiek",
+      "da": "Aeronautik",
+      "et": "Aeronautika",
+      "el": "Αεροναυπηγική",
+      "he": "אווירונאוטיקה",
+      "hu": "Repüléstan",
+      "lv": "Aeroinženierija",
+      "ro": "Aeronautică",
+      "tl": "Eronautika"
     }
   },
   "Q10980": {
@@ -7953,6 +8640,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Triathlon",
+      "de": "Triathlon",
+      "es": "Triatlón",
+      "fr": "Triathlon",
+      "it": "Triathlon",
+      "ja": "トライアスロン",
+      "ko": "트라이애슬론",
+      "zh-Hans": "三项全能",
+      "zh-Hant": "三项全能",
+      "pt": "Triatlo",
+      "ru": "Триатлон",
+      "tr": "Triatlon",
+      "pl": "Triathlon",
+      "nl": "Triatlon",
+      "bg": "Триатлон",
+      "cs": "Triatlon",
+      "da": "Triatlon",
+      "et": "Triatlon",
+      "fi": "Triathlon",
+      "el": "Τρίαθλο",
+      "he": "טריאתלון",
+      "hu": "Triatlon",
+      "lv": "Triatlons",
+      "mk": "Триатлон",
+      "no": "Triatlon",
+      "ro": "Triatlon",
+      "sr": "Триатлон",
+      "sk": "Triatlon",
+      "sv": "Triathlon"
     }
   },
   "Q11015": {
@@ -8214,6 +8932,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Snooker",
+      "de": "Snooker",
+      "es": "Snooker",
+      "fr": "Snooker",
+      "it": "Snooker",
+      "ja": "スヌーカー",
+      "ko": "스누커",
+      "zh-Hans": "斯诺克",
+      "zh-Hant": "斯诺克",
+      "pt": "Sinuca inglesa",
+      "ru": "Снукер",
+      "tr": "Snooker",
+      "pl": "Snooker",
+      "nl": "Snooker",
+      "bg": "Снукър",
+      "cs": "Snooker",
+      "da": "Snooker",
+      "et": "Snuuker",
+      "fi": "Snooker",
+      "el": "Σνούκερ",
+      "he": "סנוקר",
+      "hu": "Snooker",
+      "lv": "Snūkers",
+      "mk": "Снукер",
+      "no": "Snooker",
+      "ro": "Snooker",
+      "sr": "Снукер",
+      "sk": "Snooker",
+      "sv": "Snooker"
     }
   },
   "Q11020": {
@@ -8404,6 +9153,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pool (cue sports)",
+      "de": "Poolbillard",
+      "fr": "Billard américain",
+      "it": "Biliardo americano",
+      "ko": "포켓볼",
+      "zh-Hans": "花式撞球",
+      "zh-Hant": "花式撞球",
+      "pt": "Bilhar americano",
+      "ru": "Пул (бильярд)",
+      "tr": "Amerikan bilardosu",
+      "pl": "Pool (bilard)",
+      "nl": "Pool (sport)",
+      "cs": "Pool",
+      "da": "Pool",
+      "fi": "Pool",
+      "mk": "Пул (билјард)",
+      "no": "Pool (biljard)",
+      "sr": "Пул (билијар)"
     }
   },
   "Q11413": {
@@ -8813,6 +9582,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Go (game)",
+      "de": "Go (Spiel)",
+      "es": "Go",
+      "fr": "Go (jeu)",
+      "it": "Go (gioco)",
+      "ja": "囲碁",
+      "ko": "바둑",
+      "zh-Hans": "围棋",
+      "zh-Hant": "围棋",
+      "pt": "Go",
+      "ru": "Го",
+      "tr": "Go",
+      "pl": "Go",
+      "nl": "Go (bordspel)",
+      "bg": "Го",
+      "cs": "Go (desková hra)",
+      "da": "Go",
+      "et": "Go",
+      "fi": "Go",
+      "el": "Γκο",
+      "he": "גו (משחק)",
+      "hu": "Go (játék)",
+      "lv": "Go (spēle)",
+      "mk": "Го",
+      "no": "Go",
+      "ro": "Go (joc)",
+      "sr": "Го",
+      "sk": "Go",
+      "sv": "Go (brädspel)",
+      "tl": "Go (laro)"
     }
   },
   "Q11419": {
@@ -9173,6 +9974,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Karate",
+      "de": "Karate",
+      "es": "Karate",
+      "fr": "Karaté",
+      "it": "Karate",
+      "ja": "空手道",
+      "ko": "공수도",
+      "zh-Hans": "空手道",
+      "zh-Hant": "空手道",
+      "pt": "Caratê",
+      "ru": "Карате",
+      "tr": "Karate",
+      "pl": "Karate",
+      "nl": "Karate",
+      "bg": "Карате",
+      "cs": "Karate",
+      "da": "Karate",
+      "et": "Karate",
+      "fi": "Karate",
+      "el": "Καράτε",
+      "he": "קראטה",
+      "hu": "Karate",
+      "lv": "Karatē",
+      "mk": "Карате",
+      "no": "Karate",
+      "ro": "Karate",
+      "sr": "Карате",
+      "sk": "Karate",
+      "sv": "Karate",
+      "tl": "Karatedo"
     }
   },
   "Q11420": {
@@ -9467,6 +10300,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Judo",
+      "de": "Judo",
+      "es": "Judo",
+      "fr": "Judo",
+      "it": "Judo",
+      "ja": "柔道",
+      "ko": "유도",
+      "zh-Hans": "柔道",
+      "zh-Hant": "柔道",
+      "pt": "Judo",
+      "ru": "Дзюдо",
+      "tr": "Judo",
+      "pl": "Judo",
+      "nl": "Judo",
+      "bg": "Джудо",
+      "cs": "Judo",
+      "da": "Judo",
+      "et": "Judo",
+      "fi": "Judo",
+      "el": "Τζούντο",
+      "he": "ג'ודו",
+      "hu": "Cselgáncs",
+      "lv": "Džudo",
+      "mk": "Џудо",
+      "no": "Judo",
+      "ro": "Judo",
+      "sr": "Џудо",
+      "sk": "Džudo",
+      "sv": "Judo",
+      "tl": "Judo"
     }
   },
   "Q12100": {
@@ -9787,6 +10652,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Fencing",
+      "de": "Fechten",
+      "es": "Esgrima",
+      "fr": "Escrime",
+      "it": "Scherma (sport)",
+      "ja": "フェンシング",
+      "ko": "펜싱",
+      "zh-Hans": "击剑",
+      "zh-Hant": "击剑",
+      "pt": "Esgrima",
+      "ru": "Фехтование",
+      "tr": "Eskrim",
+      "pl": "Szermierka",
+      "nl": "Schermen",
+      "bg": "Фехтовка",
+      "cs": "Sportovní šerm",
+      "da": "Fægtning",
+      "et": "Vehklemine",
+      "fi": "Miekkailu",
+      "el": "Ξιφασκία",
+      "he": "סיף",
+      "hu": "Vívás",
+      "lv": "Paukošana",
+      "mk": "Мечување",
+      "no": "Fekting",
+      "ro": "Scrimă",
+      "sr": "Мачевање",
+      "sk": "Športový šerm",
+      "sv": "Fäktsport",
+      "tl": "Eskrima"
     }
   },
   "Q22857": {
@@ -10029,6 +10926,29 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Climbing",
+      "de": "Klettern",
+      "es": "Escalada",
+      "fr": "Escalade",
+      "it": "Arrampicata",
+      "ja": "クライミング",
+      "ko": "등반",
+      "zh-Hans": "攀登",
+      "zh-Hant": "攀登",
+      "pt": "Escalada",
+      "ru": "Виды скалолазания",
+      "tr": "Tırmanma (dağcılık)",
+      "pl": "Wspinaczka",
+      "cs": "Lezení",
+      "da": "Klatring",
+      "fi": "Kiipeily",
+      "he": "טיפוס (תנועה)",
+      "no": "Klatring",
+      "ro": "Escaladă",
+      "sr": "Пењање",
+      "sv": "Klättring"
     }
   },
   "Q29358": {
@@ -10397,6 +11317,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Orienteering",
+      "de": "Orientierungslauf",
+      "es": "Orientación (deporte)",
+      "fr": "Course d'orientation",
+      "it": "Orienteering",
+      "ja": "オリエンテーリング",
+      "ko": "오리엔티어링",
+      "zh-Hans": "定向運動",
+      "zh-Hant": "定向運動",
+      "pt": "Orientação",
+      "ru": "Спортивное ориентирование",
+      "tr": "Oryantiring",
+      "pl": "Bieg na orientację",
+      "nl": "Oriëntatieloop",
+      "bg": "Спортно ориентиране",
+      "cs": "Orientační běh",
+      "da": "Orientering (sportsgren)",
+      "et": "Orienteerumine",
+      "fi": "Suunnistus",
+      "el": "Αγωνιστικός προσανατολισμός",
+      "he": "ניווט ספורטיבי",
+      "hu": "Tájfutás",
+      "lv": "Orientēšanās sports",
+      "mk": "Спортско ориентирање",
+      "no": "Orientering",
+      "ro": "Orientare (sport)",
+      "sr": "Оријентиринг",
+      "sk": "Orientačný beh",
+      "sv": "Orientering"
     }
   },
   "Q31920": {
@@ -10819,6 +11770,31 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Competitive swimming",
+      "de": "Schwimmsport",
+      "es": "Natación (deporte)",
+      "fr": "Natation sportive",
+      "ja": "競泳",
+      "ko": "수영 (스포츠)",
+      "zh-Hans": "競技游泳",
+      "zh-Hant": "競技游泳",
+      "pt": "Natação pura",
+      "ru": "Плавание",
+      "tr": "Yüzme (spor)",
+      "pl": "Pływanie (sport)",
+      "nl": "Zwemsport",
+      "bg": "Спортно плуване",
+      "cs": "Plavání (sport)",
+      "et": "Ujumine (spordiala)",
+      "fi": "Uintiurheilu",
+      "he": "שחייה תחרותית",
+      "lv": "Peldēšana (sports)",
+      "mk": "Пливање (спорт)",
+      "ro": "Înot sportiv",
+      "sr": "Пливање (спорт)",
+      "sv": "Tävlingssimning"
     }
   },
   "Q32112": {
@@ -11326,6 +12302,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Boxing",
+      "de": "Boxen",
+      "es": "Boxeo",
+      "fr": "Boxe",
+      "it": "Pugilato",
+      "ja": "ボクシング",
+      "ko": "권투",
+      "zh-Hans": "拳击",
+      "zh-Hant": "拳击",
+      "pt": "Boxe",
+      "ru": "Бокс",
+      "tr": "Boks",
+      "pl": "Boks",
+      "nl": "Boksen",
+      "bg": "Бокс",
+      "cs": "Box",
+      "da": "Boksning",
+      "et": "Poks",
+      "fi": "Nyrkkeily",
+      "el": "Πυγμαχία",
+      "he": "אגרוף (ספורט)",
+      "hu": "Ökölvívás",
+      "lv": "Bokss",
+      "mk": "Бокс",
+      "no": "Boksing",
+      "ro": "Box",
+      "sr": "Бокс",
+      "sk": "Box (šport)",
+      "sv": "Boxning",
+      "tl": "Boksing"
     }
   },
   "Q32485": {
@@ -11631,6 +12639,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Modern pentathlon",
+      "de": "Moderner Fünfkampf",
+      "es": "Pentatlón moderno",
+      "fr": "Pentathlon moderne",
+      "it": "Pentathlon moderno",
+      "ja": "近代五種競技",
+      "ko": "근대5종",
+      "zh-Hans": "現代五項",
+      "zh-Hant": "現代五項",
+      "pt": "Pentatlo moderno",
+      "ru": "Современное пятиборье",
+      "tr": "Modern pentatlon",
+      "pl": "Pięciobój nowoczesny",
+      "nl": "Moderne vijfkamp",
+      "bg": "Модерен петобой",
+      "cs": "Moderní pětiboj",
+      "da": "Moderne femkamp",
+      "et": "Moodne viievõistlus",
+      "fi": "Nykyaikainen viisiottelu",
+      "el": "Μοντέρνο πένταθλο",
+      "he": "קרב חמש מודרני",
+      "hu": "Öttusa",
+      "lv": "Modernā pieccīņa",
+      "mk": "Современ петобој",
+      "no": "Moderne femkamp",
+      "ro": "Pentatlon modern",
+      "sr": "Модерни петобој",
+      "sk": "Moderný päťboj",
+      "sv": "Modern femkamp"
     }
   },
   "Q36389": {
@@ -12462,6 +13501,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Taekwondo",
+      "de": "Taekwondo",
+      "es": "Taekwondo",
+      "fr": "Taekwondo",
+      "it": "Taekwondo",
+      "ja": "テコンドー",
+      "ko": "태권도",
+      "zh-Hans": "跆拳道",
+      "zh-Hant": "跆拳道",
+      "pt": "Taekwondo",
+      "ru": "Тхэквондо",
+      "tr": "Tekvando",
+      "pl": "Taekwondo",
+      "nl": "Taekwondo",
+      "bg": "Таекуондо",
+      "cs": "Taekwondo",
+      "da": "Taekwondo",
+      "et": "Taekwondo",
+      "fi": "Taekwondo",
+      "el": "Τάε Κβον Ντο",
+      "he": "טאקוונדו",
+      "hu": "Taekwondo",
+      "lv": "Tekvondo",
+      "mk": "Теквондо",
+      "no": "Taekwondo",
+      "ro": "Taekwondo",
+      "sr": "Tekvondo",
+      "sk": "Taekwondo",
+      "sv": "Taekwondo",
+      "tl": "Taekwondo"
     }
   },
   "Q36908": {
@@ -12874,6 +13945,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Mountaineering",
+      "de": "Bergsteigen",
+      "es": "Montañismo",
+      "fr": "Alpinisme",
+      "it": "Alpinismo",
+      "ja": "登山",
+      "ko": "등산",
+      "zh-Hans": "登山运动",
+      "zh-Hant": "登山运动",
+      "pt": "Alpinismo",
+      "ru": "Альпинизм",
+      "tr": "Alpinizm",
+      "pl": "Alpinizm",
+      "nl": "Alpinisme",
+      "bg": "Алпинизъм",
+      "cs": "Alpinismus",
+      "da": "Bjergbestigning",
+      "et": "Alpinism",
+      "fi": "Vuorikiipeily",
+      "el": "Ορειβασία",
+      "he": "טיפוס הרים",
+      "hu": "Hegymászás",
+      "lv": "Alpīnisms",
+      "mk": "Планинарство",
+      "no": "Alpinklatring",
+      "ro": "Alpinism",
+      "sr": "Планинарење",
+      "sk": "Horolezectvo",
+      "sv": "Alpin klättring",
+      "tl": "Pamumundok"
     }
   },
   "Q38108": {
@@ -13344,6 +14447,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Figure skating",
+      "de": "Eiskunstlauf",
+      "es": "Patinaje artístico sobre hielo",
+      "fr": "Patinage artistique",
+      "it": "Pattinaggio di figura",
+      "ja": "フィギュアスケート",
+      "ko": "피겨스케이팅",
+      "zh-Hans": "花样滑冰",
+      "zh-Hant": "花样滑冰",
+      "pt": "Patinação artística no gelo",
+      "ru": "Фигурное катание",
+      "tr": "Artistik buz pateni",
+      "pl": "Łyżwiarstwo figurowe",
+      "nl": "Kunstschaatsen",
+      "bg": "Фигурно пързаляне",
+      "cs": "Krasobruslení",
+      "da": "Kunstskøjteløb",
+      "et": "Iluuisutamine",
+      "fi": "Taitoluistelu",
+      "el": "Καλλιτεχνική παγοδρομία",
+      "he": "החלקה אמנותית על הקרח",
+      "hu": "Műkorcsolya",
+      "lv": "Daiļslidošana",
+      "mk": "Уметничко лизгање",
+      "no": "Kunstløp",
+      "ro": "Patinaj artistic",
+      "sr": "Уметничко клизање",
+      "sk": "Krasokorčuľovanie",
+      "sv": "Konståkning",
+      "tl": "Masining na paglalayag sa yelo"
     }
   },
   "Q40244": {
@@ -13748,6 +14883,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Marathon",
+      "de": "Marathonlauf",
+      "es": "Maratón",
+      "fr": "Marathon (sport)",
+      "it": "Maratona (atletica leggera)",
+      "ja": "マラソン",
+      "ko": "마라톤",
+      "zh-Hans": "马拉松",
+      "zh-Hant": "马拉松",
+      "pt": "Maratona",
+      "ru": "Марафон",
+      "tr": "Maraton",
+      "pl": "Bieg maratoński",
+      "nl": "Marathon (atletiek)",
+      "bg": "Маратон",
+      "cs": "Maratonský běh",
+      "da": "Maratonløb",
+      "et": "Maraton",
+      "fi": "Maraton",
+      "el": "Μαραθώνιος",
+      "he": "ריצת מרתון",
+      "hu": "Maraton",
+      "lv": "Maratons",
+      "mk": "Маратон",
+      "no": "Maraton",
+      "ro": "Maraton",
+      "sr": "Маратон",
+      "sk": "Maratón (beh)",
+      "sv": "Maraton"
     }
   },
   "Q40561": {
@@ -14119,7 +15285,44 @@
           "name": "Sumo",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "相撲",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Sumo",
+      "de": "Sumō",
+      "es": "Sumo",
+      "fr": "Sumo",
+      "it": "Sumo",
+      "ja": "相撲",
+      "ko": "스모",
+      "zh-Hans": "相撲",
+      "zh-Hant": "相撲",
+      "pt": "Sumô",
+      "ru": "Сумо",
+      "tr": "Sumo",
+      "pl": "Sumo",
+      "nl": "Sumo",
+      "bg": "Сумо",
+      "cs": "Sumó",
+      "da": "Sumo",
+      "et": "Sumo",
+      "fi": "Sumo",
+      "el": "Σούμο",
+      "he": "סומו",
+      "hu": "Szumó",
+      "lv": "Sumo",
+      "mk": "Сумо",
+      "no": "Sumo",
+      "ro": "Sumo",
+      "sr": "Сумо",
+      "sk": "Sumo",
+      "sv": "Sumo"
     }
   },
   "Q41323": {
@@ -14600,6 +15803,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "American football",
+      "de": "American Football",
+      "es": "Fútbol americano",
+      "fr": "Football américain",
+      "it": "Football americano",
+      "ja": "アメリカンフットボール",
+      "ko": "미식축구",
+      "zh-Hans": "美式足球",
+      "zh-Hant": "美式足球",
+      "pt": "Futebol americano",
+      "ru": "Американский футбол",
+      "tr": "Amerikan futbolu",
+      "pl": "Futbol amerykański",
+      "nl": "American football",
+      "bg": "Американски футбол",
+      "cs": "Americký fotbal",
+      "da": "Amerikansk fodbold",
+      "et": "Ameerika jalgpall",
+      "fi": "Amerikkalainen jalkapallo",
+      "el": "Αμερικανικό ποδόσφαιρο",
+      "he": "פוטבול",
+      "hu": "Amerikai futball",
+      "lv": "Amerikāņu futbols",
+      "no": "Amerikansk fotball",
+      "ro": "Fotbal american",
+      "sr": "Амерички фудбал",
+      "sk": "Americký futbal",
+      "sv": "Amerikansk fotboll",
+      "tl": "Amerikanong putbol"
     }
   },
   "Q41466": {
@@ -14982,6 +16216,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ice hockey",
+      "de": "Eishockey",
+      "es": "Hockey sobre hielo",
+      "fr": "Hockey sur glace",
+      "it": "Hockey su ghiaccio",
+      "ja": "アイスホッケー",
+      "ko": "아이스하키",
+      "zh-Hans": "冰球",
+      "zh-Hant": "冰球",
+      "pt": "Hóquei no gelo",
+      "ru": "Хоккей с шайбой",
+      "tr": "Buz hokeyi",
+      "pl": "Hokej na lodzie",
+      "nl": "IJshockey",
+      "bg": "Хокей на лед",
+      "cs": "Lední hokej",
+      "da": "Ishockey",
+      "et": "Jäähoki",
+      "fi": "Jääkiekko",
+      "el": "Χόκεϊ επί πάγου",
+      "he": "הוקי קרח",
+      "hu": "Jégkorong",
+      "lv": "Hokejs",
+      "mk": "Хокеј на мраз",
+      "no": "Ishockey",
+      "ro": "Hochei pe gheață",
+      "sr": "Хокеј на леду",
+      "sk": "Ľadový hokej",
+      "sv": "Ishockey"
     }
   },
   "Q42486": {
@@ -15494,6 +16759,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Wrestling",
+      "de": "Ringen",
+      "es": "Lucha (deporte)",
+      "fr": "Lutte",
+      "it": "Lotta",
+      "ja": "レスリング",
+      "ko": "레슬링",
+      "zh-Hans": "摔跤",
+      "zh-Hant": "摔跤",
+      "pt": "Luta",
+      "ru": "Борьба",
+      "tr": "Güreş",
+      "pl": "Zapasy",
+      "nl": "Worstelen",
+      "bg": "Борба",
+      "cs": "Zápas",
+      "da": "Brydning",
+      "et": "Maadlus",
+      "fi": "Paini",
+      "el": "Πάλη",
+      "he": "היאבקות",
+      "hu": "Birkózás",
+      "lv": "Cīņas sports",
+      "mk": "Борење",
+      "no": "Bryting",
+      "ro": "Lupte",
+      "sr": "Рвање",
+      "sk": "Zápasenie (šport)",
+      "sv": "Brottning",
+      "tl": "Buno"
     }
   },
   "Q43114": {
@@ -15825,6 +17122,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Aikido",
+      "de": "Aikidō",
+      "es": "Aikidō",
+      "fr": "Aïkido",
+      "it": "Aikidō",
+      "ja": "合気道",
+      "ko": "아이키도",
+      "zh-Hans": "合氣道",
+      "zh-Hant": "合氣道",
+      "pt": "Aikido",
+      "ru": "Айкидо",
+      "tr": "Aikido",
+      "pl": "Aikido",
+      "nl": "Aikido",
+      "bg": "Айкидо",
+      "cs": "Aikido",
+      "da": "Aikido",
+      "et": "Aikidō",
+      "fi": "Aikido",
+      "el": "Αϊκίντο",
+      "he": "אייקידו",
+      "hu": "Aikidó",
+      "lv": "Aikido",
+      "mk": "Аикидо",
+      "no": "Aikido",
+      "ro": "Aikidō",
+      "sr": "Аикидо",
+      "sk": "Aikido",
+      "sv": "Aikido",
+      "tl": "Aikido"
     }
   },
   "Q43450": {
@@ -16210,6 +17539,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Gymnastics",
+      "de": "Turnen",
+      "es": "Gimnasia",
+      "fr": "Gymnastique",
+      "it": "Ginnastica",
+      "ja": "体操",
+      "ko": "체조",
+      "zh-Hans": "体操",
+      "zh-Hant": "体操",
+      "pt": "Ginástica",
+      "ru": "Гимнастика",
+      "tr": "Jimnastik",
+      "pl": "Gimnastyka",
+      "nl": "Gymnastiek (sport)",
+      "bg": "Гимнастика",
+      "cs": "Gymnastika",
+      "da": "Gymnastik",
+      "et": "Võimlemine",
+      "fi": "Voimistelu",
+      "el": "Γυμναστική",
+      "he": "התעמלות",
+      "hu": "Torna (sport)",
+      "lv": "Vingrošana",
+      "mk": "Гимнастика",
+      "no": "Gymnastikk",
+      "ro": "Gimnastică",
+      "sr": "Гимнастика",
+      "sk": "Gymnastika",
+      "sv": "Gymnastik",
+      "tl": "Himnastika"
     }
   },
   "Q50776": {
@@ -16523,6 +17884,34 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Australian rules football",
+      "de": "Australian Football",
+      "es": "Fútbol australiano",
+      "fr": "Football australien",
+      "it": "Football australiano",
+      "ja": "オーストラリアンフットボール",
+      "ko": "오스트레일리안 풋볼",
+      "zh-Hans": "澳式足球",
+      "zh-Hant": "澳式足球",
+      "pt": "Futebol australiano",
+      "ru": "Австралийский футбол",
+      "tr": "Avustralya futbolu",
+      "pl": "Futbol australijski",
+      "nl": "Australian football",
+      "bg": "Австралийски футбол",
+      "cs": "Australský fotbal",
+      "da": "Australsk fodbold",
+      "fi": "Australialainen jalkapallo",
+      "el": "Αυστραλιανό ποδόσφαιρο",
+      "he": "פוטבול אוסטרלי",
+      "hu": "Ausztrál futball",
+      "lv": "Austrāliešu futbols",
+      "no": "Australsk fotball",
+      "sr": "Аустралијски фудбал",
+      "sk": "Austrálsky futbal",
+      "sv": "Australisk fotboll"
     }
   },
   "Q53121": {
@@ -16829,6 +18218,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cycling",
+      "de": "Fahrradfahren",
+      "es": "Ciclismo",
+      "fr": "Cyclisme",
+      "it": "Ciclismo",
+      "ja": "サイクリング",
+      "ko": "자전거 타기",
+      "zh-Hans": "骑车",
+      "zh-Hant": "骑车",
+      "pt": "Ciclismo",
+      "ru": "Езда на велосипеде",
+      "tr": "Bisiklet (spor)",
+      "pl": "Jazda na rowerze",
+      "nl": "Fietsen",
+      "bg": "Колоездене",
+      "cs": "Cyklistika",
+      "da": "Cykling",
+      "et": "Jalgrattasõit",
+      "fi": "Pyöräily",
+      "el": "Ποδηλασία",
+      "he": "רכיבה על אופניים",
+      "hu": "Kerékpározás",
+      "lv": "Riteņbraukšana",
+      "mk": "Велосипедизам",
+      "no": "Sykling",
+      "ro": "Ciclism",
+      "sr": "Бициклизам",
+      "sk": "Cyklistika",
+      "sv": "Cykling"
     }
   },
   "Q57589": {
@@ -16991,6 +18411,28 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Dragon boat",
+      "de": "Drachenboot",
+      "es": "Barco dragón",
+      "fr": "Bateau-dragon (pirogue)",
+      "it": "Dragonboat",
+      "ja": "ドラゴンボート",
+      "ko": "드래곤보트",
+      "zh-Hans": "龍舟",
+      "zh-Hant": "龍舟",
+      "pt": "Barco-dragão",
+      "ru": "Дракон (лодка)",
+      "tr": "Dragon teknesi",
+      "pl": "Smocze łodzie",
+      "nl": "Drakenboot",
+      "cs": "Dračí loď",
+      "he": "סירת דרקון",
+      "hu": "Sárkányhajó",
+      "no": "Dragebåt",
+      "sk": "Dračia loď",
+      "sv": "Drakbåt"
     }
   },
   "Q61065": {
@@ -17335,6 +18777,28 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Aquatic sports",
+      "de": "Wassersport",
+      "es": "Anexo:Deportes acuáticos",
+      "fr": "Sports nautiques",
+      "it": "Sport acquatici",
+      "ja": "ウォータースポーツ",
+      "ko": "수상 스포츠",
+      "zh-Hans": "水類運動",
+      "zh-Hant": "水類運動",
+      "pt": "Desporto aquático",
+      "tr": "Su sporları",
+      "pl": "Sporty wodne",
+      "nl": "Watersport",
+      "cs": "Seznam vodních sportů",
+      "da": "Vandsport",
+      "el": "Υγρός στίβος",
+      "he": "ספורט ימי",
+      "no": "Vannsport",
+      "ro": "Sport nautic",
+      "sv": "Vattensport"
     }
   },
   "Q61465": {
@@ -17680,6 +19144,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Rhythmic gymnastics",
+      "de": "Rhythmische Sportgymnastik",
+      "es": "Gimnasia rítmica",
+      "fr": "Gymnastique rythmique",
+      "it": "Ginnastica ritmica",
+      "ja": "新体操",
+      "ko": "리듬 체조",
+      "zh-Hans": "艺术体操",
+      "zh-Hant": "艺术体操",
+      "pt": "Ginástica rítmica",
+      "ru": "Художественная гимнастика",
+      "tr": "Ritmik jimnastik",
+      "pl": "Gimnastyka artystyczna",
+      "nl": "Ritmische gymnastiek",
+      "bg": "Художествена гимнастика",
+      "cs": "Moderní gymnastika",
+      "da": "Rytmisk sportsgymnastik",
+      "et": "Iluvõimlemine",
+      "fi": "Rytminen voimistelu",
+      "el": "Ρυθμική γυμναστική",
+      "he": "התעמלות אמנותית",
+      "hu": "Ritmikus gimnasztika",
+      "lv": "Mākslas vingrošana",
+      "mk": "Ритмичка гимнастика",
+      "no": "Rytmisk gymnastikk",
+      "ro": "Gimnastică ritmică",
+      "sr": "Ритмичка гимнастика",
+      "sk": "Moderná gymnastika",
+      "sv": "Rytmisk gymnastik"
     }
   },
   "Q74542": {
@@ -17828,6 +19323,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para alpine skiing",
+      "de": "Krückenskifahren",
+      "es": "Esquí alpino adaptado",
+      "fr": "Ski alpin handisport",
+      "it": "Sci alpino paralimpico",
+      "ja": "パラリンピックのアルペンスキー",
+      "zh-Hans": "残疾人高山滑雪",
+      "zh-Hant": "残疾人高山滑雪",
+      "pt": "Esqui alpino paralímpico",
+      "et": "Paramäesuusatamine"
     }
   },
   "Q82232": {
@@ -17931,6 +19438,17 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para cross-country skiing",
+      "de": "Langlaufschlitten",
+      "es": "Esquí de fondo adaptado",
+      "it": "Sci di fondo paralimpico",
+      "ja": "パラリンピックのクロスカントリースキー",
+      "nl": "Langlaufen op de Paralympische Winterspelen",
+      "et": "Paramurdmaasuusatamine",
+      "fi": "Paramaastohiihto",
+      "no": "Paralangrenn"
     }
   },
   "Q83462": {
@@ -18433,6 +19951,36 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Olympic weightlifting",
+      "de": "Gewichtheben",
+      "es": "Halterofilia",
+      "fr": "Haltérophilie",
+      "it": "Sollevamento pesi",
+      "ja": "重量挙げ",
+      "ko": "역도",
+      "zh-Hans": "举重",
+      "zh-Hant": "举重",
+      "pt": "Halterofilismo",
+      "ru": "Тяжёлая атлетика",
+      "tr": "Halter",
+      "pl": "Podnoszenie ciężarów",
+      "nl": "Gewichtheffen",
+      "bg": "Вдигане на тежести",
+      "cs": "Vzpírání",
+      "da": "Vægtløftning",
+      "et": "Tõstesport",
+      "fi": "Painonnosto",
+      "el": "Άρση βαρών",
+      "he": "הרמת משקולות",
+      "hu": "Súlyemelés",
+      "lv": "Svarcelšana",
+      "no": "Vektløfting",
+      "ro": "Haltere",
+      "sr": "Дизање тегова",
+      "sk": "Vzpieranie",
+      "sv": "Tyngdlyftning"
     }
   },
   "Q102843": {
@@ -18833,6 +20381,35 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Tug of war",
+      "de": "Tauziehen",
+      "es": "Juego de la soga",
+      "fr": "Tir à la corde",
+      "it": "Tiro alla fune",
+      "ja": "綱引き",
+      "ko": "줄다리기",
+      "zh-Hans": "拔河",
+      "zh-Hant": "拔河",
+      "pt": "Cabo de guerra",
+      "ru": "Перетягивание каната",
+      "tr": "Halat çekme",
+      "pl": "Przeciąganie liny",
+      "nl": "Touwtrekken",
+      "cs": "Přetahování lanem",
+      "da": "Tovtrækning",
+      "et": "Köievedu",
+      "fi": "Köydenveto",
+      "el": "Διελκυστίνδα",
+      "he": "משיכת חבל",
+      "hu": "Kötélhúzás",
+      "lv": "Virves vilkšana",
+      "no": "Tautrekking",
+      "ro": "Lupta cu odgonul",
+      "sr": "Надвлачење конопца",
+      "sk": "Preťahovanie lanom",
+      "sv": "Dragkamp"
     }
   },
   "Q106500": {
@@ -19125,6 +20702,35 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sambo (martial art)",
+      "de": "Sambo (Kampfsport)",
+      "es": "Sambo",
+      "fr": "Sambo",
+      "it": "Sambo",
+      "ja": "サンボ (格闘技)",
+      "ko": "삼보 (무술)",
+      "zh-Hans": "桑搏",
+      "zh-Hant": "桑搏",
+      "pt": "Sambo",
+      "ru": "Самбо",
+      "tr": "Sambo",
+      "pl": "Sambo (sztuka walki)",
+      "nl": "Sambo",
+      "bg": "Самбо",
+      "cs": "Sambo",
+      "da": "Sambobrydning",
+      "et": "Sambo",
+      "fi": "Sambo",
+      "he": "סמבו (אמנות לחימה)",
+      "hu": "Szambó",
+      "lv": "Sambo",
+      "no": "Sambo (kampsport)",
+      "ro": "Sambo",
+      "sr": "Самбо",
+      "sk": "Sambo (bojový šport)",
+      "sv": "Sambo (kampsport)"
     }
   },
   "Q108429": {
@@ -19554,6 +21160,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Archery",
+      "de": "Bogenschießen",
+      "es": "Tiro con arco",
+      "fr": "Tir à l'arc",
+      "it": "Tiro con l'arco",
+      "ja": "アーチェリー (弓術)",
+      "ko": "궁술",
+      "zh-Hans": "射箭",
+      "zh-Hant": "射箭",
+      "pt": "Arqueria",
+      "ru": "Стрельба из лука",
+      "tr": "Okçuluk",
+      "pl": "Łucznictwo",
+      "nl": "Boogschieten",
+      "bg": "Стрелба с лък",
+      "cs": "Lukostřelba",
+      "da": "Bueskydning",
+      "et": "Vibusport",
+      "fi": "Jousiammunta",
+      "el": "Τοξοβολία",
+      "he": "קשתות",
+      "hu": "Íjászat",
+      "lv": "Loka šaušana",
+      "mk": "Стреличарство",
+      "no": "Bueskyting",
+      "ro": "Tir cu arcul",
+      "sr": "Стреличарство",
+      "sk": "Lukostreľba",
+      "sv": "Bågskytte",
+      "tl": "Pamamana"
     }
   },
   "Q114466": {
@@ -20128,6 +21766,35 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Mixed martial arts",
+      "de": "Mixed Martial Arts",
+      "es": "Artes marciales mixtas",
+      "fr": "Arts martiaux mixtes",
+      "it": "Arti marziali miste",
+      "ja": "総合格闘技",
+      "ko": "종합격투기",
+      "zh-Hans": "综合格斗",
+      "zh-Hant": "综合格斗",
+      "pt": "Artes marciais mistas",
+      "ru": "Смешанные боевые искусства",
+      "tr": "Karma dövüş sanatları",
+      "pl": "Mieszane sztuki walki",
+      "nl": "Mixed martial arts",
+      "bg": "Смесени бойни изкуства",
+      "cs": "Smíšená bojová umění",
+      "da": "MMA (kampsport)",
+      "et": "Sportlik vabavõitlus",
+      "fi": "Vapaaottelu",
+      "el": "Μεικτές πολεμικές τέχνες",
+      "he": "אמנויות לחימה משולבות",
+      "hu": "MMA (küzdősport)",
+      "lv": "Jauktā cīņas māksla",
+      "no": "Mixed martial arts",
+      "sr": "Мешовите борилачке вештине",
+      "sk": "Zmiešané bojové umenia",
+      "sv": "Mixed martial arts"
     }
   },
   "Q120931": {
@@ -20652,6 +22319,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Muay Thai",
+      "de": "Muay Thai",
+      "es": "Muay thai",
+      "fr": "Muay-thaï",
+      "it": "Muay thai",
+      "ja": "ムエタイ",
+      "ko": "무에타이",
+      "zh-Hans": "泰拳",
+      "zh-Hant": "泰拳",
+      "pt": "Muay thai",
+      "ru": "Тайский бокс",
+      "tr": "Muaythai",
+      "pl": "Boks tajski",
+      "nl": "Thaiboksen",
+      "bg": "Муай-тай",
+      "cs": "Muay Thai",
+      "da": "Thaiboksning",
+      "et": "Muay Thai",
+      "fi": "Thainyrkkeily",
+      "el": "Μουάι Τάι",
+      "he": "אגרוף תאילנדי",
+      "hu": "Thai boksz",
+      "lv": "Taizemiešu bokss",
+      "no": "Muay thai",
+      "ro": "Muay Thai",
+      "sr": "Тајландски бокс",
+      "sk": "Thajský box",
+      "sv": "Thaiboxning"
     }
   },
   "Q124100": {
@@ -21278,6 +22975,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Bodybuilding",
+      "de": "Bodybuilding",
+      "es": "Culturismo",
+      "fr": "Culturisme",
+      "it": "Culturismo",
+      "ja": "ボディビル",
+      "ko": "보디빌딩",
+      "zh-Hans": "健美",
+      "zh-Hant": "健美",
+      "pt": "Fisiculturismo",
+      "ru": "Культуризм",
+      "tr": "Vücut geliştirme",
+      "pl": "Kulturystyka",
+      "nl": "Bodybuilding",
+      "bg": "Културизъм",
+      "cs": "Kulturistika",
+      "da": "Bodybuilding",
+      "et": "Kulturism",
+      "fi": "Kehonrakennus",
+      "el": "Σωματοδόμηση",
+      "he": "פיתוח גוף",
+      "hu": "Testépítés",
+      "lv": "Kultūrisms",
+      "mk": "Телоградба",
+      "no": "Kroppsbygging",
+      "ro": "Culturism",
+      "sr": "Бодибилдинг",
+      "sk": "Kulturistika",
+      "sv": "Kroppsbyggning",
+      "tl": "Paghuhubog ng katawan"
     }
   },
   "Q130949": {
@@ -21630,6 +23359,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Skiing",
+      "de": "Skifahren",
+      "es": "Esquí",
+      "fr": "Ski",
+      "it": "Sci",
+      "ja": "スキー",
+      "ko": "스키",
+      "zh-Hans": "滑雪",
+      "zh-Hant": "滑雪",
+      "pt": "Esqui",
+      "ru": "Лыжный спорт",
+      "tr": "Kayak",
+      "pl": "Narciarstwo",
+      "nl": "Skiën",
+      "bg": "Ски спорт",
+      "cs": "Lyžování",
+      "da": "Skisport",
+      "et": "Suusasport",
+      "fi": "Hiihto",
+      "el": "Χιονοδρομία",
+      "he": "סקי",
+      "hu": "Síelés",
+      "lv": "Slēpošana",
+      "mk": "Скијање",
+      "no": "Skiidrett",
+      "ro": "Schi",
+      "sr": "Скијање",
+      "sk": "Lyžovanie",
+      "sv": "Skidsport"
     }
   },
   "Q131689": {
@@ -21984,6 +23744,35 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Frisbee",
+      "de": "Frisbee",
+      "es": "Frisbee",
+      "fr": "Frisbee",
+      "it": "Frisbee",
+      "ja": "フライングディスク",
+      "ko": "원반 장난감",
+      "zh-Hans": "飛盤",
+      "zh-Hant": "飛盤",
+      "pt": "Frisbee",
+      "ru": "Летающий диск",
+      "tr": "Frizbi",
+      "pl": "Frisbee",
+      "nl": "Frisbee",
+      "bg": "Летящ диск",
+      "cs": "Frisbee",
+      "da": "Frisbee",
+      "et": "Frisbi",
+      "fi": "Liitokiekko",
+      "el": "Φρίσμπι",
+      "he": "פריזבי",
+      "mk": "Фризби",
+      "no": "Frisbee",
+      "ro": "Frisbee",
+      "sr": "Frizbi",
+      "sk": "Frisbee",
+      "sv": "Frisbee"
     }
   },
   "Q133201": {
@@ -22270,6 +24059,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Squash (sport)",
+      "de": "Squash",
+      "es": "Squash",
+      "fr": "Squash",
+      "it": "Squash",
+      "ja": "スカッシュ (スポーツ)",
+      "ko": "스쿼시",
+      "zh-Hans": "壁球",
+      "zh-Hant": "壁球",
+      "pt": "Squash",
+      "ru": "Сквош",
+      "tr": "Squash",
+      "pl": "Squash",
+      "nl": "Squash",
+      "bg": "Скуош",
+      "cs": "Squash",
+      "da": "Squash",
+      "et": "Squash",
+      "fi": "Squash",
+      "el": "Τοιχοσφαίριση",
+      "he": "סקווש",
+      "hu": "Fallabda",
+      "lv": "Skvošs",
+      "mk": "Сквош",
+      "no": "Squash (sport)",
+      "ro": "Squash",
+      "sr": "Skvoš",
+      "sk": "Squash",
+      "sv": "Squash (sport)"
     }
   },
   "Q134211": {
@@ -22565,6 +24385,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Polo",
+      "de": "Polo (Sport)",
+      "es": "Polo (deporte)",
+      "fr": "Polo",
+      "it": "Polo (sport)",
+      "ja": "ポロ",
+      "ko": "폴로",
+      "zh-Hans": "马球",
+      "zh-Hant": "马球",
+      "pt": "Polo (esporte)",
+      "ru": "Поло",
+      "tr": "Polo",
+      "pl": "Polo (sport)",
+      "nl": "Polo (sport)",
+      "bg": "Поло",
+      "cs": "Pólo",
+      "da": "Polo",
+      "et": "Polo",
+      "fi": "Poolo",
+      "el": "Πόλο με άλογα",
+      "he": "פולו",
+      "hu": "Lovaspóló",
+      "lv": "Polo",
+      "mk": "Поло",
+      "no": "Polo",
+      "ro": "Polo călare",
+      "sr": "Поло",
+      "sk": "Jazdecké pólo",
+      "sv": "Hästpolo"
     }
   },
   "Q136851": {
@@ -22812,6 +24663,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Curling",
+      "de": "Curling",
+      "es": "Curling",
+      "fr": "Curling",
+      "it": "Curling",
+      "ja": "カーリング",
+      "ko": "컬링",
+      "zh-Hans": "冰壺",
+      "zh-Hant": "冰壺",
+      "pt": "Curling",
+      "ru": "Кёрлинг",
+      "tr": "Körling",
+      "pl": "Curling",
+      "nl": "Curling",
+      "bg": "Кърлинг",
+      "cs": "Curling",
+      "da": "Curling",
+      "et": "Jääkeegel",
+      "fi": "Curling",
+      "el": "Κέρλινγκ",
+      "he": "קרלינג",
+      "hu": "Curling",
+      "lv": "Kērlings",
+      "mk": "Карлинг",
+      "no": "Curling",
+      "ro": "Curling",
+      "sr": "Карлинг",
+      "sk": "Curling",
+      "sv": "Curling"
     }
   },
   "Q148636": {
@@ -23122,6 +25004,30 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Kabaddi",
+      "de": "Kabaddi",
+      "es": "Kabaddi",
+      "fr": "Kabaddi",
+      "it": "Kabaddi",
+      "ja": "カバディ",
+      "ko": "카바디",
+      "zh-Hans": "卡巴迪",
+      "zh-Hant": "卡巴迪",
+      "pt": "Kabaddi",
+      "ru": "Кабадди",
+      "tr": "Kabaddi",
+      "pl": "Kabaddi",
+      "nl": "Kabaddi",
+      "cs": "Kabadi",
+      "da": "Kabaddi",
+      "fi": "Kabaddi",
+      "he": "קבאדי",
+      "no": "Kabaddi",
+      "sr": "Кабади",
+      "sk": "Kabaddi",
+      "sv": "Kabaddi"
     }
   },
   "Q159354": {
@@ -23546,6 +25452,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Rowing (sport)",
+      "de": "Rennrudern",
+      "es": "Remo (deporte)",
+      "fr": "Aviron (sport)",
+      "it": "Canottaggio",
+      "ja": "ローイング競技",
+      "ko": "조정 (스포츠)",
+      "zh-Hans": "赛艇",
+      "zh-Hant": "赛艇",
+      "pt": "Remo",
+      "ru": "Академическая гребля",
+      "tr": "Kürek (spor)",
+      "pl": "Wioślarstwo",
+      "nl": "Roeien (sport)",
+      "bg": "Академично гребане",
+      "cs": "Veslování",
+      "da": "Kaproning",
+      "et": "Sõudmine",
+      "fi": "Olympialuokkien soutu",
+      "el": "Κωπηλασία",
+      "he": "חתירה (ספורט)",
+      "hu": "Evezés",
+      "lv": "Akadēmiskā airēšana",
+      "mk": "Веслање",
+      "ro": "Canotaj",
+      "sr": "Веслање (спорт)",
+      "sk": "Veslovanie",
+      "sv": "Rodd"
     }
   },
   "Q159992": {
@@ -24024,6 +25960,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Surfing",
+      "de": "Wellenreiten",
+      "es": "Surf",
+      "fr": "Surf",
+      "it": "Surf",
+      "ja": "サーフィン",
+      "ko": "서핑",
+      "zh-Hans": "衝浪",
+      "zh-Hant": "衝浪",
+      "pt": "Surfe",
+      "ru": "Сёрфинг",
+      "tr": "Sörf",
+      "pl": "Surfing",
+      "nl": "Surfen",
+      "bg": "Сърфиране",
+      "cs": "Surfing",
+      "da": "Surfing",
+      "et": "Surfamine",
+      "fi": "Lainelautailu",
+      "el": "Σέρφινγκ",
+      "he": "גלישת גלים",
+      "hu": "Hullámlovaglás",
+      "lv": "Sērfings",
+      "mk": "Сурфање",
+      "no": "Surfing",
+      "ro": "Surfing",
+      "sr": "Surfovanje",
+      "sk": "Surfing (šport)",
+      "sv": "Surfing",
+      "tl": "Pagsusurp"
     }
   },
   "Q163770": {
@@ -24873,6 +26841,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Jujutsu",
+      "de": "Jiu Jitsu",
+      "es": "Jūjutsu",
+      "fr": "Ju-jitsu",
+      "it": "Jujutsu",
+      "ja": "柔術",
+      "ko": "유술",
+      "zh-Hans": "柔術",
+      "zh-Hant": "柔術",
+      "pt": "Jiu-jítsu",
+      "ru": "Джиу-джитсу",
+      "tr": "Jujutsu",
+      "pl": "Ju-jitsu",
+      "nl": "Jiujitsu",
+      "bg": "Жиу-жицу",
+      "cs": "Ju-jitsu",
+      "da": "Ju-jutsu",
+      "et": "Jūjutsu",
+      "fi": "Jujutsu",
+      "el": "Ζίου ζίτσου",
+      "he": "ג'ו ג'יטסו",
+      "hu": "Dzsúdzsucu",
+      "lv": "Džiudžitss",
+      "mk": "Џиу-џицу",
+      "no": "Jiu-jitsu",
+      "ro": "Jujutsu",
+      "sr": "Џијуџицу",
+      "sk": "Džiu-džicu",
+      "sv": "Jujutsu",
+      "tl": "Jiujitsu"
     }
   },
   "Q165704": {
@@ -25187,6 +27187,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "High jump",
+      "de": "Hochsprung",
+      "es": "Salto de altura",
+      "fr": "Saut en hauteur",
+      "it": "Salto in alto",
+      "ja": "走高跳",
+      "ko": "높이뛰기",
+      "zh-Hans": "跳高",
+      "zh-Hant": "跳高",
+      "pt": "Salto em altura",
+      "ru": "Прыжок в высоту",
+      "tr": "Yüksek atlama",
+      "pl": "Skok wzwyż",
+      "nl": "Hoogspringen",
+      "bg": "Скок на височина",
+      "cs": "Skok do výšky",
+      "da": "Højdespring (atletik)",
+      "et": "Kõrgushüpe",
+      "fi": "Korkeushyppy",
+      "el": "Άλμα εις ύψος",
+      "he": "קפיצה לגובה",
+      "hu": "Magasugrás",
+      "lv": "Augstlēkšana",
+      "mk": "Скок во височина",
+      "no": "Høydehopp",
+      "ro": "Săritura în înălțime",
+      "sr": "Скок увис",
+      "sk": "Skok do výšky",
+      "sv": "Höjdhopp"
     }
   },
   "Q166788": {
@@ -25550,6 +27581,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Biathlon",
+      "de": "Biathlon",
+      "es": "Biatlón",
+      "fr": "Biathlon",
+      "it": "Biathlon",
+      "ja": "バイアスロン",
+      "ko": "바이애슬론",
+      "zh-Hans": "冬季兩項",
+      "zh-Hant": "冬季兩項",
+      "pt": "Biatlo",
+      "ru": "Биатлон",
+      "tr": "Biatlon",
+      "pl": "Biathlon",
+      "nl": "Biatlon",
+      "bg": "Биатлон",
+      "cs": "Biatlon",
+      "da": "Skiskydning",
+      "et": "Laskesuusatamine",
+      "fi": "Ampumahiihto",
+      "el": "Δίαθλο",
+      "he": "ביאתלון",
+      "hu": "Biatlon",
+      "lv": "Biatlons",
+      "mk": "Биатлон",
+      "no": "Skiskyting",
+      "ro": "Biatlon",
+      "sr": "Biatlon",
+      "sk": "Biatlon",
+      "sv": "Skidskytte"
     }
   },
   "Q169737": {
@@ -26190,6 +28252,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Breakdancing",
+      "de": "Breakdance",
+      "es": "Breakdance",
+      "fr": "Breakdance",
+      "it": "Break dance",
+      "ja": "ブレイクダンス",
+      "ko": "브레이크댄스",
+      "zh-Hans": "霹雳舞",
+      "zh-Hant": "霹雳舞",
+      "pt": "Breakdance",
+      "ru": "Брейк-данс",
+      "tr": "Breakdance",
+      "pl": "Breakdance",
+      "nl": "Breakdance",
+      "bg": "Брейк данс",
+      "cs": "Breakdance",
+      "da": "Breakdance",
+      "et": "Breiktants",
+      "fi": "Breakdance",
+      "el": "Break dance",
+      "he": "ברייקדאנס",
+      "hu": "Breaktánc",
+      "lv": "Breiks",
+      "no": "Breakdance",
+      "ro": "Breakdance",
+      "sr": "Брејкденс",
+      "sk": "Break dance",
+      "sv": "Breakdance"
     }
   },
   "Q171038": {
@@ -26523,6 +28615,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Softball",
+      "de": "Softball",
+      "es": "Sóftbol",
+      "fr": "Softball",
+      "it": "Softball",
+      "ja": "ソフトボール",
+      "ko": "소프트볼",
+      "zh-Hans": "壘球",
+      "zh-Hant": "壘球",
+      "pt": "Softbol",
+      "ru": "Софтбол",
+      "tr": "Softbol",
+      "pl": "Softball",
+      "nl": "Softbal",
+      "bg": "Софтбол",
+      "cs": "Softball",
+      "da": "Softball",
+      "et": "Pehmepall",
+      "fi": "Softball",
+      "el": "Ελαφροσφαίριση",
+      "he": "סופטבול",
+      "hu": "Softball",
+      "lv": "Softbols",
+      "mk": "Софтбол",
+      "no": "Softball",
+      "ro": "Softball",
+      "sr": "Софтбол",
+      "sk": "Softbal",
+      "sv": "Softboll"
     }
   },
   "Q171401": {
@@ -26947,6 +29070,35 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Futsal",
+      "de": "Futsal",
+      "es": "Fútbol sala",
+      "fr": "Futsal",
+      "it": "Calcio a 5",
+      "ja": "フットサル",
+      "ko": "풋살",
+      "zh-Hans": "室内五人制足球",
+      "zh-Hant": "室内五人制足球",
+      "pt": "Futsal",
+      "ru": "Футзал",
+      "tr": "Futsal",
+      "pl": "Futsal",
+      "nl": "Zaalvoetbal",
+      "bg": "Футзал",
+      "cs": "Futsal",
+      "da": "Futsal",
+      "fi": "Futsal",
+      "el": "Ποδόσφαιρο σάλας",
+      "he": "קטרגל",
+      "hu": "Futsal",
+      "lv": "Telpu futbols",
+      "no": "Futsal",
+      "ro": "Futsal",
+      "sr": "Футсал",
+      "sk": "Futsal (FIFA)",
+      "sv": "Futsal"
     }
   },
   "Q172809": {
@@ -27294,6 +29446,34 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Tenpin bowling",
+      "de": "Bowling",
+      "es": "Bowling",
+      "fr": "Bowling",
+      "it": "Bowling",
+      "ja": "ボウリング",
+      "ko": "텐핀볼링",
+      "zh-Hans": "保齡球",
+      "zh-Hant": "保齡球",
+      "pt": "Boliche",
+      "ru": "Боулинг",
+      "pl": "Bowling",
+      "nl": "Bowlen",
+      "bg": "Боулинг",
+      "cs": "Bowling",
+      "da": "Bowling",
+      "et": "Bowling",
+      "fi": "Keilailu",
+      "he": "כדורת",
+      "hu": "Bowling",
+      "lv": "Boulings",
+      "no": "Bowling",
+      "ro": "Bowling",
+      "sr": "Kuglanje na deset čunjeva",
+      "sk": "Bowling",
+      "sv": "Bowling"
     }
   },
   "Q177275": {
@@ -27687,6 +29867,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Bobsleigh",
+      "de": "Bobsport",
+      "es": "Bobsleigh",
+      "fr": "Bobsleigh",
+      "it": "Bob",
+      "ja": "ボブスレー",
+      "ko": "봅슬레이",
+      "zh-Hans": "雪车",
+      "zh-Hant": "雪车",
+      "pt": "Bobsleigh",
+      "ru": "Бобслей",
+      "tr": "Bobsled",
+      "pl": "Bobsleje",
+      "nl": "Bobsleeën",
+      "bg": "Бобслей",
+      "cs": "Boby",
+      "da": "Bobslæde",
+      "et": "Bobisõit",
+      "fi": "Rattikelkkailu",
+      "el": "Μπόμπσλεϊ",
+      "he": "מזחלות (ספורט חורף)",
+      "hu": "Bob (sport)",
+      "lv": "Bobslejs",
+      "mk": "Боб",
+      "no": "Bobsleigh",
+      "ro": "Bob",
+      "sr": "Боб",
+      "sk": "Boby",
+      "sv": "Bob (sport)",
+      "tl": "Bobsley"
     }
   },
   "Q178131": {
@@ -28087,7 +30299,45 @@
           "name": "snöbräda",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "snowboard",
+          "pref": true
+        },
+        {
+          "name": "snowboarding",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Snowboarding",
+      "es": "Snowboard",
+      "fr": "Snowboard",
+      "it": "Snowboard",
+      "ja": "スノーボード",
+      "ko": "스노보드",
+      "zh-Hans": "單板滑雪",
+      "zh-Hant": "單板滑雪",
+      "pt": "Snowboard",
+      "ru": "Сноуборд (вид спорта)",
+      "tr": "Snowboard",
+      "pl": "Snowboarding",
+      "nl": "Snowboarden",
+      "cs": "Snowboarding",
+      "da": "Snowboarding",
+      "et": "Lumelauasõit",
+      "fi": "Lumilautailu",
+      "el": "Χιονοσανίδα",
+      "he": "גלישת שלג",
+      "hu": "Snowboard",
+      "lv": "Snovbords",
+      "mk": "Скијање на даска",
+      "no": "Snøbrett",
+      "sr": "Сноубординг",
+      "sk": "Snoubording",
+      "sv": "Snowboard"
     }
   },
   "Q178678": {
@@ -28477,6 +30727,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Kickboxing",
+      "de": "Kickboxen",
+      "es": "Kick boxing",
+      "fr": "Kick-boxing",
+      "it": "Kickboxing",
+      "ja": "キックボクシング",
+      "ko": "킥복싱",
+      "zh-Hans": "踢拳",
+      "zh-Hant": "踢拳",
+      "pt": "Kickboxing",
+      "ru": "Кикбоксинг",
+      "tr": "Kick boks",
+      "pl": "Kick-boxing",
+      "nl": "Kickboksen",
+      "bg": "Кикбокс",
+      "cs": "Kickbox",
+      "da": "Kickboxing",
+      "et": "Kikkpoks",
+      "fi": "Potkunyrkkeily",
+      "el": "Κικ μπόξινγκ",
+      "he": "קיקבוקס",
+      "hu": "Kick-box",
+      "lv": "Kikbokss",
+      "no": "Kickboksing",
+      "ro": "Kickboxing",
+      "sr": "Кик-бокс",
+      "sk": "Americký kickbox",
+      "sv": "Kickboxning"
     }
   },
   "Q179687": {
@@ -28897,6 +31177,35 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cross-country skiing (sport)",
+      "de": "Skilanglauf",
+      "es": "Esquí de fondo",
+      "fr": "Ski de fond",
+      "it": "Sci di fondo",
+      "ja": "クロスカントリースキー",
+      "ko": "크로스컨트리 스키",
+      "zh-Hans": "越野滑雪",
+      "zh-Hant": "越野滑雪",
+      "pt": "Esqui de fundo",
+      "ru": "Лыжные гонки",
+      "tr": "Kayaklı koşu",
+      "pl": "Biegi narciarskie",
+      "nl": "Langlaufen",
+      "bg": "Ски бягане",
+      "cs": "Běh na lyžích",
+      "da": "Langrend",
+      "et": "Murdmaasuusatamine",
+      "he": "סקי למרחקים",
+      "hu": "Sífutás",
+      "lv": "Distanču slēpošana",
+      "mk": "Скијачко трчање",
+      "no": "Langrenn",
+      "ro": "Schi fond",
+      "sr": "Такмичарско скијашко трчање",
+      "sk": "Bežecké lyžovanie",
+      "sv": "Längdåkning"
     }
   },
   "Q180692": {
@@ -29364,6 +31673,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Synchronised swimming",
+      "de": "Synchronschwimmen",
+      "es": "Natación artística",
+      "fr": "Natation synchronisée",
+      "it": "Nuoto artistico",
+      "ja": "アーティスティックスイミング",
+      "ko": "아티스틱스위밍",
+      "zh-Hans": "花样游泳",
+      "zh-Hant": "花样游泳",
+      "pt": "Natação artística",
+      "ru": "Синхронное плавание",
+      "tr": "Artistik yüzme",
+      "pl": "Pływanie synchroniczne",
+      "nl": "Synchroonzwemmen",
+      "bg": "Синхронно плуване",
+      "cs": "Synchronizované plavání",
+      "da": "Kunstsvømning",
+      "et": "Kujundujumine",
+      "fi": "Taitouinti",
+      "el": "Καλλιτεχνική κολύμβηση",
+      "he": "שחייה אמנותית",
+      "hu": "Szinkronúszás",
+      "lv": "Mākslinieciskā peldēšana",
+      "mk": "Синхронизирано пливање",
+      "no": "Synkronsvømming",
+      "ro": "Înot sincron",
+      "sr": "Синхроно пливање",
+      "sk": "Synchronizované plávanie",
+      "sv": "Konstsim"
     }
   },
   "Q180935": {
@@ -29700,6 +32040,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Shot put",
+      "de": "Kugelstoßen",
+      "es": "Lanzamiento de bala",
+      "fr": "Lancer du poids",
+      "it": "Getto del peso",
+      "ja": "砲丸投",
+      "ko": "포환던지기",
+      "zh-Hans": "铅球",
+      "zh-Hant": "铅球",
+      "pt": "Arremesso de peso",
+      "ru": "Толкание ядра",
+      "tr": "Gülle atma",
+      "pl": "Pchnięcie kulą",
+      "nl": "Kogelstoten",
+      "bg": "Тласкане на гюле",
+      "cs": "Vrh koulí",
+      "da": "Kuglestød (atletik)",
+      "et": "Kuulitõuge",
+      "fi": "Kuulantyöntö",
+      "el": "Σφαιροβολία",
+      "he": "הדיפת כדור ברזל",
+      "hu": "Súlylökés",
+      "lv": "Lodes grūšana",
+      "mk": "Фрлање ѓуле",
+      "no": "Kulestøt",
+      "ro": "Aruncarea greutății",
+      "sr": "Бацање кугле",
+      "sk": "Vrh guľou",
+      "sv": "Kulstötning"
     }
   },
   "Q183018": {
@@ -30046,6 +32417,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Bandy",
+      "de": "Bandy (Sport)",
+      "es": "Bandy",
+      "fr": "Bandy",
+      "it": "Bandy",
+      "ja": "バンディ",
+      "ko": "밴디",
+      "zh-Hans": "班迪球",
+      "zh-Hant": "班迪球",
+      "pt": "Bandy",
+      "ru": "Хоккей с мячом",
+      "tr": "Bandy",
+      "pl": "Bandy",
+      "nl": "Bandy",
+      "bg": "Банди",
+      "cs": "Bandy",
+      "da": "Bandy",
+      "et": "Jääpall",
+      "fi": "Jääpallo",
+      "el": "Μπάντι",
+      "he": "בנדי",
+      "hu": "Jéglabda",
+      "lv": "Bendijs",
+      "mk": "Бенди",
+      "no": "Bandy",
+      "ro": "Bandy",
+      "sr": "Bendi",
+      "sk": "Bandyhokej",
+      "sv": "Bandy"
     }
   },
   "Q184865": {
@@ -30328,6 +32730,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Hammer throw",
+      "de": "Hammerwurf",
+      "es": "Lanzamiento de martillo",
+      "fr": "Lancer du marteau",
+      "it": "Lancio del martello",
+      "ja": "ハンマー投",
+      "ko": "해머던지기",
+      "zh-Hans": "鏈球",
+      "zh-Hant": "鏈球",
+      "pt": "Lançamento de martelo",
+      "ru": "Метание молота",
+      "tr": "Çekiç atma",
+      "pl": "Rzut młotem",
+      "nl": "Kogelslingeren",
+      "bg": "Хвърляне на чук",
+      "cs": "Hod kladivem",
+      "da": "Hammerkast (atletik)",
+      "et": "Vasaraheide",
+      "fi": "Moukarinheitto",
+      "el": "Σφυροβολία",
+      "he": "יידוי פטיש",
+      "hu": "Kalapácsvetés",
+      "lv": "Vesera mešana",
+      "no": "Sleggekast",
+      "ro": "Aruncarea ciocanului",
+      "sr": "Бацање кладива",
+      "sk": "Hod kladivom",
+      "sv": "Släggkastning"
     }
   },
   "Q185027": {
@@ -30664,6 +33096,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pole vault",
+      "de": "Stabhochsprung",
+      "es": "Salto con pértiga",
+      "fr": "Saut à la perche",
+      "it": "Salto con l'asta",
+      "ja": "棒高跳",
+      "ko": "장대높이뛰기",
+      "zh-Hans": "撑杆跳高",
+      "zh-Hant": "撑杆跳高",
+      "pt": "Salto com vara",
+      "ru": "Прыжок с шестом",
+      "tr": "Sırıkla atlama",
+      "pl": "Skok o tyczce",
+      "nl": "Polsstokhoogspringen",
+      "bg": "Овчарски скок",
+      "cs": "Skok o tyči",
+      "da": "Stangspring (atletik)",
+      "et": "Teivashüpe",
+      "fi": "Seiväshyppy",
+      "el": "Άλμα επί κοντώ",
+      "he": "קפיצה במוט",
+      "hu": "Rúdugrás",
+      "lv": "Kārtslēkšana",
+      "no": "Stavsprang",
+      "ro": "Săritura cu prăjina",
+      "sr": "Скок мотком",
+      "sk": "Skok o žrdi",
+      "sv": "Stavhopp"
     }
   },
   "Q185851": {
@@ -30971,6 +33433,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lacrosse",
+      "de": "Lacrosse",
+      "es": "Lacrosse",
+      "fr": "Crosse (sport)",
+      "it": "Lacrosse",
+      "ja": "ラクロス",
+      "ko": "라크로스",
+      "zh-Hans": "袋棍球",
+      "zh-Hant": "袋棍球",
+      "pt": "Lacrosse",
+      "ru": "Лякросс",
+      "tr": "Lakros",
+      "pl": "Lacrosse",
+      "nl": "Lacrosse",
+      "bg": "Лакрос",
+      "cs": "Lakros",
+      "da": "Lacrosse",
+      "et": "Lakross",
+      "fi": "Haavipallo",
+      "el": "Λακρός",
+      "he": "לקרוס",
+      "hu": "Lacrosse",
+      "lv": "Lakross",
+      "mk": "Лакрос",
+      "no": "Lacrosse",
+      "ro": "Lacrosse",
+      "sr": "Лакрос",
+      "sk": "Lakros",
+      "sv": "Lacrosse"
     }
   },
   "Q186190": {
@@ -31264,6 +33757,36 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Skeleton (sport)",
+      "de": "Skeleton (Sportart)",
+      "es": "Skeleton",
+      "fr": "Skeleton",
+      "it": "Skeleton",
+      "ja": "スケルトン (スポーツ)",
+      "ko": "스켈레톤",
+      "zh-Hans": "钢架雪车",
+      "zh-Hant": "钢架雪车",
+      "pt": "Skeleton",
+      "ru": "Скелетон",
+      "tr": "Skeleton",
+      "pl": "Skeleton",
+      "nl": "Skeleton",
+      "bg": "Скелетон",
+      "cs": "Skeleton",
+      "da": "Skeleton",
+      "et": "Skeleton",
+      "fi": "Skeleton",
+      "el": "Σκέλετον",
+      "he": "סקלטון",
+      "hu": "Szkeleton",
+      "lv": "Skeletons",
+      "mk": "Скелетон",
+      "no": "Skeleton",
+      "ro": "Scheleton",
+      "sr": "Скелетон",
+      "sv": "Skeleton"
     }
   },
   "Q186222": {
@@ -31671,6 +34194,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Alpine skiing",
+      "de": "Ski Alpin",
+      "es": "Esquí alpino",
+      "fr": "Ski alpin",
+      "it": "Sci alpino",
+      "ja": "アルペンスキー",
+      "ko": "알파인 스키",
+      "zh-Hans": "高山滑雪",
+      "zh-Hant": "高山滑雪",
+      "pt": "Esqui alpino",
+      "ru": "Горнолыжный спорт",
+      "tr": "Alp disiplini",
+      "pl": "Narciarstwo alpejskie",
+      "nl": "Alpineskiën",
+      "bg": "Ски алпийски дисциплини",
+      "cs": "Alpské lyžování",
+      "da": "Alpint skiløb",
+      "et": "Mäesuusatamine",
+      "fi": "Alppihiihto",
+      "el": "Αλπική χιονοδρομία",
+      "he": "סקי אלפיני",
+      "hu": "Alpesisí",
+      "lv": "Kalnu slēpošana",
+      "mk": "Алпско скијање",
+      "no": "Alpin skiidrett",
+      "ro": "Schi alpin",
+      "sr": "Алпско скијање",
+      "sv": "Alpin skidsport"
     }
   },
   "Q187204": {
@@ -31995,6 +34548,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Triple jump",
+      "de": "Dreisprung",
+      "es": "Triple salto",
+      "fr": "Triple saut",
+      "it": "Salto triplo",
+      "ja": "三段跳",
+      "ko": "세단뛰기",
+      "zh-Hans": "三级跳远",
+      "zh-Hant": "三级跳远",
+      "pt": "Triplo salto",
+      "ru": "Тройной прыжок",
+      "tr": "Üç adım atlama",
+      "pl": "Trójskok",
+      "nl": "Hink-stap-springen",
+      "bg": "Троен скок",
+      "cs": "Trojskok",
+      "da": "Trespring (atletik)",
+      "et": "Kolmikhüpe",
+      "fi": "Kolmiloikka",
+      "el": "Άλμα τριπλούν",
+      "he": "קפיצה משולשת",
+      "hu": "Hármasugrás",
+      "lv": "Trīssoļlēkšana",
+      "mk": "Трискок",
+      "no": "Tresteg",
+      "ro": "Triplusalt",
+      "sr": "Троскок",
+      "sk": "Trojskok",
+      "sv": "Tresteg"
     }
   },
   "Q188818": {
@@ -32365,6 +34949,35 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sepak takraw",
+      "de": "Sepak Takraw",
+      "es": "Sepak takraw",
+      "fr": "Sepak takraw",
+      "it": "Sepak takraw",
+      "ja": "セパタクロー",
+      "ko": "세팍타크로",
+      "zh-Hans": "藤球",
+      "zh-Hant": "藤球",
+      "pt": "Sepak takraw",
+      "ru": "Сепактакрау",
+      "tr": "Sepak takraw",
+      "pl": "Sepak takraw",
+      "nl": "Sepak takraw",
+      "bg": "Сепак такрау",
+      "cs": "Sepak takraw",
+      "da": "Sepak takraw",
+      "fi": "Sepak takraw",
+      "el": "Σεπάκ τακράου",
+      "he": "ספאק טקראו",
+      "hu": "Sepak takraw",
+      "lv": "Sepaktakrau",
+      "no": "Sepak takraw",
+      "ro": "Sepak takraw",
+      "sr": "Сепак такро",
+      "sv": "Sepak takraw",
+      "tl": "Sepak takraw"
     }
   },
   "Q188966": {
@@ -32696,6 +35309,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Contract bridge",
+      "de": "Bridge (Kartenspiel)",
+      "es": "Bridge (juego)",
+      "fr": "Bridge",
+      "it": "Bridge",
+      "ja": "コントラクトブリッジ",
+      "ko": "콘트랙트 브리지",
+      "zh-Hans": "橋牌",
+      "zh-Hant": "橋牌",
+      "pt": "Bridge (jogo de cartas)",
+      "ru": "Бридж",
+      "tr": "Briç",
+      "pl": "Brydż",
+      "nl": "Bridge (kaartspel)",
+      "bg": "Бридж",
+      "cs": "Bridž",
+      "da": "Bridge",
+      "et": "Bridž",
+      "fi": "Bridge",
+      "el": "Μπριτζ",
+      "he": "ברידג'",
+      "hu": "Bridzs (kártyajáték)",
+      "lv": "Bridžs",
+      "no": "Bridge",
+      "ro": "Bridge",
+      "sr": "Bridž",
+      "sk": "Bridž",
+      "sv": "Bridge"
     }
   },
   "Q189472": {
@@ -33091,6 +35734,35 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Freestyle skiing",
+      "de": "Freestyle-Skiing",
+      "es": "Esquí acrobático",
+      "fr": "Ski acrobatique",
+      "it": "Freestyle (sci)",
+      "ja": "フリースタイルスキー",
+      "ko": "프리스타일 스키",
+      "zh-Hans": "自由式滑雪",
+      "zh-Hant": "自由式滑雪",
+      "pt": "Esqui estilo livre",
+      "ru": "Фристайл (лыжный спорт)",
+      "tr": "Serbest stil kayak",
+      "pl": "Narciarstwo dowolne",
+      "nl": "Freestyleskiën",
+      "bg": "Ски свободен стил",
+      "cs": "Akrobatické lyžování",
+      "da": "Freestyle skiløb",
+      "et": "Vigursuusatamine",
+      "fi": "Freestylehiihto",
+      "el": "Ελεύθερη χιονοδρομία",
+      "he": "סקי בסגנון חופשי",
+      "hu": "Síakrobatika",
+      "lv": "Frīstaila slēpošana",
+      "no": "Freestyle",
+      "ro": "Schi acrobatic",
+      "sr": "Слободно скијање",
+      "sv": "Freestyle (skidsport)"
     }
   },
   "Q191448": {
@@ -33583,6 +36255,35 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Xiangqi",
+      "de": "Xiangqi",
+      "es": "Xiangqi",
+      "fr": "Xiangqi",
+      "it": "Xiangqi",
+      "ja": "シャンチー",
+      "ko": "샹치",
+      "zh-Hans": "象棋",
+      "zh-Hant": "象棋",
+      "pt": "Xiangqi",
+      "ru": "Сянци",
+      "tr": "Xiangqi",
+      "pl": "Xiangqi",
+      "nl": "Chinees schaken",
+      "cs": "Čínské šachy",
+      "da": "Xiangqi",
+      "et": "Xiangqi",
+      "fi": "Xiangqi",
+      "el": "Σιάνγκτσι",
+      "he": "שיאנג-צ'י",
+      "hu": "Kínai sakk",
+      "lv": "Ķīniešu šahs",
+      "no": "Xiangqi",
+      "ro": "Xiangqi",
+      "sr": "Кинески шах",
+      "sk": "Čínsky šach",
+      "sv": "Xiangqi"
     }
   },
   "Q192431": {
@@ -33974,6 +36675,35 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Speed skating",
+      "es": "Patinaje de velocidad sobre hielo",
+      "fr": "Patinage de vitesse",
+      "it": "Pattinaggio di velocità su ghiaccio",
+      "ja": "スピードスケート",
+      "ko": "스피드스케이팅",
+      "zh-Hans": "速度滑冰",
+      "zh-Hant": "速度滑冰",
+      "pt": "Patinação de velocidade no gelo",
+      "ru": "Конькобежный спорт",
+      "tr": "Sürat pateni",
+      "pl": "Łyżwiarstwo szybkie",
+      "nl": "Snelschaatsen",
+      "cs": "Rychlobruslení",
+      "da": "Hurtigløb på skøjter",
+      "et": "Kiiruisutamine",
+      "fi": "Pikaluistelu",
+      "el": "Παγοδρομία ταχύτητας",
+      "he": "החלקה מהירה על הקרח",
+      "hu": "Gyorskorcsolya",
+      "lv": "Ātrslidošana",
+      "mk": "Брзо лизгање",
+      "no": "Lengdeløp på skeiser",
+      "ro": "Patinaj viteză",
+      "sr": "Брзо клизање",
+      "sk": "Rýchlokorčuľovanie",
+      "sv": "Skridskolöpning"
     }
   },
   "Q192937": {
@@ -34238,6 +36968,34 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Korfball",
+      "de": "Korfball",
+      "es": "Korfbal",
+      "fr": "Korfbal",
+      "it": "Korfball",
+      "ja": "コーフボール",
+      "ko": "코프볼",
+      "zh-Hans": "合球",
+      "zh-Hant": "合球",
+      "pt": "Corfebol",
+      "ru": "Корфбол",
+      "tr": "Korfbol",
+      "pl": "Korfball",
+      "nl": "Korfbal",
+      "bg": "Корфбол",
+      "cs": "Korfbal",
+      "et": "Korfpall",
+      "fi": "Korfpallo",
+      "el": "Κόρφμπολ",
+      "he": "קורפבול",
+      "hu": "Korfball",
+      "no": "Kurvball",
+      "ro": "Korfball",
+      "sr": "Корфбол",
+      "sk": "Korfbal",
+      "sv": "Korfball"
     }
   },
   "Q193210": {
@@ -34655,6 +37413,33 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Parachuting",
+      "de": "Fallschirmspringen",
+      "es": "Paracaidismo",
+      "fr": "Parachutisme",
+      "it": "Paracadutismo",
+      "ja": "スカイダイビング",
+      "ko": "스카이다이빙",
+      "zh-Hans": "跳伞",
+      "zh-Hant": "跳伞",
+      "pt": "Paraquedismo",
+      "ru": "Парашютизм",
+      "tr": "Paraşütle atlama",
+      "pl": "Spadochroniarstwo",
+      "nl": "Parachutespringen",
+      "bg": "Парашутизъм",
+      "cs": "Parašutismus",
+      "da": "Faldskærmsudspring",
+      "fi": "Laskuvarjohyppy",
+      "he": "צניחה חופשית",
+      "lv": "Izpletņlēkšana",
+      "mk": "Падобранство",
+      "no": "Fallskjermhopping",
+      "ro": "Parașutism",
+      "sr": "Падобранство",
+      "sk": "Parašutizmus"
     }
   },
   "Q193387": {
@@ -34868,6 +37653,34 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Croquet",
+      "de": "Krocket",
+      "es": "Croquet",
+      "fr": "Croquet",
+      "it": "Croquet",
+      "ja": "クロッケー",
+      "ko": "크로케",
+      "zh-Hans": "槌球",
+      "zh-Hant": "槌球",
+      "pt": "Croquet",
+      "ru": "Крокет",
+      "tr": "Kroket",
+      "pl": "Krokiet (gra)",
+      "nl": "Croquet",
+      "cs": "Kroket",
+      "da": "Kroket",
+      "et": "Kroket",
+      "fi": "Kroketti",
+      "he": "קרוקט (משחק)",
+      "hu": "Krokett (labdajáték)",
+      "lv": "Krokets",
+      "mk": "Крокет",
+      "no": "Krokket",
+      "ro": "Croquet",
+      "sr": "Крокет",
+      "sv": "Krocket"
     }
   },
   "Q193654": {
@@ -35236,6 +38049,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Short-track speed skating",
+      "de": "Shorttrack",
+      "es": "Patinaje de velocidad sobre pista corta",
+      "fr": "Patinage de vitesse sur piste courte",
+      "it": "Short track",
+      "ja": "ショートトラックスピードスケート",
+      "ko": "쇼트트랙",
+      "zh-Hans": "短道速滑",
+      "zh-Hant": "短道速滑",
+      "pt": "Patinação de velocidade em pista curta",
+      "ru": "Шорт-трек",
+      "tr": "Kısa kulvar sürat pateni",
+      "pl": "Short track",
+      "nl": "Shorttrack (schaatsen)",
+      "bg": "Шорттрек",
+      "cs": "Short track",
+      "da": "Kortbaneløb på skøjter",
+      "et": "Lühirajauisutamine",
+      "fi": "Kaukalopikaluistelu",
+      "el": "Παγοδρομία ταχύτητας μικρής πίστας",
+      "hu": "Rövidpályás gyorskorcsolya",
+      "lv": "Šorttreks",
+      "mk": "Брзо лизгање на кратки патеки",
+      "no": "Kortbaneløp på skøyter",
+      "ro": "Patinaj viteză pe pistă scurtă",
+      "sr": "Брзо клизање на кратким стазама",
+      "sk": "Šortrek",
+      "sv": "Short track"
     }
   },
   "Q201965": {
@@ -35593,6 +38436,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Nordic combined",
+      "de": "Nordische Kombination",
+      "es": "Combinada nórdica",
+      "fr": "Combiné nordique",
+      "it": "Combinata nordica",
+      "ja": "ノルディック複合",
+      "ko": "노르딕 복합",
+      "zh-Hans": "北歐混合式滑雪",
+      "zh-Hant": "北歐混合式滑雪",
+      "pt": "Combinado nórdico",
+      "ru": "Лыжное двоеборье",
+      "tr": "Kuzey kombine",
+      "pl": "Kombinacja norweska",
+      "nl": "Noordse combinatie",
+      "bg": "Северна комбинация",
+      "cs": "Severská kombinace",
+      "da": "Nordisk kombineret",
+      "et": "Kahevõistlus",
+      "fi": "Yhdistetty",
+      "el": "Βόρειο σύνθετο",
+      "he": "סקי נורדי משולב",
+      "hu": "Északi összetett",
+      "lv": "Ziemeļu divcīņa",
+      "mk": "Нордиска комбинација",
+      "no": "Kombinert",
+      "ro": "Combinata nordică",
+      "sr": "Нордијска комбинација",
+      "sk": "Severská kombinácia",
+      "sv": "Nordisk kombination"
     }
   },
   "Q204632": {
@@ -35920,6 +38794,32 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Gaelic football",
+      "de": "Gaelic Football",
+      "es": "Fútbol gaélico",
+      "fr": "Football gaélique",
+      "it": "Calcio gaelico",
+      "ja": "ゲーリックフットボール",
+      "ko": "게일릭 풋볼",
+      "zh-Hans": "蓋爾式足球",
+      "zh-Hant": "蓋爾式足球",
+      "pt": "Futebol gaélico",
+      "ru": "Гэльский футбол",
+      "tr": "Gal futbolu",
+      "pl": "Futbol gaelicki",
+      "nl": "Gaelic football",
+      "cs": "Gaelský fotbal",
+      "da": "Gælisk fodbold",
+      "et": "Gaeli jalgpall",
+      "fi": "Gaelilainen jalkapallo",
+      "el": "Γαελικό ποδόσφαιρο",
+      "no": "Gælisk fotball",
+      "ro": "Fotbal galic",
+      "sr": "Ирски фудбал",
+      "sk": "Írske ragby",
+      "sv": "Gaelisk fotboll"
     }
   },
   "Q204686": {
@@ -36272,6 +39172,34 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Winter sports",
+      "de": "Wintersport",
+      "es": "Deporte de invierno",
+      "fr": "Sport d'hiver",
+      "it": "Sport invernali",
+      "ja": "ウィンタースポーツ",
+      "ko": "겨울 스포츠",
+      "zh-Hans": "冬季運動",
+      "zh-Hant": "冬季運動",
+      "pt": "Desporto de inverno",
+      "ru": "Зимние виды спорта",
+      "tr": "Kış sporları",
+      "pl": "Sporty zimowe",
+      "nl": "Wintersport",
+      "bg": "Зимен спорт",
+      "cs": "Zimní sporty",
+      "da": "Vintersport",
+      "fi": "Talviurheilu",
+      "el": "Χειμερινό άθλημα",
+      "he": "ספורט חורף",
+      "lv": "Ziemas sports",
+      "mk": "Зимски спортови",
+      "no": "Vinteridrett",
+      "ro": "Sport de iarnă",
+      "sr": "Зимски спортови",
+      "sv": "Vintersport"
     }
   },
   "Q206763": {
@@ -36639,6 +39567,33 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Floorball",
+      "de": "Unihockey",
+      "es": "Floorball",
+      "fr": "Floorball",
+      "it": "Floorball",
+      "ja": "フロアボール",
+      "ko": "플로어볼",
+      "zh-Hans": "软式曲棍球",
+      "zh-Hant": "软式曲棍球",
+      "pt": "Floorball",
+      "ru": "Флорбол",
+      "tr": "Florbol",
+      "pl": "Unihokej",
+      "nl": "Floorball",
+      "cs": "Florbal",
+      "da": "Floorball",
+      "et": "Saalihoki",
+      "fi": "Salibandy",
+      "he": "פלורבול",
+      "hu": "Floorball",
+      "lv": "Florbols",
+      "no": "Innebandy",
+      "sr": "Флорбол",
+      "sk": "Florbal",
+      "sv": "Innebandy"
     }
   },
   "Q206989": {
@@ -37079,6 +40034,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Shooting sports",
+      "de": "Sportschießen",
+      "es": "Tiro deportivo",
+      "fr": "Tir sportif",
+      "ja": "射撃競技",
+      "ko": "사격 경기",
+      "zh-Hans": "射擊運動",
+      "zh-Hant": "射擊運動",
+      "pt": "Esportes de tiro",
+      "ru": "Стрелковый спорт",
+      "tr": "Atıcılık sporları",
+      "pl": "Strzelectwo",
+      "nl": "Schietsport",
+      "bg": "Спортна стрелба",
+      "cs": "Sportovní střelba",
+      "da": "Skydesport",
+      "et": "Laskesport",
+      "fi": "Ammunta",
+      "el": "Σκοποβολή",
+      "he": "ירי ספורטיבי",
+      "hu": "Sportlövészet",
+      "lv": "Šaušana",
+      "mk": "Стрелаштво",
+      "no": "Skytesport",
+      "ro": "Tir sportiv",
+      "sr": "Стрељаштво",
+      "sk": "Športová streľba",
+      "sv": "Sportskytte"
     }
   },
   "Q210550": {
@@ -37343,6 +40328,32 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "3x3 basketball",
+      "de": "3×3-Basketball",
+      "es": "Baloncesto 3×3",
+      "fr": "Basket-ball à trois",
+      "it": "Pallacanestro 3x3",
+      "ja": "3x3",
+      "ko": "3x3 농구",
+      "zh-Hans": "3x3籃球",
+      "zh-Hant": "3x3籃球",
+      "pt": "Basquetebol 3x3",
+      "ru": "Баскетбол 3×3",
+      "tr": "3x3 basketbol",
+      "pl": "Koszykówka 3×3",
+      "nl": "3×3-basketbal",
+      "bg": "3х3",
+      "et": "3x3",
+      "fi": "3x3 (koripallo)",
+      "el": "Καλαθοσφαίριση 3x3",
+      "he": "כדורסל 3x3",
+      "hu": "3x3 kosárlabda",
+      "lv": "3x3 basketbols",
+      "no": "3x3-basketball",
+      "sr": "3x3",
+      "sv": "3x3"
     }
   },
   "Q212434": {
@@ -37688,6 +40699,35 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Olympic sports",
+      "de": "Olympische Sportarten",
+      "es": "Deportes olímpicos",
+      "fr": "Sports olympiques",
+      "it": "Sport olimpici",
+      "ja": "オリンピック競技",
+      "ko": "올림픽 경기 종목",
+      "zh-Hans": "奥林匹克运动会比赛项目",
+      "zh-Hant": "奥林匹克运动会比赛项目",
+      "pt": "Desporto olímpico",
+      "ru": "Олимпийские виды спорта",
+      "tr": "Olimpik sporlar",
+      "pl": "Sporty olimpijskie",
+      "nl": "Olympische sport",
+      "bg": "Олимпийски спорт",
+      "da": "Olympiske sportsgrene",
+      "fi": "Olympialaji",
+      "el": "Ολυμπιακά αθλήματα",
+      "he": "ספורט אולימפי",
+      "hu": "Olimpiai sportágak",
+      "lv": "Olimpiskie sporta veidi",
+      "mk": "Олимписки спортови",
+      "no": "Olympiske idretter",
+      "ro": "Sporturi olimpice",
+      "sr": "Olimpijski sportovi",
+      "sv": "Olympiska sporter",
+      "tl": "Mga palakasang Olimpiko"
     }
   },
   "Q212845": {
@@ -38026,6 +41066,28 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Basque pelota",
+      "de": "Pelota",
+      "es": "Pelota vasca",
+      "fr": "Pelote basque",
+      "it": "Palla basca",
+      "ja": "バスク・ペロタ",
+      "ko": "펠로타",
+      "zh-Hans": "巴斯克回力球",
+      "zh-Hant": "巴斯克回力球",
+      "pt": "Pelota basca",
+      "ru": "Баскская пелота",
+      "tr": "Bask topu",
+      "pl": "Pelota",
+      "nl": "Pelota",
+      "cs": "Pelota",
+      "da": "Pelota",
+      "fi": "Pelota",
+      "hu": "Baszk pelota",
+      "sr": "Пелота",
+      "sv": "Baskisk pelota"
     }
   },
   "Q213711": {
@@ -38236,6 +41298,32 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Hurling",
+      "de": "Hurling",
+      "es": "Hurling",
+      "fr": "Hurling",
+      "it": "Hurling",
+      "ja": "ハーリング",
+      "ko": "헐링",
+      "zh-Hans": "板棍球",
+      "zh-Hant": "板棍球",
+      "pt": "Hurling",
+      "ru": "Хёрлинг",
+      "tr": "Hurling",
+      "pl": "Hurling",
+      "nl": "Hurling",
+      "cs": "Hurling",
+      "da": "Hurling",
+      "et": "Hurling",
+      "fi": "Hurling",
+      "el": "Χέρλινγκ",
+      "he": "הרלינג",
+      "hu": "Hurling",
+      "no": "Hurling",
+      "sr": "Хурлинг",
+      "sv": "Hurling"
     }
   },
   "Q213796": {
@@ -38528,7 +41616,40 @@
           "name": "klassiskt styrkelyft",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Powerlifting",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Powerlifting",
+      "de": "Kraftdreikampf",
+      "es": "Levantamiento de potencia",
+      "fr": "Force athlétique",
+      "it": "Powerlifting",
+      "ja": "パワーリフティング",
+      "ko": "파워리프팅",
+      "zh-Hans": "健力",
+      "zh-Hant": "健力",
+      "pt": "Levantamento de peso básico",
+      "ru": "Пауэрлифтинг",
+      "tr": "Powerlifting",
+      "pl": "Trójbój siłowy",
+      "nl": "Powerliften",
+      "bg": "Силов трибой",
+      "cs": "Silový trojboj",
+      "da": "Styrkeløft",
+      "et": "Jõutõstmine",
+      "fi": "Voimanosto",
+      "he": "הרמת כוח",
+      "lv": "Spēka trīscīņa",
+      "no": "Styrkeløft",
+      "ro": "Powerlifting",
+      "sr": "Пауерлифтинг",
+      "sv": "Styrkelyft"
     }
   },
   "Q213934": {
@@ -38808,6 +41929,21 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Canoeing and kayaking",
+      "de": "Kanusport",
+      "fr": "Canoë-kayak",
+      "it": "Canoa/kayak",
+      "ru": "Гребля на байдарках и каноэ",
+      "tr": "Kano (spor)",
+      "da": "Kano og kajak",
+      "et": "Aerutamine",
+      "fi": "Melonta",
+      "he": "קאנו/קיאק",
+      "lv": "Smaiļošana un kanoe airēšana",
+      "ro": "Caiac-Canoe",
+      "sr": "Кајак и кану"
     }
   },
   "Q215184": {
@@ -39143,6 +42279,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "BMX",
+      "de": "BMX",
+      "es": "Ciclismo BMX",
+      "fr": "BMX",
+      "it": "BMX",
+      "ja": "BMX",
+      "ko": "BMX",
+      "pt": "BMX",
+      "ru": "BMX (дисциплина велоспорта)",
+      "tr": "BMX",
+      "pl": "BMX",
+      "nl": "BMX",
+      "bg": "Велосипеден мотокрос",
+      "cs": "BMX",
+      "da": "BMX",
+      "et": "BMX",
+      "fi": "BMX-pyöräily",
+      "he": "אופני BMX",
+      "hu": "BMX",
+      "lv": "BMX",
+      "no": "BMX",
+      "sk": "BMX",
+      "sv": "BMX"
     }
   },
   "Q216613": {
@@ -39423,6 +42584,33 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Nordic skiing",
+      "de": "Ski Nordisch",
+      "es": "Esquí nórdico",
+      "fr": "Ski nordique",
+      "it": "Sci nordico",
+      "ja": "ノルディックスキー",
+      "ko": "노르딕 스키",
+      "zh-Hans": "北歐式滑雪",
+      "zh-Hant": "北歐式滑雪",
+      "pt": "Esqui nórdico",
+      "ru": "Северные дисциплины",
+      "tr": "Kuzey disiplini",
+      "pl": "Narciarstwo klasyczne",
+      "nl": "Noords skiën",
+      "bg": "Ски северни дисциплини",
+      "cs": "Klasické lyžování",
+      "da": "Nordiske discipliner",
+      "et": "Põhja suusaalad",
+      "fi": "Pohjoismaiset hiihtolajit",
+      "el": "Βορινή χιονοδρομία",
+      "mk": "Нордиско скијање",
+      "no": "Nordiske grener",
+      "ro": "Schi nordic",
+      "sr": "Нордијско скијање",
+      "sv": "Nordisk skidsport"
     }
   },
   "Q221635": {
@@ -39746,6 +42934,35 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Track cycling",
+      "de": "Bahnradsport",
+      "es": "Ciclismo en pista",
+      "fr": "Cyclisme sur piste",
+      "it": "Ciclismo su pista",
+      "ja": "トラックレース",
+      "ko": "트랙 사이클링",
+      "zh-Hans": "场地自行车赛",
+      "zh-Hant": "场地自行车赛",
+      "pt": "Ciclismo de pista",
+      "ru": "Трековый велоспорт",
+      "tr": "Pist bisikleti yarışı",
+      "pl": "Kolarstwo torowe",
+      "nl": "Baanwielrennen",
+      "bg": "Колоездене на писта",
+      "cs": "Dráhová cyklistika",
+      "da": "Banecykling",
+      "et": "Trekisõit",
+      "fi": "Ratapyöräily",
+      "el": "Ποδηλασία πίστας",
+      "he": "אופני מסלול (ספורט)",
+      "hu": "Pálya-kerékpározás",
+      "lv": "Treka riteņbraukšana",
+      "mk": "Велодромски велосипедизам",
+      "no": "Banesykling",
+      "sr": "Велодромски бициклизам",
+      "sv": "Bancykling"
     }
   },
   "Q231200": {
@@ -40009,6 +43226,34 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Netball",
+      "de": "Netball",
+      "es": "Netball",
+      "fr": "Netball",
+      "it": "Netball",
+      "ja": "ネットボール",
+      "ko": "네트볼",
+      "zh-Hans": "籃網球",
+      "zh-Hant": "籃網球",
+      "pt": "Netball",
+      "ru": "Нетбол",
+      "tr": "Netbol",
+      "pl": "Netball",
+      "nl": "Netbal",
+      "cs": "Netball",
+      "et": "Netball",
+      "fi": "Verkkopallo",
+      "el": "Νέτμπολ",
+      "he": "נטבול",
+      "hu": "Netball",
+      "lv": "Netbols",
+      "no": "Nettball",
+      "ro": "Netball",
+      "sr": "Нетбол",
+      "sk": "Netball",
+      "sv": "Netball"
     }
   },
   "Q244700": {
@@ -40276,6 +43521,36 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ultimate frisbee",
+      "de": "Ultimate",
+      "es": "Ultimate (deporte)",
+      "fr": "Ultimate (sport)",
+      "it": "Ultimate (sport)",
+      "ja": "アルティメット",
+      "ko": "얼티밋 (스포츠)",
+      "zh-Hans": "極限飛盤",
+      "zh-Hant": "極限飛盤",
+      "pt": "Ultimate",
+      "ru": "Алтимат фрисби",
+      "tr": "Ultimate",
+      "pl": "Ultimate",
+      "nl": "Ultimate frisbee",
+      "bg": "Ултимейт",
+      "cs": "Ultimate Frisbee",
+      "da": "Ultimate",
+      "et": "Ultimate",
+      "fi": "Ultimate",
+      "el": "Ultimate (άθλημα)",
+      "he": "אולטימייט",
+      "hu": "Ultimate",
+      "lv": "Frisbijs",
+      "no": "Ultimate",
+      "ro": "Ultimate (sport)",
+      "sr": "Алтимет фризби",
+      "sk": "Ultimate frisbee",
+      "sv": "Ultimate"
     }
   },
   "Q270102": {
@@ -40680,6 +43955,32 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Rugby sevens",
+      "de": "Siebener-Rugby",
+      "es": "Rugby 7",
+      "fr": "Rugby à sept",
+      "it": "Rugby a 7",
+      "ja": "7人制ラグビー",
+      "ko": "7인제 럭비",
+      "zh-Hans": "七人制橄欖球",
+      "zh-Hant": "七人制橄欖球",
+      "pt": "Rugby sevens",
+      "ru": "Регби-7",
+      "tr": "Yedili ragbi",
+      "pl": "Rugby 7",
+      "nl": "Rugby sevens",
+      "cs": "Ragby 7",
+      "da": "Syvmands rugby",
+      "et": "Ragbi-7",
+      "fi": "Rugby-7",
+      "el": "Ράγκμπι σέβενς",
+      "no": "Sjumannsrugby",
+      "ro": "Rugby în șapte",
+      "sr": "Рагби 7",
+      "sv": "Sjumannarugby",
+      "tl": "Rugby sevens"
     }
   },
   "Q271277": {
@@ -40955,6 +44256,30 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Savate",
+      "de": "Savate",
+      "es": "Savate",
+      "fr": "Savate (sport de combat)",
+      "it": "Savate",
+      "ja": "サバット",
+      "ko": "사바트",
+      "zh-Hans": "法國踢腿術",
+      "zh-Hant": "法國踢腿術",
+      "pt": "Savate",
+      "ru": "Сават",
+      "tr": "Savate",
+      "pl": "Savate",
+      "nl": "Savate",
+      "bg": "Сават",
+      "cs": "Savate",
+      "da": "Savate",
+      "fi": "Savate",
+      "he": "סבאט",
+      "no": "Savate",
+      "sr": "Савате",
+      "sv": "Savate"
     }
   },
   "Q273285": {
@@ -41294,6 +44619,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Luge",
+      "de": "Rennrodeln",
+      "es": "Luge",
+      "fr": "Luge de course",
+      "it": "Slittino",
+      "ja": "リュージュ",
+      "ko": "루지",
+      "zh-Hans": "雪橇運動",
+      "zh-Hant": "雪橇運動",
+      "pt": "Luge",
+      "ru": "Санный спорт",
+      "tr": "Kızak (spor)",
+      "pl": "Saneczkarstwo",
+      "nl": "Rodelen",
+      "bg": "Спортни шейни",
+      "cs": "Saně (sport)",
+      "da": "Kælkning",
+      "et": "Kelgutamine",
+      "fi": "Ohjaskelkkailu",
+      "el": "Λουτζ",
+      "he": "לוז'",
+      "hu": "Szánkó (sport)",
+      "lv": "Kamaniņu braukšana",
+      "mk": "Санкање",
+      "no": "Aking",
+      "ro": "Sanie (probă sportivă)",
+      "sr": "Санкање",
+      "sv": "Rodel",
+      "tl": "Luge"
     }
   },
   "Q283534": {
@@ -41671,6 +45027,30 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Recreational fishing",
+      "es": "Pesca deportiva",
+      "fr": "Pêche sportive",
+      "it": "Pesca sportiva",
+      "zh-Hans": "休闲捕鱼",
+      "zh-Hant": "休闲捕鱼",
+      "pt": "Pesca desportiva",
+      "ru": "Спортивное рыболовство",
+      "tr": "Amatör balıkçılık",
+      "pl": "Wędkarstwo sportowe",
+      "nl": "Sportvissen",
+      "bg": "Спортен риболов",
+      "cs": "Rybaření",
+      "da": "Lystfiskeri",
+      "et": "Kalasport",
+      "fi": "Urheilukalastus",
+      "el": "Ιχθυοτουρισμός",
+      "no": "Sportsfiske",
+      "ro": "Pescuit sportiv",
+      "sr": "Спортски риболов",
+      "sk": "Rekreačný rybolov",
+      "sv": "Sportfiske"
     }
   },
   "Q300920": {
@@ -42259,6 +45639,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Esports",
+      "de": "E-Sport",
+      "es": "Deportes electrónicos",
+      "fr": "Esport",
+      "it": "Sport elettronici",
+      "ja": "Eスポーツ",
+      "ko": "E스포츠",
+      "zh-Hans": "电子竞技",
+      "zh-Hant": "电子竞技",
+      "pt": "Esporte eletrônico",
+      "ru": "Киберспорт",
+      "tr": "E-spor",
+      "pl": "Sport elektroniczny",
+      "nl": "E-sport",
+      "bg": "Електронни спортове",
+      "cs": "Esport",
+      "da": "E-sport",
+      "et": "E-sport",
+      "fi": "Elektroninen urheilu",
+      "he": "ספורט אלקטרוני",
+      "hu": "E-sport",
+      "lv": "Kibersports",
+      "mk": "Киберспорт",
+      "no": "E-sport",
+      "ro": "Sport electronic",
+      "sr": "Е-спорт",
+      "sk": "Elektronický šport",
+      "sv": "E-sport"
     }
   },
   "Q326827": {
@@ -42610,6 +46020,33 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Artistic gymnastics",
+      "de": "Gerätturnen",
+      "es": "Gimnasia artística",
+      "fr": "Gymnastique artistique",
+      "it": "Ginnastica artistica",
+      "ja": "体操競技",
+      "ko": "기계 체조",
+      "zh-Hans": "竞技体操",
+      "zh-Hant": "竞技体操",
+      "pt": "Ginástica artística",
+      "ru": "Спортивная гимнастика",
+      "tr": "Artistik jimnastik",
+      "pl": "Gimnastyka sportowa",
+      "nl": "Turnen",
+      "bg": "Спортна гимнастика",
+      "cs": "Sportovní gymnastika",
+      "da": "Redskabsgymnastik",
+      "et": "Riistvõimlemine",
+      "fi": "Telinevoimistelu",
+      "el": "Ενόργανη γυμναστική",
+      "he": "התעמלות מכשירים",
+      "no": "Turn",
+      "ro": "Gimnastică artistică",
+      "sr": "Спортска гимнастика",
+      "sv": "Artistisk gymnastik"
     }
   },
   "Q327742": {
@@ -42952,6 +46389,31 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Relay race",
+      "de": "Staffellauf",
+      "es": "Carreras de relevos",
+      "fr": "Course de relais",
+      "it": "Staffetta",
+      "ko": "릴레이 경기",
+      "zh-Hans": "接力賽跑",
+      "zh-Hant": "接力賽跑",
+      "ru": "Эстафета",
+      "tr": "Bayrak koşusu",
+      "pl": "Sztafeta",
+      "nl": "Estafette",
+      "bg": "Щафетно бягане",
+      "cs": "Štafeta",
+      "et": "Teatejooks",
+      "fi": "Viestikilpailu",
+      "el": "Σκυταλοδρομία",
+      "he": "מרוץ שליחים",
+      "hu": "Váltó (sport)",
+      "no": "Stafett",
+      "ro": "Ștafetă",
+      "sr": "Штафета (трка)",
+      "sv": "Stafett"
     }
   },
   "Q328716": {
@@ -43214,6 +46676,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Motorcycle sport",
+      "de": "Motorradsport",
+      "es": "Motociclismo deportivo",
+      "fr": "Sport motocycliste",
+      "it": "Motociclismo",
+      "ja": "オートバイ競技",
+      "ko": "모터사이클 경주",
+      "zh-Hans": "摩托車運動",
+      "zh-Hant": "摩托車運動",
+      "pt": "Motociclismo",
+      "ru": "Мотоспорт",
+      "tr": "Motosiklet sporu",
+      "pl": "Sport motocyklowy",
+      "nl": "Motorsport",
+      "cs": "Motocyklový sport",
+      "et": "Mootorrattasport",
+      "fi": "Moottoripyöräurheilu",
+      "he": "מרוץ אופנועים",
+      "hu": "Motorkerékpársport",
+      "lv": "Motosports",
+      "no": "Motorsykkelsport",
+      "ro": "Motociclism",
+      "sr": "Motociklistički sport"
     }
   },
   "Q338208": {
@@ -43421,6 +46908,29 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Giant slalom",
+      "de": "Riesenslalom",
+      "es": "Eslalon gigante",
+      "it": "Slalom gigante",
+      "ja": "大回転",
+      "zh-Hans": "大曲道",
+      "zh-Hant": "大曲道",
+      "pt": "Slalom gigante",
+      "ru": "Гигантский слалом",
+      "tr": "Büyük slalom",
+      "pl": "Slalom gigant",
+      "nl": "Reuzenslalom",
+      "bg": "Гигантски слалом",
+      "da": "Storslalom",
+      "et": "Suurslaalom",
+      "fi": "Suurpujottelu",
+      "mk": "Велеслалом",
+      "no": "Storslalåm",
+      "ro": "Slalom uriaș",
+      "sr": "Велеслалом",
+      "sv": "Storslalom"
     }
   },
   "Q376040": {
@@ -43644,6 +47154,30 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Wakeboarding",
+      "de": "Wakeboard",
+      "es": "Wakeboarding",
+      "fr": "Wakeboard",
+      "it": "Wakeboard",
+      "ja": "ウェイクボード",
+      "ko": "웨이크보딩",
+      "pt": "Wakeboard",
+      "ru": "Вейкбординг",
+      "tr": "Wakeboard",
+      "pl": "Wakeboarding",
+      "nl": "Wakeboarden",
+      "bg": "Уейкбординг",
+      "cs": "Wakeboarding",
+      "et": "Veelauasõit",
+      "fi": "Wakeboarding",
+      "he": "ווייקבורד",
+      "hu": "Wakeboard",
+      "lv": "Veikbordings",
+      "no": "Wakeboarding",
+      "sr": "Веикбординг",
+      "sv": "Wakeboard"
     }
   },
   "Q392409": {
@@ -43988,6 +47522,32 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Freediving",
+      "de": "Apnoetauchen",
+      "es": "Apnea (deporte)",
+      "fr": "Plongée en apnée",
+      "it": "Immersione in apnea",
+      "ja": "フリーダイビング",
+      "ko": "프리다이빙",
+      "zh-Hans": "自由潛水",
+      "zh-Hant": "自由潛水",
+      "pt": "Mergulho livre",
+      "ru": "Фридайвинг",
+      "tr": "Serbest dalış",
+      "pl": "Freediving",
+      "nl": "Vrijduiken",
+      "cs": "Volné potápění",
+      "da": "Fridykning",
+      "fi": "Vapaasukellus",
+      "he": "צלילה חופשית",
+      "no": "Fridykking",
+      "ro": "Scufundare liberă",
+      "sr": "Ronjenje na dah",
+      "sk": "Nádychové potápanie",
+      "sv": "Fridykning",
+      "tl": "Malayang pagsisid"
     }
   },
   "Q421790": {
@@ -44095,6 +47655,15 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ice sledge racing",
+      "es": "Carrera de trineo en hielo",
+      "fr": "Course sur luge",
+      "ja": "アイススレッジスピードレース",
+      "ko": "아이스 슬레지 레이싱",
+      "nl": "Prikslee",
+      "sv": "Iskälke"
     }
   },
   "Q428242": {
@@ -44228,6 +47797,23 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ski orienteering",
+      "de": "Ski-Orientierungslauf",
+      "fr": "Ski d'orientation",
+      "it": "Sci orientamento",
+      "ja": "スキー・オリエンテーリング",
+      "zh-Hans": "滑雪定向",
+      "zh-Hant": "滑雪定向",
+      "pl": "Narciarski bieg na orientację",
+      "cs": "Lyžařský orientační běh",
+      "et": "Suusaorienteerumine",
+      "fi": "Hiihtosuunnistus",
+      "hu": "Sítájfutás",
+      "lv": "Orientēšanās ar slēpēm",
+      "no": "Skiorientering",
+      "sv": "Skidorientering"
     }
   },
   "Q429006": {
@@ -44374,6 +47960,25 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Duathlon",
+      "de": "Duathlon",
+      "es": "Duatlón",
+      "fr": "Duathlon",
+      "it": "Duathlon",
+      "ja": "デュアスロン",
+      "pt": "Duatlo",
+      "ru": "Дуатлон",
+      "tr": "Duatlon",
+      "pl": "Duathlon",
+      "nl": "Duatlon",
+      "cs": "Duatlon",
+      "da": "Duatlon",
+      "et": "Duatlon",
+      "fi": "Duathlon",
+      "he": "דואתלון",
+      "no": "Duatlon"
     }
   },
   "Q465014": {
@@ -44638,6 +48243,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Trampolining",
+      "de": "Trampolinturnen",
+      "es": "Gimnasia en trampolín",
+      "fr": "Trampoline (sport)",
+      "it": "Trampolino elastico (sport)",
+      "ja": "トランポリン競技",
+      "ko": "트램펄린 경기",
+      "zh-Hans": "蹦床体操",
+      "zh-Hant": "蹦床体操",
+      "pt": "Trampolim acrobático",
+      "ru": "Прыжки на батуте",
+      "pl": "Skoki na trampolinie",
+      "nl": "Trampolinespringen",
+      "cs": "Skoky na trampolíně",
+      "da": "Trampolinspring",
+      "et": "Trampoliinvõimlemine",
+      "fi": "Trampoliinivoimistelu",
+      "el": "Τραμπολίνο",
+      "he": "טרמפולינה (התעמלות)",
+      "hu": "Trambulin",
+      "no": "Trampoline (turn)",
+      "sr": "Трамбулина (спорт)",
+      "sv": "Trampolin (sport)"
     }
   },
   "Q472827": {
@@ -44986,6 +48616,33 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Water skiing",
+      "de": "Wasserski",
+      "es": "Esquí acuático",
+      "fr": "Ski nautique",
+      "it": "Sci nautico",
+      "ja": "水上スキー",
+      "ko": "수상스키",
+      "zh-Hans": "滑水",
+      "zh-Hant": "滑水",
+      "pt": "Esqui aquático",
+      "ru": "Воднолыжный спорт",
+      "tr": "Su kayağı",
+      "pl": "Narciarstwo wodne",
+      "nl": "Waterskiën",
+      "bg": "Водни ски",
+      "cs": "Vodní lyžování",
+      "da": "Vandskiløb",
+      "et": "Veesuusasport",
+      "fi": "Vesihiihto",
+      "el": "Θαλάσσιο σκι",
+      "he": "סקי מים",
+      "no": "Vannski",
+      "ro": "Schi nautic",
+      "sr": "Скијање на води",
+      "sv": "Vattenskidåkning"
     }
   },
   "Q478584": {
@@ -45176,6 +48833,22 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "CP football",
+      "de": "CP-Fußball",
+      "es": "Fútbol 7 adaptado",
+      "fr": "Football à 7 (sport adapté)",
+      "it": "Calcio a 7-un-lato",
+      "ja": "CPサッカー",
+      "ko": "7인제 뇌성마비장애인 축구",
+      "zh-Hans": "7人制（脑瘫）足球",
+      "zh-Hant": "7人制（脑瘫）足球",
+      "pt": "Futebol de sete",
+      "ru": "Футбол 7×7",
+      "pl": "Piłka nożna siedmioosobowa (MPD)",
+      "fi": "CP-jalkapallo",
+      "sv": "7 A Side"
     }
   },
   "Q483693": {
@@ -45666,6 +49339,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Parkour",
+      "de": "Parkour",
+      "es": "Parkour",
+      "fr": "Parkour",
+      "it": "Parkour",
+      "ja": "パルクール",
+      "ko": "파쿠르",
+      "zh-Hans": "跑酷",
+      "zh-Hant": "跑酷",
+      "pt": "Parkour",
+      "ru": "Паркур",
+      "tr": "Parkour",
+      "pl": "Parkour",
+      "nl": "Parkour",
+      "bg": "Паркур",
+      "cs": "Parkour",
+      "da": "Parkour",
+      "et": "Parkuur (spordiala)",
+      "fi": "Parkour",
+      "el": "Παρκούρ",
+      "he": "פארקור",
+      "hu": "Parkour",
+      "lv": "Parkūrs",
+      "mk": "Паркур",
+      "no": "Parkour",
+      "ro": "Parkour",
+      "sr": "Паркур",
+      "sk": "Parkour",
+      "sv": "Parkour",
+      "tl": "Parkour"
     }
   },
   "Q520611": {
@@ -45980,6 +49685,27 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Mountain biking",
+      "de": "Mountainbikesport",
+      "es": "Ciclismo de montaña",
+      "fr": "Cyclisme tout-terrain",
+      "it": "Mountain biking",
+      "ja": "マウンテンバイキング",
+      "zh-Hans": "山地自行车运动",
+      "zh-Hant": "山地自行车运动",
+      "ru": "Маунтинбайк",
+      "tr": "Dağ bisikleti (spor)",
+      "pl": "Kolarstwo górskie",
+      "nl": "Mountainbiken",
+      "bg": "Планинско колоездене",
+      "fi": "Maastopyöräily",
+      "el": "Ορεινή ποδηλασία",
+      "lv": "Kalnu riteņbraukšana",
+      "no": "Stisykling",
+      "ro": "Mountain bike",
+      "sr": "Брдски бициклизам"
     }
   },
   "Q535116": {
@@ -46178,6 +49904,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Beach handball",
+      "de": "Beachhandball",
+      "es": "Balonmano playa",
+      "fr": "Beach handball",
+      "it": "Beach handball",
+      "ja": "ビーチハンドボール",
+      "ko": "비치핸드볼",
+      "zh-Hans": "沙灘手球",
+      "zh-Hant": "沙灘手球",
+      "pt": "Andebol de praia",
+      "ru": "Пляжный гандбол",
+      "tr": "Plaj hentbolu",
+      "pl": "Plażowa piłka ręczna",
+      "nl": "Beachhandbal",
+      "cs": "Plážová házená",
+      "da": "Strandhåndbold",
+      "fi": "Rantakäsipallo",
+      "el": "Παράκτια χειροσφαίριση",
+      "he": "כדוריד חופים",
+      "hu": "Strandkézilabda",
+      "no": "Strandhåndball",
+      "sr": "Рукомет на песку",
+      "sv": "Beachhandboll"
     }
   },
   "Q537769": {
@@ -46372,6 +50123,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Hurdling",
+      "de": "Hürdenlauf",
+      "es": "Carrera de vallas",
+      "fr": "Course de haies",
+      "it": "Ostacoli (atletica leggera)",
+      "ja": "ハードル競走",
+      "ko": "허들 경주",
+      "zh-Hans": "跨欄",
+      "zh-Hant": "跨欄",
+      "pt": "Corrida com barreiras",
+      "ru": "Бег с барьерами",
+      "tr": "Engelli koşu",
+      "pl": "Biegi płotkarskie",
+      "nl": "Hordelopen",
+      "cs": "Překážkový běh",
+      "da": "Hækkeløb (løbesport)",
+      "et": "Tõkkejooks",
+      "fi": "Aitajuoksu",
+      "el": "Δρόμος μετ΄ εμποδίων",
+      "he": "ריצת משוכות",
+      "no": "Hekkeløp",
+      "sr": "Trčanje sa preprekama",
+      "sv": "Häcklöpning"
     }
   },
   "Q589184": {
@@ -46600,6 +50376,24 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Paralympic sports",
+      "de": "Startklassen der paralympischen Sportarten",
+      "es": "Deportes paralímpicos",
+      "fr": "Sports paralympiques",
+      "it": "Sport paralimpici",
+      "ja": "パラリンピック競技",
+      "ko": "패럴림픽 경기 종목",
+      "zh-Hans": "帕拉林匹克運動會比賽項目",
+      "zh-Hant": "帕拉林匹克運動會比賽項目",
+      "pt": "Desportos paralímpicos",
+      "ru": "Паралимпийские виды спорта",
+      "pl": "Sporty paraolimpijskie",
+      "nl": "Paralympische sport",
+      "he": "ספורט פאראלימפי",
+      "lv": "Paraolimpiskais sports",
+      "ro": "Sporturi paralimpice"
     }
   },
   "Q597628": {
@@ -46773,6 +50567,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sitting volleyball",
+      "de": "Sitzvolleyball",
+      "fr": "Volley-ball assis",
+      "it": "Pallavolo paralimpica",
+      "ja": "シッティングバレーボール",
+      "ko": "좌식 배구",
+      "zh-Hans": "坐式排球",
+      "zh-Hant": "坐式排球",
+      "pt": "Voleibol sentado",
+      "ru": "Волейбол сидя",
+      "tr": "Oturarak voleybol",
+      "pl": "Siatkówka na siedząco",
+      "nl": "Zitvolleybal",
+      "cs": "Volejbal v sedě",
+      "fi": "Istumalentopallo",
+      "hu": "Ülőröplabda",
+      "sr": "Седећа одбојка",
+      "sv": "Sittande volleyboll"
     }
   },
   "Q618786": {
@@ -46932,6 +50746,23 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Inline speed skating",
+      "de": "Inline-Speedskating",
+      "es": "Patinaje de velocidad sobre patines en línea",
+      "fr": "Roller de vitesse",
+      "it": "Pattinaggio di velocità in linea",
+      "ja": "インラインスピードスケート",
+      "ko": "인라인스피드스케이팅",
+      "zh-Hans": "競速輪滑",
+      "zh-Hant": "競速輪滑",
+      "ru": "Спидскейтинг",
+      "tr": "Inline sürat pateni",
+      "pl": "Wrotkarstwo szybkie",
+      "nl": "Inline-skaten",
+      "da": "Inline speed skating",
+      "no": "Hurtigløp på inline-skøyter"
     }
   },
   "Q624161": {
@@ -47170,6 +51001,32 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Gliding",
+      "de": "Segelflug",
+      "es": "Vuelo sin motor",
+      "fr": "Vol à voile",
+      "it": "Volo a vela",
+      "ja": "滑空",
+      "ko": "활공",
+      "zh-Hans": "滑翔",
+      "zh-Hant": "滑翔",
+      "pt": "Voo à vela",
+      "ru": "Планеризм",
+      "pl": "Szybownictwo",
+      "nl": "Zweefvliegen (sport)",
+      "cs": "Plachtění",
+      "da": "Svæveflyvning",
+      "et": "Purilend",
+      "fi": "Purjelento",
+      "el": "Ανεμοπορία",
+      "he": "דאייה",
+      "hu": "Siklórepülés",
+      "no": "Seilflyvning",
+      "ro": "Planorism",
+      "sr": "Ваздухопловно једриличарство",
+      "sv": "Segelflyg"
     }
   },
   "Q624482": {
@@ -47500,6 +51357,31 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sprint (running)",
+      "de": "Sprint",
+      "es": "Carrera de velocidad",
+      "fr": "Sprint (athlétisme)",
+      "it": "Velocità (atletica leggera)",
+      "ja": "短距離走",
+      "ko": "단거리 달리기",
+      "zh-Hans": "短跑",
+      "zh-Hant": "短跑",
+      "pt": "Corrida de velocidade (atletismo)",
+      "ru": "Спринт (лёгкая атлетика)",
+      "tr": "Kısa mesafe koşuları",
+      "pl": "Sprint",
+      "nl": "Sprint (atletiek)",
+      "bg": "Спринт",
+      "cs": "Sprint",
+      "da": "Sprint (løbesport)",
+      "et": "Jooksusprint",
+      "fi": "Pikajuoksu",
+      "no": "Sprintløp",
+      "sr": "Спринт (атлетика)",
+      "sk": "Šprint",
+      "sv": "Kortdistanslöpning"
     }
   },
   "Q644628": {
@@ -47680,6 +51562,27 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Air sports",
+      "de": "Luftsport",
+      "es": "Deportes aeronáuticos",
+      "fr": "Sport aérien",
+      "it": "Sport dell'aria",
+      "ja": "スカイスポーツ (競技)",
+      "ko": "항공 스포츠",
+      "zh-Hans": "空中運動",
+      "zh-Hant": "空中運動",
+      "pt": "Esportes aéreos",
+      "ru": "Авиационный спорт",
+      "tr": "Hava sporları",
+      "pl": "Sporty lotnicze",
+      "nl": "Luchtsport",
+      "cs": "Letecký sport",
+      "da": "Luftsport",
+      "no": "Luftsport",
+      "sr": "Спортско ваздухопловство",
+      "sv": "Flygsport"
     }
   },
   "Q647559": {
@@ -47913,6 +51816,33 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Goalball",
+      "de": "Goalball",
+      "es": "Golbol",
+      "fr": "Goalball",
+      "it": "Goalball",
+      "ja": "ゴールボール",
+      "ko": "골볼",
+      "zh-Hans": "盲人门球",
+      "zh-Hant": "盲人门球",
+      "pt": "Golbol",
+      "ru": "Голбол",
+      "tr": "Golbol",
+      "pl": "Goalball",
+      "nl": "Goalball",
+      "bg": "Голбал",
+      "cs": "Goalball",
+      "da": "Goalball",
+      "fi": "Maalipallo",
+      "el": "Γκόλμπολ",
+      "he": "כדורשער",
+      "hu": "Csörgőlabda",
+      "no": "Goalball",
+      "sr": "Голбол",
+      "sv": "Goalball",
+      "tl": "Goalball"
     }
   },
   "Q651295": {
@@ -48048,6 +51978,25 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Glíma",
+      "de": "Glíma",
+      "es": "Glima",
+      "fr": "Glíma",
+      "it": "Glíma",
+      "ja": "グリマ",
+      "ko": "글리마",
+      "zh-Hans": "格利玛",
+      "zh-Hant": "格利玛",
+      "pt": "Glíma",
+      "ru": "Глима",
+      "nl": "Glima",
+      "cs": "Glíma",
+      "da": "Glima",
+      "fi": "Glíma",
+      "no": "Glima",
+      "sv": "Glima"
     }
   },
   "Q659707": {
@@ -48184,6 +52133,24 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Tchoukball",
+      "de": "Tchoukball",
+      "es": "Tchoukball",
+      "fr": "Tchoukball",
+      "it": "Tchoukball",
+      "ja": "チュックボール",
+      "ko": "추크볼",
+      "zh-Hans": "巧固球",
+      "zh-Hant": "巧固球",
+      "pt": "Tchoukball",
+      "pl": "Tchoukball",
+      "nl": "Tjoekbal",
+      "cs": "Tchoukball",
+      "hu": "Tchoukball",
+      "no": "Tchoukball",
+      "sk": "Tchoukball"
     }
   },
   "Q690676": {
@@ -48347,6 +52314,29 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Canoe polo",
+      "de": "Kanupolo",
+      "es": "Kayak-polo",
+      "fr": "Kayak-polo",
+      "it": "Canoa polo",
+      "ja": "カヌーポロ",
+      "ko": "카누폴로",
+      "zh-Hans": "輕艇水球",
+      "zh-Hant": "輕艇水球",
+      "pt": "Caiaque polo",
+      "ru": "Канополо",
+      "tr": "Kano polo",
+      "pl": "Kajak-polo",
+      "nl": "Kanopolo",
+      "cs": "Kanoepolo",
+      "da": "Kajakpolo",
+      "fi": "Kanoottipoolo",
+      "hu": "Kajakpóló",
+      "no": "Kanopolo",
+      "sk": "Kanoe pólo",
+      "sv": "Kanotpolo"
     }
   },
   "Q692853": {
@@ -48497,6 +52487,29 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Flag football",
+      "de": "Flag Football",
+      "es": "Fútbol bandera",
+      "fr": "Flag football",
+      "it": "Flag football",
+      "ja": "フラッグフットボール",
+      "ko": "플래그 풋볼",
+      "zh-Hans": "腰旗橄榄球",
+      "zh-Hant": "腰旗橄榄球",
+      "pt": "Flag football",
+      "ru": "Флаг-футбол",
+      "tr": "Bayrak futbolu",
+      "pl": "Futbol flagowy",
+      "nl": "Flag football",
+      "cs": "Flag fotbal",
+      "da": "Flag football",
+      "fi": "Lippupallo",
+      "he": "פוטבול דגלים",
+      "ro": "Flag Football",
+      "sr": "Флег фудбал",
+      "sv": "Flaggfotboll"
     }
   },
   "Q738622": {
@@ -48716,6 +52729,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Dancesport",
+      "de": "Tanzsport",
+      "es": "Baile deportivo",
+      "fr": "Danse sportive",
+      "it": "Danza sportiva",
+      "ja": "競技ダンス",
+      "ko": "댄스스포츠",
+      "zh-Hans": "體育舞蹈",
+      "zh-Hant": "體育舞蹈",
+      "pt": "Dança esportiva",
+      "ru": "Спортивный бальный танец",
+      "tr": "Dans sporu",
+      "pl": "Taniec sportowy",
+      "nl": "Danssport",
+      "bg": "Спортни танци",
+      "cs": "Taneční sport",
+      "da": "Sportsdans",
+      "et": "Võistlustants",
+      "fi": "Tanssiurheilu",
+      "lv": "Sporta dejas",
+      "ro": "Dans sportiv",
+      "sk": "Tanečný šport",
+      "sv": "Danssport"
     }
   },
   "Q750080": {
@@ -48926,6 +52964,32 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Motorcycle speedway",
+      "de": "Speedway (Bahnsport)",
+      "es": "Speedway (motociclismo)",
+      "fr": "Speedway (moto)",
+      "it": "Speedway",
+      "ja": "スピードウェイ (オートバイ)",
+      "ko": "스피드웨이 (모터사이클)",
+      "zh-Hans": "沙地摩托车",
+      "zh-Hant": "沙地摩托车",
+      "pt": "Speedway (motociclismo)",
+      "ru": "Спидвей",
+      "tr": "Speedway (motosiklet)",
+      "pl": "Sport żużlowy",
+      "nl": "Speedway",
+      "cs": "Plochá dráha",
+      "da": "Speedway",
+      "et": "Speedway",
+      "fi": "Speedway (urheilulaji)",
+      "el": "Speedway",
+      "hu": "Salakmotorozás",
+      "lv": "Spīdvejs",
+      "no": "Speedway",
+      "sk": "Plochá dráha",
+      "sv": "Speedway"
     }
   },
   "Q752021": {
@@ -49221,6 +53285,28 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Budō",
+      "de": "Budō",
+      "es": "Budō",
+      "fr": "Budō",
+      "it": "Budō",
+      "ja": "武道",
+      "zh-Hans": "武道",
+      "zh-Hant": "武道",
+      "pt": "Budô",
+      "ru": "Будо",
+      "tr": "Budo",
+      "pl": "Budō",
+      "nl": "Budo",
+      "da": "Budo",
+      "fi": "Budō",
+      "hu": "Budó",
+      "no": "Budo",
+      "ro": "Budō",
+      "sr": "Будо",
+      "sv": "Budo"
     }
   },
   "Q754586": {
@@ -49417,6 +53503,27 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Racquetball",
+      "de": "Racquetball",
+      "es": "Raquetbol",
+      "fr": "Racquetball",
+      "it": "Racquetball",
+      "ja": "ラケットボール",
+      "ko": "라켓볼",
+      "zh-Hans": "短柄牆球",
+      "zh-Hant": "短柄牆球",
+      "pt": "Raquetebol",
+      "ru": "Ракетбол",
+      "tr": "Raketbol",
+      "pl": "Racquetball",
+      "nl": "Racquetball",
+      "cs": "Raketbal",
+      "da": "Racquetball",
+      "hu": "Raketball",
+      "no": "Racquetball",
+      "sv": "Racquetball"
     }
   },
   "Q774176": {
@@ -49650,6 +53757,27 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Keirin",
+      "de": "Keirin",
+      "es": "Keirin",
+      "fr": "Keirin",
+      "it": "Keirin",
+      "ja": "競輪",
+      "ko": "경륜",
+      "zh-Hans": "競輪賽",
+      "zh-Hant": "競輪賽",
+      "pt": "Keirin",
+      "ru": "Кейрин",
+      "tr": "Keirin",
+      "nl": "Keirin",
+      "cs": "Keirin",
+      "da": "Keirin",
+      "he": "קיירין",
+      "lv": "Keirins",
+      "no": "Keirin",
+      "sr": "Кеирин"
     }
   },
   "Q797108": {
@@ -49820,6 +53948,27 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Jeu de paume",
+      "de": "Jeu de Paume",
+      "es": "Juego de palma",
+      "fr": "Jeu de paume",
+      "it": "Pallacorda",
+      "ja": "ジュ・ド・ポーム",
+      "ko": "죄드폼",
+      "pt": "Jogo de palma",
+      "ru": "Жё-де-пом",
+      "pl": "Jeu de paume",
+      "nl": "Jeu de paume (balsport)",
+      "cs": "Jeu de paume",
+      "da": "Jeu de paume",
+      "et": "Jeu de paume",
+      "fi": "Jeu de paume",
+      "hu": "Jeu de paume",
+      "lv": "Jeu de paume",
+      "no": "Jeu de paume",
+      "sk": "Jeu de paume"
     }
   },
   "Q805325": {
@@ -49960,6 +54109,15 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Hot air ballooning",
+      "de": "Ballonfahren",
+      "ja": "熱気球競技",
+      "pt": "Balonismo",
+      "cs": "Balonové létání",
+      "da": "Ballonflyvning",
+      "sr": "Балонство"
     }
   },
   "Q814517": {
@@ -50336,6 +54494,28 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Parasports",
+      "de": "Behindertensport",
+      "es": "Deporte adaptado",
+      "fr": "Handisport",
+      "it": "Sport per disabili",
+      "ja": "障害者スポーツ",
+      "ko": "장애인 스포츠",
+      "zh-Hans": "残疾人体育",
+      "zh-Hant": "残疾人体育",
+      "pt": "Desporto para pessoas com deficiência",
+      "tr": "Engelli sporları",
+      "pl": "Sporty niepełnosprawnych",
+      "nl": "Gehandicaptensport",
+      "da": "Handicapidræt",
+      "et": "Invasport",
+      "fi": "Vammaisurheilu",
+      "he": "ספורט נכים",
+      "no": "Idrett for funksjonshemmede",
+      "ro": "Parasporturi",
+      "sv": "Parasport"
     }
   },
   "Q838089": {
@@ -50569,6 +54749,15 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Amateur wrestling",
+      "it": "Lotta olimpica",
+      "ja": "アマチュアレスリング",
+      "ko": "아마추어 레슬링",
+      "zh-Hans": "業餘摔跤",
+      "zh-Hant": "業餘摔跤",
+      "he": "היאבקות (ספורט)"
     }
   },
   "Q842284": {
@@ -50916,6 +55105,30 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Skateboarding",
+      "de": "Skateboarding",
+      "es": "Monopatinaje",
+      "fr": "Skateboard",
+      "it": "Skateboard (sport)",
+      "ko": "스케이트보드",
+      "zh-Hans": "滑板运动",
+      "zh-Hant": "滑板运动",
+      "pt": "Skate",
+      "ru": "Скейтбординг",
+      "tr": "Kaykay",
+      "pl": "Skateboarding",
+      "nl": "Skateboarden",
+      "bg": "Скейтбординг",
+      "cs": "Skateboarding",
+      "et": "Rulasõit",
+      "fi": "Rullalautailu",
+      "el": "Σκέιτμπορντινγκ",
+      "he": "סקייטבורדינג",
+      "lv": "Skeitbordings",
+      "sr": "Скејтбординг",
+      "sk": "Skejtbording"
     }
   },
   "Q844443": {
@@ -51137,6 +55350,27 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Wheelchair rugby",
+      "de": "Rollstuhlrugby",
+      "es": "Rugby en silla de ruedas",
+      "fr": "Rugby-fauteuil",
+      "it": "Rugby in carrozzina",
+      "ja": "車いすラグビー",
+      "ko": "휠체어 럭비",
+      "zh-Hans": "輪椅欖球",
+      "zh-Hant": "輪椅欖球",
+      "pt": "Rugby em cadeira de rodas",
+      "tr": "Tekerlekli sandalye ragbisi",
+      "pl": "Rugby na wózkach",
+      "nl": "Quad rugby",
+      "fi": "Pyörätuolirugby",
+      "he": "רוגבי נכים",
+      "hu": "Kerekesszékes rögbi",
+      "no": "Rullestolrugby",
+      "sr": "Рагби у колицима",
+      "sv": "Rullstolsrugby"
     }
   },
   "Q852989": {
@@ -51356,6 +55590,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Bouldering",
+      "de": "Bouldern",
+      "es": "Búlder",
+      "fr": "Escalade de bloc",
+      "it": "Bouldering",
+      "ja": "ボルダリング",
+      "ko": "볼더링",
+      "zh-Hans": "抱石",
+      "zh-Hant": "抱石",
+      "pt": "Boulder",
+      "ru": "Боулдеринг",
+      "tr": "Bouldering",
+      "pl": "Bouldering",
+      "nl": "Boulderen",
+      "cs": "Bouldering",
+      "da": "Bouldering",
+      "fi": "Boulderointi",
+      "he": "טיפוס בולדרינג",
+      "lv": "Boulderings",
+      "mk": "Болдеринг",
+      "no": "Buldring",
+      "ro": "Bouldering",
+      "sv": "Bouldering"
     }
   },
   "Q857999": {
@@ -51513,6 +55772,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Canne de combat",
+      "de": "Canne (Kampfsport)",
+      "es": "Bastón de combate",
+      "fr": "Canne de combat",
+      "pt": "Canne de combat",
+      "nl": "La Canne",
+      "cs": "Canne de combat",
+      "fi": "La canne",
+      "hu": "Canne de combat",
+      "sr": "Кан де комба",
+      "sv": "Canne de combat"
     }
   },
   "Q876737": {
@@ -51838,6 +56110,30 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Disc golf",
+      "de": "Discgolf",
+      "es": "Disc golf",
+      "fr": "Disc golf",
+      "it": "Disc golf",
+      "ja": "ディスクゴルフ",
+      "ko": "디스크 골프",
+      "zh-Hans": "飞盘高尔夫",
+      "zh-Hant": "飞盘高尔夫",
+      "pt": "Disc golf",
+      "ru": "Диск-гольф",
+      "pl": "Disc golf",
+      "nl": "Diskgolf",
+      "bg": "Диск голф",
+      "cs": "Discgolf",
+      "da": "Discgolf",
+      "et": "Kettagolf",
+      "fi": "Frisbeegolf",
+      "he": "דיסק גולף",
+      "no": "Diskgolf",
+      "sr": "Диск голф",
+      "sv": "Discgolf"
     }
   },
   "Q877517": {
@@ -52186,6 +56482,30 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ball game",
+      "de": "Ball- und Kugelsportart",
+      "es": "Deporte de pelota",
+      "it": "Sport con la palla",
+      "ja": "球技",
+      "ko": "구기",
+      "zh-Hans": "球類運動",
+      "zh-Hant": "球類運動",
+      "ru": "Игры с мячом",
+      "nl": "Balsport",
+      "bg": "Игра с топка",
+      "cs": "Míčová hra",
+      "da": "Boldspil",
+      "et": "Pallimäng",
+      "fi": "Pallopeli",
+      "el": "Παιχνίδι μπάλας",
+      "he": "משחקי כדור",
+      "no": "Ballsport",
+      "ro": "Sport cu minge",
+      "sr": "Игре са лоптом",
+      "sk": "Loptová hra",
+      "sv": "Bollsport"
     }
   },
   "Q884250": {
@@ -52334,6 +56654,12 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Paralympic football",
+      "pt": "Futebol paralímpico",
+      "ru": "Паралимпийский футбол",
+      "tr": "Paralimpik futbol"
     }
   },
   "Q895060": {
@@ -52650,6 +56976,24 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Boules",
+      "de": "Boule",
+      "es": "Deportes de bolas",
+      "fr": "Jeu de boules",
+      "it": "Bocce",
+      "ja": "球戯",
+      "ko": "불 (스포츠)",
+      "zh-Hans": "地擲球",
+      "zh-Hant": "地擲球",
+      "pt": "Boules",
+      "ru": "Буль (игра)",
+      "tr": "Boules sporları",
+      "cs": "Koulové sporty",
+      "hu": "Golyósport",
+      "no": "Boule",
+      "sr": "Боћање"
     }
   },
   "Q895471": {
@@ -52925,6 +57269,28 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Bowls",
+      "de": "Bowls",
+      "es": "Bolos sobre hierba",
+      "fr": "Boulingrin (jeu)",
+      "it": "Bowls",
+      "ja": "ローンボウルズ",
+      "ko": "론볼",
+      "zh-Hans": "草地滾球",
+      "zh-Hant": "草地滾球",
+      "pt": "Lawn bowls",
+      "ru": "Игра в боулз",
+      "tr": "Çim topu",
+      "pl": "Bowls",
+      "nl": "Bowls",
+      "cs": "Bowls",
+      "et": "Murukeegel",
+      "fi": "Nurmikeilailu",
+      "he": "כדורת דשא",
+      "no": "Bowls",
+      "sv": "Bowls"
     }
   },
   "Q902378": {
@@ -53192,6 +57558,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Equestrian sport",
+      "de": "Pferdesport",
+      "es": "Deportes ecuestres",
+      "fr": "Sport équestre",
+      "ja": "乗馬",
+      "ko": "승마",
+      "ru": "Конный спорт",
+      "nl": "Paardensport",
+      "bg": "Конен спорт",
+      "da": "Hestesport",
+      "et": "Ratsasport",
+      "fi": "Hevosurheilu",
+      "hu": "Lovassportok",
+      "no": "Hestesport",
+      "ro": "Sporturi ecvestre",
+      "sr": "Коњички спорт",
+      "sk": "Jazdectvo (šport)",
+      "sv": "Hästsport"
     }
   },
   "Q917562": {
@@ -53499,6 +57885,29 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Carom billiards",
+      "de": "Karambolage (Billard)",
+      "es": "Billar francés",
+      "fr": "Billard français",
+      "it": "Carambola (biliardo)",
+      "ko": "캐롬",
+      "zh-Hans": "開侖",
+      "zh-Hant": "開侖",
+      "pt": "Bilhar francês",
+      "ru": "Карамболь",
+      "tr": "Karambol bilardo",
+      "pl": "Karambol",
+      "nl": "Carambole",
+      "cs": "Karambol",
+      "da": "Carambolebillard",
+      "fi": "Kara (biljardipeli)",
+      "hu": "Falas játékok",
+      "no": "Carambole (spill)",
+      "sr": "Карамбол",
+      "sk": "Karambolový biliard",
+      "sv": "Carambole (biljard)"
     }
   },
   "Q926191": {
@@ -53759,6 +58168,30 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ice dance",
+      "de": "Eistanz",
+      "es": "Danza sobre hielo",
+      "fr": "Danse sur glace",
+      "it": "Danza su ghiaccio",
+      "ja": "アイスダンス",
+      "ko": "아이스 댄싱",
+      "zh-Hans": "冰舞",
+      "zh-Hant": "冰舞",
+      "pt": "Dança no gelo",
+      "ru": "Спортивные танцы на льду",
+      "tr": "Buz dansı",
+      "pl": "Pary taneczne",
+      "da": "Isdans",
+      "et": "Jäätants",
+      "fi": "Jäätanssi",
+      "hu": "Jégtánc",
+      "no": "Isdans",
+      "sr": "Плес на леду",
+      "sk": "Tance na ľade",
+      "sv": "Isdans",
+      "tl": "Pagsasayaw sa yelo"
     }
   },
   "Q933235": {
@@ -53905,6 +58338,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Casting (fishing)",
+      "fr": "Casting (pêche)",
+      "ja": "キャスティング (スポーツ)",
+      "ko": "캐스팅 (스포츠)",
+      "zh-Hans": "抛竿",
+      "zh-Hant": "抛竿",
+      "tr": "Olta atma",
+      "pl": "Casting (wędkarstwo rzutowe)",
+      "fi": "Casting",
+      "no": "Casting (sport)",
+      "sv": "Casting"
     }
   },
   "Q936515": {
@@ -54070,6 +58516,24 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Kurash",
+      "de": "Kurash",
+      "es": "Kurash",
+      "fr": "Kourach",
+      "it": "Kurash",
+      "ja": "クラッシュ (格闘技)",
+      "ko": "쿠라시",
+      "zh-Hans": "克拉術",
+      "zh-Hant": "克拉術",
+      "ru": "Куреш",
+      "tr": "Kuraş",
+      "bg": "Кураш",
+      "cs": "Kuraš",
+      "da": "Kurash",
+      "el": "Κουράς",
+      "sr": "Куреш"
     }
   },
   "Q946171": {
@@ -54335,6 +58799,27 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Inline hockey",
+      "de": "Inlinehockey",
+      "es": "Hockey sobre patines en línea",
+      "fr": "Roller in line hockey",
+      "it": "Hockey in-line",
+      "ja": "インラインホッケー",
+      "ko": "인라인하키",
+      "pt": "Hóquei em linha",
+      "tr": "Inline hokey",
+      "pl": "Hokej in-line",
+      "cs": "Inline hokej",
+      "da": "Inlinehockey",
+      "et": "Rullhoki",
+      "fi": "Rullakiekko",
+      "el": "Ινλάιν χόκεϊ",
+      "he": "הוקי רולר",
+      "lv": "Inline hokejs",
+      "sk": "Inline hokej",
+      "sv": "Inlinehockey"
     }
   },
   "Q963312": {
@@ -54530,6 +59015,30 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sledge hockey",
+      "de": "Para-Eishockey",
+      "es": "Hockey sobre hielo adaptado",
+      "fr": "Para-hockey sur glace",
+      "it": "Hockey su slittino",
+      "ja": "パラアイスホッケー",
+      "ko": "파라 아이스하키",
+      "zh-Hans": "残疾人冰球",
+      "zh-Hant": "残疾人冰球",
+      "pt": "Hóquei em trenó",
+      "ru": "Следж-хоккей",
+      "tr": "Kızak hokeyi",
+      "pl": "Hokej na lodzie na siedząco",
+      "nl": "Sledgehockey",
+      "cs": "Para hokej",
+      "et": "Parajäähoki",
+      "fi": "Parajääkiekko",
+      "he": "פארא הוקי קרח",
+      "lv": "Para ledus hokejs",
+      "no": "Paraishockey",
+      "sk": "Parahokej",
+      "sv": "Paraishockey"
     }
   },
   "Q1031445": {
@@ -54681,6 +59190,21 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cross-country cycling",
+      "de": "Cross-Country (Mountainbikesport)",
+      "es": "Cross country (ciclismo)",
+      "fr": "VTT cross-country",
+      "zh-Hans": "山地车越野赛",
+      "zh-Hant": "山地车越野赛",
+      "pt": "Cross-country (ciclismo)",
+      "ru": "Кросс-кантри (горный велосипед)",
+      "tr": "Cross-country bisikleti",
+      "pl": "Cross-country (kolarstwo górskie)",
+      "cs": "Cross-country (cyklistika)",
+      "da": "Cross country (cykelsport)",
+      "no": "Rundbane"
     }
   },
   "Q1049443": {
@@ -54923,6 +59447,30 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Acrobatic gymnastics",
+      "de": "Sportakrobatik",
+      "es": "Gimnasia acrobática",
+      "fr": "Gymnastique acrobatique",
+      "it": "Ginnastica acrobatica",
+      "ko": "아크로바틱 체조",
+      "zh-Hans": "特技體操",
+      "zh-Hant": "特技體操",
+      "pt": "Ginástica acrobática",
+      "ru": "Спортивная акробатика",
+      "tr": "Akrobatik jimnastik",
+      "pl": "Gimnastyka akrobatyczna",
+      "nl": "Acrobatische gymnastiek",
+      "bg": "Спортна акробатика",
+      "cs": "Akrobatická gymnastika",
+      "da": "Sports acrobatik",
+      "fi": "Akrobatiavoimistelu",
+      "el": "Ακροβατική γυμναστική",
+      "he": "התעמלות אקרובטית",
+      "no": "Akrobatisk gymnastikk",
+      "ro": "Gimnastica acrobatică",
+      "sv": "Akrobatisk gymnastik"
     }
   },
   "Q1050588": {
@@ -55128,6 +59676,29 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Fistball",
+      "de": "Faustball",
+      "es": "Faustball",
+      "fr": "Fistball",
+      "it": "Fistball",
+      "ja": "ファウストボール",
+      "ko": "피스트볼",
+      "zh-Hans": "浮士德球",
+      "zh-Hant": "浮士德球",
+      "pt": "Faustebol",
+      "ru": "Фистбол",
+      "tr": "Fistbol",
+      "pl": "Fistball",
+      "nl": "Vuistbal",
+      "cs": "Faustball",
+      "da": "Nævebold",
+      "fi": "Nyrkkipallo",
+      "no": "Fistball",
+      "sr": "Фистбол",
+      "sk": "Faustbal",
+      "sv": "Fistboll"
     }
   },
   "Q1063445": {
@@ -55333,6 +59904,25 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Nine-ball",
+      "de": "9-Ball",
+      "es": "Bola 9",
+      "fr": "Le jeu de la 9",
+      "it": "Palla 9",
+      "ja": "ナインボール",
+      "ko": "나인볼",
+      "zh-Hans": "9號球",
+      "zh-Hant": "9號球",
+      "pt": "Bola 9",
+      "tr": "Dokuz top bilardo",
+      "pl": "Dziewiątka (bilard)",
+      "nl": "9-ball",
+      "bg": "Девета топка",
+      "cs": "Nine-ball",
+      "no": "9-ball",
+      "sv": "9-ball"
     }
   },
   "Q1070325": {
@@ -55610,6 +60200,25 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ice stock sport",
+      "de": "Stockschießen",
+      "es": "Ice stock sport",
+      "fr": "Eisstock",
+      "it": "Stock sport",
+      "ko": "아이스스톡",
+      "zh-Hans": "冰上滑盤",
+      "zh-Hant": "冰上滑盤",
+      "pt": "Ice stock sport",
+      "ru": "Айсшток",
+      "pl": "Ice stock",
+      "nl": "IJsstokschieten",
+      "cs": "Metaná",
+      "da": "Isstok",
+      "fi": "Jääkolkka",
+      "no": "Isstock",
+      "sv": "Isstock"
     }
   },
   "Q1075998": {
@@ -55928,6 +60537,32 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ski mountaineering",
+      "de": "Skibergsteigen",
+      "es": "Esquí de travesía",
+      "fr": "Ski de randonnée",
+      "it": "Sci alpinismo",
+      "ja": "山スキー",
+      "ko": "산악스키",
+      "zh-Hans": "滑雪登山",
+      "zh-Hant": "滑雪登山",
+      "pt": "Esqui-alpinismo",
+      "ru": "Ски-альпинизм",
+      "pl": "Skialpinizm",
+      "nl": "Toerskiën",
+      "bg": "Ски алпинизъм",
+      "cs": "Skialpinismus",
+      "et": "Suusamägironimine",
+      "fi": "Vuorihiihto",
+      "he": "סקי הרים",
+      "hu": "Túrasízés",
+      "lv": "Slēpošanas alpīnisms",
+      "no": "Randonnée",
+      "ro": "Schi alpinism",
+      "sk": "Skialpinizmus",
+      "sv": "Skidalpinism"
     }
   },
   "Q1128216": {
@@ -56175,6 +60810,30 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Wheelchair basketball",
+      "de": "Rollstuhlbasketball",
+      "es": "Baloncesto en silla de ruedas",
+      "fr": "Basket-ball en fauteuil roulant",
+      "it": "Pallacanestro in carrozzina",
+      "ja": "車いすバスケットボール",
+      "ko": "휠체어 농구",
+      "zh-Hans": "輪椅籃球",
+      "zh-Hant": "輪椅籃球",
+      "pt": "Basquetebol em cadeira de rodas",
+      "ru": "Баскетбол на колясках",
+      "tr": "Tekerlekli sandalye basketbolu",
+      "pl": "Koszykówka na wózkach",
+      "nl": "Rolstoelbasketbal",
+      "cs": "Basketbal na vozíku",
+      "da": "Kørestolsbasketball",
+      "fi": "Pyörätuolikoripallo",
+      "el": "Καλαθοσφαίριση με αμαξίδιο",
+      "he": "כדורסל בכיסאות גלגלים",
+      "no": "Rullestolbasketball",
+      "sr": "Кошарка у колицима",
+      "sv": "Rullstolsbasket"
     }
   },
   "Q1129021": {
@@ -56450,6 +61109,29 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Super-G",
+      "de": "Super-G",
+      "es": "Supergigante (esquí)",
+      "fr": "Super-G",
+      "it": "Supergigante",
+      "ja": "スーパー大回転",
+      "zh-Hans": "超级大回转",
+      "zh-Hant": "超级大回转",
+      "pt": "Super-G",
+      "ru": "Супергигант",
+      "tr": "Süper büyük slalom",
+      "pl": "Supergigant",
+      "nl": "Super G",
+      "da": "Super-G",
+      "et": "Ülisuurslaalom",
+      "fi": "Supersuurpujottelu",
+      "mk": "Супервелеслалом",
+      "no": "Super-G",
+      "ro": "Slalom super uriaș",
+      "sr": "Супервелеслалом",
+      "sv": "Super-G"
     }
   },
   "Q1143202": {
@@ -56565,6 +61247,23 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Roque",
+      "de": "Roque",
+      "es": "Roque (deporte)",
+      "fr": "Roque (sport)",
+      "it": "Roque",
+      "ko": "로크 (스포츠)",
+      "pt": "Roque (desporto)",
+      "ru": "Роке (спорт)",
+      "pl": "Roque",
+      "nl": "Roque",
+      "cs": "Roque",
+      "da": "Roque",
+      "fi": "Roque",
+      "lv": "Roke",
+      "no": "Roque"
     }
   },
   "Q1148620": {
@@ -56769,6 +61468,27 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Finswimming",
+      "de": "Flossenschwimmen",
+      "es": "Natación con aletas",
+      "fr": "Nage avec palmes",
+      "it": "Nuoto pinnato",
+      "ja": "フィンスイミング",
+      "ko": "핀수영",
+      "zh-Hans": "蹼泳",
+      "zh-Hant": "蹼泳",
+      "pt": "Natação com nadadeiras",
+      "ru": "Скоростное плавание в ластах",
+      "tr": "Paletli yüzme",
+      "pl": "Pływanie w płetwach",
+      "nl": "Vinzwemmen",
+      "cs": "Ploutvové plavání",
+      "fi": "Räpyläuinti",
+      "ro": "Înot cu labele",
+      "sk": "Plutvové plávanie",
+      "sv": "Fensimning"
     }
   },
   "Q1148950": {
@@ -56898,6 +61618,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Gateball",
+      "de": "Gateball",
+      "fr": "Gateball",
+      "ja": "ゲートボール",
+      "ko": "게이트볼",
+      "zh-Hans": "门球",
+      "zh-Hant": "门球",
+      "pt": "Gateball",
+      "tr": "Gateball"
     }
   },
   "Q1150656": {
@@ -57081,6 +61812,25 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Wheelchair curling",
+      "de": "Rollstuhlcurling",
+      "es": "Curling en silla de ruedas",
+      "fr": "Curling handisport",
+      "it": "Curling in carrozzina",
+      "ja": "車いすカーリング",
+      "ko": "휠체어 컬링",
+      "zh-Hans": "轮椅冰壶",
+      "zh-Hant": "轮椅冰壶",
+      "ru": "Кёрлинг на колясках",
+      "tr": "Tekerlekli sandalye körlingi",
+      "pl": "Curling na wózkach",
+      "nl": "Rolstoelcurling",
+      "et": "Ratastoolikurling",
+      "fi": "Pyörätuolicurling",
+      "no": "Rullestolcurling",
+      "sv": "Rullstolscurling"
     }
   },
   "Q1153025": {
@@ -57270,6 +62020,27 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Wheelchair tennis",
+      "de": "Rollstuhltennis",
+      "es": "Tenis en silla de ruedas",
+      "fr": "Tennis en fauteuil roulant",
+      "it": "Tennis in carrozzina",
+      "ja": "車いすテニス",
+      "ko": "휠체어 테니스",
+      "zh-Hans": "輪椅網球",
+      "zh-Hant": "輪椅網球",
+      "pt": "Tênis em cadeira de rodas",
+      "ru": "Теннис на колясках",
+      "tr": "Tekerlekli sandalye tenisi",
+      "pl": "Tenis na wózkach",
+      "nl": "Rolstoeltennis",
+      "da": "Kørestolstennis",
+      "fi": "Pyörätuolitennis",
+      "he": "טניס נכים",
+      "sr": "Тенис у колицима",
+      "sv": "Rullstolstennis"
     }
   },
   "Q1154336": {
@@ -57508,6 +62279,27 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Rock climbing",
+      "de": "Felsklettern",
+      "ja": "ロッククライミング",
+      "ko": "암벽등반",
+      "zh-Hans": "攀岩",
+      "zh-Hant": "攀岩",
+      "ru": "Скалолазание",
+      "tr": "Kaya tırmanışı",
+      "pl": "Wspinaczka skalna",
+      "nl": "Rotsklimmen",
+      "bg": "Скално катерене",
+      "cs": "Horolezectví",
+      "et": "Kaljuronimine",
+      "fi": "Kalliokiipeily",
+      "el": "Αναρρίχηση σε βράχο",
+      "he": "טיפוס מצוקים",
+      "lv": "Klinšu kāpšana",
+      "no": "Fjellklatring",
+      "sv": "Klippklättring"
     }
   },
   "Q1156722": {
@@ -57726,6 +62518,24 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Aerobic gymnastics",
+      "de": "Sportaerobic",
+      "es": "Gimnasia aeróbica",
+      "fr": "Gymnastique aérobic",
+      "it": "Ginnastica aerobica (sport)",
+      "ko": "에어로빅 체조",
+      "zh-Hans": "有氧體操",
+      "zh-Hant": "有氧體操",
+      "pt": "Ginástica aeróbica",
+      "ru": "Спортивная аэробика",
+      "tr": "Aerobik jimnastik",
+      "cs": "Sportovní aerobik",
+      "fi": "Kilpa-aerobic",
+      "he": "התעמלות אירובית",
+      "ro": "Gimnastică aerobică",
+      "sv": "Aerobisk gymnastik"
     }
   },
   "Q1210038": {
@@ -57778,6 +62588,12 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Longue paume",
+      "fr": "Longue paume",
+      "it": "Longue paume",
+      "ko": "롱그폼"
     }
   },
   "Q1218163": {
@@ -57909,6 +62725,20 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Tumbling (sport)",
+      "de": "Tumbling (Turnen)",
+      "es": "Tumbling",
+      "fr": "Tumbling",
+      "it": "Tumbling",
+      "ja": "タンブリング",
+      "ko": "텀블링",
+      "pt": "Tumbling (ginástica)",
+      "nl": "Tumbling",
+      "da": "Power tumbling",
+      "he": "פס אקרובטיקה",
+      "sv": "Tumbling"
     }
   },
   "Q1295867": {
@@ -58141,6 +62971,27 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pesäpallo",
+      "de": "Pesäpallo",
+      "es": "Pesäpallo",
+      "fr": "Pesäpallo",
+      "it": "Pesäpallo",
+      "ja": "ペサパッロ",
+      "ko": "페새팔로",
+      "zh-Hans": "芬蘭棒球",
+      "zh-Hant": "芬蘭棒球",
+      "pt": "Pesäpallo",
+      "ru": "Финский бейсбол",
+      "pl": "Pesäpallo",
+      "cs": "Pesäpallo",
+      "da": "Boboll",
+      "fi": "Pesäpallo",
+      "he": "פסאפאלו",
+      "no": "Boball",
+      "sr": "Песепало",
+      "sv": "Boboll"
     }
   },
   "Q1358925": {
@@ -58339,6 +63190,27 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Speed skiing",
+      "de": "Geschwindigkeitsskifahren",
+      "es": "Esquí de velocidad",
+      "fr": "Ski de vitesse",
+      "it": "Sci di velocità",
+      "ja": "スピードスキー",
+      "ko": "스피드 스키",
+      "pt": "Esqui de velocidade",
+      "ru": "Соревнования на скорость (горные лыжи)",
+      "tr": "Hızlı kayak",
+      "pl": "Narciarstwo szybkie",
+      "nl": "Speedskiën",
+      "cs": "Rychlostní lyžování",
+      "da": "Speed skiing",
+      "fi": "Nopeuslasku",
+      "he": "סקי מהירות",
+      "no": "Speedskiing",
+      "sr": "Брзо скијање",
+      "sv": "Speedski"
     }
   },
   "Q1388349": {
@@ -58460,6 +63332,17 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Bocce volo",
+      "de": "Boule Lyonnaise",
+      "es": "Bola lionesa",
+      "fr": "Sport-boules",
+      "it": "Volo (bocce)",
+      "ja": "スポールブール",
+      "ru": "Спорт-буль",
+      "pl": "Bule lyońskie",
+      "fi": "Boule lyonnaise"
     }
   },
   "Q1402543": {
@@ -58613,6 +63496,25 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Field handball",
+      "de": "Feldhandball",
+      "es": "Balonmano a 11",
+      "fr": "Handball à onze",
+      "it": "Pallamano a 11",
+      "ja": "11人制ハンドボール",
+      "ko": "필드 핸드볼",
+      "zh-Hans": "室外手球",
+      "zh-Hant": "室外手球",
+      "pt": "Andebol de campo",
+      "ru": "Гандбол на траве",
+      "pl": "Piłka ręczna na trawie",
+      "da": "Markhåndbold",
+      "he": "כדוריד שדה",
+      "no": "Utendørshåndball",
+      "sr": "Велики рукомет",
+      "sv": "Utomhushandboll"
     }
   },
   "Q1410068": {
@@ -58718,6 +63620,15 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Fire-fighting sport",
+      "de": "Feuerwehrsport",
+      "ru": "Пожарно-прикладной спорт",
+      "pl": "Sport pożarniczy",
+      "nl": "Brandweersport",
+      "cs": "Požární sport",
+      "ro": "Sport pompieri"
     }
   },
   "Q1443621": {
@@ -58868,6 +63779,24 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Artistic roller skating",
+      "de": "Rollkunstlauf",
+      "es": "Patinaje artístico sobre ruedas",
+      "fr": "Patinage artistique sur roulettes",
+      "it": "Pattinaggio artistico a rotelle",
+      "ko": "아티스틱스케이팅",
+      "zh-Hans": "花样轮滑",
+      "zh-Hant": "花样轮滑",
+      "pt": "Patinação artística sobre rodas",
+      "ru": "Фигурное катание на роликовых коньках",
+      "tr": "Artistik paten kayma",
+      "pl": "Wrotkarstwo figurowe",
+      "nl": "Kunstrijden (rolschaatsen)",
+      "bg": "Фигурно пързаляне на ролкови кънки",
+      "cs": "Kolečkové krasobruslení",
+      "da": "Kunstrulleskøjtning"
     }
   },
   "Q1453712": {
@@ -59007,6 +63936,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Freestyle inline skating",
+      "de": "Freestyle-Slalom",
+      "es": "Freestyle slalom",
+      "fr": "Slalom (roller)",
+      "it": "Style slalom",
+      "ko": "인라인프리스타일",
+      "ru": "Фристайл-слалом",
+      "pl": "Freestyle slalom",
+      "fi": "Freestyle slalom"
     }
   },
   "Q1457676": {
@@ -59124,6 +64064,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Rackets (sport)",
+      "de": "Rackets",
+      "fr": "Jeu de raquettes",
+      "it": "Racquets",
+      "pt": "Raquetes",
+      "ru": "Рэкетс",
+      "tr": "Rackets",
+      "pl": "Rackets",
+      "fi": "Racquets",
+      "no": "Rackets",
+      "sv": "Racquets"
     }
   },
   "Q1501600": {
@@ -59290,6 +64243,23 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Skijoring",
+      "de": "Skijöring",
+      "es": "Skijöring",
+      "fr": "Ski joëring",
+      "it": "Skijöring",
+      "pt": "Skijöring",
+      "ru": "Скиджоринг",
+      "pl": "Skijöring",
+      "nl": "Skijøring",
+      "cs": "Skijöring",
+      "da": "Skijøring",
+      "hu": "Síjöring",
+      "lv": "Skijorings",
+      "sk": "Skijöring",
+      "sv": "Tolkning (bogsering)"
     }
   },
   "Q1515947": {
@@ -59489,6 +64459,22 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Soft tennis",
+      "de": "Soft Tennis",
+      "es": "Tenis suave",
+      "fr": "Soft tennis",
+      "it": "Soft tennis",
+      "ja": "ソフトテニス",
+      "ko": "정구",
+      "zh-Hans": "软式网球",
+      "zh-Hant": "软式网球",
+      "tr": "Soft tenis",
+      "pl": "Soft tenis",
+      "nl": "Soft tennis",
+      "da": "Soft tennis",
+      "sv": "Soft tennis"
     }
   },
   "Q1541373": {
@@ -59714,6 +64700,29 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sport climbing",
+      "de": "Sportklettern",
+      "fr": "Escalade sportive",
+      "it": "Arrampicata sportiva",
+      "ja": "スポーツクライミング",
+      "ko": "스포츠클라이밍",
+      "zh-Hans": "運動攀登",
+      "zh-Hant": "運動攀登",
+      "ru": "Спортивное скалолазание",
+      "tr": "Spor tırmanış",
+      "pl": "Wspinaczka sportowa",
+      "nl": "Klimsport",
+      "cs": "Sportovní lezení",
+      "da": "Sportsklatring",
+      "et": "Sportronimine",
+      "he": "טיפוס (ספורט)",
+      "no": "Sportsklatring",
+      "ro": "Escaladă sportivă",
+      "sr": "Sportsko penjanje",
+      "sk": "Lezenie (šport)",
+      "sv": "Sportklättring"
     }
   },
   "Q1545308": {
@@ -59895,6 +64904,22 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Powerboating",
+      "de": "Motorbootsport",
+      "es": "Motonáutica",
+      "fr": "Motonautisme (sport)",
+      "it": "Motonautica",
+      "ja": "パワーボート",
+      "pt": "Motonáutica",
+      "ru": "Водно-моторный спорт",
+      "pl": "Sport motorowodny",
+      "nl": "Motorbootracen",
+      "et": "Veemootorisport",
+      "no": "Båtsport",
+      "sr": "Мотонаутика",
+      "sv": "Motorbåtsport"
     }
   },
   "Q1575010": {
@@ -59999,6 +65024,15 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para rowing",
+      "de": "Pararudern",
+      "es": "Remo adaptado",
+      "fr": "Aviron handisport",
+      "pt": "Remo paralímpico",
+      "no": "Para-roing",
+      "sr": "Параолимпијско веслање"
     }
   },
   "Q1582389": {
@@ -60280,6 +65314,33 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Padel",
+      "de": "Padel",
+      "es": "Pádel",
+      "fr": "Padel",
+      "it": "Padel",
+      "ja": "パデル",
+      "ko": "파델",
+      "zh-Hans": "配鬪球",
+      "zh-Hant": "配鬪球",
+      "pt": "Pádel",
+      "ru": "Падел",
+      "tr": "Padel",
+      "pl": "Padel",
+      "nl": "Padel",
+      "bg": "Падел",
+      "cs": "Padel",
+      "da": "Padel",
+      "et": "Padel",
+      "fi": "Padel",
+      "el": "Πάντελ",
+      "he": "פאדל",
+      "hu": "Padel",
+      "no": "Padel",
+      "sr": "Падел",
+      "sv": "Padel"
     }
   },
   "Q1631168": {
@@ -60325,6 +65386,11 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "de": "Tandemrennen",
+      "fr": "Course de tandem",
+      "ru": "Гонка на тандемах"
     }
   },
   "Q1682809": {
@@ -60529,6 +65595,22 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pair skating",
+      "de": "Paarlauf",
+      "it": "Pattinaggio artistico su ghiaccio a coppie",
+      "ja": "ペアスケーティング",
+      "ko": "페어 스케이팅",
+      "zh-Hans": "雙人滑",
+      "zh-Hant": "雙人滑",
+      "pt": "Patinação de duplas",
+      "ru": "Парное фигурное катание",
+      "pl": "Pary sportowe",
+      "et": "Paarissõit",
+      "fi": "Pariluistelu",
+      "sr": "Спортски парови",
+      "sv": "Paråkning"
     }
   },
   "Q1707432": {
@@ -60761,6 +65843,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Roller skating",
+      "de": "Rollschnelllauf",
+      "es": "Patín sobre ruedas tradicional",
+      "fr": "Patinage à roulettes",
+      "it": "Pattinaggio a rotelle",
+      "ko": "롤러스케이팅",
+      "zh-Hans": "轮滑",
+      "zh-Hant": "轮滑",
+      "pt": "Patinação sobre rodas",
+      "ru": "Катание на роликовых коньках",
+      "tr": "Paten",
+      "pl": "Wrotkarstwo",
+      "et": "Rulluisutamine",
+      "fi": "Rullaluistelu",
+      "he": "גלגיליות",
+      "mk": "Ролери",
+      "no": "Rulleskeiser",
+      "sr": "Ролање"
     }
   },
   "Q1728198": {
@@ -60840,6 +65942,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Canoe marathon",
+      "de": "Kanumarathon",
+      "es": "Piragüismo en maratón",
+      "fr": "Marathon (canoë-kayak)",
+      "ru": "Гребной марафон",
+      "tr": "Kano maratonu",
+      "nl": "Vlakwaterkanovaren",
+      "fi": "Maratonmelonta",
+      "sv": "Kajakmaraton"
     }
   },
   "Q1748406": {
@@ -61111,6 +66224,30 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Roller hockey (quad)",
+      "de": "Rollhockey",
+      "es": "Hockey sobre patines",
+      "fr": "Rink hockey",
+      "it": "Hockey su pista",
+      "ja": "ローラーホッケー",
+      "ko": "롤러하키",
+      "zh-Hans": "滑轮曲棍球",
+      "zh-Hant": "滑轮曲棍球",
+      "pt": "Hóquei em patins",
+      "ru": "Хоккей на квадах",
+      "tr": "Tekerlekli paten hokeyi",
+      "pl": "Hokej na wrotkach",
+      "nl": "Rolhockey",
+      "cs": "Hokej na kolečkových bruslích",
+      "da": "Rulleskøjtehockey",
+      "et": "Rulluisuhoki",
+      "fi": "Rullaluistinhockey",
+      "he": "הוקי גלגיליות (קואד)",
+      "no": "Rulleskøytehockey",
+      "sk": "Hokej na kolieskových korčuliach",
+      "sv": "Rullskridskohockey"
     }
   },
   "Q1757181": {
@@ -61330,6 +66467,22 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para athletics",
+      "es": "Atletismo adaptado",
+      "fr": "Athlétisme handisport",
+      "it": "Atletica leggera paralimpica",
+      "ja": "パラ陸上競技",
+      "zh-Hans": "帕拉田徑",
+      "zh-Hant": "帕拉田徑",
+      "pt": "Atletismo paralímpico",
+      "tr": "Para atletizm",
+      "nl": "G-atletiek",
+      "he": "אתלטיקה במשחקים הפאראלימפיים",
+      "no": "Parafriidrett",
+      "sr": "Пара атлетика",
+      "sv": "Parafriidrott"
     }
   },
   "Q1899731": {
@@ -61415,6 +66568,16 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Frisian handball",
+      "de": "Kaatsen",
+      "es": "Balonmano frisón",
+      "fr": "Handball frison",
+      "it": "Pallamano frisone",
+      "nl": "Fries kaatsspel",
+      "lv": "Frīzu rokasbumba",
+      "no": "Kaatsen"
     }
   },
   "Q1968664": {
@@ -61634,6 +66797,21 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sled dog racing",
+      "de": "Schlittenhundesport",
+      "fr": "Course de chiens de traîneaux",
+      "it": "Corsa con i cani da slitta",
+      "ja": "犬ぞりレース",
+      "zh-Hans": "狗拉雪橇比賽",
+      "zh-Hant": "狗拉雪橇比賽",
+      "ru": "Гонки на собачьих упряжках",
+      "tr": "Kızaklı köpek yarışı",
+      "pl": "Wyścig psich zaprzęgów",
+      "nl": "Sledehondensport",
+      "fi": "Valjakkourheilu",
+      "sv": "Draghundsport"
     }
   },
   "Q2087929": {
@@ -61773,6 +66951,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para judo",
+      "de": "Para Judo",
+      "es": "Yudo adaptado",
+      "fr": "Judo handisport",
+      "it": "Judo paralimpico",
+      "zh-Hans": "盲人柔道",
+      "zh-Hant": "盲人柔道",
+      "pt": "Judô paralímpico",
+      "ru": "Паралимпийское дзюдо",
+      "tr": "Para judo",
+      "sr": "Параџудо"
     }
   },
   "Q2142411": {
@@ -61974,6 +67165,30 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Fast chess",
+      "de": "Schnellschach",
+      "es": "Ajedrez rápido",
+      "fr": "Échecs rapides",
+      "it": "Gioco rapido",
+      "ja": "早指しチェス",
+      "ko": "속기 체스",
+      "zh-Hans": "快棋 (国际象棋)",
+      "zh-Hant": "快棋 (国际象棋)",
+      "pt": "Xadrez rápido",
+      "ru": "Быстрые шахматы",
+      "tr": "Hızlı satranç",
+      "pl": "Szachy szybkie",
+      "nl": "Rapidschaak",
+      "bg": "Ускорен шах",
+      "cs": "Rapid šach",
+      "da": "Hurtigskak",
+      "et": "Kiirmale",
+      "fi": "Nopea shakki",
+      "he": "שחמט מהיר",
+      "no": "Hurtigsjakk",
+      "sv": "Snabbschack"
     }
   },
   "Q2164355": {
@@ -62086,6 +67301,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Roller sports",
+      "de": "Rollsport",
+      "ja": "ローラースポーツ",
+      "ko": "롤러 스포츠",
+      "ru": "Роликобежный спорт",
+      "nl": "Rolsport",
+      "cs": "Kolečkové sporty",
+      "et": "Rulluisusport",
+      "sv": "Rullskridskosport"
     }
   },
   "Q2215841": {
@@ -62518,6 +67744,30 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cycle sport",
+      "de": "Radsport",
+      "es": "Ciclismo de competición",
+      "fr": "Cyclisme (sport)",
+      "it": "Ciclismo (sport)",
+      "ja": "自転車競技",
+      "ko": "자전거 경기",
+      "zh-Hans": "自行车运动",
+      "zh-Hant": "自行车运动",
+      "pt": "Competição de ciclismo",
+      "ru": "Велоспорт",
+      "tr": "Bisiklet yarışı",
+      "pl": "Kolarstwo",
+      "nl": "Wielersport",
+      "cs": "Sportovní cyklistika",
+      "da": "Cykelsport",
+      "et": "Jalgrattasport",
+      "fi": "Kilpapyöräily",
+      "he": "מרוץ אופניים",
+      "lv": "Riteņbraukšanas sports",
+      "sk": "Športová cyklistika",
+      "sv": "Cykelsport"
     }
   },
   "Q2261949": {
@@ -62676,6 +67926,22 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para cycling",
+      "de": "Paracycling",
+      "es": "Ciclismo adaptado",
+      "fr": "Cyclisme handisport",
+      "it": "Paraciclismo",
+      "ja": "パラサイクリング",
+      "zh-Hans": "帕拉自由車",
+      "zh-Hant": "帕拉自由車",
+      "pt": "Paraciclismo",
+      "ru": "Паравелоспорт",
+      "pl": "Parakolarstwo",
+      "nl": "Para-cycling",
+      "da": "Para-cykelsport",
+      "sv": "Paracykel"
     }
   },
   "Q2413978": {
@@ -62828,6 +68094,17 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para swimming",
+      "es": "Natación adaptada",
+      "fr": "Natation handisport",
+      "it": "Nuoto paralimpico",
+      "ja": "パラ水泳",
+      "zh-Hans": "残疾人游泳",
+      "zh-Hant": "残疾人游泳",
+      "pt": "Natação paralímpica",
+      "ru": "Паралимпийское плавание"
     }
   },
   "Q2418434": {
@@ -62981,6 +68258,22 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Military patrol",
+      "de": "Militärpatrouille",
+      "es": "Patrulla militar (deporte)",
+      "fr": "Patrouille militaire",
+      "it": "Pattuglia militare",
+      "ko": "밀리터리 패트롤",
+      "pt": "Patrulha militar",
+      "ru": "Соревнования военных патрулей",
+      "tr": "Askerî devriye",
+      "pl": "Patrol wojskowy",
+      "da": "Militært patruljeløb",
+      "fi": "Sotilaspartiohiihto",
+      "mk": "Воена извидница",
+      "no": "Militært patruljeløp"
     }
   },
   "Q2440459": {
@@ -63145,6 +68438,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Wheelchair fencing",
+      "es": "Esgrima en silla de ruedas",
+      "fr": "Escrime handisport",
+      "it": "Scherma in carrozzina",
+      "ja": "車いすフェンシング",
+      "ko": "휠체어 펜싱",
+      "zh-Hans": "輪椅擊劍",
+      "zh-Hant": "輪椅擊劍",
+      "pt": "Esgrima em cadeira de rodas",
+      "ru": "Паралимпийское фехтование",
+      "pl": "Szermierka na wózkach",
+      "fi": "Pyörätuolimiekkailu",
+      "el": "Ξιφασκία με αμαξίδιο",
+      "he": "סיוף בכיסאות גלגלים",
+      "no": "Rullestolfekting",
+      "ro": "Scrimă în fotoliu rulant",
+      "sr": "Мачевање у колицима",
+      "sv": "Rullstolsfäktning"
     }
   },
   "Q2506562": {
@@ -63271,6 +68584,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para canoe",
+      "de": "Paracanoe",
+      "es": "Piragüismo adaptado",
+      "fr": "Paracanoë",
+      "ja": "パラカヌー",
+      "zh-Hans": "帕拉輕艇",
+      "zh-Hant": "帕拉輕艇",
+      "pt": "Paracanoagem",
+      "sr": "Паракану",
+      "sv": "Parakanot"
     }
   },
   "Q2533407": {
@@ -63444,6 +68769,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lifesaving (sport)",
+      "de": "Rettungssport",
+      "es": "Salvamento y socorrismo",
+      "fr": "Sauvetage sportif",
+      "it": "Nuoto per salvamento",
+      "ja": "ライフセービング (スポーツ)",
+      "zh-Hans": "水上救生",
+      "zh-Hant": "水上救生",
+      "ru": "Водно-спасательное многоборье",
+      "tr": "Kurtarma sporu",
+      "pl": "Sportowe ratownictwo wodne"
     }
   },
   "Q2671658": {
@@ -63558,6 +68896,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para biathlon",
+      "es": "Biatlón adaptado",
+      "fr": "Para biathlon",
+      "it": "Biathlon paralimpico",
+      "zh-Hans": "帕拉冬季兩項",
+      "zh-Hant": "帕拉冬季兩項",
+      "ru": "Паралимпийский биатлон",
+      "nl": "Biatlon op de Paralympische Winterspelen",
+      "et": "Paralaskesuusatamine",
+      "fi": "Para-ampumahiihto",
+      "no": "Paraskiskyting"
     }
   },
   "Q2735901": {
@@ -63683,6 +69034,16 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Shooting Para sport",
+      "es": "Tiro deportivo adaptado",
+      "fr": "Tir sportif handisport",
+      "it": "Tiro a segno paralimpico",
+      "pt": "Tiro paralímpico",
+      "tr": "Para atıcılık",
+      "nl": "Schietsport op de Paralympische Zomerspelen",
+      "sr": "Параолимпијско стрељаштво"
     }
   },
   "Q2891117": {
@@ -63814,6 +69175,14 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "de": "Drachenbootsport",
+      "fr": "Bateau-dragon (discipline)",
+      "ja": "龍舟競漕",
+      "zh-Hans": "賽龍舟",
+      "zh-Hant": "賽龍舟",
+      "cs": "Dračí lodě"
     }
   },
   "Q3003786": {
@@ -63898,6 +69267,12 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Field lacrosse",
+      "fr": "Crosse au champ",
+      "zh-Hans": "長曲棍球",
+      "zh-Hant": "長曲棍球"
     }
   },
   "Q3085248": {
@@ -64051,6 +69426,21 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para table tennis",
+      "es": "Tenis de mesa adaptado",
+      "fr": "Tennis de table handisport",
+      "it": "Tennistavolo paralimpico",
+      "ja": "パラ卓球",
+      "ko": "파라 탁구",
+      "zh-Hans": "残疾人乒乓球",
+      "zh-Hant": "残疾人乒乓球",
+      "pt": "Tênis de mesa paralímpico",
+      "tr": "Para masa tenisi",
+      "ro": "Para tenis de masă",
+      "sr": "Парастони тенис",
+      "sv": "Parabordtennis"
     }
   },
   "Q3126275": {
@@ -64185,6 +69575,14 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para powerlifting",
+      "es": "Levantamiento de potencia adaptado",
+      "fr": "Para-haltérophilie",
+      "it": "Pesistica paralimpica",
+      "pt": "Levantamento de peso paralímpico",
+      "el": "Άρση βαρών σε πάγκο"
     }
   },
   "Q3177899": {
@@ -64376,6 +69774,21 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Bowling",
+      "es": "Bolos",
+      "fr": "Jeu de quilles",
+      "ko": "볼링",
+      "zh-Hans": "保齡球運動",
+      "zh-Hant": "保齡球運動",
+      "pt": "Boliche (família de esportes)",
+      "tr": "Bovling",
+      "pl": "Kręgle",
+      "et": "Keegel",
+      "el": "Μπόουλινγκ",
+      "mk": "Куглање",
+      "sr": "Куглање"
     }
   },
   "Q3257896": {
@@ -64509,6 +69922,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Three-cushion billiards",
+      "ja": "スリークッション",
+      "ko": "스리쿠션",
+      "zh-Hans": "三顆星",
+      "zh-Hant": "三顆星",
+      "tr": "Üç bant bilardo",
+      "pl": "Karambol 3-bandowy",
+      "nl": "Driebanden",
+      "bg": "Триспонтов карамбол"
     }
   },
   "Q3285658": {
@@ -64686,7 +70110,38 @@
           "name": "boccia",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "boccia",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Boccia",
+      "es": "Bochas adaptadas",
+      "fr": "Boccia",
+      "it": "Boccia (sport)",
+      "ja": "ボッチャ",
+      "ko": "보치아",
+      "zh-Hans": "地板滾球",
+      "zh-Hant": "地板滾球",
+      "ru": "Бочча (игра)",
+      "tr": "Boccia",
+      "pl": "Boccia",
+      "nl": "Boccia (sport)",
+      "cs": "Boccia",
+      "da": "Boccia",
+      "et": "Boccia",
+      "fi": "Boccia",
+      "el": "Μπότσια",
+      "he": "בוצ'ה (משחק כדור)",
+      "lv": "Boče",
+      "no": "Boccia",
+      "sr": "Боћање за особе са инвалидитетом",
+      "sk": "Boccia",
+      "sv": "Boccia"
     }
   },
   "Q3341285": {
@@ -64986,6 +70441,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cue sports",
+      "de": "Billard",
+      "es": "Billar",
+      "fr": "Billard",
+      "it": "Biliardo",
+      "ja": "ビリヤード",
+      "ko": "당구",
+      "zh-Hans": "撞球",
+      "zh-Hant": "撞球",
+      "pt": "Bilhar",
+      "ru": "Бильярд",
+      "tr": "Bilardo",
+      "pl": "Bilard",
+      "nl": "Biljart",
+      "bg": "Билярд",
+      "cs": "Kulečník",
+      "da": "Billard",
+      "et": "Piljard",
+      "fi": "Biljardi",
+      "el": "Μπιλιάρδο",
+      "he": "ביליארד",
+      "hu": "Biliárd",
+      "lv": "Biljards",
+      "mk": "Билјард",
+      "no": "Biljard",
+      "ro": "Biliard",
+      "sr": "Билијар",
+      "sk": "Biliard",
+      "sv": "Biljard",
+      "tl": "Bilyar"
     }
   },
   "Q3363711": {
@@ -65122,6 +70609,21 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para triathlon",
+      "de": "Paratriathlon",
+      "es": "Triatlón adaptado",
+      "fr": "Paratriathlon",
+      "it": "Paratriathlon",
+      "ja": "パラトライアスロン",
+      "zh-Hans": "帕拉鐵人三項",
+      "zh-Hant": "帕拉鐵人三項",
+      "pt": "Paratriatlo",
+      "nl": "Paratriathlon",
+      "fi": "Paratriathlon",
+      "sr": "Паратриатлон",
+      "sv": "Paratriathlon"
     }
   },
   "Q3374913": {
@@ -65170,6 +70672,10 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "fr": "Pentathlon d'hiver",
+      "pl": "Pięciobój zimowy"
     }
   },
   "Q3440462": {
@@ -65285,6 +70791,14 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Roller hockey",
+      "fr": "Roller hockey",
+      "zh-Hans": "滑輪曲棍球",
+      "zh-Hant": "滑輪曲棍球",
+      "pl": "Hokej na rolkach",
+      "nl": "Inlinehockey"
     }
   },
   "Q3479346": {
@@ -65552,6 +71066,34 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Wushu (sport)",
+      "de": "Wushu",
+      "es": "Wushu",
+      "fr": "Wushu (sport)",
+      "ja": "武術太極拳",
+      "ko": "우슈",
+      "zh-Hans": "武术 (体育运动)",
+      "zh-Hant": "武术 (体育运动)",
+      "pt": "Wushu",
+      "ru": "Ушу",
+      "tr": "Wushu",
+      "pl": "Wushu",
+      "nl": "Wushu",
+      "bg": "Ушу",
+      "cs": "Wushu",
+      "da": "Wushu",
+      "et": "Wushu",
+      "fi": "Wushu",
+      "el": "Γουσού (άθλημα)",
+      "hu": "Vusu (harcművészet)",
+      "lv": "Kungfu",
+      "no": "Wushu",
+      "ro": "Wushu",
+      "sr": "Вушу",
+      "sk": "Wu-šu",
+      "sv": "Wushu"
     }
   },
   "Q3590901": {
@@ -65599,6 +71141,10 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "es": "Equitación handisport",
+      "fr": "Équitation handisport"
     }
   },
   "Q3991758": {
@@ -65642,6 +71188,10 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "es": "Dartchery",
+      "it": "Tiro del dardo"
     }
   },
   "Q4117409": {
@@ -65861,6 +71411,30 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Slalom skiing",
+      "de": "Slalom",
+      "es": "Slalom",
+      "fr": "Slalom (ski)",
+      "it": "Slalom speciale",
+      "ja": "回転 (スキー)",
+      "zh-Hans": "回转",
+      "zh-Hant": "回转",
+      "pt": "Slalom",
+      "ru": "Слалом (горнолыжный спорт)",
+      "tr": "Slalom (kayak)",
+      "pl": "Slalom",
+      "nl": "Slalom (ski)",
+      "da": "Slalom",
+      "et": "Slaalom",
+      "fi": "Pujottelu (alppihiihto)",
+      "he": "סקי סלאלום",
+      "mk": "Слалом",
+      "no": "Slalåm",
+      "ro": "Slalom (schi)",
+      "sr": "Слалом",
+      "sv": "Slalom"
     }
   },
   "Q4179462": {
@@ -66028,6 +71602,11 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "zh-Hans": "花式滑冰女子單人滑",
+      "zh-Hant": "花式滑冰女子單人滑",
+      "ru": "Женское одиночное фигурное катание"
     }
   },
   "Q4305887": {
@@ -66179,6 +71758,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "ru": "Мужское одиночное фигурное катание"
     }
   },
   "Q4345014": {
@@ -66280,6 +71862,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para taekwondo",
+      "es": "Taekwondo adaptado",
+      "fr": "Para-taekwondo",
+      "ja": "パラテコンドー",
+      "ko": "장애인 태권도",
+      "ru": "Паратхэквондо",
+      "tr": "Para tekvando",
+      "he": "טאקוונדו פאראלימפי",
+      "sr": "Паратеквондо",
+      "sv": "Parataekwondo"
     }
   },
   "Q4493605": {
@@ -66473,6 +72067,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Blind football",
+      "de": "Blindenfußball",
+      "es": "Fútbol 5 adaptado",
+      "fr": "Cécifoot",
+      "it": "Calcio a 5 per ciechi",
+      "ja": "ブラインドサッカー",
+      "ko": "5인제 시각장애인 축구",
+      "zh-Hans": "盲人足球",
+      "zh-Hant": "盲人足球",
+      "pt": "Futebol de cinco",
+      "ru": "Футбол для незрячих",
+      "da": "Blindefodbold",
+      "fi": "Näkövammaisten jalkapallo",
+      "el": "Ποδόσφαιρο τυφλών",
+      "he": "כדורגל לעיוורים",
+      "no": "Blindefotball",
+      "sr": "Фудбал за слепе",
+      "sv": "Blindfotboll"
     }
   },
   "Q5138340": {
@@ -66578,6 +72192,16 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Coastal and offshore rowing",
+      "de": "Küstenrudern",
+      "it": "Canottaggio costiero",
+      "zh-Hans": "海岸赛艇",
+      "zh-Hant": "海岸赛艇",
+      "fi": "Rannikkosoutu",
+      "no": "Kystroing",
+      "sv": "Kustrodd"
     }
   },
   "Q5175704": {
@@ -66656,6 +72280,14 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Jet Ski (brand)",
+      "es": "Jet Ski",
+      "fr": "Jet Ski",
+      "ja": "ジェットスキー",
+      "ko": "제트 스키",
+      "ru": "Jet Ski"
     }
   },
   "Q5446973": {
@@ -66723,6 +72355,13 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Field archery",
+      "fr": "Tir campagne",
+      "it": "Tiro di campagna",
+      "ja": "フィールドアーチェリー",
+      "no": "Feltbueskyting"
     }
   },
   "Q6034982": {
@@ -66859,6 +72498,16 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Inline skating",
+      "de": "Inlineskaten",
+      "es": "Patinaje en línea",
+      "it": "Pattinaggio in linea",
+      "zh-Hans": "直排輪",
+      "zh-Hant": "直排輪",
+      "ru": "Роллерблейдинг",
+      "nl": "Skaten"
     }
   },
   "Q6566971": {
@@ -66957,6 +72606,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pigeon racing",
+      "es": "Carrera de palomas",
+      "fr": "Colombophilie",
+      "zh-Hans": "賽鴿",
+      "zh-Hant": "賽鴿",
+      "pt": "Columbofilia",
+      "ru": "Голубиные гонки",
+      "tr": "Güvercin yarışı",
+      "nl": "Duivensport",
+      "da": "Brevduesport",
+      "he": "מרוץ יונים"
     }
   },
   "Q7133630": {
@@ -67075,6 +72737,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para equestrian",
+      "de": "Behindertenreitsport",
+      "es": "Hípica adaptada",
+      "ja": "パラ馬術競技",
+      "zh-Hans": "殘疾人馬術",
+      "zh-Hant": "殘疾人馬術",
+      "pl": "Parajeździectwo",
+      "cs": "Parajezdectví",
+      "fi": "Vammaisratsastus",
+      "sv": "Ridning (parasport)"
     }
   },
   "Q7193351": {
@@ -67120,6 +72794,10 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pigeon sport",
+      "es": "Colombofilia"
     }
   },
   "Q10259864": {
@@ -67231,6 +72909,14 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "es": "Tiro con arco adaptado",
+      "fr": "Tir à l'arc handisport",
+      "it": "Tiro con l'arco paralimpico",
+      "zh-Hans": "殘疾人射箭",
+      "zh-Hant": "殘疾人射箭",
+      "ru": "Паралимпийская стрельба из лука"
     }
   },
   "Q10751894": {
@@ -67409,6 +73095,14 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lifesaving",
+      "ja": "ライフセービング",
+      "ko": "인명구조",
+      "pt": "Salvamento de vidas",
+      "da": "Livredning",
+      "sv": "Livräddning"
     }
   },
   "Q14085739": {
@@ -67721,6 +73415,28 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sailing (sport)",
+      "de": "Regattasegeln",
+      "es": "Vela (deporte)",
+      "fr": "Nautisme (voile)",
+      "it": "Vela (sport)",
+      "ko": "세일링",
+      "zh-Hans": "帆船運動",
+      "zh-Hant": "帆船運動",
+      "pt": "Vela (desporto)",
+      "ru": "Парусный спорт",
+      "tr": "Yelken (spor)",
+      "pl": "Regaty żeglarskie",
+      "cs": "Jachting",
+      "da": "Kapsejlads",
+      "et": "Purjetamine (sport)",
+      "fi": "Kilpapurjehdus",
+      "he": "שיט תחרותי",
+      "sr": "Спортско једрење",
+      "sk": "Jachting",
+      "sv": "Kappsegling"
     }
   },
   "Q15621650": {
@@ -67808,6 +73524,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "de": "Skisport"
     }
   },
   "Q15848915": {
@@ -67854,6 +73573,11 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Standing volleyball",
+      "de": "Standvolleyball",
+      "fr": "Volley-ball debout"
     }
   },
   "Q17143662": {
@@ -67927,6 +73651,14 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Marathon swimming",
+      "fr": "Marathon en eau libre",
+      "ko": "마라톤 수영",
+      "zh-Hans": "馬拉松游泳",
+      "zh-Hant": "馬拉松游泳",
+      "he": "שחיית מרתון במים פתוחים"
     }
   },
   "Q17165362": {
@@ -68107,6 +73839,16 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Long-track speed skating",
+      "de": "Eisschnelllauf",
+      "pt": "Patinação de velocidade em pista longa",
+      "tr": "Uzun kulvar sürat pateni",
+      "nl": "Langebaanschaatsen",
+      "bg": "Кънки бягане",
+      "no": "Hurtigløp på skøyter",
+      "sv": "Hastighetsåkning på skridskor"
     }
   },
   "Q18629677": {
@@ -68213,6 +73955,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para badminton",
+      "de": "Parabadminton",
+      "es": "Bádminton adaptado",
+      "fr": "Parabadminton",
+      "it": "Parabadminton",
+      "ja": "パラバドミントン",
+      "zh-Hans": "残疾人羽毛球",
+      "zh-Hant": "残疾人羽毛球",
+      "sr": "Парабадминтон",
+      "sv": "Parabadminton"
     }
   },
   "Q19578052": {
@@ -68355,7 +74109,35 @@
           "name": "teqball",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "teqball",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Teqball",
+      "de": "Teqball",
+      "es": "Teqball",
+      "fr": "Teqball",
+      "it": "Teqball",
+      "ja": "テックボール",
+      "ko": "테크볼",
+      "zh-Hans": "台克球",
+      "zh-Hant": "台克球",
+      "pt": "Teqball",
+      "ru": "Текбол",
+      "tr": "Teqball",
+      "pl": "Teqball",
+      "bg": "Текбол",
+      "cs": "Teqball",
+      "he": "טקבול",
+      "hu": "Teqball",
+      "no": "Teqball",
+      "ro": "Teqball",
+      "sv": "Teqball"
     }
   },
   "Q20856109": {
@@ -68580,6 +74362,24 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Canoeing",
+      "es": "Piragüismo",
+      "fr": "Canoë (pratique)",
+      "ja": "カヌースポーツ",
+      "ko": "카누 경기",
+      "zh-Hans": "皮划艇",
+      "zh-Hant": "皮划艇",
+      "pt": "Canoagem",
+      "ru": "Гребля на каноэ",
+      "pl": "Kajakarstwo",
+      "nl": "Kanovaren",
+      "cs": "Kanoistika",
+      "he": "חתירה בקאנו",
+      "sr": "Vožnja kanuom",
+      "sk": "Kanoistika",
+      "sv": "Kanotsport"
     }
   },
   "Q22907956": {
@@ -68698,6 +74498,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Drone racing",
+      "de": "FPV Racing",
+      "es": "Carreras de drones",
+      "fr": "Course de drones",
+      "it": "Drone FPV",
+      "ja": "ドローンレース",
+      "ko": "드론 레이싱",
+      "zh-Hans": "无人机竞速",
+      "zh-Hant": "无人机竞速",
+      "ru": "Гонки дронов",
+      "cs": "Závody dronů"
     }
   },
   "Q25377085": {
@@ -68757,6 +74570,11 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "fr": "Gymnastique suédoise",
+      "fi": "Ruotsalainen voimistelu",
+      "sv": "Linggymnastik"
     }
   },
   "Q27672886": {
@@ -68872,6 +74690,12 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Frisbee sports",
+      "zh-Hans": "飞盘运动",
+      "zh-Hant": "飞盘运动",
+      "pt": "Desportos de disco"
     }
   },
   "Q51830906": {
@@ -68957,6 +74781,11 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "it": "Indoor rowing",
+      "et": "Sõudespinning",
+      "fi": "Sisäsoutu"
     }
   },
   "Q56231782": {
@@ -69081,6 +74910,10 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "it": "Aquilonismo",
+      "ja": "凧揚げ"
     }
   },
   "Q56345303": {
@@ -69180,6 +75013,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Para snowboard",
+      "es": "Snowboard adaptado",
+      "fr": "Parasnowboard",
+      "ja": "パラリンピックのスノーボード",
+      "ko": "파라 스노보드",
+      "zh-Hans": "残疾人单板滑雪",
+      "zh-Hant": "残疾人单板滑雪",
+      "ru": "Парасноуборд",
+      "et": "Paralumelauasõit"
     }
   },
   "Q76762378": {
@@ -69265,6 +75109,9 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "es": "Lucha adaptada"
     }
   },
   "Q79077125": {
@@ -69323,6 +75170,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lacrosse sixes"
     }
   },
   "Q141163315": {

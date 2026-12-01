@@ -305,6 +305,10 @@
           "name": "中華人民共和国",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "中国",
+          "alias": true
         }
       ],
       "ko": [
@@ -341,6 +345,16 @@
         {
           "name": "Народна Република Кина",
           "title": true,
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "PRC",
+          "alias": true
+        },
+        {
+          "name": "Zhongguo",
           "alias": true
         }
       ],
@@ -398,6 +412,10 @@
         },
         {
           "name": "Chiny ludowe",
+          "alias": true
+        },
+        {
+          "name": "Chiny Ludowe",
           "alias": true
         },
         {
@@ -1043,6 +1061,36 @@
           "name": "Индија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Bharat",
+          "alias": true
+        },
+        {
+          "name": "in",
+          "alias": true
+        },
+        {
+          "name": "IN",
+          "alias": true
+        },
+        {
+          "name": "IND",
+          "alias": true
+        },
+        {
+          "name": "India",
+          "alias": true
+        },
+        {
+          "name": "印度共和国",
+          "alias": true
+        },
+        {
+          "name": "印度共和國",
+          "alias": true
         }
       ],
       "nb": [
@@ -1926,6 +1974,28 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "EUA",
+          "alias": true
+        },
+        {
+          "name": "U.S.",
+          "alias": true
+        },
+        {
+          "name": "U.S.A.",
+          "alias": true
+        },
+        {
+          "name": "US",
+          "alias": true
+        },
+        {
+          "name": "USA",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "USA",
@@ -2595,6 +2665,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "ID",
+          "alias": true
+        },
+        {
+          "name": "IDN",
+          "alias": true
+        },
+        {
+          "name": "INA",
+          "alias": true
+        },
+        {
+          "name": "Republik Indonesia",
+          "alias": true
+        },
+        {
+          "name": "印尼",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Indonesia",
@@ -3062,6 +3154,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "PAK",
+          "alias": true
+        },
+        {
+          "name": "PK",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Pakistan",
@@ -3376,6 +3478,10 @@
           "title": true
         },
         {
+          "name": "🇧🇷",
+          "alias": true
+        },
+        {
           "name": "República Federativa de Brasil",
           "alias": true
         },
@@ -3527,6 +3633,24 @@
         },
         {
           "name": "Сојузна Република Бразил",
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "br",
+          "alias": true
+        },
+        {
+          "name": "BR",
+          "alias": true
+        },
+        {
+          "name": "BRA",
+          "alias": true
+        },
+        {
+          "name": "Brasil",
           "alias": true
         }
       ],
@@ -4010,6 +4134,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "FRN",
+          "alias": true
+        },
+        {
+          "name": "NG",
+          "alias": true
+        },
+        {
+          "name": "NGA",
+          "alias": true
+        },
+        {
+          "name": "NGR",
+          "alias": true
+        },
+        {
+          "name": "RFN",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Nigeria",
@@ -4448,6 +4594,20 @@
           "name": "Бангладеш",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "BAN",
+          "alias": true
+        },
+        {
+          "name": "BD",
+          "alias": true
+        },
+        {
+          "name": "BGD",
+          "alias": true
         }
       ],
       "nb": [
@@ -4980,6 +5140,28 @@
           "name": "Русија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "RF",
+          "alias": true
+        },
+        {
+          "name": "ru",
+          "alias": true
+        },
+        {
+          "name": "RU",
+          "alias": true
+        },
+        {
+          "name": "RUS",
+          "alias": true
+        },
+        {
+          "name": "РФ",
+          "alias": true
         }
       ],
       "nb": [
@@ -5603,6 +5785,20 @@
           "official": true
         }
       ],
+      "mul": [
+        {
+          "name": "MEX",
+          "alias": true
+        },
+        {
+          "name": "Mexico",
+          "alias": true
+        },
+        {
+          "name": "MX",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Mexico",
@@ -6116,6 +6312,16 @@
         },
         {
           "name": "Сојузна Демократска Република Етиопија",
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "ET",
+          "alias": true
+        },
+        {
+          "name": "ETH",
           "alias": true
         }
       ],
@@ -6664,6 +6870,52 @@
           "name": "Јапонија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Ja",
+          "alias": true
+        },
+        {
+          "name": "JA",
+          "alias": true
+        },
+        {
+          "name": "Jap",
+          "alias": true
+        },
+        {
+          "name": "JAP",
+          "alias": true
+        },
+        {
+          "name": "jp",
+          "alias": true
+        },
+        {
+          "name": "JP",
+          "alias": true
+        },
+        {
+          "name": "JPN",
+          "alias": true
+        },
+        {
+          "name": "Nihon",
+          "alias": true
+        },
+        {
+          "name": "Nippon",
+          "alias": true
+        },
+        {
+          "name": "日本国",
+          "alias": true
+        },
+        {
+          "name": "日本國",
+          "alias": true
         }
       ],
       "nb": [
@@ -7258,6 +7510,20 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "eg",
+          "alias": true
+        },
+        {
+          "name": "EG",
+          "alias": true
+        },
+        {
+          "name": "EGY",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Egypt",
@@ -7729,6 +7995,24 @@
           "name": "Филипини",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "ph",
+          "alias": true
+        },
+        {
+          "name": "PH",
+          "alias": true
+        },
+        {
+          "name": "PHI",
+          "alias": true
+        },
+        {
+          "name": "PHL",
+          "alias": true
         }
       ],
       "nb": [
@@ -8371,6 +8655,36 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "CD",
+          "alias": true
+        },
+        {
+          "name": "COD",
+          "alias": true
+        },
+        {
+          "name": "Congo",
+          "alias": true
+        },
+        {
+          "name": "Congo-Kinshasa",
+          "alias": true
+        },
+        {
+          "name": "DR Kongo",
+          "alias": true
+        },
+        {
+          "name": "Kongo-Kinshasa",
+          "alias": true
+        },
+        {
+          "name": "Zaire",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Kongo",
@@ -8710,10 +9024,6 @@
         {
           "name": "Sozialistische Republik Vietnam",
           "alias": true
-        },
-        {
-          "name": "VN",
-          "alias": true
         }
       ],
       "de-at": [
@@ -8747,8 +9057,7 @@
         },
         {
           "name": "Socialist Republic of Vietnam",
-          "official": true,
-          "alias": true
+          "official": true
         },
         {
           "name": "Socialist Republic of Viet Nam",
@@ -8760,18 +9069,6 @@
         },
         {
           "name": "VIE",
-          "alias": true
-        },
-        {
-          "name": "Viet Nam",
-          "alias": true
-        },
-        {
-          "name": "Việt Nam",
-          "alias": true
-        },
-        {
-          "name": "VN",
           "alias": true
         },
         {
@@ -8793,10 +9090,6 @@
         },
         {
           "name": "República Socialista de Vietnam",
-          "alias": true
-        },
-        {
-          "name": "Viet Nam",
           "alias": true
         }
       ],
@@ -8837,15 +9130,7 @@
           "alias": true
         },
         {
-          "name": "Viet Nam",
-          "alias": true
-        },
-        {
           "name": "Viêt Nam",
-          "alias": true
-        },
-        {
-          "name": "Việt Nam",
           "alias": true
         },
         {
@@ -8858,10 +9143,6 @@
         },
         {
           "name": "Viêtnam",
-          "alias": true
-        },
-        {
-          "name": "VN",
           "alias": true
         }
       ],
@@ -8892,10 +9173,6 @@
           "name": "Vietnam",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "VN",
-          "alias": true
         }
       ],
       "ja": [
@@ -8942,6 +9219,14 @@
         {
           "name": "월남 사회주의 공화국",
           "alias": true
+        },
+        {
+          "name": "윁남",
+          "alias": true
+        },
+        {
+          "name": "윁남사회주의공화국",
+          "alias": true
         }
       ],
       "ko-kp": [
@@ -8964,6 +9249,36 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+          "alias": true
+        },
+        {
+          "name": "Socialist Republic of Vietnam",
+          "alias": true
+        },
+        {
+          "name": "Viet Nam",
+          "alias": true
+        },
+        {
+          "name": "Việt Nam",
+          "alias": true
+        },
+        {
+          "name": "VN",
+          "alias": true
+        },
+        {
+          "name": "越南社会主义共和国",
+          "alias": true
+        },
+        {
+          "name": "越南社會主義共和國",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Vietnam",
@@ -8982,10 +9297,6 @@
         },
         {
           "name": "Socialistische Republiek Vietnam",
-          "alias": true
-        },
-        {
-          "name": "VN",
           "alias": true
         },
         {
@@ -9033,10 +9344,6 @@
         {
           "name": "República Socialista do Vietname",
           "alias": true
-        },
-        {
-          "name": "Việt Nam",
-          "alias": true
         }
       ],
       "pt-br": [
@@ -9054,10 +9361,6 @@
         },
         {
           "name": "VIE",
-          "alias": true
-        },
-        {
-          "name": "VN",
           "alias": true
         },
         {
@@ -9080,10 +9383,6 @@
           "alias": true
         },
         {
-          "name": "Viet Nam",
-          "alias": true
-        },
-        {
           "name": "Viet-Nam",
           "alias": true
         },
@@ -9093,10 +9392,6 @@
         },
         {
           "name": "Viêtnam",
-          "alias": true
-        },
-        {
-          "name": "VN",
           "alias": true
         }
       ],
@@ -9179,94 +9474,54 @@
           "name": "越南",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "越南社会主义共和国",
-          "alias": true
-        },
-        {
-          "name": "越南社會主義共和國",
-          "alias": true
         }
       ],
       "zh-cn": [
         {
           "name": "越南",
           "pref": true
-        },
-        {
-          "name": "越南社会主义共和国",
-          "alias": true
         }
       ],
       "zh-hans": [
         {
           "name": "越南",
           "pref": true
-        },
-        {
-          "name": "越南社会主义共和国",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "越南",
           "pref": true
-        },
-        {
-          "name": "越南社會主義共和國",
-          "alias": true
         }
       ],
       "zh-hk": [
         {
           "name": "越南",
           "pref": true
-        },
-        {
-          "name": "越南社會主義共和國",
-          "alias": true
         }
       ],
       "zh-mo": [
         {
           "name": "越南",
           "pref": true
-        },
-        {
-          "name": "越南社會主義共和國",
-          "alias": true
         }
       ],
       "zh-my": [
         {
           "name": "越南",
           "pref": true
-        },
-        {
-          "name": "越南社会主义共和国",
-          "alias": true
         }
       ],
       "zh-sg": [
         {
           "name": "越南",
           "pref": true
-        },
-        {
-          "name": "越南社会主义共和国",
-          "alias": true
         }
       ],
       "zh-tw": [
         {
           "name": "越南",
           "pref": true
-        },
-        {
-          "name": "越南社會主義共和國",
-          "alias": true
         }
       ]
     }
@@ -9547,6 +9802,16 @@
           "name": "Иран",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "IR",
+          "alias": true
+        },
+        {
+          "name": "IRN",
+          "alias": true
         }
       ],
       "nb": [
@@ -10043,6 +10308,20 @@
           "name": "Турција",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "TR",
+          "alias": true
+        },
+        {
+          "name": "TUR",
+          "alias": true
+        },
+        {
+          "name": "Türkiye",
+          "alias": true
         }
       ],
       "nb": [
@@ -10593,6 +10872,32 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "BRD",
+          "alias": true
+        },
+        {
+          "name": "de",
+          "alias": true
+        },
+        {
+          "name": "DE",
+          "alias": true
+        },
+        {
+          "name": "DEU",
+          "alias": true
+        },
+        {
+          "name": "FRG",
+          "alias": true
+        },
+        {
+          "name": "GER",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Tyskland",
@@ -11059,7 +11364,15 @@
           "official": true
         },
         {
+          "name": "Afrance",
+          "alias": true
+        },
+        {
           "name": "Fr.",
+          "alias": true
+        },
+        {
+          "name": "Franquistan",
           "alias": true
         },
         {
@@ -11076,6 +11389,10 @@
         },
         {
           "name": "RF",
+          "alias": true
+        },
+        {
+          "name": "Whallaland",
           "alias": true
         }
       ],
@@ -11182,6 +11499,32 @@
           "name": "Франција",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "fr",
+          "alias": true
+        },
+        {
+          "name": "FR",
+          "alias": true
+        },
+        {
+          "name": "FRA",
+          "alias": true
+        },
+        {
+          "name": "France",
+          "alias": true
+        },
+        {
+          "name": "Francia",
+          "alias": true
+        },
+        {
+          "name": "République française",
+          "alias": true
         }
       ],
       "nb": [
@@ -11974,6 +12317,56 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Britain",
+          "alias": true
+        },
+        {
+          "name": "G. B.",
+          "alias": true
+        },
+        {
+          "name": "G. B. R.",
+          "alias": true
+        },
+        {
+          "name": "G.B.",
+          "alias": true
+        },
+        {
+          "name": "G.B.R.",
+          "alias": true
+        },
+        {
+          "name": "GB",
+          "alias": true
+        },
+        {
+          "name": "GBR",
+          "alias": true
+        },
+        {
+          "name": "U. K.",
+          "alias": true
+        },
+        {
+          "name": "U.K.",
+          "alias": true
+        },
+        {
+          "name": "UK",
+          "alias": true
+        },
+        {
+          "name": "United Kingdom",
+          "alias": true
+        },
+        {
+          "name": "Британия",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Storbritannia",
@@ -12133,10 +12526,6 @@
         {
           "name": "Уједињено Краљевство",
           "title": true
-        },
-        {
-          "name": "UK",
-          "alias": true
         },
         {
           "name": "Velika Britanija",
@@ -12713,6 +13102,20 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Siam",
+          "alias": true
+        },
+        {
+          "name": "TH",
+          "alias": true
+        },
+        {
+          "name": "THA",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Thailand",
@@ -13202,6 +13605,24 @@
         },
         {
           "name": "Јужна Африка",
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "SA",
+          "alias": true
+        },
+        {
+          "name": "za",
+          "alias": true
+        },
+        {
+          "name": "ZA",
+          "alias": true
+        },
+        {
+          "name": "ZAF",
           "alias": true
         }
       ],
@@ -13706,6 +14127,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "IT",
+          "alias": true
+        },
+        {
+          "name": "ITA",
+          "alias": true
+        },
+        {
+          "name": "Italia",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Italia",
@@ -14192,6 +14627,16 @@
           "name": "Танзанија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "TZ",
+          "alias": true
+        },
+        {
+          "name": "TZA",
+          "alias": true
         }
       ],
       "nb": [
@@ -14722,6 +15167,12 @@
           "alias": true
         }
       ],
+      "ko-kp": [
+        {
+          "name": "먄마",
+          "pref": true
+        }
+      ],
       "lv": [
         {
           "name": "Mjanma",
@@ -14737,6 +15188,28 @@
         },
         {
           "name": "Бурма",
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Birma",
+          "alias": true
+        },
+        {
+          "name": "BUR",
+          "alias": true
+        },
+        {
+          "name": "Burma",
+          "alias": true
+        },
+        {
+          "name": "MYA",
+          "alias": true
+        },
+        {
+          "name": "Myanmar",
           "alias": true
         }
       ],
@@ -15240,6 +15713,16 @@
           "name": "Колумбија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "CO",
+          "alias": true
+        },
+        {
+          "name": "COL",
+          "alias": true
         }
       ],
       "nb": [
@@ -15782,6 +16265,32 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "KOR",
+          "alias": true
+        },
+        {
+          "name": "kr",
+          "alias": true
+        },
+        {
+          "name": "KR",
+          "alias": true
+        },
+        {
+          "name": "ROK",
+          "alias": true
+        },
+        {
+          "name": "sk",
+          "alias": true
+        },
+        {
+          "name": "SK",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Sør-Korea",
@@ -16298,14 +16807,10 @@
       ],
       "ja": [
         {
-          "name": "スペイン王国",
-          "pref": true
-        },
-        {
           "name": "スペイン",
+          "pref": true,
           "short": true,
-          "title": true,
-          "alias": true
+          "title": true
         },
         {
           "name": "イスパニア",
@@ -16317,6 +16822,10 @@
         },
         {
           "name": "スペイン国",
+          "alias": true
+        },
+        {
+          "name": "スペイン王国",
           "alias": true
         },
         {
@@ -16342,6 +16851,10 @@
         {
           "name": "에스파냐",
           "alias": true
+        },
+        {
+          "name": "에스파냐 왕국",
+          "alias": true
         }
       ],
       "ko-kp": [
@@ -16362,6 +16875,16 @@
           "name": "Шпанија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "ES",
+          "alias": true
+        },
+        {
+          "name": "ESP",
+          "alias": true
         }
       ],
       "nb": [
@@ -16892,6 +17415,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "KE",
+          "alias": true
+        },
+        {
+          "name": "KEN",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Kenya",
@@ -17373,6 +17906,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "AR",
+          "alias": true
+        },
+        {
+          "name": "ARG",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Argentina",
@@ -17816,6 +18359,16 @@
           "name": "Уганда",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "UG",
+          "alias": true
+        },
+        {
+          "name": "UGA",
+          "alias": true
         }
       ],
       "nb": [
@@ -18274,6 +18827,24 @@
           "name": "Алжир",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "ALG",
+          "alias": true
+        },
+        {
+          "name": "dz",
+          "alias": true
+        },
+        {
+          "name": "DZ",
+          "alias": true
+        },
+        {
+          "name": "DZA",
+          "alias": true
         }
       ],
       "nb": [
@@ -18736,6 +19307,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "AF",
+          "alias": true
+        },
+        {
+          "name": "AFG",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Afghanistan",
@@ -19106,6 +19687,24 @@
           "name": "Украина",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "🇺🇦",
+          "alias": true
+        },
+        {
+          "name": "UA",
+          "alias": true
+        },
+        {
+          "name": "UKR",
+          "alias": true
+        },
+        {
+          "name": "Ukraina",
+          "alias": true
         }
       ],
       "nb": [
@@ -19868,10 +20467,6 @@
           "title": true
         },
         {
-          "name": "Iraq",
-          "alias": true
-        },
-        {
           "name": "iraquí",
           "alias": true
         },
@@ -19918,10 +20513,6 @@
         },
         {
           "name": "al-‘Irāq",
-          "alias": true
-        },
-        {
-          "name": "Iraq",
           "alias": true
         },
         {
@@ -20000,6 +20591,20 @@
           "name": "Ирак",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "IQ",
+          "alias": true
+        },
+        {
+          "name": "Iraq",
+          "alias": true
+        },
+        {
+          "name": "IRQ",
+          "alias": true
         }
       ],
       "nb": [
@@ -20410,6 +21015,20 @@
           "name": "Полска",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "PL",
+          "alias": true
+        },
+        {
+          "name": "POL",
+          "alias": true
+        },
+        {
+          "name": "Polonia",
+          "alias": true
         }
       ],
       "nb": [
@@ -20855,6 +21474,16 @@
           "name": "Канада",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "CA",
+          "alias": true
+        },
+        {
+          "name": "CAN",
+          "alias": true
         }
       ],
       "nb": [
@@ -21331,6 +21960,20 @@
           "name": "Мароко",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "ma",
+          "alias": true
+        },
+        {
+          "name": "MA",
+          "alias": true
+        },
+        {
+          "name": "MAR",
+          "alias": true
         }
       ],
       "nb": [
@@ -21814,6 +22457,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "AGO",
+          "alias": true
+        },
+        {
+          "name": "ANG",
+          "alias": true
+        },
+        {
+          "name": "AO",
+          "alias": true
+        },
+        {
+          "name": "Ꜵ",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Angola",
@@ -22173,10 +22834,6 @@
         {
           "name": "Ouzbekisthan",
           "alias": true
-        },
-        {
-          "name": "UZ",
-          "alias": true
         }
       ],
       "he": [
@@ -22258,6 +22915,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "UZ",
+          "alias": true
+        },
+        {
+          "name": "UZB",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Usbekistan",
@@ -22276,14 +22943,6 @@
         },
         {
           "name": "Republiek Oezbekistan",
-          "alias": true
-        },
-        {
-          "name": "UZ",
-          "alias": true
-        },
-        {
-          "name": "UZB",
           "alias": true
         }
       ],
@@ -22681,6 +23340,24 @@
           "name": "Малезија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "MAS",
+          "alias": true
+        },
+        {
+          "name": "my",
+          "alias": true
+        },
+        {
+          "name": "MY",
+          "alias": true
+        },
+        {
+          "name": "MYS",
+          "alias": true
         }
       ],
       "nb": [
@@ -23113,6 +23790,20 @@
           "name": "Перу",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "PE",
+          "alias": true
+        },
+        {
+          "name": "PER",
+          "alias": true
+        },
+        {
+          "name": "República del Perú",
+          "alias": true
         }
       ],
       "nb": [
@@ -23583,6 +24274,24 @@
           "name": "Саудиска Арабија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "KSA",
+          "alias": true
+        },
+        {
+          "name": "sa",
+          "alias": true
+        },
+        {
+          "name": "SA",
+          "alias": true
+        },
+        {
+          "name": "SAU",
+          "alias": true
         }
       ],
       "nb": [
@@ -24101,6 +24810,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "gh",
+          "alias": true
+        },
+        {
+          "name": "GH",
+          "alias": true
+        },
+        {
+          "name": "GHA",
+          "alias": true
+        },
+        {
+          "name": "Republic of Ghana",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Ghana",
@@ -24537,6 +25264,20 @@
           "name": "Мадагаскар",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "MAD",
+          "alias": true
+        },
+        {
+          "name": "MDG",
+          "alias": true
+        },
+        {
+          "name": "MG",
+          "alias": true
         }
       ],
       "nb": [
@@ -24995,6 +25736,20 @@
           "name": "Венецуела",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "VE",
+          "alias": true
+        },
+        {
+          "name": "VEN",
+          "alias": true
+        },
+        {
+          "name": "Vzla",
+          "alias": true
         }
       ],
       "nb": [
@@ -25482,6 +26237,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "CI",
+          "alias": true
+        },
+        {
+          "name": "CIV",
+          "alias": true
+        },
+        {
+          "name": "Côte d'Ivoire",
+          "alias": true
+        },
+        {
+          "name": "Côte d’Ivoire",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Elfenbenskysten",
@@ -25934,6 +26707,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "MOZ",
+          "alias": true
+        },
+        {
+          "name": "MZ",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Mosambik",
@@ -25965,7 +26748,6 @@
       "no": [
         {
           "name": "Mosambik",
-          "pref": true,
           "title": true
         }
       ],
@@ -26488,6 +27270,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "NEP",
+          "alias": true
+        },
+        {
+          "name": "NP",
+          "alias": true
+        },
+        {
+          "name": "NPL",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Nepal",
@@ -26897,6 +27693,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "CAM",
+          "alias": true
+        },
+        {
+          "name": "CM",
+          "alias": true
+        },
+        {
+          "name": "CMR",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Kamerun",
@@ -27287,6 +28097,16 @@
           "name": "Јемен",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "YE",
+          "alias": true
+        },
+        {
+          "name": "YEM",
+          "alias": true
         }
       ],
       "nb": [
@@ -27820,6 +28640,16 @@
           "name": "Австралија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "AU",
+          "alias": true
+        },
+        {
+          "name": "AUS",
+          "alias": true
         }
       ],
       "nb": [
@@ -28480,6 +29310,20 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "KP",
+          "alias": true
+        },
+        {
+          "name": "NK",
+          "alias": true
+        },
+        {
+          "name": "PRK",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Nord-Korea",
@@ -28546,7 +29390,12 @@
         },
         {
           "name": "RPDC",
-          "short": true
+          "short": true,
+          "alias": true
+        },
+        {
+          "name": "República Popular Democrática da Coreia",
+          "alias": true
         }
       ],
       "pt-br": [
@@ -29034,6 +29883,24 @@
           "name": "Сирија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "sy",
+          "alias": true
+        },
+        {
+          "name": "SY",
+          "alias": true
+        },
+        {
+          "name": "syr",
+          "alias": true
+        },
+        {
+          "name": "SYR",
+          "alias": true
         }
       ],
       "nb": [
@@ -29902,8 +30769,11 @@
       ],
       "ru": [
         {
+          "name": "Китайская Республика",
+          "pref": true
+        },
+        {
           "name": "Китайская Республика (Тайвань)",
-          "pref": true,
           "title": true
         },
         {
@@ -30410,6 +31280,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "BF",
+          "alias": true
+        },
+        {
+          "name": "BFA",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Burkina Faso",
@@ -30832,6 +31712,16 @@
           "name": "Мали",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "ML",
+          "alias": true
+        },
+        {
+          "name": "MLI",
+          "alias": true
         }
       ],
       "nb": [
@@ -31801,6 +32691,24 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Ceylon",
+          "alias": true
+        },
+        {
+          "name": "LK",
+          "alias": true
+        },
+        {
+          "name": "LKA",
+          "alias": true
+        },
+        {
+          "name": "錫蘭",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Sri Lanka",
@@ -32131,10 +33039,6 @@
           "alias": true
         },
         {
-          "name": "Qazaqstan",
-          "alias": true
-        },
-        {
           "name": "Republic of Kazakhstan",
           "alias": true
         },
@@ -32188,10 +33092,6 @@
           "alias": true
         },
         {
-          "name": "Qazaqstan",
-          "alias": true
-        },
-        {
           "name": "República de Kazajistán",
           "alias": true
         }
@@ -32231,10 +33131,6 @@
         },
         {
           "name": "Kazakstan",
-          "alias": true
-        },
-        {
-          "name": "Qazaqstan",
           "alias": true
         }
       ],
@@ -32304,6 +33200,14 @@
         {
           "name": "カザフスタン共和国",
           "alias": true
+        },
+        {
+          "name": "哈薩克斯坦",
+          "alias": true
+        },
+        {
+          "name": "香佐富斯坦",
+          "alias": true
         }
       ],
       "ko": [
@@ -32337,6 +33241,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "KAZ",
+          "alias": true
+        },
+        {
+          "name": "KZ",
+          "alias": true
+        },
+        {
+          "name": "Qazaqstan",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Kasakhstan",
@@ -32352,10 +33270,6 @@
           "name": "Kazachstan",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Qazaqstan",
-          "alias": true
         },
         {
           "name": "Republiek Kazachstan",
@@ -32478,10 +33392,6 @@
           "name": "Kazakstan",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Qazaqstan",
-          "alias": true
         },
         {
           "name": "Republiken Kazakstan",
@@ -32807,6 +33717,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "ZAM",
+          "alias": true
+        },
+        {
+          "name": "ZED",
+          "alias": true
+        },
+        {
+          "name": "zm",
+          "alias": true
+        },
+        {
+          "name": "ZM",
+          "alias": true
+        },
+        {
+          "name": "ZMB",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Zambia",
@@ -33086,6 +34018,18 @@
           "pref": true,
           "official": true,
           "title": true
+        },
+        {
+          "name": ".cl",
+          "alias": true
+        },
+        {
+          "name": "CHI",
+          "alias": true
+        },
+        {
+          "name": "República de Chile",
+          "alias": true
         }
       ],
       "es-419": [
@@ -33187,6 +34131,16 @@
           "name": "Чиле",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "CHL",
+          "alias": true
+        },
+        {
+          "name": "CL",
+          "alias": true
         }
       ],
       "nb": [
@@ -33636,6 +34590,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "TCD",
+          "alias": true
+        },
+        {
+          "name": "TD",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Tsjad",
@@ -34055,6 +35019,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Ro",
+          "alias": true
+        },
+        {
+          "name": "RO",
+          "alias": true
+        },
+        {
+          "name": "România",
+          "alias": true
+        },
+        {
+          "name": "ROU",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Romania",
@@ -34427,6 +35409,20 @@
           "name": "Малави",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "MAW",
+          "alias": true
+        },
+        {
+          "name": "MW",
+          "alias": true
+        },
+        {
+          "name": "MWI",
+          "alias": true
         }
       ],
       "nb": [
@@ -34912,6 +35908,16 @@
           "name": "Гвинеја",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "GIN",
+          "alias": true
+        },
+        {
+          "name": "GN",
+          "alias": true
         }
       ],
       "nb": [
@@ -35419,6 +36425,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "KH",
+          "alias": true
+        },
+        {
+          "name": "KHM",
+          "alias": true
+        },
+        {
+          "name": "KKH",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Kambodsja",
@@ -35889,6 +36909,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "República de Guatemala",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Guatemala",
@@ -36312,6 +37338,24 @@
         {
           "name": "Кралство Холандија",
           "pref": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Koninkrijk der Nederlanden",
+          "alias": true
+        },
+        {
+          "name": "NED",
+          "alias": true
+        },
+        {
+          "name": "NL",
+          "alias": true
+        },
+        {
+          "name": "Reino Hulandes",
+          "alias": true
         }
       ],
       "nb": [
@@ -36852,6 +37896,32 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "ec",
+          "alias": true
+        },
+        {
+          "name": "EC",
+          "alias": true
+        },
+        {
+          "name": "ecu",
+          "alias": true
+        },
+        {
+          "name": "ECU",
+          "alias": true
+        },
+        {
+          "name": "Ecuador",
+          "alias": true
+        },
+        {
+          "name": "República del Ecuador",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Ecuador",
@@ -37310,6 +38380,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "SEN",
+          "alias": true
+        },
+        {
+          "name": "sn",
+          "alias": true
+        },
+        {
+          "name": "SN",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Senegal",
@@ -37755,6 +38839,28 @@
           "name": "Зимбабве",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "🇿🇼",
+          "alias": true
+        },
+        {
+          "name": "ZIM",
+          "alias": true
+        },
+        {
+          "name": "Zimbabwe",
+          "alias": true
+        },
+        {
+          "name": "ZW",
+          "alias": true
+        },
+        {
+          "name": "ZWE",
+          "alias": true
         }
       ],
       "nb": [
@@ -38285,6 +39391,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "RW",
+          "alias": true
+        },
+        {
+          "name": "RWA",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Rwanda",
@@ -38738,6 +39854,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "BEN",
+          "alias": true
+        },
+        {
+          "name": "BJ",
+          "alias": true
+        },
+        {
+          "name": "Dahomey",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Benin",
@@ -39181,6 +40311,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "BDI",
+          "alias": true
+        },
+        {
+          "name": "BI",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Burundi",
@@ -39470,10 +40610,6 @@
         {
           "name": "ss",
           "alias": true
-        },
-        {
-          "name": "SSD",
-          "alias": true
         }
       ],
       "en-ca": [
@@ -39621,6 +40757,16 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "SS",
+          "alias": true
+        },
+        {
+          "name": "SSD",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Sør-Sudan",
@@ -39643,14 +40789,6 @@
         },
         {
           "name": "Republiek Zuid-Sudan",
-          "alias": true
-        },
-        {
-          "name": "SS",
-          "alias": true
-        },
-        {
-          "name": "SSD",
           "alias": true
         },
         {
@@ -39698,10 +40836,6 @@
         },
         {
           "name": "ss",
-          "alias": true
-        },
-        {
-          "name": "SSD",
           "alias": true
         },
         {
@@ -40065,6 +41199,24 @@
           "name": "Боливија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "bo",
+          "alias": true
+        },
+        {
+          "name": "BO",
+          "alias": true
+        },
+        {
+          "name": "bol",
+          "alias": true
+        },
+        {
+          "name": "BOL",
+          "alias": true
         }
       ],
       "nb": [
@@ -40516,6 +41668,20 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "be",
+          "alias": true
+        },
+        {
+          "name": "BE",
+          "alias": true
+        },
+        {
+          "name": "BEL",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Belgia",
@@ -40648,12 +41814,12 @@
       ],
       "tl": [
         {
-          "name": "Belgium",
-          "pref": true
+          "name": "Belhika",
+          "pref": true,
+          "title": true
         },
         {
-          "name": "Belhika",
-          "title": true,
+          "name": "Belgium",
           "alias": true
         }
       ],
@@ -41018,6 +42184,16 @@
           "name": "Тунис",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "TN",
+          "alias": true
+        },
+        {
+          "name": "TUN",
+          "alias": true
         }
       ],
       "nb": [
@@ -41868,6 +43044,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "CU",
+          "alias": true
+        },
+        {
+          "name": "CUB",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Cuba",
@@ -42297,6 +43483,16 @@
           "name": "Хаити",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "HT",
+          "alias": true
+        },
+        {
+          "name": "HTI",
+          "alias": true
         }
       ],
       "nb": [
@@ -42772,6 +43968,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Česká republika",
+          "alias": true
+        },
+        {
+          "name": "CZ",
+          "alias": true
+        },
+        {
+          "name": "CZE",
+          "alias": true
+        },
+        {
+          "name": "CZR",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Tsjekkia",
@@ -43212,6 +44426,20 @@
           "name": "Доминиканска Република",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "DO",
+          "alias": true
+        },
+        {
+          "name": "DOM",
+          "alias": true
+        },
+        {
+          "name": "DR",
+          "alias": true
         }
       ],
       "nb": [
@@ -43670,6 +44898,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "SE",
+          "alias": true
+        },
+        {
+          "name": "SWE",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Sverige",
@@ -43971,10 +45209,6 @@
           "name": "Grækenland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Hellas",
-          "alias": true
         }
       ],
       "de": [
@@ -43982,10 +45216,6 @@
           "name": "Griechenland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Hellas",
-          "alias": true
         },
         {
           "name": "Hellas, Griechenland",
@@ -44056,19 +45286,11 @@
           "alias": true
         },
         {
-          "name": "Ellada",
-          "alias": true
-        },
-        {
           "name": "gr",
           "alias": true
         },
         {
           "name": "Greek Republic",
-          "alias": true
-        },
-        {
-          "name": "Hellas",
           "alias": true
         },
         {
@@ -44094,19 +45316,11 @@
           "pref": true
         },
         {
-          "name": "Ellada",
-          "alias": true
-        },
-        {
           "name": "Greek",
           "alias": true
         },
         {
           "name": "Greek Republic",
-          "alias": true
-        },
-        {
-          "name": "Hellas",
           "alias": true
         },
         {
@@ -44147,10 +45361,6 @@
           "title": true
         },
         {
-          "name": "Hellas",
-          "alias": true
-        },
-        {
           "name": "Helleenien tasavalta",
           "alias": true
         },
@@ -44172,14 +45382,6 @@
         },
         {
           "name": "🇬🇷",
-          "alias": true
-        },
-        {
-          "name": "GR",
-          "alias": true
-        },
-        {
-          "name": "Hellas",
           "alias": true
         }
       ],
@@ -44254,6 +45456,28 @@
           "name": "Грција",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Ellada",
+          "alias": true
+        },
+        {
+          "name": "GR",
+          "alias": true
+        },
+        {
+          "name": "GRC",
+          "alias": true
+        },
+        {
+          "name": "GRE",
+          "alias": true
+        },
+        {
+          "name": "Hellas",
+          "alias": true
         }
       ],
       "nb": [
@@ -44400,10 +45624,6 @@
         {
           "name": "Republiken Grekland",
           "official": true,
-          "alias": true
-        },
-        {
-          "name": "Hellas",
           "alias": true
         },
         {
@@ -44774,6 +45994,16 @@
           "name": "Јордан",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "JO",
+          "alias": true
+        },
+        {
+          "name": "JOR",
+          "alias": true
         }
       ],
       "nb": [
@@ -45184,6 +46414,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "🇵🇹",
+          "alias": true
+        },
+        {
+          "name": "Portugal",
+          "alias": true
+        },
+        {
+          "name": "PRT",
+          "alias": true
+        },
+        {
+          "name": "PT",
+          "alias": true
+        },
+        {
+          "name": "República Portuguesa",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Portugal",
@@ -45537,8 +46789,7 @@
         },
         {
           "name": "AZE",
-          "short": true,
-          "alias": true
+          "short": true
         },
         {
           "name": "Republic of Azerbaijan",
@@ -45704,6 +46955,28 @@
           "name": "Азербејџан",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "az",
+          "alias": true
+        },
+        {
+          "name": "AZ",
+          "alias": true
+        },
+        {
+          "name": "AZE",
+          "alias": true
+        },
+        {
+          "name": "Azərbaycan",
+          "alias": true
+        },
+        {
+          "name": "Azərbaycan Respublikası",
+          "alias": true
         }
       ],
       "nb": [
@@ -46308,6 +47581,20 @@
           "short": true
         }
       ],
+      "mul": [
+        {
+          "name": "AE",
+          "alias": true
+        },
+        {
+          "name": "ARE",
+          "alias": true
+        },
+        {
+          "name": "UAE",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "De forente arabiske emirater",
@@ -46677,10 +47964,6 @@
           "alias": true
         },
         {
-          "name": "ISR",
-          "alias": true
-        },
-        {
           "name": "State of Israel",
           "alias": true
         },
@@ -46734,10 +48017,6 @@
         },
         {
           "name": "État hébreu",
-          "alias": true
-        },
-        {
-          "name": "ISR",
           "alias": true
         },
         {
@@ -46820,6 +48099,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "IL",
+          "alias": true
+        },
+        {
+          "name": "ISR",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Israel",
@@ -46835,10 +48124,6 @@
           "name": "Israël",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "ISR",
-          "alias": true
         },
         {
           "name": "Israel",
@@ -46893,10 +48178,6 @@
         },
         {
           "name": "il",
-          "alias": true
-        },
-        {
-          "name": "ISR",
           "alias": true
         },
         {
@@ -47020,10 +48301,6 @@
         },
         {
           "name": "İbrani devleti",
-          "alias": true
-        },
-        {
-          "name": "ISR",
           "alias": true
         },
         {
@@ -47273,6 +48550,16 @@
           "name": "Унгарија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "HU",
+          "alias": true
+        },
+        {
+          "name": "HUN",
+          "alias": true
         }
       ],
       "nb": [
@@ -47710,6 +48997,16 @@
           "name": "Таџикистан",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "TJ",
+          "alias": true
+        },
+        {
+          "name": "TJK",
+          "alias": true
         }
       ],
       "nb": [
@@ -48177,6 +49474,24 @@
           "name": "Швајцарија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "CH",
+          "alias": true
+        },
+        {
+          "name": "CHE",
+          "alias": true
+        },
+        {
+          "name": "Schweizerische Eidgenossenschaft",
+          "alias": true
+        },
+        {
+          "name": "SUI",
+          "alias": true
         }
       ],
       "nb": [
@@ -48812,6 +50127,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Belarus",
+          "alias": true
+        },
+        {
+          "name": "BLR",
+          "alias": true
+        },
+        {
+          "name": "BY",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Belarus",
@@ -49317,6 +50646,16 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "AT",
+          "alias": true
+        },
+        {
+          "name": "AUT",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Østerrike",
@@ -49808,6 +51147,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "pg",
+          "alias": true
+        },
+        {
+          "name": "PNG",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Papua Ny-Guinea",
@@ -50274,6 +51623,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "HN",
+          "alias": true
+        },
+        {
+          "name": "HND",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Honduras",
@@ -50701,6 +52060,20 @@
           "name": "Того",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "TG",
+          "alias": true
+        },
+        {
+          "name": "TGO",
+          "alias": true
+        },
+        {
+          "name": "TOG",
+          "alias": true
         }
       ],
       "nb": [
@@ -51494,6 +52867,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "LBY",
+          "alias": true
+        },
+        {
+          "name": "LY",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Libya",
@@ -51940,6 +53323,16 @@
           "name": "Киргистан",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "KG",
+          "alias": true
+        },
+        {
+          "name": "KGZ",
+          "alias": true
         }
       ],
       "nb": [
@@ -52443,6 +53836,16 @@
           "name": "Лаос",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "LA",
+          "alias": true
+        },
+        {
+          "name": "LAO",
+          "alias": true
         }
       ],
       "nb": [
@@ -52961,6 +54364,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "PAR",
+          "alias": true
+        },
+        {
+          "name": "pry",
+          "alias": true
+        },
+        {
+          "name": "PRY",
+          "alias": true
+        },
+        {
+          "name": "py",
+          "alias": true
+        },
+        {
+          "name": "PY",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Paraguay",
@@ -53359,6 +54784,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Republika Srbija",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Serbia",
@@ -53498,10 +54929,6 @@
           "pref": true
         },
         {
-          "name": "Republika Srbija",
-          "alias": true
-        },
-        {
           "name": "RS",
           "alias": true
         },
@@ -53515,10 +54942,6 @@
           "name": "Serbien",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Republika Srbija",
-          "alias": true
         },
         {
           "name": "Republiken Serbien",
@@ -53865,6 +55288,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "bg",
+          "alias": true
+        },
+        {
+          "name": "BG",
+          "alias": true
+        },
+        {
+          "name": "BGR",
+          "alias": true
+        },
+        {
+          "name": "BUL",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Bulgaria",
@@ -54171,10 +55612,6 @@
           "title": true
         },
         {
-          "name": "CGO",
-          "alias": true
-        },
-        {
           "name": "Departements der Republik Kongo",
           "alias": true
         },
@@ -54223,15 +55660,10 @@
         },
         {
           "name": "Congo",
-          "short": true,
-          "alias": true
+          "short": true
         },
         {
           "name": "cg",
-          "alias": true
-        },
-        {
-          "name": "CGO",
           "alias": true
         },
         {
@@ -54240,10 +55672,6 @@
         },
         {
           "name": "Congo Republic",
-          "alias": true
-        },
-        {
-          "name": "Congo-Brazzaville",
           "alias": true
         },
         {
@@ -54279,14 +55707,6 @@
         {
           "name": "Republic of the Congo",
           "pref": true
-        },
-        {
-          "name": "Congo",
-          "alias": true
-        },
-        {
-          "name": "Congo-Brazzaville",
-          "alias": true
         },
         {
           "name": "République du Congo",
@@ -54338,19 +55758,7 @@
           "title": true
         },
         {
-          "name": "CG",
-          "alias": true
-        },
-        {
-          "name": "Congo",
-          "alias": true
-        },
-        {
           "name": "Congo Brazza",
-          "alias": true
-        },
-        {
-          "name": "Congo-Brazzaville",
           "alias": true
         },
         {
@@ -54381,14 +55789,6 @@
           "name": "Repubblica del Congo",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Congo",
-          "alias": true
-        },
-        {
-          "name": "Congo-Brazzaville",
-          "alias": true
         }
       ],
       "ja": [
@@ -54445,6 +55845,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "CG",
+          "alias": true
+        },
+        {
+          "name": "CGO",
+          "alias": true
+        },
+        {
+          "name": "COG",
+          "alias": true
+        },
+        {
+          "name": "Congo",
+          "alias": true
+        },
+        {
+          "name": "Congo-Brazzaville",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Republikken Kongo",
@@ -54460,18 +55882,6 @@
           "name": "Congo-Brazzaville",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "CG",
-          "alias": true
-        },
-        {
-          "name": "COG",
-          "alias": true
-        },
-        {
-          "name": "Congo",
-          "alias": true
         },
         {
           "name": "Congo (Brazzaville)",
@@ -54516,15 +55926,7 @@
           "title": true
         },
         {
-          "name": "CGO",
-          "alias": true
-        },
-        {
           "name": "Congo-Brazavile",
-          "alias": true
-        },
-        {
-          "name": "Congo-Brazzaville",
           "alias": true
         }
       ],
@@ -54533,10 +55935,6 @@
           "name": "Republica Congo",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Congo",
-          "alias": true
         }
       ],
       "ru": [
@@ -54783,10 +56181,6 @@
           "title": true
         },
         {
-          "name": "TKM",
-          "alias": true
-        },
-        {
           "name": "tm",
           "alias": true
         },
@@ -54912,7 +56306,7 @@
       ],
       "ko-kp": [
         {
-          "name": "뚜르크메니스딴",
+          "name": "뚜르끄메니스딴",
           "pref": true
         }
       ],
@@ -54930,6 +56324,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "TKM",
+          "alias": true
+        },
+        {
+          "name": "TM",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Turkmenistan",
@@ -54941,14 +56345,6 @@
           "name": "Turkmenistan",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "TKM",
-          "alias": true
-        },
-        {
-          "name": "TM",
-          "alias": true
         }
       ],
       "nn": [
@@ -54971,10 +56367,6 @@
           "title": true
         },
         {
-          "name": "TM",
-          "alias": true
-        },
-        {
           "name": "Turkmenia",
           "alias": true
         }
@@ -54987,10 +56379,6 @@
         },
         {
           "name": "🇹🇲",
-          "alias": true
-        },
-        {
-          "name": "TKM",
           "alias": true
         },
         {
@@ -55377,6 +56765,16 @@
           "name": "Либан",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "LB",
+          "alias": true
+        },
+        {
+          "name": "LBN",
+          "alias": true
         }
       ],
       "nb": [
@@ -55828,6 +57226,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "SLV",
+          "alias": true
+        },
+        {
+          "name": "SV",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "El Salvador",
@@ -56198,8 +57606,7 @@
       "fr": [
         {
           "name": "royaume de Danemark",
-          "pref": true,
-          "alias": true
+          "pref": true
         },
         {
           "name": "Danemark",
@@ -56734,6 +58141,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "SG",
+          "alias": true
+        },
+        {
+          "name": "SGP",
+          "alias": true
+        },
+        {
+          "name": "SIN",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Singapore",
@@ -57261,6 +58682,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "FI",
+          "alias": true
+        },
+        {
+          "name": "FIN",
+          "alias": true
+        },
+        {
+          "name": "Suomi",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Finland",
@@ -57738,6 +59173,16 @@
           "name": "Норвешка",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "NO",
+          "alias": true
+        },
+        {
+          "name": "NOR",
+          "alias": true
         }
       ],
       "nb": [
@@ -58261,6 +59706,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "SK",
+          "alias": true
+        },
+        {
+          "name": "SR",
+          "alias": true
+        },
+        {
+          "name": "SVK",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Slovakia",
@@ -58583,7 +60042,11 @@
           "alias": true
         },
         {
-          "name": "nz",
+          "name": "NZ",
+          "alias": true
+        },
+        {
+          "name": "NZL",
           "alias": true
         }
       ],
@@ -58664,6 +60127,10 @@
           "title": true
         },
         {
+          "name": "アオテアロア",
+          "alias": true
+        },
+        {
           "name": "にゅーじーらんど",
           "alias": true
         },
@@ -58677,6 +60144,10 @@
           "name": "뉴질랜드",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "아오테아로아",
+          "alias": true
         }
       ],
       "lv": [
@@ -58691,6 +60162,24 @@
           "name": "Нов Зеланд",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Aotearoa",
+          "alias": true
+        },
+        {
+          "name": "Niu Tīreni",
+          "alias": true
+        },
+        {
+          "name": "NZ",
+          "alias": true
+        },
+        {
+          "name": "NZL",
+          "alias": true
         }
       ],
       "nb": [
@@ -58834,6 +60323,18 @@
           "title": true
         },
         {
+          "name": "奥特亚罗瓦",
+          "alias": true
+        },
+        {
+          "name": "奧特亞羅瓦",
+          "alias": true
+        },
+        {
+          "name": "搦日倫敦",
+          "alias": true
+        },
+        {
           "name": "新西蘭",
           "alias": true
         },
@@ -58856,12 +60357,20 @@
         {
           "name": "新西兰",
           "pref": true
+        },
+        {
+          "name": "奥特亚罗瓦",
+          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "紐西蘭",
           "pref": true
+        },
+        {
+          "name": "奧特亞羅瓦",
+          "alias": true
         }
       ],
       "zh-hk": [
@@ -59106,6 +60615,20 @@
           "name": "Костарика",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "CR",
+          "alias": true
+        },
+        {
+          "name": "CRC",
+          "alias": true
+        },
+        {
+          "name": "CRI",
+          "alias": true
         }
       ],
       "nb": [
@@ -60097,6 +61620,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "LBR",
+          "alias": true
+        },
+        {
+          "name": "LR",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Liberia",
@@ -60589,6 +62122,20 @@
         {
           "name": "Централноафриканска Република",
           "title": true,
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "CAF",
+          "alias": true
+        },
+        {
+          "name": "CAR",
+          "alias": true
+        },
+        {
+          "name": "CF",
           "alias": true
         }
       ],
@@ -61130,6 +62677,41 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "IE",
+          "short": true,
+          "alias": true
+        },
+        {
+          "name": "Éire",
+          "alias": true
+        },
+        {
+          "name": "Hibernia",
+          "alias": true
+        },
+        {
+          "name": "IR",
+          "alias": true
+        },
+        {
+          "name": "Ireland",
+          "alias": true
+        },
+        {
+          "name": "IRL",
+          "alias": true
+        },
+        {
+          "name": "Irlanda",
+          "alias": true
+        },
+        {
+          "name": "Irlandia",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Irland",
@@ -61669,6 +63251,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "NI",
+          "alias": true
+        },
+        {
+          "name": "NIC",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Nicaragua",
@@ -62079,6 +63671,16 @@
           "name": "Оман",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "OM",
+          "alias": true
+        },
+        {
+          "name": "OMN",
+          "alias": true
         }
       ],
       "nb": [
@@ -62521,6 +64123,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "MR",
+          "alias": true
+        },
+        {
+          "name": "MRT",
+          "alias": true
+        },
+        {
+          "name": "MTN",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Mauritania",
@@ -62940,6 +64556,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "PA",
+          "alias": true
+        },
+        {
+          "name": "PAN",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Panama",
@@ -63356,6 +64982,20 @@
           "name": "Кувајт",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "KUW",
+          "alias": true
+        },
+        {
+          "name": "KW",
+          "alias": true
+        },
+        {
+          "name": "KWT",
+          "alias": true
         }
       ],
       "nb": [
@@ -63887,6 +65527,16 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "GE",
+          "alias": true
+        },
+        {
+          "name": "GEO",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Georgia",
@@ -64145,14 +65795,6 @@
           "title": true
         },
         {
-          "name": "HR",
-          "alias": true
-        },
-        {
-          "name": "HRV",
-          "alias": true
-        },
-        {
           "name": "Republik Kroatien",
           "alias": true
         }
@@ -64181,18 +65823,6 @@
           "name": "Croatia",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "CRO",
-          "alias": true
-        },
-        {
-          "name": "HR",
-          "alias": true
-        },
-        {
-          "name": "HRV",
-          "alias": true
         },
         {
           "name": "Republic of Croatia",
@@ -64259,10 +65889,6 @@
           "name": "Croatie",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "HR",
-          "alias": true
         },
         {
           "name": "la République de Croatie",
@@ -64340,6 +65966,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "CRO",
+          "alias": true
+        },
+        {
+          "name": "HR",
+          "alias": true
+        },
+        {
+          "name": "HRV",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Kroatia",
@@ -64355,14 +65995,6 @@
           "name": "Kroatië",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "HR",
-          "alias": true
-        },
-        {
-          "name": "HRV",
-          "alias": true
         },
         {
           "name": "Kroatie",
@@ -64458,15 +66090,20 @@
       ],
       "sr": [
         {
-          "name": "Hrvatska",
-          "pref": true
-        },
-        {
           "name": "Хрватска",
+          "pref": true,
           "title": true
         },
         {
+          "name": "Hrvatska",
+          "alias": true
+        },
+        {
           "name": "Republika Hrvatska",
+          "alias": true
+        },
+        {
+          "name": "Република Хрватска",
           "alias": true
         }
       ],
@@ -64474,10 +66111,6 @@
         {
           "name": "Хрватска",
           "pref": true
-        },
-        {
-          "name": "Република Хрватска",
-          "alias": true
         }
       ],
       "sr-el": [
@@ -64849,6 +66482,12 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "BiH",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Bosnia-Hercegovina",
@@ -64962,32 +66601,29 @@
       ],
       "sr": [
         {
-          "name": "Bosna i Hercegovina",
-          "pref": true
-        },
-        {
           "name": "Босна и Херцеговина",
+          "pref": true,
           "official": true,
           "title": true
         },
         {
-          "name": "B&H",
+          "name": "🇧🇦",
           "alias": true
         },
         {
-          "name": "BA",
+          "name": "ba",
           "alias": true
         },
         {
-          "name": "BiH",
+          "name": "БиХ",
           "alias": true
         },
         {
-          "name": "BIH",
+          "name": "Босна",
           "alias": true
         },
         {
-          "name": "Bosna",
+          "name": "БХ",
           "alias": true
         }
       ],
@@ -65001,18 +66637,6 @@
         {
           "name": "Босна и Херцеговина",
           "pref": true
-        },
-        {
-          "name": "БиХ",
-          "alias": true
-        },
-        {
-          "name": "Босна",
-          "alias": true
-        },
-        {
-          "name": "БХ",
-          "alias": true
         }
       ],
       "sr-el": [
@@ -65355,6 +66979,20 @@
           "name": "Еритреја",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "ER",
+          "alias": true
+        },
+        {
+          "name": "ERI",
+          "alias": true
+        },
+        {
+          "name": "IRI",
+          "alias": true
         }
       ],
       "nb": [
@@ -65778,6 +67416,16 @@
           "name": "Уругвај",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "URY",
+          "alias": true
+        },
+        {
+          "name": "UY",
+          "alias": true
         }
       ],
       "nb": [
@@ -66216,6 +67864,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "MN",
+          "alias": true
+        },
+        {
+          "name": "MNG",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Mongolia",
@@ -66502,10 +68160,6 @@
           "alias": true
         },
         {
-          "name": "Hayastan",
-          "alias": true
-        },
-        {
           "name": "Hayastani Hanrapetut’yun",
           "alias": true
         },
@@ -66537,10 +68191,6 @@
           "name": "Armenia",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Hayastan",
-          "alias": true
         },
         {
           "name": "República de Armenia",
@@ -66673,6 +68323,20 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "AM",
+          "alias": true
+        },
+        {
+          "name": "ARM",
+          "alias": true
+        },
+        {
+          "name": "Hayastan",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Armenia",
@@ -66722,10 +68386,6 @@
         },
         {
           "name": "Armênia",
-          "alias": true
-        },
-        {
-          "name": "Hayastan",
           "alias": true
         }
       ],
@@ -67095,6 +68755,28 @@
           "name": "Литванија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "🇱🇹",
+          "alias": true
+        },
+        {
+          "name": "Lietuvos Respublika",
+          "alias": true
+        },
+        {
+          "name": "LR",
+          "alias": true
+        },
+        {
+          "name": "LT",
+          "alias": true
+        },
+        {
+          "name": "LTU",
+          "alias": true
         }
       ],
       "nb": [
@@ -67567,6 +69249,20 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "AL",
+          "alias": true
+        },
+        {
+          "name": "ALB",
+          "alias": true
+        },
+        {
+          "name": "Republika e Shqipërisë",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Albania",
@@ -67967,6 +69663,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "JAM",
+          "alias": true
+        },
+        {
+          "name": "JM",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Jamaica",
@@ -67990,7 +69696,6 @@
       "no": [
         {
           "name": "Jamaica",
-          "pref": true,
           "title": true
         }
       ],
@@ -68366,6 +70071,20 @@
           "name": "Гамбија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "GAM",
+          "alias": true
+        },
+        {
+          "name": "GM",
+          "alias": true
+        },
+        {
+          "name": "GMB",
+          "alias": true
         }
       ],
       "nb": [
@@ -68872,6 +70591,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "QA",
+          "alias": true
+        },
+        {
+          "name": "QAT",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Qatar",
@@ -69315,6 +71044,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "NA",
+          "alias": true
+        },
+        {
+          "name": "NAM",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Namibia",
@@ -69738,6 +71477,20 @@
         },
         {
           "name": "Република Боцвана",
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "BOT",
+          "alias": true
+        },
+        {
+          "name": "BW",
+          "alias": true
+        },
+        {
+          "name": "BWA",
           "alias": true
         }
       ],
@@ -70256,6 +72009,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "MD",
+          "alias": true
+        },
+        {
+          "name": "MDA",
+          "alias": true
+        },
+        {
+          "name": "Moldova",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Moldova",
@@ -70701,6 +72468,24 @@
           "name": "Словенија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Republika Slovenija",
+          "alias": true
+        },
+        {
+          "name": "SI",
+          "alias": true
+        },
+        {
+          "name": "SLO",
+          "alias": true
+        },
+        {
+          "name": "SVN",
+          "alias": true
         }
       ],
       "nb": [
@@ -72157,6 +73942,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "GNB",
+          "alias": true
+        },
+        {
+          "name": "GW",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Guinea-Bissau",
@@ -72553,6 +74348,16 @@
           "name": "Екваторска Гвинеја",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "GNQ",
+          "alias": true
+        },
+        {
+          "name": "GQ",
+          "alias": true
         }
       ],
       "nb": [
@@ -73005,6 +74810,20 @@
           "name": "Латвија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "LAT",
+          "alias": true
+        },
+        {
+          "name": "LV",
+          "alias": true
+        },
+        {
+          "name": "LVA",
+          "alias": true
         }
       ],
       "nb": [
@@ -74168,31 +75987,11 @@
           "title": true
         },
         {
-          "name": "KOS",
-          "alias": true
-        },
-        {
-          "name": "Kosova",
-          "alias": true
-        },
-        {
-          "name": "KV",
-          "alias": true
-        },
-        {
           "name": "Republic of Kosovo",
           "alias": true
         },
         {
           "name": "RKS",
-          "alias": true
-        },
-        {
-          "name": "XK",
-          "alias": true
-        },
-        {
-          "name": "XKX",
           "alias": true
         }
       ],
@@ -74212,26 +76011,6 @@
         {
           "name": "Kosovo",
           "pref": true
-        },
-        {
-          "name": "🇽🇰",
-          "alias": true
-        },
-        {
-          "name": "KOS",
-          "alias": true
-        },
-        {
-          "name": "KV",
-          "alias": true
-        },
-        {
-          "name": "XK",
-          "alias": true
-        },
-        {
-          "name": "XKX",
-          "alias": true
         }
       ],
       "es": [
@@ -74241,19 +76020,11 @@
           "title": true
         },
         {
-          "name": "🇽🇰",
-          "alias": true
-        },
-        {
           "name": "Republica de Kosovo",
           "alias": true
         },
         {
           "name": "República de Kosovo",
-          "alias": true
-        },
-        {
-          "name": "XK",
           "alias": true
         }
       ],
@@ -74288,10 +76059,6 @@
         },
         {
           "name": "Kossovo",
-          "alias": true
-        },
-        {
-          "name": "XK",
           "alias": true
         }
       ],
@@ -74379,11 +76146,7 @@
           "alias": true
         }
       ],
-      "nb": [
-        {
-          "name": "Kosovo",
-          "pref": true
-        },
+      "mul": [
         {
           "name": "🇽🇰",
           "alias": true
@@ -74397,19 +76160,29 @@
           "alias": true
         },
         {
-          "name": "Kosovë",
-          "alias": true
-        },
-        {
           "name": "KV",
           "alias": true
         },
         {
-          "name": "Republikken Kosovo",
+          "name": "XK",
           "alias": true
         },
         {
-          "name": "XK",
+          "name": "XKX",
+          "alias": true
+        }
+      ],
+      "nb": [
+        {
+          "name": "Kosovo",
+          "pref": true
+        },
+        {
+          "name": "Kosovë",
+          "alias": true
+        },
+        {
+          "name": "Republikken Kosovo",
           "alias": true
         }
       ],
@@ -74421,14 +76194,6 @@
         },
         {
           "name": "Republiek Kosovo",
-          "alias": true
-        },
-        {
-          "name": "XK",
-          "alias": true
-        },
-        {
-          "name": "XKX",
           "alias": true
         }
       ],
@@ -74463,27 +76228,7 @@
           "title": true
         },
         {
-          "name": "🇽🇰",
-          "alias": true
-        },
-        {
-          "name": "KOS",
-          "alias": true
-        },
-        {
-          "name": "KV",
-          "alias": true
-        },
-        {
           "name": "República do Kosovo",
-          "alias": true
-        },
-        {
-          "name": "XK",
-          "alias": true
-        },
-        {
-          "name": "XKX",
           "alias": true
         }
       ],
@@ -74550,27 +76295,7 @@
           "alias": true
         },
         {
-          "name": "🇽🇰",
-          "alias": true
-        },
-        {
-          "name": "KOS",
-          "alias": true
-        },
-        {
           "name": "Kosovo",
-          "alias": true
-        },
-        {
-          "name": "KV",
-          "alias": true
-        },
-        {
-          "name": "XK",
-          "alias": true
-        },
-        {
-          "name": "XKX",
           "alias": true
         }
       ],
@@ -74921,6 +76646,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "BAH",
+          "alias": true
+        },
+        {
+          "name": "Bahrein",
+          "alias": true
+        },
+        {
+          "name": "BH",
+          "alias": true
+        },
+        {
+          "name": "BHR",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Bahrain",
@@ -75187,10 +76930,6 @@
         {
           "name": "East Timor",
           "alias": true
-        },
-        {
-          "name": "TL",
-          "alias": true
         }
       ],
       "en-ca": [
@@ -75213,10 +76952,6 @@
         {
           "name": "Timor-Leste",
           "pref": true
-        },
-        {
-          "name": "TL",
-          "alias": true
         },
         {
           "name": "TLS",
@@ -75290,10 +77025,6 @@
         {
           "name": "Timor-Oriental",
           "alias": true
-        },
-        {
-          "name": "TL",
-          "alias": true
         }
       ],
       "he": [
@@ -75355,6 +77086,12 @@
           "title": true
         }
       ],
+      "ko-kp": [
+        {
+          "name": "동부띠모르",
+          "pref": true
+        }
+      ],
       "lv": [
         {
           "name": "Austrumtimora",
@@ -75367,6 +77104,20 @@
           "name": "Источен Тимор",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Timor Leste",
+          "alias": true
+        },
+        {
+          "name": "Timor-Leste",
+          "alias": true
+        },
+        {
+          "name": "TL",
+          "alias": true
         }
       ],
       "nb": [
@@ -75387,10 +77138,6 @@
         },
         {
           "name": "Democratische Republiek Oost-Timor",
-          "alias": true
-        },
-        {
-          "name": "TL",
           "alias": true
         },
         {
@@ -75823,6 +77570,20 @@
           "name": "Естонија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "EE",
+          "alias": true
+        },
+        {
+          "name": "Eesti",
+          "alias": true
+        },
+        {
+          "name": "EST",
+          "alias": true
         }
       ],
       "nb": [
@@ -76298,6 +78059,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "TRI",
+          "alias": true
+        },
+        {
+          "name": "TT",
+          "alias": true
+        },
+        {
+          "name": "TTO",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Trinidad og Tobago",
@@ -76756,6 +78531,16 @@
           "name": "Кипар",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "CY",
+          "alias": true
+        },
+        {
+          "name": "CYP",
+          "alias": true
         }
       ],
       "nb": [
@@ -77535,10 +79320,6 @@
           "title": true
         },
         {
-          "name": "Eswatini",
-          "alias": true
-        },
-        {
           "name": "Svazijské království",
           "alias": true
         }
@@ -77548,10 +79329,6 @@
           "name": "Eswatini",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Swaziland",
-          "alias": true
         }
       ],
       "de": [
@@ -77608,8 +79385,7 @@
         },
         {
           "name": "Kingdom of Eswatini",
-          "official": true,
-          "alias": true
+          "official": true
         },
         {
           "name": "eSwatini",
@@ -77617,10 +79393,6 @@
         },
         {
           "name": "Kingdom of Swaziland",
-          "alias": true
-        },
-        {
-          "name": "Swaziland",
           "alias": true
         },
         {
@@ -77636,20 +79408,12 @@
         {
           "name": "Eswatini",
           "pref": true
-        },
-        {
-          "name": "Kingdom of Eswatini",
-          "alias": true
         }
       ],
       "en-gb": [
         {
           "name": "Eswatini",
           "pref": true
-        },
-        {
-          "name": "Kingdom of Eswatini",
-          "alias": true
         }
       ],
       "en-us": [
@@ -77702,10 +79466,6 @@
           "title": true
         },
         {
-          "name": "Eswatini",
-          "alias": true
-        },
-        {
           "name": "Eswatinin kuningaskunta",
           "alias": true
         },
@@ -77730,10 +79490,6 @@
         },
         {
           "name": "Royaume du Swaziland",
-          "alias": true
-        },
-        {
-          "name": "Swaziland",
           "alias": true
         },
         {
@@ -77778,10 +79534,6 @@
         },
         {
           "name": "Regno di eSwatini",
-          "alias": true
-        },
-        {
-          "name": "Swaziland",
           "alias": true
         }
       ],
@@ -77845,6 +79597,28 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Eswatini",
+          "alias": true
+        },
+        {
+          "name": "Kingdom of Eswatini",
+          "alias": true
+        },
+        {
+          "name": "Swaziland",
+          "alias": true
+        },
+        {
+          "name": "SWZ",
+          "alias": true
+        },
+        {
+          "name": "SZ",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Eswatini",
@@ -77857,10 +79631,6 @@
         {
           "name": "Kongeriket Eswatini",
           "alias": true
-        },
-        {
-          "name": "Swaziland",
-          "alias": true
         }
       ],
       "nl": [
@@ -77868,10 +79638,6 @@
           "name": "Swaziland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Eswatini",
-          "alias": true
         },
         {
           "name": "Koninkrijk Eswatini",
@@ -77890,10 +79656,6 @@
         },
         {
           "name": "eSwatini",
-          "alias": true
-        },
-        {
-          "name": "Swaziland",
           "alias": true
         }
       ],
@@ -78059,10 +79821,6 @@
           "title": true
         },
         {
-          "name": "Eswatini",
-          "alias": true
-        },
-        {
           "name": "Konungariket Eswatini",
           "alias": true
         }
@@ -78075,10 +79833,6 @@
         {
           "name": "Eswatini",
           "title": true
-        },
-        {
-          "name": "Swaziland",
-          "alias": true
         }
       ],
       "tr": [
@@ -78371,6 +80125,16 @@
           "name": "Џибути",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "DJ",
+          "alias": true
+        },
+        {
+          "name": "DJI",
+          "alias": true
         }
       ],
       "nb": [
@@ -78865,6 +80629,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "FIJ",
+          "alias": true
+        },
+        {
+          "name": "FJ",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Fiji",
@@ -79299,6 +81073,16 @@
           "name": "Комори",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "COM",
+          "alias": true
+        },
+        {
+          "name": "KM",
+          "alias": true
         }
       ],
       "nb": [
@@ -79750,6 +81534,16 @@
           "name": "Гвајана",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "GUY",
+          "alias": true
+        },
+        {
+          "name": "GY",
+          "alias": true
         }
       ],
       "nb": [
@@ -80730,6 +82524,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "LU",
+          "alias": true
+        },
+        {
+          "name": "LUX",
+          "alias": true
+        },
+        {
+          "name": "Luxembourg",
+          "alias": true
+        },
+        {
+          "name": "Luxemburg",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Luxembourg",
@@ -81259,6 +83071,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "ME",
+          "alias": true
+        },
+        {
+          "name": "MNE",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Montenegro",
@@ -81344,19 +83166,20 @@
       ],
       "sr": [
         {
-          "name": "Crna Gora",
-          "pref": true
-        },
-        {
           "name": "Црна Гора",
+          "pref": true,
           "title": true
         },
         {
-          "name": "Crna Gora MNE",
+          "name": "🇲🇪",
           "alias": true
         },
         {
-          "name": "Republika Crna Gora",
+          "name": "me",
+          "alias": true
+        },
+        {
+          "name": "Монтенегро",
           "alias": true
         }
       ],
@@ -81364,14 +83187,6 @@
         {
           "name": "Црна Гора",
           "pref": true
-        },
-        {
-          "name": "Монтенегро",
-          "alias": true
-        },
-        {
-          "name": "Република Црна Гора",
-          "alias": true
         }
       ],
       "sr-el": [
@@ -82162,6 +83977,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "SR",
+          "alias": true
+        },
+        {
+          "name": "SUR",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Surinam",
@@ -82632,6 +84457,20 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Cabo Verde",
+          "alias": true
+        },
+        {
+          "name": "CPV",
+          "alias": true
+        },
+        {
+          "name": "CV",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Kapp Verde",
@@ -83072,6 +84911,12 @@
           "alias": true
         }
       ],
+      "ko-kp": [
+        {
+          "name": "말따",
+          "pref": true
+        }
+      ],
       "lv": [
         {
           "name": "Malta",
@@ -83084,6 +84929,16 @@
           "name": "Малта",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "MLT",
+          "alias": true
+        },
+        {
+          "name": "MT",
+          "alias": true
         }
       ],
       "nb": [
@@ -83550,6 +85405,24 @@
           "name": "Брунеј",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "BN",
+          "alias": true
+        },
+        {
+          "name": "BRN",
+          "alias": true
+        },
+        {
+          "name": "BRU",
+          "alias": true
+        },
+        {
+          "name": "Brunei Darussalam",
+          "alias": true
         }
       ],
       "nb": [
@@ -84508,6 +86381,16 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "BLZ",
+          "alias": true
+        },
+        {
+          "name": "BZ",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Belize",
@@ -84907,6 +86790,20 @@
           "name": "Бахами",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "BAH",
+          "alias": true
+        },
+        {
+          "name": "BHS",
+          "alias": true
+        },
+        {
+          "name": "BS",
+          "alias": true
         }
       ],
       "nb": [
@@ -85323,6 +87220,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "IS",
+          "alias": true
+        },
+        {
+          "name": "ISL",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Island",
@@ -85690,6 +87597,16 @@
           "name": "Барбадос",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "BB",
+          "alias": true
+        },
+        {
+          "name": "BRB",
+          "alias": true
         }
       ],
       "nb": [
@@ -86063,6 +87980,12 @@
           "name": "Вануату",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "VU",
+          "alias": true
         }
       ],
       "nb": [
@@ -86505,6 +88428,16 @@
         },
         {
           "name": "Сао Томе и Принсипе",
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "ST",
+          "alias": true
+        },
+        {
+          "name": "STP",
           "alias": true
         }
       ],
@@ -87260,30 +89193,18 @@
           "name": "St. Lucia",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Saint Lucia",
-          "alias": true
         }
       ],
       "de-at": [
         {
           "name": "St. Lucia",
           "pref": true
-        },
-        {
-          "name": "Saint Lucia",
-          "alias": true
         }
       ],
       "de-ch": [
         {
           "name": "St. Lucia",
           "pref": true
-        },
-        {
-          "name": "Saint Lucia",
-          "alias": true
         }
       ],
       "el": [
@@ -87369,10 +89290,6 @@
           "title": true
         },
         {
-          "name": "LC",
-          "alias": true
-        },
-        {
           "name": "Sainte Lucie",
           "alias": true
         }
@@ -87434,6 +89351,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "LC",
+          "alias": true
+        },
+        {
+          "name": "LCA",
+          "alias": true
+        },
+        {
+          "name": "Saint Lucia",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Saint Lucia",
@@ -87449,14 +89380,6 @@
           "name": "Saint Lucia",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "LC",
-          "alias": true
-        },
-        {
-          "name": "LCA",
-          "alias": true
         }
       ],
       "nn": [
@@ -87498,10 +89421,6 @@
         {
           "name": "Sfânta Lucia (stat)",
           "title": true
-        },
-        {
-          "name": "Saint Lucia",
-          "alias": true
         },
         {
           "name": "St. Lucia",
@@ -87828,6 +89747,16 @@
           "name": "Кирибати",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "KI",
+          "alias": true
+        },
+        {
+          "name": "KIR",
+          "alias": true
         }
       ],
       "nb": [
@@ -88284,6 +90213,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "SC",
+          "alias": true
+        },
+        {
+          "name": "SYC",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Seychellene",
@@ -88708,6 +90647,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "GD",
+          "alias": true
+        },
+        {
+          "name": "GRD",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Grenada",
@@ -89123,6 +91072,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "VC",
+          "alias": true
+        },
+        {
+          "name": "VCT",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Saint Vincent og Grenadinene",
@@ -89370,10 +91329,6 @@
           "alias": true
         },
         {
-          "name": "TGA",
-          "alias": true
-        },
-        {
           "name": "to",
           "alias": true
         },
@@ -89434,10 +91389,6 @@
         {
           "name": "Royaume des Tonga",
           "alias": true
-        },
-        {
-          "name": "TO",
-          "alias": true
         }
       ],
       "he": [
@@ -89497,6 +91448,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "TGA",
+          "alias": true
+        },
+        {
+          "name": "TO",
+          "alias": true
+        },
+        {
+          "name": "TON",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Tonga",
@@ -89518,14 +91483,6 @@
         },
         {
           "name": "Koninkrijk Tonga",
-          "alias": true
-        },
-        {
-          "name": "TO",
-          "alias": true
-        },
-        {
-          "name": "TON",
           "alias": true
         }
       ],
@@ -89872,6 +91829,28 @@
           "name": "Антигва и Барбуда",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "A&B",
+          "alias": true
+        },
+        {
+          "name": "ag",
+          "alias": true
+        },
+        {
+          "name": "AG",
+          "alias": true
+        },
+        {
+          "name": "ANT",
+          "alias": true
+        },
+        {
+          "name": "ATG",
+          "alias": true
         }
       ],
       "nb": [
@@ -90243,6 +92222,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "AD",
+          "alias": true
+        },
+        {
+          "name": "AND",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Andorra",
@@ -90502,8 +92491,11 @@
     "names": {
       "bg": [
         {
+          "name": "Микронезия",
+          "pref": true
+        },
+        {
           "name": "Микронезия (държава)",
-          "pref": true,
           "title": true
         }
       ],
@@ -91204,6 +93196,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "DM",
+          "alias": true
+        },
+        {
+          "name": "DMA",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Dominica",
@@ -91621,6 +93623,16 @@
           "name": "Маршалски Острови",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "MH",
+          "alias": true
+        },
+        {
+          "name": "MHL",
+          "alias": true
         }
       ],
       "nb": [
@@ -92086,6 +94098,20 @@
           "name": "Свети Кристофер и Невис",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "KN",
+          "alias": true
+        },
+        {
+          "name": "KNA",
+          "alias": true
+        },
+        {
+          "name": "SKN",
+          "alias": true
         }
       ],
       "nb": [
@@ -92585,6 +94611,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "MC",
+          "alias": true
+        },
+        {
+          "name": "MCO",
+          "alias": true
+        },
+        {
+          "name": "MON",
+          "alias": true
+        },
+        {
+          "name": "Monaco",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Monaco",
@@ -93035,6 +95079,16 @@
           "name": "Лихтенштајн",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "LI",
+          "alias": true
+        },
+        {
+          "name": "LIE",
+          "alias": true
         }
       ],
       "nb": [
@@ -93559,6 +95613,16 @@
           "name": "Сан Марино",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "SM",
+          "alias": true
+        },
+        {
+          "name": "SMR",
+          "alias": true
         }
       ],
       "nb": [
@@ -94489,6 +96553,12 @@
         {
           "name": "Наоеро",
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Nauru",
+          "alias": true
         }
       ],
       "nb": [
@@ -95425,6 +97495,12 @@
           "alias": true
         }
       ],
+      "ko-kp": [
+        {
+          "name": "바띠까노",
+          "pref": true
+        }
+      ],
       "lv": [
         {
           "name": "Vatikāns",
@@ -95437,6 +97513,28 @@
           "name": "Ватикан",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Civitas Vaticana",
+          "alias": true
+        },
+        {
+          "name": "va",
+          "alias": true
+        },
+        {
+          "name": "VA",
+          "alias": true
+        },
+        {
+          "name": "vat",
+          "alias": true
+        },
+        {
+          "name": "VAT",
+          "alias": true
         }
       ],
       "nb": [
@@ -96038,6 +98136,16 @@
           "pref": true
         }
       ],
+      "mul": [
+        {
+          "name": "Herêma Kurdistanê",
+          "pref": true
+        },
+        {
+          "name": "Khố Nhĩ Đích Tư Đán",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Kurdistan",
@@ -96330,10 +98438,6 @@
           "title": true
         },
         {
-          "name": "AX",
-          "alias": true
-        },
-        {
           "name": "Oстрови Оланд",
           "alias": true
         }
@@ -96360,10 +98464,6 @@
           "title": true
         },
         {
-          "name": "Ahvenanmaa",
-          "alias": true
-        },
-        {
           "name": "Ålandsøerne",
           "alias": true
         }
@@ -96373,10 +98473,6 @@
           "name": "Åland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Ahvenanmaa",
-          "alias": true
         },
         {
           "name": "Ålandinseln",
@@ -96393,10 +98489,6 @@
           "pref": true
         },
         {
-          "name": "Ahvenanmaa",
-          "alias": true
-        },
-        {
           "name": "Ålandinseln",
           "alias": true
         },
@@ -96409,14 +98501,6 @@
         {
           "name": "Åland",
           "pref": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "el": [
@@ -96445,14 +98529,6 @@
           "alias": true
         },
         {
-          "name": "Ahvenanmaa",
-          "alias": true
-        },
-        {
-          "name": "Aland",
-          "alias": true
-        },
-        {
           "name": "Aland Islands",
           "alias": true
         },
@@ -96477,42 +98553,18 @@
         {
           "name": "Åland Islands",
           "pref": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "en-gb": [
         {
           "name": "Åland Islands",
           "pref": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "en-us": [
         {
           "name": "Åland",
           "pref": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "es": [
@@ -96520,10 +98572,6 @@
           "name": "Åland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Ahvenanmaa",
-          "alias": true
         },
         {
           "name": "Islas Åland",
@@ -96538,14 +98586,6 @@
         {
           "name": "Ahvenamaa maakond",
           "title": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "fi": [
@@ -96553,14 +98593,6 @@
           "name": "Ahvenanmaan maakunta",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Ahvenanmaa",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "fr": [
@@ -96574,14 +98606,6 @@
           "alias": true
         },
         {
-          "name": "Ahvenanmaa",
-          "alias": true
-        },
-        {
-          "name": "Aland",
-          "alias": true
-        },
-        {
           "name": "Îles Åland",
           "alias": true
         }
@@ -96591,10 +98615,6 @@
           "name": "אולנד",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "hu": [
@@ -96602,14 +98622,6 @@
           "name": "Åland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Ahvenanmaa",
-          "alias": true
-        },
-        {
-          "name": "Aland",
-          "alias": true
         },
         {
           "name": "Åland-szigetek",
@@ -96621,14 +98633,6 @@
           "name": "Isole Åland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Ahvenanmaa",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "ja": [
@@ -96636,10 +98640,6 @@
           "name": "オーランド諸島",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "ko": [
@@ -96647,10 +98647,6 @@
           "name": "올란드 제도",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         },
         {
           "name": "아흐베난마 제도",
@@ -96666,10 +98662,6 @@
         {
           "name": "Ālandu salas",
           "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "mk": [
@@ -96677,9 +98669,23 @@
           "name": "Оланд",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Åland",
+          "pref": true
+        },
+        {
+          "name": "Ahvenanmaa",
+          "alias": true
         },
         {
           "name": "ALA",
+          "alias": true
+        },
+        {
+          "name": "Aland",
           "alias": true
         },
         {
@@ -96691,14 +98697,6 @@
         {
           "name": "Åland",
           "pref": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "nl": [
@@ -96706,14 +98704,6 @@
           "name": "Åland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "Aland",
-          "alias": true
         },
         {
           "name": "Alandeilanden",
@@ -96728,10 +98718,6 @@
           "alias": true
         },
         {
-          "name": "AX",
-          "alias": true
-        },
-        {
           "name": "Landschap Åland",
           "alias": true
         }
@@ -96741,14 +98727,6 @@
           "name": "Åland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "no": [
@@ -96762,14 +98740,6 @@
           "name": "Wyspy Alandzkie",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "pt": [
@@ -96787,14 +98757,6 @@
         },
         {
           "name": "Aaland",
-          "alias": true
-        },
-        {
-          "name": "Ahvenanmaa",
-          "alias": true
-        },
-        {
-          "name": "Aland",
           "alias": true
         },
         {
@@ -96820,10 +98782,6 @@
           "pref": true
         },
         {
-          "name": "Aland",
-          "alias": true
-        },
-        {
           "name": "Alanda",
           "alias": true
         }
@@ -96833,14 +98791,6 @@
           "name": "Insulele Åland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "ru": [
@@ -96873,28 +98823,12 @@
         {
           "name": "Оландска Острва",
           "title": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "sr-ec": [
         {
           "name": "Оландска острва",
           "pref": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "sv": [
@@ -96914,14 +98848,6 @@
           "name": "Kapuluan ng Åland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "tr": [
@@ -96929,14 +98855,6 @@
           "name": "Åland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "zh": [
@@ -96947,10 +98865,6 @@
         {
           "name": "奧蘭",
           "title": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
         },
         {
           "name": "奥兰群岛",
@@ -96965,28 +98879,12 @@
         {
           "name": "奥兰",
           "pref": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ],
       "zh-hant": [
         {
           "name": "奧蘭",
           "pref": true
-        },
-        {
-          "name": "ALA",
-          "alias": true
-        },
-        {
-          "name": "AX",
-          "alias": true
         }
       ]
     }
@@ -97186,6 +99084,12 @@
           "name": "Аруба",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "ARU",
+          "alias": true
         }
       ],
       "nb": [
@@ -97607,6 +99511,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Curacao",
+          "alias": true
+        },
+        {
+          "name": "Curaçao",
+          "alias": true
+        },
+        {
+          "name": "CUW",
+          "alias": true
+        },
+        {
+          "name": "CW",
+          "alias": true
+        },
+        {
+          "name": "Kòrsou",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Curaçao",
@@ -97800,10 +99726,6 @@
         {
           "name": "Svatý Martin (nizozemská část)",
           "title": true
-        },
-        {
-          "name": "Sint Maarten",
-          "alias": true
         }
       ],
       "da": [
@@ -97818,10 +99740,6 @@
           "name": "Sint Maarten",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "St. Maarten",
-          "alias": true
         }
       ],
       "el": [
@@ -97866,14 +99784,6 @@
           "alias": true
         },
         {
-          "name": "St. Maarten",
-          "alias": true
-        },
-        {
-          "name": "SX",
-          "alias": true
-        },
-        {
           "name": "sxm",
           "alias": true
         }
@@ -97892,19 +99802,7 @@
           "alias": true
         },
         {
-          "name": "Sint Maarten",
-          "alias": true
-        },
-        {
           "name": "Sint Maarten Land",
-          "alias": true
-        },
-        {
-          "name": "St. Maarten",
-          "alias": true
-        },
-        {
-          "name": "SX",
           "alias": true
         }
       ],
@@ -97913,10 +99811,6 @@
           "name": "Sint Maarten",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "St. Maarten",
-          "alias": true
         }
       ],
       "fi": [
@@ -97975,23 +99869,11 @@
           "alias": true
         },
         {
-          "name": "Sint Maarten",
-          "alias": true
-        },
-        {
           "name": "Sint Maarten (partie néerlandaise)",
           "alias": true
         },
         {
-          "name": "Sint-Maarten",
-          "alias": true
-        },
-        {
           "name": "St Maarten",
-          "alias": true
-        },
-        {
-          "name": "SX",
           "alias": true
         }
       ],
@@ -98014,14 +99896,6 @@
           "name": "Sint Maarten",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Sint-Maarten",
-          "alias": true
-        },
-        {
-          "name": "St. Maarten",
-          "alias": true
         }
       ],
       "ja": [
@@ -98071,10 +99945,10 @@
           "title": true
         }
       ],
-      "nb": [
+      "mul": [
         {
           "name": "Sint Maarten",
-          "pref": true
+          "alias": true
         },
         {
           "name": "Sint-Maarten",
@@ -98083,6 +99957,20 @@
         {
           "name": "St. Maarten",
           "alias": true
+        },
+        {
+          "name": "SX",
+          "alias": true
+        },
+        {
+          "name": "SXM",
+          "alias": true
+        }
+      ],
+      "nb": [
+        {
+          "name": "Sint Maarten",
+          "pref": true
         }
       ],
       "nl": [
@@ -98097,18 +99985,6 @@
         },
         {
           "name": "Eilandgebied sint maarten",
-          "alias": true
-        },
-        {
-          "name": "Sint-Maarten",
-          "alias": true
-        },
-        {
-          "name": "SX",
-          "alias": true
-        },
-        {
-          "name": "SXM",
           "alias": true
         }
       ],
@@ -98159,20 +100035,12 @@
         {
           "name": "Sint maarten",
           "alias": true
-        },
-        {
-          "name": "St. Maarten",
-          "alias": true
         }
       ],
       "pt-br": [
         {
           "name": "São Martinho",
           "pref": true
-        },
-        {
-          "name": "Sint Maarten",
-          "alias": true
         }
       ],
       "ro": [
@@ -98307,10 +100175,6 @@
           "title": true
         },
         {
-          "name": "Isle of Man",
-          "alias": true
-        },
-        {
           "name": "Ostrov Man",
           "alias": true
         }
@@ -98412,18 +100276,6 @@
         {
           "name": "Isle of Man",
           "pref": true
-        },
-        {
-          "name": "🇮🇲",
-          "alias": true
-        },
-        {
-          "name": "IM",
-          "alias": true
-        },
-        {
-          "name": "IMN",
-          "alias": true
         }
       ],
       "es": [
@@ -98533,6 +100385,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Isle of Man",
+          "pref": true
+        },
+        {
+          "name": "🇮🇲",
+          "alias": true
+        },
+        {
+          "name": "IM",
+          "alias": true
+        },
+        {
+          "name": "IMN",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Man",
@@ -98550,14 +100420,6 @@
         },
         {
           "name": "eiland Man",
-          "alias": true
-        },
-        {
-          "name": "IM",
-          "alias": true
-        },
-        {
-          "name": "IMN",
           "alias": true
         }
       ],
@@ -98599,10 +100461,6 @@
           "name": "Insula Man",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Isle of Man",
-          "alias": true
         },
         {
           "name": "Man",
@@ -98955,6 +100813,24 @@
         },
         {
           "name": "Бејлифство Џерси",
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Jersey",
+          "pref": true
+        },
+        {
+          "name": "Bailiwick of Jersey",
+          "alias": true
+        },
+        {
+          "name": "JE",
+          "alias": true
+        },
+        {
+          "name": "JEY",
           "alias": true
         }
       ],
@@ -99427,6 +101303,28 @@
         },
         {
           "name": "Бејлифство Гернзи",
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Guernsey",
+          "pref": true
+        },
+        {
+          "name": "Bailiwick of Guernsey",
+          "alias": true
+        },
+        {
+          "name": "GG",
+          "alias": true
+        },
+        {
+          "name": "GGY",
+          "alias": true
+        },
+        {
+          "name": "Guernesey",
           "alias": true
         }
       ],
@@ -99928,6 +101826,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "CK",
+          "alias": true
+        },
+        {
+          "name": "COK",
+          "alias": true
+        },
+        {
+          "name": "Cook Islands",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Cookøyene",
@@ -100357,6 +102269,24 @@
           "name": "Ниуе",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "NIU",
+          "alias": true
+        },
+        {
+          "name": "Niue",
+          "alias": true
+        },
+        {
+          "name": "Niuē",
+          "alias": true
+        },
+        {
+          "name": "NU",
+          "alias": true
         }
       ],
       "nb": [
@@ -101912,6 +103842,12 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "TRNC",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Nord-Kypros",
@@ -102534,6 +104470,17 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "EH",
+          "short": true,
+          "alias": true
+        },
+        {
+          "name": "ESH",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Vest-Sahara",
@@ -102714,10 +104661,6 @@
           "title": true
         },
         {
-          "name": "Hong Kong",
-          "alias": true
-        },
-        {
           "name": "Siang-kang",
           "alias": true
         },
@@ -102731,10 +104674,6 @@
           "name": "Hongkong",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Hong Kong",
-          "alias": true
         }
       ],
       "de": [
@@ -102745,10 +104684,6 @@
         },
         {
           "name": "CN-91",
-          "alias": true
-        },
-        {
-          "name": "Hong Kong",
           "alias": true
         },
         {
@@ -102827,14 +104762,6 @@
           "pref": true
         },
         {
-          "name": "HK",
-          "alias": true
-        },
-        {
-          "name": "HKG",
-          "alias": true
-        },
-        {
           "name": "HKSAR",
           "alias": true
         },
@@ -102847,14 +104774,6 @@
         {
           "name": "Hong Kong",
           "pref": true
-        },
-        {
-          "name": "HK",
-          "alias": true
-        },
-        {
-          "name": "HKG",
-          "alias": true
         }
       ],
       "es": [
@@ -102886,15 +104805,7 @@
           "alias": true
         },
         {
-          "name": "HK",
-          "alias": true
-        },
-        {
           "name": "HKSAR",
-          "alias": true
-        },
-        {
-          "name": "Hong Kong",
           "alias": true
         }
       ],
@@ -102914,10 +104825,6 @@
         },
         {
           "name": "hk",
-          "alias": true
-        },
-        {
-          "name": "HK",
           "alias": true
         },
         {
@@ -103018,26 +104925,7 @@
           "title": true
         }
       ],
-      "nb": [
-        {
-          "name": "Hongkong",
-          "pref": true
-        },
-        {
-          "name": "Hong Kong",
-          "alias": true
-        },
-        {
-          "name": "Hongkongsk",
-          "alias": true
-        }
-      ],
-      "nl": [
-        {
-          "name": "Hongkong",
-          "pref": true,
-          "title": true
-        },
+      "mul": [
         {
           "name": "HK",
           "alias": true
@@ -103049,6 +104937,35 @@
         {
           "name": "Hong Kong",
           "alias": true
+        },
+        {
+          "name": "香港",
+          "alias": true
+        },
+        {
+          "name": "香港特別行政區",
+          "alias": true
+        },
+        {
+          "name": "香港特區",
+          "alias": true
+        }
+      ],
+      "nb": [
+        {
+          "name": "Hongkong",
+          "pref": true
+        },
+        {
+          "name": "Hongkongsk",
+          "alias": true
+        }
+      ],
+      "nl": [
+        {
+          "name": "Hongkong",
+          "pref": true,
+          "title": true
         },
         {
           "name": "Speciale Administratieve Regio Hongkong van de Volksrepubliek China",
@@ -103107,14 +105024,6 @@
           "title": true
         },
         {
-          "name": "HK",
-          "alias": true
-        },
-        {
-          "name": "HKG",
-          "alias": true
-        },
-        {
           "name": "Hong Kong RAS",
           "alias": true
         },
@@ -103170,10 +105079,6 @@
           "title": true
         },
         {
-          "name": "HK",
-          "alias": true
-        },
-        {
           "name": "HK SAR",
           "alias": true
         },
@@ -103215,19 +105120,11 @@
           "alias": true
         },
         {
-          "name": "香港特別行政區",
-          "alias": true
-        },
-        {
           "name": "香港特别行政区",
           "alias": true
         },
         {
           "name": "香港特区",
-          "alias": true
-        },
-        {
-          "name": "香港特區",
           "alias": true
         }
       ],
@@ -103279,14 +105176,6 @@
         {
           "name": "中國香港",
           "alias": true
-        },
-        {
-          "name": "香港特別行政區",
-          "alias": true
-        },
-        {
-          "name": "香港特區",
-          "alias": true
         }
       ],
       "zh-hk": [
@@ -103297,28 +105186,12 @@
         {
           "name": "中國香港",
           "alias": true
-        },
-        {
-          "name": "香港特別行政區",
-          "alias": true
-        },
-        {
-          "name": "香港特區",
-          "alias": true
         }
       ],
       "zh-mo": [
         {
           "name": "香港",
           "pref": true
-        },
-        {
-          "name": "香港特別行政區",
-          "alias": true
-        },
-        {
-          "name": "香港特區",
-          "alias": true
         }
       ],
       "zh-my": [
@@ -103356,14 +105229,6 @@
         },
         {
           "name": "中國香港",
-          "alias": true
-        },
-        {
-          "name": "香港特別行政區",
-          "alias": true
-        },
-        {
-          "name": "香港特區",
           "alias": true
         }
       ]
@@ -103649,6 +105514,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "MAC",
+          "alias": true
+        },
+        {
+          "name": "Macao",
+          "alias": true
+        },
+        {
+          "name": "MO",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Macao",
@@ -103709,12 +105588,13 @@
       ],
       "ro": [
         {
-          "name": "Macau",
-          "pref": true
+          "name": "Macao",
+          "pref": true,
+          "title": true
         },
         {
-          "name": "Macao",
-          "title": true
+          "name": "Macau",
+          "alias": true
         }
       ],
       "ru": [
@@ -104174,6 +106054,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "ISO 3166-1:PR",
+          "alias": true
+        },
+        {
+          "name": "PR",
+          "alias": true
+        },
+        {
+          "name": "PRI",
+          "alias": true
+        },
+        {
+          "name": "PUR",
+          "alias": true
+        },
+        {
+          "name": "US-PR",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Puerto Rico",
@@ -104629,6 +106531,32 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "FR-NC",
+          "alias": true
+        },
+        {
+          "name": "Kanaky",
+          "alias": true
+        },
+        {
+          "name": "NC",
+          "alias": true
+        },
+        {
+          "name": "NCL",
+          "alias": true
+        },
+        {
+          "name": "New Caledonia",
+          "alias": true
+        },
+        {
+          "name": "Nouvelle-Calédonie",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Ny-Caledonia",
@@ -105046,6 +106974,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "French Polynesia",
+          "alias": true
+        },
+        {
+          "name": "PF",
+          "alias": true
+        },
+        {
+          "name": "Polynésie française",
+          "alias": true
+        },
+        {
+          "name": "PYF",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Fransk Polynesia",
@@ -105286,10 +107232,6 @@
           "name": "Nördliche Marianen",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "US-MP",
-          "alias": true
         }
       ],
       "el": [
@@ -105313,8 +107255,7 @@
         },
         {
           "name": "CNMI",
-          "short": true,
-          "alias": true
+          "short": true
         },
         {
           "name": "Commonwealth of the Northern Maria Islands",
@@ -105329,15 +107270,7 @@
           "alias": true
         },
         {
-          "name": "MP",
-          "alias": true
-        },
-        {
           "name": "nmi",
-          "alias": true
-        },
-        {
-          "name": "NMI",
           "alias": true
         },
         {
@@ -105346,10 +107279,6 @@
         },
         {
           "name": "the Northern Mariana Islands",
-          "alias": true
-        },
-        {
-          "name": "US-MP",
           "alias": true
         }
       ],
@@ -105475,6 +107404,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "CNMI",
+          "alias": true
+        },
+        {
+          "name": "MNP",
+          "alias": true
+        },
+        {
+          "name": "MP",
+          "alias": true
+        },
+        {
+          "name": "NMI",
+          "alias": true
+        },
+        {
+          "name": "US-MP",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Nord-Marianene",
@@ -105489,14 +107440,6 @@
         },
         {
           "name": "Gemenebest der Noordelijke Marianen",
-          "alias": true
-        },
-        {
-          "name": "MNP",
-          "alias": true
-        },
-        {
-          "name": "MP",
           "alias": true
         }
       ],
@@ -107161,10 +109104,6 @@
           "name": "Grönland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Kalaallit Nunaat",
-          "alias": true
         }
       ],
       "de-at": [
@@ -107193,23 +109132,11 @@
           "title": true
         },
         {
-          "name": "GL",
-          "alias": true
-        },
-        {
           "name": "Greenlandia",
           "alias": true
         },
         {
-          "name": "GRL",
-          "alias": true
-        },
-        {
           "name": "Groenland",
-          "alias": true
-        },
-        {
-          "name": "Kalaallit Nunaat",
           "alias": true
         }
       ],
@@ -107254,10 +109181,6 @@
           "name": "Grönlanti",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Kalaallit Nunaat",
-          "alias": true
         }
       ],
       "fr": [
@@ -107320,6 +109243,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "GL",
+          "alias": true
+        },
+        {
+          "name": "GRL",
+          "alias": true
+        },
+        {
+          "name": "Kalaallit Nunaat",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Grønland",
@@ -107355,10 +109292,6 @@
         {
           "name": "Grønland",
           "alias": true
-        },
-        {
-          "name": "Kalaallit Nunaat",
-          "alias": true
         }
       ],
       "pt": [
@@ -107377,10 +109310,6 @@
         },
         {
           "name": "Grønland",
-          "alias": true
-        },
-        {
-          "name": "Kalaallit Nunaat",
           "alias": true
         }
       ],
@@ -107430,10 +109359,6 @@
           "name": "Grönland",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Kalaallit Nunaat",
-          "alias": true
         }
       ],
       "tl": [
@@ -107517,10 +109442,6 @@
         {
           "name": "Færø",
           "alias": true
-        },
-        {
-          "name": "Føroyar",
-          "alias": true
         }
       ],
       "de": [
@@ -107535,10 +109456,6 @@
         },
         {
           "name": "Faeröerne",
-          "alias": true
-        },
-        {
-          "name": "Færøerne",
           "alias": true
         },
         {
@@ -107562,10 +109479,6 @@
           "alias": true
         },
         {
-          "name": "Føroyar",
-          "alias": true
-        },
-        {
           "name": "Schafsinseln",
           "alias": true
         },
@@ -107580,15 +109493,7 @@
           "pref": true
         },
         {
-          "name": "Færøerne",
-          "alias": true
-        },
-        {
           "name": "Färöer-Inseln",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
           "alias": true
         }
       ],
@@ -107598,15 +109503,7 @@
           "pref": true
         },
         {
-          "name": "Færøerne",
-          "alias": true
-        },
-        {
           "name": "Färöer-Inseln",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
           "alias": true
         }
       ],
@@ -107708,10 +109605,6 @@
           "alias": true
         },
         {
-          "name": "Færøerne",
-          "alias": true
-        },
-        {
           "name": "Faeroes",
           "alias": true
         },
@@ -107752,10 +109645,6 @@
           "alias": true
         },
         {
-          "name": "Färöer",
-          "alias": true
-        },
-        {
           "name": "Faroes",
           "alias": true
         },
@@ -107785,14 +109674,6 @@
         },
         {
           "name": "fo",
-          "alias": true
-        },
-        {
-          "name": "Foroyar",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
           "alias": true
         },
         {
@@ -107832,14 +109713,6 @@
         {
           "name": "Faroe Islands",
           "pref": true
-        },
-        {
-          "name": "FO",
-          "alias": true
-        },
-        {
-          "name": "FRO",
-          "alias": true
         }
       ],
       "es": [
@@ -107853,19 +109726,7 @@
           "alias": true
         },
         {
-          "name": "Færøerne",
-          "alias": true
-        },
-        {
-          "name": "Feroe",
-          "alias": true
-        },
-        {
           "name": "Feroé",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
           "alias": true
         },
         {
@@ -107909,10 +109770,6 @@
         {
           "name": "Fär-saaret",
           "alias": true
-        },
-        {
-          "name": "FRO",
-          "alias": true
         }
       ],
       "fr": [
@@ -107925,15 +109782,7 @@
           "title": true
         },
         {
-          "name": "Færøerne",
-          "alias": true
-        },
-        {
           "name": "Féroé",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
           "alias": true
         },
         {
@@ -108002,23 +109851,7 @@
           "alias": true
         },
         {
-          "name": "Faroe",
-          "alias": true
-        },
-        {
           "name": "Faroer",
-          "alias": true
-        },
-        {
-          "name": "Färöer",
-          "alias": true
-        },
-        {
-          "name": "Foroyar",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
           "alias": true
         },
         {
@@ -108133,10 +109966,6 @@
         {
           "name": "Fēru salas",
           "alias": true
-        },
-        {
-          "name": "FRO",
-          "alias": true
         }
       ],
       "mk": [
@@ -108146,14 +109975,48 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Færøerne",
+          "alias": true
+        },
+        {
+          "name": "Faroe",
+          "alias": true
+        },
+        {
+          "name": "Faroe Islands",
+          "alias": true
+        },
+        {
+          "name": "Färöer",
+          "alias": true
+        },
+        {
+          "name": "Feroe",
+          "alias": true
+        },
+        {
+          "name": "FO",
+          "alias": true
+        },
+        {
+          "name": "Foroyar",
+          "alias": true
+        },
+        {
+          "name": "Føroyar",
+          "alias": true
+        },
+        {
+          "name": "FRO",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Færøyene",
           "pref": true
-        },
-        {
-          "name": "Færøerne",
-          "alias": true
         },
         {
           "name": "Færøyane",
@@ -108161,10 +110024,6 @@
         },
         {
           "name": "Færøying",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
           "alias": true
         }
       ],
@@ -108243,19 +110102,11 @@
           "alias": true
         },
         {
-          "name": "Færøerne",
-          "alias": true
-        },
-        {
           "name": "Far Oer",
           "alias": true
         },
         {
           "name": "Fareur",
-          "alias": true
-        },
-        {
-          "name": "Faroe Islands",
           "alias": true
         },
         {
@@ -108267,27 +110118,7 @@
           "alias": true
         },
         {
-          "name": "Färöer",
-          "alias": true
-        },
-        {
           "name": "Faroer Eilanden",
-          "alias": true
-        },
-        {
-          "name": "FO",
-          "alias": true
-        },
-        {
-          "name": "Foroyar",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
-          "alias": true
-        },
-        {
-          "name": "FRO",
           "alias": true
         }
       ],
@@ -108302,19 +110133,11 @@
           "alias": true
         },
         {
-          "name": "Færøerne",
-          "alias": true
-        },
-        {
           "name": "Færøyene",
           "alias": true
         },
         {
           "name": "Färöarna",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
           "alias": true
         }
       ],
@@ -108329,14 +110152,6 @@
           "name": "Wyspy Owcze",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Færøerne",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
-          "alias": true
         }
       ],
       "pt": [
@@ -108355,10 +110170,6 @@
         },
         {
           "name": "Faeroes",
-          "alias": true
-        },
-        {
-          "name": "Faroe",
           "alias": true
         },
         {
@@ -108431,22 +110242,6 @@
           "name": "Insulele Feroe",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Færøerne",
-          "alias": true
-        },
-        {
-          "name": "Färöer",
-          "alias": true
-        },
-        {
-          "name": "Feroe",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
-          "alias": true
         },
         {
           "name": "Insulele Faroe",
@@ -108524,10 +110319,6 @@
           "alias": true
         },
         {
-          "name": "Færøerne",
-          "alias": true
-        },
-        {
           "name": "Færøyane",
           "alias": true
         },
@@ -108536,31 +110327,11 @@
           "alias": true
         },
         {
-          "name": "Faroe",
-          "alias": true
-        },
-        {
           "name": "Faroe Island",
           "alias": true
         },
         {
-          "name": "Faroe Islands",
-          "alias": true
-        },
-        {
           "name": "Faroese",
-          "alias": true
-        },
-        {
-          "name": "Feroe",
-          "alias": true
-        },
-        {
-          "name": "Foroyar",
-          "alias": true
-        },
-        {
-          "name": "Føroyar",
           "alias": true
         },
         {
@@ -108753,10 +110524,6 @@
           "name": "Faroe Adaları",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Faroe Islands",
-          "alias": true
         }
       ],
       "zh": [
@@ -108851,10 +110618,6 @@
           "name": "Guam",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "US-GU",
-          "alias": true
         }
       ],
       "el": [
@@ -108873,8 +110636,7 @@
         },
         {
           "name": "GU",
-          "short": true,
-          "alias": true
+          "short": true
         },
         {
           "name": "Guahan",
@@ -108893,10 +110655,6 @@
           "alias": true
         },
         {
-          "name": "GUM",
-          "alias": true
-        },
-        {
           "name": "Island of Guam",
           "alias": true
         },
@@ -108906,10 +110664,6 @@
         },
         {
           "name": "Territory of Guam",
-          "alias": true
-        },
-        {
-          "name": "US-GU",
           "alias": true
         }
       ],
@@ -108937,10 +110691,6 @@
         },
         {
           "name": "Guajam",
-          "alias": true
-        },
-        {
-          "name": "Guaján",
           "alias": true
         },
         {
@@ -108975,18 +110725,6 @@
           "name": "Guam",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "GU",
-          "alias": true
-        },
-        {
-          "name": "GUM",
-          "alias": true
-        },
-        {
-          "name": "US-GU",
-          "alias": true
         }
       ],
       "he": [
@@ -109042,6 +110780,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Guam",
+          "pref": true
+        },
+        {
+          "name": "GU",
+          "alias": true
+        },
+        {
+          "name": "Guaján",
+          "alias": true
+        },
+        {
+          "name": "GUM",
+          "alias": true
+        },
+        {
+          "name": "US-GU",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Guam",
@@ -109053,14 +110813,6 @@
           "name": "Guam",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "GU",
-          "alias": true
-        },
-        {
-          "name": "GUM",
-          "alias": true
         }
       ],
       "nn": [
@@ -109155,10 +110907,6 @@
         {
           "name": "Guam",
           "title": true
-        },
-        {
-          "name": "Guaján",
-          "alias": true
         }
       ],
       "tr": [
@@ -109417,6 +111165,24 @@
           "name": "Американска Самоа",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "AS",
+          "alias": true
+        },
+        {
+          "name": "ASA",
+          "alias": true
+        },
+        {
+          "name": "ASM",
+          "alias": true
+        },
+        {
+          "name": "US-AS",
+          "alias": true
         }
       ],
       "nb": [
@@ -109811,6 +111577,36 @@
           "name": "Американски Девствени Острови",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "ISV",
+          "alias": true
+        },
+        {
+          "name": "U.S. Virgin Islands",
+          "alias": true
+        },
+        {
+          "name": "US-VI",
+          "alias": true
+        },
+        {
+          "name": "USVI",
+          "alias": true
+        },
+        {
+          "name": "VI",
+          "alias": true
+        },
+        {
+          "name": "Ⅵ",
+          "alias": true
+        },
+        {
+          "name": "VIR",
+          "alias": true
         }
       ],
       "nb": [
@@ -110427,6 +112223,28 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Bermuda",
+          "pref": true
+        },
+        {
+          "name": "Bermudas",
+          "alias": true
+        },
+        {
+          "name": "BM",
+          "alias": true
+        },
+        {
+          "name": "BMU",
+          "alias": true
+        },
+        {
+          "name": "The Somers Island",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Bermuda",
@@ -110815,14 +112633,6 @@
         {
           "name": "Caymans",
           "alias": true
-        },
-        {
-          "name": "CYM",
-          "alias": true
-        },
-        {
-          "name": "KY",
-          "alias": true
         }
       ],
       "es": [
@@ -110929,6 +112739,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "CYM",
+          "alias": true
+        },
+        {
+          "name": "KY",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Caymanøyene",
@@ -110946,15 +112766,7 @@
           "alias": true
         },
         {
-          "name": "CYM",
-          "alias": true
-        },
-        {
           "name": "Kaaiman-Eilanden",
-          "alias": true
-        },
-        {
-          "name": "KY",
           "alias": true
         }
       ],
@@ -111257,10 +113069,6 @@
           "name": "Turks- ja Caicossaaret",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Turks and Caicos Islands",
-          "alias": true
         }
       ],
       "fr": [
@@ -111330,6 +113138,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Turks and Caicos Islands",
+          "pref": true
+        },
+        {
+          "name": "TC",
+          "alias": true
+        },
+        {
+          "name": "TCA",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Turks- og Caicosøyene",
@@ -111341,14 +113163,6 @@
           "name": "Turks- en Caicoseilanden",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "TC",
-          "alias": true
-        },
-        {
-          "name": "TCA",
-          "alias": true
         }
       ],
       "nn": [
@@ -111485,10 +113299,6 @@
           "name": "Turks- och Caicosöarna",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Turks and Caicos Islands",
-          "alias": true
         }
       ],
       "tl": [
@@ -111833,6 +113643,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "British Virgin Islands",
+          "pref": true
+        },
+        {
+          "name": "BVI",
+          "alias": true
+        },
+        {
+          "name": "VG",
+          "alias": true
+        },
+        {
+          "name": "VGB",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "De britiske Jomfruøyer",
@@ -112121,7 +113949,7 @@
   },
   "Q25228": {
     "name": "Anguilla",
-    "population": 6653,
+    "population": 8960,
     "code": "AI",
     "names": {
       "bg": [
@@ -112176,10 +114004,6 @@
           "title": true
         },
         {
-          "name": "AIA",
-          "alias": true
-        },
-        {
           "name": "Ανγκουίλλα",
           "alias": true
         }
@@ -112193,10 +114017,6 @@
         },
         {
           "name": "ai",
-          "alias": true
-        },
-        {
-          "name": "AIA",
           "alias": true
         },
         {
@@ -112224,10 +114044,6 @@
         {
           "name": "Anguila (territorio británico de ultramar)",
           "title": true
-        },
-        {
-          "name": "Anguilla",
-          "alias": true
         },
         {
           "name": "Archipielago Anguila",
@@ -112258,10 +114074,6 @@
           "name": "Anguilla",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "AIA",
-          "alias": true
         }
       ],
       "fr": [
@@ -112327,10 +114139,6 @@
           "name": "앵귈라",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "🇦🇮",
-          "alias": true
         }
       ],
       "lv": [
@@ -112338,10 +114146,6 @@
           "name": "Angilja",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "AIA",
-          "alias": true
         },
         {
           "name": "Angiļa",
@@ -112363,14 +114167,28 @@
           "alias": true
         }
       ],
-      "nb": [
+      "mul": [
         {
           "name": "Anguilla",
           "pref": true
         },
         {
+          "name": "🇦🇮",
+          "alias": true
+        },
+        {
+          "name": "AI",
+          "alias": true
+        },
+        {
           "name": "AIA",
           "alias": true
+        }
+      ],
+      "nb": [
+        {
+          "name": "Anguilla",
+          "pref": true
         }
       ],
       "nl": [
@@ -112381,14 +114199,6 @@
         {
           "name": "Anguilla (eiland)",
           "title": true
-        },
-        {
-          "name": "AI",
-          "alias": true
-        },
-        {
-          "name": "AIA",
-          "alias": true
         }
       ],
       "nn": [
@@ -112418,15 +114228,7 @@
           "title": true
         },
         {
-          "name": "🇦🇮",
-          "alias": true
-        },
-        {
           "name": "Anguiha",
-          "alias": true
-        },
-        {
-          "name": "Anguilla",
           "alias": true
         }
       ],
@@ -112470,10 +114272,6 @@
           "name": "Ангвила",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Anguilla",
-          "alias": true
         },
         {
           "name": "Ангила",
@@ -112521,10 +114319,6 @@
           "name": "安圭拉",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "🇦🇮",
-          "alias": true
         },
         {
           "name": "安吉拉",
@@ -112656,14 +114450,6 @@
         {
           "name": "ms",
           "alias": true
-        },
-        {
-          "name": "MS",
-          "alias": true
-        },
-        {
-          "name": "MSR",
-          "alias": true
         }
       ],
       "en-ca": [
@@ -112778,6 +114564,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "MS",
+          "alias": true
+        },
+        {
+          "name": "MSR",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Montserrat",
@@ -112792,14 +114588,6 @@
         {
           "name": "Montserrat (eiland)",
           "title": true
-        },
-        {
-          "name": "MS",
-          "alias": true
-        },
-        {
-          "name": "MSR",
-          "alias": true
         }
       ],
       "nn": [
@@ -113333,6 +115121,48 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "bl",
+          "alias": true
+        },
+        {
+          "name": "BL",
+          "alias": true
+        },
+        {
+          "name": "BLM",
+          "alias": true
+        },
+        {
+          "name": "FR-BL",
+          "alias": true
+        },
+        {
+          "name": "ISO 3166-1:BL",
+          "alias": true
+        },
+        {
+          "name": "Saint Barthelemy",
+          "alias": true
+        },
+        {
+          "name": "Saint Barthélemy",
+          "alias": true
+        },
+        {
+          "name": "Saint-Barthelemy",
+          "alias": true
+        },
+        {
+          "name": "Saint-Barthélemy",
+          "alias": true
+        },
+        {
+          "name": "St Barth",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Saint-Barthélemy",
@@ -113837,6 +115667,24 @@
         {
           "name": "Свети Мартин (Франција)",
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "MAF",
+          "alias": true
+        },
+        {
+          "name": "MF",
+          "alias": true
+        },
+        {
+          "name": "Saint Martin",
+          "alias": true
+        },
+        {
+          "name": "Saint-Martin",
+          "alias": true
         }
       ],
       "nb": [
@@ -114361,6 +116209,32 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "PM",
+          "alias": true
+        },
+        {
+          "name": "Saint Pierre and Miquelon",
+          "alias": true
+        },
+        {
+          "name": "Saint Pierre et Miquelon",
+          "alias": true
+        },
+        {
+          "name": "Saint-Pierre et Miquelon",
+          "alias": true
+        },
+        {
+          "name": "Saint-Pierre-et-Miquelon",
+          "alias": true
+        },
+        {
+          "name": "SPM",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Saint-Pierre og Miquelon",
@@ -114857,6 +116731,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Gibraltar",
+          "pref": true
+        },
+        {
+          "name": "GI",
+          "alias": true
+        },
+        {
+          "name": "GIB",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Gibraltar",
@@ -115258,6 +117146,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "SH",
+          "alias": true
+        },
+        {
+          "name": "SHN",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Saint Helena, Ascension og Tristan da Cunha",
@@ -115493,10 +117391,6 @@
           "name": "Falklandinseln",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Islas Malvinas",
-          "alias": true
         }
       ],
       "de-ch": [
@@ -115539,22 +117433,6 @@
           "alias": true
         },
         {
-          "name": "FK",
-          "alias": true
-        },
-        {
-          "name": "FLK",
-          "alias": true
-        },
-        {
-          "name": "Islas Malvinas",
-          "alias": true
-        },
-        {
-          "name": "Malvinas",
-          "alias": true
-        },
-        {
           "name": "Malvinas Islands",
           "alias": true
         }
@@ -115591,10 +117469,6 @@
         },
         {
           "name": "Islas Falklands",
-          "alias": true
-        },
-        {
-          "name": "Malvinas",
           "alias": true
         }
       ],
@@ -115703,21 +117577,10 @@
           "title": true
         }
       ],
-      "nb": [
+      "mul": [
         {
-          "name": "Falklandsøyene",
+          "name": "Falkland Islands",
           "pref": true
-        },
-        {
-          "name": "Malvinas",
-          "alias": true
-        }
-      ],
-      "nl": [
-        {
-          "name": "Falklandeilanden",
-          "pref": true,
-          "title": true
         },
         {
           "name": "FK",
@@ -115726,6 +117589,27 @@
         {
           "name": "FLK",
           "alias": true
+        },
+        {
+          "name": "Islas Malvinas",
+          "alias": true
+        },
+        {
+          "name": "Malvinas",
+          "alias": true
+        }
+      ],
+      "nb": [
+        {
+          "name": "Falklandsøyene",
+          "pref": true
+        }
+      ],
+      "nl": [
+        {
+          "name": "Falklandeilanden",
+          "pref": true,
+          "title": true
         }
       ],
       "nn": [
@@ -115733,10 +117617,6 @@
           "name": "Falklandsøyane",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Malvinas",
-          "alias": true
         }
       ],
       "no": [
@@ -115771,23 +117651,7 @@
           "alias": true
         },
         {
-          "name": "FK",
-          "alias": true
-        },
-        {
-          "name": "FLK",
-          "alias": true
-        },
-        {
           "name": "Ilhas Falkland",
-          "alias": true
-        },
-        {
-          "name": "Islas Malvinas",
-          "alias": true
-        },
-        {
-          "name": "Malvinas",
           "alias": true
         }
       ],
@@ -116197,6 +118061,24 @@
           "name": "Питкернски Острови",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "PCN",
+          "alias": true
+        },
+        {
+          "name": "Pitcairn",
+          "alias": true
+        },
+        {
+          "name": "Pitcairn Islands",
+          "alias": true
+        },
+        {
+          "name": "PN",
+          "alias": true
         }
       ],
       "nb": [
@@ -116800,6 +118682,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Wallis and Futuna",
+          "alias": true
+        },
+        {
+          "name": "Wallis et Futuna",
+          "alias": true
+        },
+        {
+          "name": "Wallis-et-Futuna",
+          "alias": true
+        },
+        {
+          "name": "WF",
+          "alias": true
+        },
+        {
+          "name": "WLF",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Wallis- og Futunaøyene",
@@ -117320,6 +119224,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "NF",
+          "alias": true
+        },
+        {
+          "name": "NFK",
+          "alias": true
+        },
+        {
+          "name": "Norfolk",
+          "alias": true
+        },
+        {
+          "name": "Norfolk Island",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Norfolkøya",
@@ -117683,10 +119605,6 @@
           "title": true
         },
         {
-          "name": "CXR",
-          "alias": true
-        },
-        {
           "name": "Joulusaaren territorio",
           "alias": true
         }
@@ -117754,10 +119672,6 @@
           "name": "クリスマス島 (オーストラリア)",
           "title": true,
           "alias": true
-        },
-        {
-          "name": "CXR",
-          "alias": true
         }
       ],
       "ko": [
@@ -117772,10 +119686,6 @@
           "name": "Ziemsvētku Sala",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "CXR",
-          "alias": true
         },
         {
           "name": "Ziemassvētku Sala",
@@ -117797,14 +119707,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Christmas Island",
+          "alias": true
+        },
+        {
+          "name": "CX",
+          "alias": true
+        },
+        {
+          "name": "CXR",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Christmasøya",
           "pref": true
-        },
-        {
-          "name": "Christmas Island",
-          "alias": true
         },
         {
           "name": "Christmas-øya",
@@ -117812,10 +119732,6 @@
         },
         {
           "name": "Christmasøyen",
-          "alias": true
-        },
-        {
-          "name": "CXR",
           "alias": true
         },
         {
@@ -117830,19 +119746,7 @@
           "title": true
         },
         {
-          "name": "Christmas Island",
-          "alias": true
-        },
-        {
           "name": "Christmaseiland",
-          "alias": true
-        },
-        {
-          "name": "CX",
-          "alias": true
-        },
-        {
-          "name": "CXR",
           "alias": true
         },
         {
@@ -117859,10 +119763,6 @@
           "name": "Christmasøya",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Christmas Island",
-          "alias": true
         },
         {
           "name": "Christmas-øya",
@@ -117966,10 +119866,6 @@
           "title": true
         },
         {
-          "name": "Christmas Island",
-          "alias": true
-        },
-        {
           "name": "Christmasön",
           "alias": true
         }
@@ -117982,10 +119878,6 @@
         {
           "name": "Pulo ng Christmas",
           "title": true
-        },
-        {
-          "name": "Christmas Island",
-          "alias": true
         },
         {
           "name": "Christmas Island Territory",
@@ -118028,10 +119920,6 @@
         {
           "name": "Christmas Adası",
           "title": true
-        },
-        {
-          "name": "Christmas Island",
-          "alias": true
         }
       ],
       "zh": [
@@ -118107,10 +119995,6 @@
           "title": true
         },
         {
-          "name": "Cocos Islands",
-          "alias": true
-        },
-        {
           "name": "Cocos-Inseln",
           "alias": true
         },
@@ -118120,10 +120004,6 @@
         },
         {
           "name": "Cocos-Keeling-Islands",
-          "alias": true
-        },
-        {
-          "name": "Keeling Islands",
           "alias": true
         },
         {
@@ -118170,15 +120050,10 @@
         },
         {
           "name": "Cocos Islands",
-          "official": true,
-          "alias": true
+          "official": true
         },
         {
           "name": "cc",
-          "alias": true
-        },
-        {
-          "name": "Keeling Islands",
           "alias": true
         },
         {
@@ -118209,10 +120084,6 @@
         },
         {
           "name": "Keeling",
-          "alias": true
-        },
-        {
-          "name": "Keeling Islands",
           "alias": true
         },
         {
@@ -118332,10 +120203,6 @@
           "alias": true
         },
         {
-          "name": "Cocos (Keeling) Islands",
-          "alias": true
-        },
-        {
           "name": "Cocos e Keeling",
           "alias": true
         },
@@ -118388,10 +120255,6 @@
           "title": true
         },
         {
-          "name": "CCK",
-          "alias": true
-        },
-        {
           "name": "Kīlinga salas",
           "alias": true
         },
@@ -118415,18 +120278,32 @@
           "title": true
         }
       ],
-      "nb": [
+      "mul": [
         {
-          "name": "Kokosøyene",
-          "pref": true
+          "name": "CC",
+          "alias": true
         },
         {
           "name": "CCK",
           "alias": true
         },
         {
+          "name": "Cocos (Keeling) Islands",
+          "alias": true
+        },
+        {
           "name": "Cocos Islands",
           "alias": true
+        },
+        {
+          "name": "Keeling Islands",
+          "alias": true
+        }
+      ],
+      "nb": [
+        {
+          "name": "Kokosøyene",
+          "pref": true
         },
         {
           "name": "Keelingøyene",
@@ -118440,23 +120317,11 @@
           "title": true
         },
         {
-          "name": "CC",
-          "alias": true
-        },
-        {
-          "name": "CCK",
-          "alias": true
-        },
-        {
           "name": "Cocos (Keeling) Eilanden",
           "alias": true
         },
         {
           "name": "Cocos eilanden",
-          "alias": true
-        },
-        {
-          "name": "Cocos Islands",
           "alias": true
         },
         {
@@ -118485,18 +120350,6 @@
           "name": "Kokosøyane",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Cocos (Keeling) Islands",
-          "alias": true
-        },
-        {
-          "name": "Cocos Islands",
-          "alias": true
-        },
-        {
-          "name": "Keeling Islands",
-          "alias": true
         },
         {
           "name": "Keelingøyane",
@@ -118595,14 +120448,6 @@
           "title": true
         },
         {
-          "name": "Cocos Islands",
-          "alias": true
-        },
-        {
-          "name": "Keeling Islands",
-          "alias": true
-        },
-        {
           "name": "Teritórium Kokosových ostrovov",
           "alias": true
         },
@@ -118629,10 +120474,6 @@
           "title": true
         },
         {
-          "name": "Cocos Islands",
-          "alias": true
-        },
-        {
           "name": "Острва Килинг",
           "alias": true
         }
@@ -118644,15 +120485,7 @@
           "title": true
         },
         {
-          "name": "Cocos Islands",
-          "alias": true
-        },
-        {
           "name": "Cocosöarna",
-          "alias": true
-        },
-        {
-          "name": "Keeling Islands",
           "alias": true
         }
       ],
@@ -118674,10 +120507,6 @@
         },
         {
           "name": "Cocos (Keeling) Adaları",
-          "alias": true
-        },
-        {
-          "name": "Cocos (Keeling) Islands",
           "alias": true
         },
         {
@@ -118803,10 +120632,6 @@
           "title": true
         },
         {
-          "name": "TKL",
-          "alias": true
-        },
-        {
           "name": "Tokelau-Inseln",
           "alias": true
         },
@@ -118892,10 +120717,6 @@
           "alias": true
         },
         {
-          "name": "TKL",
-          "alias": true
-        },
-        {
           "name": "Tokelao",
           "alias": true
         },
@@ -118936,10 +120757,6 @@
           "name": "Tokelau-szigetek",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Tokelau",
-          "alias": true
         }
       ],
       "it": [
@@ -118954,10 +120771,6 @@
           "name": "トケラウ",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "TKL",
-          "alias": true
         },
         {
           "name": "トケラウ諸島",
@@ -118997,21 +120810,10 @@
           "title": true
         }
       ],
-      "nb": [
+      "mul": [
         {
           "name": "Tokelau",
           "pref": true
-        },
-        {
-          "name": "TKL",
-          "alias": true
-        }
-      ],
-      "nl": [
-        {
-          "name": "Tokelau",
-          "pref": true,
-          "title": true
         },
         {
           "name": "TK",
@@ -119020,6 +120822,19 @@
         {
           "name": "TKL",
           "alias": true
+        }
+      ],
+      "nb": [
+        {
+          "name": "Tokelau",
+          "pref": true
+        }
+      ],
+      "nl": [
+        {
+          "name": "Tokelau",
+          "pref": true,
+          "title": true
         }
       ],
       "nn": [

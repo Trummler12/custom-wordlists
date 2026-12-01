@@ -31,7 +31,7 @@ import { writeCoverage } from "./coverage.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serializeTopic } from "../lib/serialize.mjs";
-import { NAME_LANGS, LANG_SRC, labelFor } from "../lib/wikidata.mjs";
+import { NAME_LANGS, LANG_SRC, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const RAW = join(ROOT, "data-raw", "geography");
@@ -242,7 +242,7 @@ const tidy = (name) => {
 const resolve = (item) => {
   const out = {};
   for (const tag of NAME_LANGS) {
-    const n = labelFor(item?.names, tag);
+    const n = labelFor(withMul(item), tag);
     if (n) out[tag] = tidy(n);
   }
   return out;
@@ -465,6 +465,7 @@ async function main() {
     const missing = tiers.flat().filter((e) => (e["?"] ?? []).includes(lang)).length;
     console.log(`  ${lang.padEnd(8)} ${String(missing).padStart(3)} without a name`);
   }
+  logMul(Object.values({ ...continentNames, ...plateNames, ...paleoRaw }).map((it) => [it.name, withMul(it)]));
   await writeCoverage(ROOT, "continents", { ...continentNames, ...plateNames, ...paleoRaw }, NAME_LANGS, LANG_SRC, "area", process.argv.includes("--write"));
 
   if (process.argv.includes("--write")) {

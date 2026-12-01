@@ -15,8 +15,10 @@ import { dirname, join } from "node:path";
 const hasLabel = (names, chain) => chain.some((src) => names?.[src]?.some((t) => t.pref));
 
 // Column-1 display name: an English short form (P1813) where the dump carries one, else
-// the leading English pref label the dump already put first.
-const displayName = (entry) => entry.names?.en?.find((t) => t.short)?.name ?? entry.name;
+// the leading English pref label the dump already put first, else the `mul` label (Oslo has
+// no en label since 2026-11-23, only `mul`).
+const displayName = (entry) =>
+  entry.names?.en?.find((t) => t.short)?.name ?? entry.name ?? entry.names?.mul?.find((t) => t.pref)?.name;
 
 /**
  * The coverage structure for one topic. `dump` is a `{ qid: { name, <numeric>, names } }`

@@ -334,6 +334,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Eurasian plate",
+      "de": "Eurasische Platte",
+      "es": "Placa euroasiática",
+      "fr": "Plaque eurasiatique",
+      "it": "Placca euroasiatica",
+      "ja": "ユーラシアプレート",
+      "ko": "유라시아판",
+      "zh-Hans": "歐亞板塊",
+      "zh-Hant": "歐亞板塊",
+      "pt": "Placa eurasiática",
+      "ru": "Евразийская плита",
+      "tr": "Avrasya levhası",
+      "pl": "Płyta eurazjatycka",
+      "nl": "Euraziatische Plaat",
+      "bg": "Евразийска плоча",
+      "cs": "Eurasijská deska",
+      "da": "Den Eurasiske Kontinentalplade",
+      "et": "Euraasia laam",
+      "fi": "Euraasian laatta",
+      "el": "Ευρασιατική πλάκα",
+      "he": "הלוח האירואסייתי",
+      "hu": "Eurázsiai-lemez",
+      "mk": "Евроазиска Плоча",
+      "no": "Den eurasiske kontinentalplaten",
+      "ro": "Placa Eurasiatică",
+      "sr": "Евроазијска плоча",
+      "sk": "Eurázijská platňa",
+      "sv": "Eurasiska kontinentalplattan"
     }
   },
   "Q220305": {
@@ -589,6 +619,35 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "North American plate",
+      "de": "Nordamerikanische Platte",
+      "es": "Placa norteamericana",
+      "fr": "Plaque nord-américaine",
+      "it": "Placca nordamericana",
+      "ja": "北アメリカプレート",
+      "ko": "북아메리카판",
+      "zh-Hans": "北美洲板塊",
+      "zh-Hant": "北美洲板塊",
+      "pt": "Placa norte-americana",
+      "ru": "Северо-Американская плита",
+      "tr": "Kuzey Amerika levhası",
+      "pl": "Płyta północnoamerykańska",
+      "nl": "Noord-Amerikaanse Plaat",
+      "bg": "Северноамериканска плоча",
+      "cs": "Severoamerická deska",
+      "da": "Den Nordamerikanske Kontinentalplade",
+      "et": "Põhja-Ameerika laam",
+      "fi": "Pohjois-Amerikan laatta",
+      "el": "Βορειο-Αμερικανική πλάκα",
+      "he": "הלוח הצפון-אמריקאי",
+      "hu": "Észak-amerikai-lemez",
+      "mk": "Северноамериканска Плоча",
+      "no": "Den nordamerikanske kontinentalplaten",
+      "sr": "Северноамеричка плоча",
+      "sk": "Severoamerická platňa",
+      "sv": "Nordamerikanska kontinentalplattan"
     }
   },
   "Q119490": {
@@ -764,6 +823,35 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "South American plate",
+      "de": "Südamerikanische Platte",
+      "es": "Placa sudamericana",
+      "fr": "Plaque sud-américaine",
+      "it": "Placca sudamericana",
+      "ja": "南アメリカプレート",
+      "ko": "남아메리카판",
+      "zh-Hans": "南美洲板块",
+      "zh-Hant": "南美洲板块",
+      "pt": "Placa Sul-Americana",
+      "ru": "Южно-Американская плита",
+      "tr": "Güney Amerika levhası",
+      "pl": "Płyta południowoamerykańska",
+      "nl": "Zuid-Amerikaanse Plaat",
+      "bg": "Южноамериканска плоча",
+      "cs": "Jihoamerická deska",
+      "da": "Sydamerikanske kontinentalplade",
+      "et": "Lõuna-Ameerika laam",
+      "fi": "Etelä-Amerikan laatta",
+      "el": "Νοτιο-Αμερικανική πλάκα",
+      "he": "הלוח הדרום-אמריקאי",
+      "hu": "Dél-amerikai-lemez",
+      "mk": "Јужноамериканска Плоча",
+      "no": "Den søramerikanske kontinentalplaten",
+      "sr": "Јужноамеричка плоча",
+      "sk": "Juhoamerická platňa",
+      "sv": "Sydamerikanska kontinentalplattan"
     }
   },
   "Q538867": {
@@ -932,6 +1020,33 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Nazca plate",
+      "de": "Nazca-Platte",
+      "es": "Placa de Nazca",
+      "fr": "Plaque de Nazca",
+      "it": "Placca di Nazca",
+      "ja": "ナスカプレート",
+      "ko": "나스카판",
+      "zh-Hans": "纳斯卡板块",
+      "zh-Hant": "纳斯卡板块",
+      "pt": "Placa de Nasca",
+      "ru": "Плита Наска",
+      "tr": "Nazca levhası",
+      "pl": "Płyta Nazca",
+      "nl": "Nazcaplaat",
+      "bg": "Плоча Наска",
+      "cs": "Nazca (tektonická deska)",
+      "da": "Nazcapladen",
+      "et": "Nazca laam",
+      "fi": "Nazcan laatta",
+      "he": "לוח נסקה",
+      "hu": "Nazca-lemez",
+      "mk": "Насканска Плоча",
+      "no": "Nazcaplaten",
+      "sk": "Platňa Nazca",
+      "sv": "Nazcaplattan"
     }
   },
   "Q501705": {
@@ -1143,6 +1258,34 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Antarctic plate",
+      "de": "Antarktische Platte",
+      "es": "Placa antártica",
+      "fr": "Plaque antarctique",
+      "it": "Placca antartica",
+      "ja": "南極プレート",
+      "ko": "남극판",
+      "zh-Hans": "南極洲板塊",
+      "zh-Hant": "南極洲板塊",
+      "pt": "Placa da Antártica",
+      "ru": "Антарктическая плита",
+      "tr": "Antarktika levhası",
+      "pl": "Płyta antarktyczna",
+      "nl": "Antarctische Plaat",
+      "bg": "Антарктическа плоча",
+      "cs": "Antarktická deska",
+      "et": "Antarktika laam",
+      "fi": "Antarktiksen laatta",
+      "el": "Ανταρκτική πλάκα",
+      "he": "הלוח האנטארקטי",
+      "hu": "Antarktiszi-lemez",
+      "mk": "Антарктичка Плоча",
+      "no": "Den antarktiske kontinentalplaten",
+      "sr": "Антарктичка плоча",
+      "sk": "Antarktická platňa",
+      "sv": "Antarktiska kontinentalplattan"
     }
   },
   "Q205411": {
@@ -1408,6 +1551,35 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pacific plate",
+      "de": "Pazifische Platte",
+      "es": "Placa del Pacífico",
+      "fr": "Plaque pacifique",
+      "it": "Placca pacifica",
+      "ja": "太平洋プレート",
+      "ko": "태평양판",
+      "zh-Hans": "太平洋板塊",
+      "zh-Hant": "太平洋板塊",
+      "pt": "Placa do Pacífico",
+      "ru": "Тихоокеанская плита",
+      "tr": "Pasifik levhası",
+      "pl": "Płyta pacyficzna",
+      "nl": "Pacifische Plaat",
+      "bg": "Тихоокеанска плоча",
+      "cs": "Pacifická deska",
+      "da": "Stillehavspladen",
+      "et": "Vaikse ookeani laam",
+      "fi": "Tyynenmeren laatta",
+      "el": "Πλάκα του Ειρηνικού",
+      "he": "הלוח הפסיפי",
+      "hu": "Csendes-óceáni-lemez",
+      "mk": "Тихоокеанска Плоча",
+      "no": "Stillehavsplaten",
+      "sr": "Тихоокеанска плоча",
+      "sk": "Pacifická platňa",
+      "sv": "Stillahavsplattan"
     }
   },
   "Q386615": {
@@ -1558,6 +1730,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cocos plate",
+      "de": "Cocosplatte",
+      "es": "Placa de Cocos",
+      "fr": "Plaque de Cocos",
+      "it": "Placca di Cocos",
+      "ja": "ココスプレート",
+      "ko": "코코스판",
+      "zh-Hans": "科科斯板块",
+      "zh-Hant": "科科斯板块",
+      "pt": "Placa de Cocos",
+      "ru": "Плита Кокос",
+      "tr": "Cocos levhası",
+      "pl": "Płyta kokosowa",
+      "nl": "Cocosplaat",
+      "bg": "Кокосова плоча",
+      "cs": "Kokosová deska",
+      "et": "Cocose laam",
+      "fi": "Kookossaaren laatta",
+      "he": "לוח קוקוס",
+      "mk": "Кокоска Плоча",
+      "no": "Cocosplaten",
+      "sk": "Kokosová platňa",
+      "sv": "Cocosplattan"
     }
   },
   "Q339748": {
@@ -1712,6 +1909,30 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Philippine Sea plate",
+      "de": "Philippinische Platte",
+      "es": "Placa filipina",
+      "fr": "Plaque philippine",
+      "it": "Placca delle Filippine",
+      "ja": "フィリピン海プレート",
+      "ko": "필리핀해판",
+      "zh-Hans": "菲律宾海板块",
+      "zh-Hant": "菲律宾海板块",
+      "pt": "Placa das Filipinas",
+      "ru": "Филиппинская плита",
+      "tr": "Filipin levhası",
+      "pl": "Płyta filipińska",
+      "nl": "Filipijnse Plaat",
+      "bg": "Филипинска плоча",
+      "cs": "Filipínská deska",
+      "he": "הלוח הפיליפיני",
+      "hu": "Fülöp-lemez",
+      "mk": "Филипинска Плоча",
+      "no": "Den filippinske plata",
+      "ro": "Placa Filipinelor",
+      "sv": "Filippinska plattan"
     }
   },
   "Q203548": {
@@ -1979,6 +2200,35 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "African plate",
+      "de": "Afrikanische Platte",
+      "es": "Placa africana",
+      "fr": "Plaque africaine",
+      "it": "Placca africana",
+      "ja": "アフリカプレート",
+      "ko": "아프리카판",
+      "zh-Hans": "非洲板块",
+      "zh-Hant": "非洲板块",
+      "pt": "Placa africana",
+      "ru": "Африканская плита",
+      "tr": "Afrika levhası",
+      "pl": "Płyta afrykańska",
+      "nl": "Afrikaanse Plaat",
+      "bg": "Африканска плоча",
+      "cs": "Africká deska",
+      "da": "Afrikanske plade",
+      "et": "Aafrika laam",
+      "fi": "Afrikan laatta",
+      "el": "Αφρικανική πλάκα",
+      "he": "הלוח האפריקאי",
+      "hu": "Afrikai-lemez",
+      "mk": "Африканска Плоча",
+      "no": "Den afrikanske kontinentalplaten",
+      "sr": "Афричка плоча",
+      "sk": "Africká platňa",
+      "sv": "Afrikanska kontinentalplattan"
     }
   },
   "Q331093": {
@@ -2205,6 +2455,33 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Arabian plate",
+      "de": "Arabische Platte",
+      "es": "Placa arábiga",
+      "fr": "Plaque arabique",
+      "it": "Placca araba",
+      "ja": "アラビアプレート",
+      "ko": "아라비아판",
+      "zh-Hans": "阿拉伯板块",
+      "zh-Hant": "阿拉伯板块",
+      "pt": "Placa arábica",
+      "ru": "Аравийская платформа",
+      "tr": "Arap levhası",
+      "pl": "Płyta arabska",
+      "nl": "Arabische Plaat",
+      "bg": "Арабска плоча",
+      "cs": "Arabská deska",
+      "fi": "Arabian laatta",
+      "el": "Αραβική πλάκα",
+      "he": "הלוח הערבי",
+      "hu": "Arábiai-lemez",
+      "mk": "Арапска Плоча",
+      "no": "Den arabiske platen",
+      "sr": "Арабијска плоча",
+      "sk": "Arabská platňa",
+      "sv": "Arabiska plattan"
     }
   },
   "Q844163": {
@@ -2402,6 +2679,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Indo-Australian plate",
+      "de": "Indisch-Australische Platte",
+      "es": "Placa indoaustraliana",
+      "fr": "Plaque indo-australienne",
+      "it": "Placca indo-australiana",
+      "ja": "インド・オーストラリアプレート",
+      "ko": "인도-오스트레일리아판",
+      "zh-Hans": "印度-澳洲板塊",
+      "zh-Hant": "印度-澳洲板塊",
+      "pt": "Placa indo-australiana",
+      "ru": "Индо-Австралийская плита",
+      "tr": "Hint-Avustralya levhası",
+      "pl": "Płyta indoaustralijska",
+      "bg": "Индо-Австралийска плоча",
+      "da": "Indo-Australske Plade",
+      "fi": "Indo-Australian laatta",
+      "el": "Ινδο-Αυστραλιανή πλάκα",
+      "he": "הלוח ההודי-אוסטרלי",
+      "hu": "Ausztrál–Indiai-lemez",
+      "mk": "Индоавстралиска Плоча",
+      "no": "Den indoaustralske kontinentalplaten",
+      "sr": "Индоаустралијска плоча",
+      "sv": "Indoaustraliska kontinentalplattan"
     }
   },
   "Q783056": {
@@ -2591,6 +2893,30 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Australian plate",
+      "de": "Australische Platte",
+      "es": "Placa australiana",
+      "fr": "Plaque australienne",
+      "it": "Placca australiana",
+      "ko": "오스트레일리아판",
+      "zh-Hans": "澳洲板塊",
+      "zh-Hant": "澳洲板塊",
+      "pt": "Placa australiana",
+      "ru": "Австралийская плита",
+      "tr": "Avustralya levhası",
+      "pl": "Płyta australijska",
+      "nl": "Australische Plaat",
+      "bg": "Австралийска плоча",
+      "cs": "Australská deska",
+      "da": "Australske Plade",
+      "el": "Αυστραλιανή πλάκα",
+      "mk": "Австралиска Плоча",
+      "no": "Den australske platen",
+      "sr": "Аустралијска плоча",
+      "sk": "Austrálska platňa",
+      "sv": "Australiska plattan"
     }
   },
   "Q969490": {
@@ -2709,6 +3035,24 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Burma plate",
+      "de": "Burmaplatte",
+      "es": "Placa de Birmania",
+      "fr": "Plaque birmane",
+      "it": "Placca birmana",
+      "ja": "ビルマプレート",
+      "ko": "버마판",
+      "zh-Hans": "緬甸板塊",
+      "zh-Hant": "緬甸板塊",
+      "pt": "Placa da Birmânia",
+      "ru": "Бирманская плита",
+      "pl": "Płyta birmańska",
+      "he": "לוח בורמה",
+      "lv": "Birmas plātne",
+      "mk": "Бурманска Плоча",
+      "sv": "Burmaplattan"
     }
   },
   "Q499481": {
@@ -2927,6 +3271,33 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Indian plate",
+      "de": "Indische Platte",
+      "es": "Placa índica",
+      "fr": "Plaque indienne",
+      "it": "Placca indiana",
+      "ja": "インドプレート",
+      "ko": "인도판",
+      "zh-Hans": "印度板块",
+      "zh-Hant": "印度板块",
+      "pt": "Placa indiana",
+      "ru": "Индостанская плита",
+      "tr": "Hindistan levhası",
+      "pl": "Płyta indyjska",
+      "nl": "Indische Plaat",
+      "bg": "Индийска плоча",
+      "cs": "Indická deska",
+      "da": "Indiske Plade",
+      "fi": "Intian laatta",
+      "el": "Ινδική πλάκα",
+      "he": "הלוח ההודי",
+      "lv": "Indijas plātne",
+      "mk": "Индиска Плоча",
+      "no": "Den indiske platen",
+      "sk": "Indická platňa",
+      "sv": "Indiska plattan"
     }
   },
   "Q1046074": {
@@ -3101,6 +3472,27 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Scotia plate",
+      "de": "Scotia-Platte",
+      "es": "Placa Scotia",
+      "fr": "Plaque Scotia",
+      "it": "Placca di Scotia",
+      "ja": "スコシアプレート",
+      "ko": "스코샤판",
+      "zh-Hans": "斯科舍板块",
+      "zh-Hant": "斯科舍板块",
+      "pt": "Placa de Scotia",
+      "ru": "Скоша (плита)",
+      "pl": "Płyta Scotia",
+      "nl": "Scotiaplaat",
+      "bg": "Плоча Скотия",
+      "et": "Scotia laam",
+      "he": "לוח סקוטיה",
+      "mk": "Скошанска Плоча",
+      "no": "Scotiaplata",
+      "sv": "Scotiaplattan"
     }
   },
   "Q673071": {
@@ -3273,6 +3665,34 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Caribbean plate",
+      "de": "Karibische Platte",
+      "es": "Placa del Caribe",
+      "fr": "Plaque caraïbe",
+      "it": "Placca caraibica",
+      "ja": "カリブプレート",
+      "ko": "카리브판",
+      "zh-Hans": "加勒比板块",
+      "zh-Hant": "加勒比板块",
+      "pt": "Placa do Caribe",
+      "ru": "Карибская плита",
+      "tr": "Karayip levhası",
+      "pl": "Płyta karaibska",
+      "nl": "Caribische Plaat",
+      "bg": "Карибска плоча",
+      "cs": "Karibská deska",
+      "da": "Caribiske plade",
+      "et": "Kariibi laam",
+      "fi": "Karibian laatta",
+      "he": "הלוח הקריבי",
+      "mk": "Карипска Плоча",
+      "no": "Den karibiske platen",
+      "ro": "Placa Caraibelor",
+      "sr": "Karipska ploča",
+      "sk": "Karibská platňa",
+      "sv": "Karibiska plattan"
     }
   },
   "Q1139220": {
@@ -3419,6 +3839,24 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Okhotsk plate",
+      "de": "Ochotsk-Platte",
+      "es": "Placa de Ojotsk",
+      "fr": "Plaque d'Okhotsk",
+      "it": "Placca di Ochotsk",
+      "ja": "オホーツクプレート",
+      "ko": "오호츠크판",
+      "zh-Hans": "鄂霍次克板块",
+      "zh-Hant": "鄂霍次克板块",
+      "pt": "Placa de Okhotsk",
+      "ru": "Охотская плита",
+      "pl": "Płyta ochocka",
+      "bg": "Охотска плоча",
+      "he": "לוח אוחוצק",
+      "mk": "Охотска Плоча",
+      "sv": "Ochotska plattan"
     }
   },
   "Q481751": {
@@ -3563,6 +4001,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Amur plate",
+      "de": "Amurplatte",
+      "es": "Placa amuria",
+      "fr": "Plaque de l'Amour",
+      "it": "Placca dell'Amur",
+      "ja": "アムールプレート",
+      "ko": "아무르판",
+      "zh-Hans": "阿穆尔板块",
+      "zh-Hant": "阿穆尔板块",
+      "pt": "Placa de Amur",
+      "ru": "Амурская плита",
+      "pl": "Płyta amurska",
+      "bg": "Амурска плоча",
+      "cs": "Amurská deska",
+      "he": "הלוח האמורי",
+      "mk": "Амурска Плоча",
+      "sk": "Amurská platňa",
+      "sv": "Amurplattan"
     }
   },
   "Q1415528": {
@@ -3727,6 +4185,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Somali plate",
+      "de": "Somaliaplatte",
+      "es": "Placa somalí",
+      "fr": "Plaque somalienne",
+      "it": "Placca somala",
+      "ja": "ソマリアプレート",
+      "ko": "소말리아판",
+      "zh-Hans": "索马里板块",
+      "zh-Hant": "索马里板块",
+      "pt": "Placa Somali",
+      "ru": "Сомалийская плита",
+      "pl": "Płyta somalijska",
+      "nl": "Somalische Plaat",
+      "bg": "Сомалийска плоча",
+      "he": "הלוח הסומלי",
+      "hu": "Szomáliai-lemez",
+      "mk": "Сомалиска Плоча",
+      "no": "Den somaliske plata"
     }
   },
   "Q1144881": {
@@ -3883,6 +4361,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sunda plate",
+      "de": "Sundaplatte",
+      "es": "Placa de la Sonda",
+      "fr": "Plaque de la Sonde",
+      "it": "Placca della Sonda",
+      "ja": "スンダプレート",
+      "ko": "순다판",
+      "zh-Hans": "巽他板塊",
+      "zh-Hant": "巽他板塊",
+      "pt": "Placa de Sonda",
+      "ru": "Зондская плита",
+      "pl": "Płyta sundajska",
+      "nl": "Soendaplaat",
+      "cs": "Sundská deska",
+      "he": "לוח סונדה",
+      "mk": "Сундска Плоча",
+      "sk": "Sundská platňa",
+      "sv": "Sundaplattan"
     }
   },
   "Q1200519": {
@@ -4013,6 +4511,21 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Tonga plate",
+      "de": "Tongaplatte",
+      "es": "Placa de Tonga",
+      "fr": "Plaque des Tonga",
+      "it": "Placca delle Tonga",
+      "ja": "トンガプレート",
+      "ko": "통가판",
+      "zh-Hans": "汤加板块",
+      "zh-Hant": "汤加板块",
+      "pt": "Placa de Tonga",
+      "ru": "Плита Тонга",
+      "pl": "Płyta Tonga",
+      "nl": "Tongaplaat"
     }
   },
   "Q1200508": {
@@ -4131,6 +4644,20 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Rivera plate",
+      "de": "Riveraplatte",
+      "es": "Placa de Rivera",
+      "fr": "Plaque Rivera",
+      "it": "Placca Rivera",
+      "ja": "リベラプレート",
+      "ko": "리베라판",
+      "zh-Hans": "里维拉板块",
+      "zh-Hant": "里维拉板块",
+      "ru": "Плита Ривера",
+      "pl": "Płyta Rivera",
+      "fi": "Riveran laatta"
     }
   },
   "Q1340601": {
@@ -4241,6 +4768,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "New Hebrides plate",
+      "fr": "Plaque des Nouvelles-Hébrides",
+      "it": "Placca delle Nuove Ebridi",
+      "ja": "ニューヘブリデスプレート",
+      "ko": "뉴헤브리디스판",
+      "zh-Hans": "新赫布里底板块",
+      "zh-Hant": "新赫布里底板块",
+      "pt": "Placa das Novas Hébridas",
+      "ru": "Новогебридская плита",
+      "pl": "Płyta nowohebrydzka",
+      "mk": "Новохебридска Плоча"
     }
   },
   "Q1361799": {
@@ -4369,6 +4909,23 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Caroline plate",
+      "de": "Karolinenplatte",
+      "es": "Placa de las Carolinas",
+      "fr": "Plaque des Carolines",
+      "it": "Placca delle Caroline",
+      "ja": "カロライナプレート",
+      "ko": "캐롤라인판",
+      "zh-Hans": "加洛林板塊",
+      "zh-Hant": "加洛林板塊",
+      "pt": "Placa das Carolinas",
+      "pl": "Płyta karolińska",
+      "bg": "Каролинска плоча",
+      "he": "לוח קרוליין",
+      "mk": "Каролинска Плоча",
+      "sv": "Karolinerplattan"
     }
   },
   "Q1135772": {
@@ -4453,12 +5010,27 @@
           "pref": true
         }
       ],
+      "mul": [
+        {
+          "name": "Futuna Plate",
+          "pref": true
+        }
+      ],
       "de": [
         {
           "name": "Futuna Platte",
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Futuna plate",
+      "ja": "フツナプレート",
+      "ko": "푸투나판",
+      "zh-Hans": "富圖納板塊",
+      "zh-Hant": "富圖納板塊",
+      "ru": "Плита Футуна",
+      "pl": "Płyta Futuna"
     }
   },
   "Q1345056": {
@@ -4565,6 +5137,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Kermadec plate",
+      "fr": "Plaque des Kermadec",
+      "it": "Placca delle Kermadec",
+      "ja": "ケルマデックプレート",
+      "ko": "케르마데크판",
+      "zh-Hans": "克馬德克板塊",
+      "zh-Hant": "克馬德克板塊",
+      "ru": "Плита Кермадек",
+      "tr": "Kermadec levhası",
+      "pl": "Płyta Kermadec",
+      "mk": "Кермадечка Плоча"
     }
   },
   "Q643183": {
@@ -4649,6 +5234,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Maoke plate",
+      "es": "Placa de Maoke",
+      "fr": "Plaque Maoke",
+      "it": "Placca Maoke",
+      "ja": "マウケプレート",
+      "ko": "마오케판",
+      "zh-Hans": "毛克板塊",
+      "zh-Hant": "毛克板塊",
+      "ru": "Плита Маоке",
+      "pl": "Płyta Maoke"
     }
   },
   "Q1200973": {
@@ -4749,6 +5346,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Niuafo'ou plate",
+      "fr": "Plaque de Niuafo'ou",
+      "it": "Placca Niuafo'ou",
+      "ja": "ニウアフォプレート",
+      "ko": "니우아포오우판",
+      "zh-Hans": "紐阿福歐板塊",
+      "zh-Hant": "紐阿福歐板塊",
+      "ru": "Ниуафооу (плита)",
+      "pl": "Płyta Niuafoʻou"
     }
   },
   "Q951362": {
@@ -4843,6 +5451,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Panama plate",
+      "es": "Placa de Panamá",
+      "fr": "Plaque de Panama",
+      "it": "Placca di Panama",
+      "ja": "パナマプレート",
+      "ko": "파나마판",
+      "zh-Hans": "巴拿馬板塊",
+      "zh-Hant": "巴拿馬板塊",
+      "ru": "Панамская плита",
+      "pl": "Płyta panamska"
     }
   },
   "Q1200982": {
@@ -4967,6 +5587,19 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Shetland plate",
+      "de": "Shetlandplatte",
+      "es": "Placa de Shetland",
+      "fr": "Plaque des Shetland",
+      "it": "Placca delle Shetland",
+      "ja": "シェトランドプレート",
+      "ko": "셰틀랜드판",
+      "zh-Hans": "設得蘭板塊",
+      "zh-Hant": "設得蘭板塊",
+      "ru": "Шетландская плита",
+      "pl": "Płyta szetlandzka"
     }
   },
   "Q1050177": {
@@ -5073,6 +5706,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Woodlark plate",
+      "es": "Placa Woodlark",
+      "fr": "Plaque Woodlark",
+      "it": "Placca Woodlark",
+      "ja": "ウッドラークプレート",
+      "ko": "우들라크판",
+      "zh-Hans": "木百靈板塊",
+      "zh-Hant": "木百靈板塊",
+      "ru": "Плита Вудларк",
+      "pl": "Płyta Woodlark",
+      "mk": "Вудларкова Плоча"
     }
   },
   "Q2323550": {
@@ -5213,6 +5859,24 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Yangtze plate",
+      "de": "Jangtseplatte",
+      "es": "Placa del Yangtsé",
+      "fr": "Plaque du Yangtsé",
+      "it": "Placca dello Yangtze",
+      "ja": "揚子江プレート",
+      "ko": "양쯔판",
+      "zh-Hans": "华南板块",
+      "zh-Hant": "华南板块",
+      "pt": "Placa do Yangtzé",
+      "ru": "Плита Янцзы",
+      "pl": "Płyta Jangcy",
+      "bg": "Плоча Яндзъ",
+      "he": "לוח יאנגצה",
+      "mk": "Јангцекјаншка Плоча",
+      "sv": "Yangtzeplattan"
     }
   },
   "Q2073887": {
@@ -5298,6 +5962,15 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Gonâve microplate",
+      "es": "Placa de Gonâve",
+      "fr": "Microplaque de la Gonâve",
+      "it": "Microplacca di Gonâve",
+      "ko": "고나브 미판",
+      "ru": "Гонав (микроплита)",
+      "pl": "Mikropłyta Gonâve"
     }
   },
   "Q23581639": {
@@ -5339,6 +6012,12 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lwandle plate",
+      "fr": "Plaque Lwandle",
+      "it": "Placca di Lwandle",
+      "pl": "Płyta Lwandle"
     }
   },
   "Q23579442": {
@@ -5386,6 +6065,13 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Capricorn plate",
+      "fr": "Plaque du Capricorne",
+      "it": "Placca del Capricorno",
+      "he": "לוח קפריקורן",
+      "mk": "Јарчева Плоча"
     }
   },
   "Q25105221": {
@@ -5409,6 +6095,11 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Rovuma plate",
+      "zh-Hans": "魯伍馬板塊",
+      "zh-Hant": "魯伍馬板塊"
     }
   },
   "Q104863725": {
@@ -5430,6 +6121,10 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Victoria microplate",
+      "mk": "Викториска Плоча"
     }
   },
   "Q130362464": {
@@ -5447,6 +6142,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Puerto Rico–Virgin Islands microplate"
     }
   },
   "Q134706473": {
@@ -5458,6 +6156,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Danakil microplate"
     }
   },
   "Q237660": {
@@ -5753,6 +6454,32 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Iranian plateau",
+      "de": "Iranisches Hochland",
+      "es": "Meseta iraní",
+      "fr": "Plateau Iranien",
+      "it": "Altopiano iranico",
+      "ja": "イラン高原",
+      "ko": "이란고원",
+      "zh-Hans": "伊朗高原",
+      "zh-Hant": "伊朗高原",
+      "pt": "Planalto iraniano",
+      "ru": "Иранское нагорье",
+      "tr": "İran platosu",
+      "pl": "Wyżyna Irańska",
+      "nl": "Hoogland van Iran",
+      "bg": "Иранска планинска земя",
+      "cs": "Íránská vysočina",
+      "da": "Iranske højslette",
+      "et": "Iraani mägismaa",
+      "el": "Ιρανικό υψίπεδο",
+      "he": "הרמה האיראנית",
+      "hu": "Iráni-fennsík",
+      "mk": "Иранска Висорамнина",
+      "no": "Det iranske høylandet",
+      "sr": "Иранска висораван"
     }
   },
   "Q860385": {
@@ -5921,6 +6648,25 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Juan de Fuca plate",
+      "de": "Juan-de-Fuca-Platte",
+      "es": "Placa de Juan de Fuca",
+      "fr": "Plaque Juan de Fuca",
+      "it": "Placca di Juan de Fuca",
+      "ja": "ファンデフカプレート",
+      "ko": "후안데푸카판",
+      "zh-Hans": "胡安·德富卡板块",
+      "zh-Hant": "胡安·德富卡板块",
+      "pt": "Placa Juan de Fuca",
+      "ru": "Плита Хуан-де-Фука",
+      "tr": "Juan de Fuca levhası",
+      "pl": "Płyta Juan de Fuca",
+      "nl": "Juan de Fucaplaat",
+      "bg": "Плоча Хуан де Фука",
+      "he": "לוח חואן דה פוקה",
+      "sv": "Juan de Fuca-plattan"
     }
   },
   "Q1947556": {
@@ -6004,6 +6750,20 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Gorda plate",
+      "de": "Gordaplatte",
+      "es": "Placa de Gorda",
+      "fr": "Plaque Gorda",
+      "it": "Placca di Gorda",
+      "zh-Hans": "戈尔达板块",
+      "zh-Hant": "戈尔达板块",
+      "pt": "Placa de Gorda",
+      "ru": "Плита Горда",
+      "pl": "Płyta Gorda",
+      "nl": "Gordaplaat",
+      "he": "לוח גורדה"
     }
   },
   "Q1384554": {
@@ -6087,6 +6847,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Explorer plate",
+      "de": "Explorer-Platte",
+      "es": "Placa del Explorador",
+      "fr": "Plaque Explorer",
+      "it": "Placca Explorer",
+      "zh-Hans": "探险家板块",
+      "zh-Hant": "探险家板块",
+      "ru": "Плита Исследователя",
+      "pl": "Płyta Explorer"
     }
   },
   "Q259207": {
@@ -6243,6 +7014,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Anatolian plate",
+      "de": "Anatolische Platte",
+      "es": "Placa de Anatolia",
+      "fr": "Plaque anatolienne",
+      "it": "Placca anatolica",
+      "ja": "アナトリアプレート",
+      "ko": "아나톨리아판",
+      "zh-Hans": "安那托利亞板塊",
+      "zh-Hant": "安那托利亞板塊",
+      "pt": "Placa da Anatólia",
+      "ru": "Анатолийская плита",
+      "tr": "Anadolu levhası",
+      "pl": "Płyta anatolijska",
+      "nl": "Anatolische Plaat",
+      "el": "Πλάκα της Ανατολίας",
+      "he": "הלוח האנטולי",
+      "mk": "Анадолска Плоча",
+      "sv": "Anatoliska plattan"
     }
   },
   "Q376417": {
@@ -6446,6 +7237,26 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Adriatic plate",
+      "de": "Adriatische Platte",
+      "es": "Placa adriática",
+      "fr": "Plaque adriatique",
+      "it": "Placca adriatica",
+      "zh-Hans": "亚得里亚板块",
+      "zh-Hant": "亚得里亚板块",
+      "pt": "Placa do Adriático",
+      "ru": "Адриатическая плита",
+      "tr": "Adriyatik levhası",
+      "pl": "Płyta adriatycka",
+      "nl": "Adriatische Plaat",
+      "cs": "Jaderská deska",
+      "he": "הלוח האדריאטי",
+      "hu": "Apuliai-lemez",
+      "mk": "Јадранска Плоча",
+      "sk": "Apulská platňa",
+      "sv": "Adriatiska plattan"
     }
   },
   "Q1200979": {
@@ -6593,6 +7404,19 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Galápagos microplate",
+      "es": "Placa de Galápagos",
+      "fr": "Plaque des Galápagos",
+      "it": "Placca delle Galápagos",
+      "ja": "ガラパゴスプレート",
+      "ko": "갈라파고스 미판",
+      "zh-Hans": "加拉帕戈斯板塊",
+      "zh-Hant": "加拉帕戈斯板塊",
+      "pt": "Placa das Galápagos",
+      "ru": "Галапагосская микроплита",
+      "pl": "Mikropłyta Galapagos"
     }
   },
   "Q1361645": {
@@ -6711,6 +7535,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "South Sandwich plate",
+      "de": "Sandwichplatte (tektonische Platte)",
+      "es": "Placa de Sandwich",
+      "fr": "Plaque des Sandwich",
+      "ja": "サンドウィッチプレート",
+      "ko": "사우스샌드위치판",
+      "zh-Hans": "南桑威奇板块",
+      "zh-Hant": "南桑威奇板块",
+      "pl": "Płyta Sandwich",
+      "nl": "Sandwichplaat",
+      "mk": "Јужносендвичка Плоча"
     }
   },
   "Q1344950": {
@@ -6821,6 +7658,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Easter microplate",
+      "es": "Placa de Pascua",
+      "fr": "Plaque de l'île de Pâques",
+      "it": "Placca dell'Isola di Pasqua",
+      "ja": "イースタープレート",
+      "ko": "이스터판",
+      "zh-Hans": "复活节岛板块",
+      "zh-Hant": "复活节岛板块",
+      "ru": "Плита острова Пасхи",
+      "pl": "Płyta Wyspy Wielkanocnej"
     }
   },
   "Q1340339": {
@@ -6903,6 +7752,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Solomon Sea plate",
+      "fr": "Plaque de la mer des Salomon",
+      "it": "Placca del Mare delle Salomone",
+      "ja": "ソロモン海プレート",
+      "ko": "솔로몬해판",
+      "zh-Hans": "所羅門海板塊",
+      "zh-Hant": "所羅門海板塊",
+      "ru": "Плита Соломонова моря",
+      "pl": "Płyta Morza Salomona"
     }
   },
   "Q1200497": {
@@ -7019,6 +7879,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Bird's Head plate",
+      "es": "Placa Cabeza de Pájaro",
+      "fr": "Plaque de Bird's Head",
+      "it": "Placca di Bird's Head",
+      "ja": "バーズヘッドプレート",
+      "ko": "새머리판",
+      "zh-Hans": "鳥首板塊",
+      "zh-Hant": "鳥首板塊",
+      "pt": "Placa da Cabeça de Pássaro",
+      "ru": "Плита Птичья голова",
+      "pl": "Płyta Ptasiej Głowy"
     }
   },
   "Q944310": {
@@ -7103,6 +7976,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Banda Sea plate",
+      "es": "Placa del mar de Banda",
+      "fr": "Plaque de la mer de Banda",
+      "it": "Placca del Mar di Banda",
+      "ja": "バンダ海プレート",
+      "ko": "반다해판",
+      "zh-Hans": "班達海板塊",
+      "zh-Hant": "班達海板塊",
+      "pt": "Placa do Mar de Banda",
+      "ru": "Плита моря Банда",
+      "pl": "Płyta Morza Banda"
     }
   },
   "Q1200968": {
@@ -7209,6 +8095,20 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Timor plate",
+      "es": "Placa de Timor",
+      "fr": "Plaque de Timor",
+      "it": "Placca di Timor",
+      "ja": "ティモールプレート",
+      "ko": "티모르판",
+      "zh-Hans": "帝汶板塊",
+      "zh-Hant": "帝汶板塊",
+      "pt": "Placa de Timor",
+      "ru": "Тиморская плита",
+      "pl": "Płyta timorska",
+      "mk": "Тиморска Плоча"
     }
   },
   "Q945014": {
@@ -7345,6 +8245,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Aegean Sea plate",
+      "de": "Ägäische Platte",
+      "es": "Placa del mar Egeo",
+      "fr": "Plaque de la mer Égée",
+      "it": "Placca del Mar Egeo",
+      "ja": "エーゲ海プレート",
+      "ko": "에게해판",
+      "zh-Hans": "愛琴海板塊",
+      "zh-Hant": "愛琴海板塊",
+      "pt": "Placa Helênica",
+      "ru": "Эгейская плита",
+      "tr": "Ege Denizi levhası",
+      "pl": "Płyta egejska",
+      "nl": "Egeïsche Plaat",
+      "fi": "Egeanmeren laatta",
+      "el": "Πλάκα του Αιγαίου",
+      "mk": "Егејска Плоча",
+      "sv": "Egeiska plattan"
     }
   },
   "Q2363051": {
@@ -7461,6 +8381,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Balmoral Reef plate",
+      "de": "Balmoral-Riff-Platte",
+      "es": "Placa del Arrecife Balmoral",
+      "fr": "Plaque du récif Balmoral",
+      "it": "Placca del Reef Balmoral",
+      "ja": "バルモーラル暗礁プレート",
+      "ko": "밸모랄 환초판",
+      "zh-Hans": "巴爾莫勒爾礁板塊",
+      "zh-Hant": "巴爾莫勒爾礁板塊",
+      "ru": "Плита рифа Балморал",
+      "pl": "Płyta Rafy Balmoral"
     }
   },
   "Q1344980": {
@@ -7571,6 +8504,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Conway Reef plate",
+      "es": "Placa del Arrecife de Conway",
+      "fr": "Plaque du récif Conway",
+      "it": "Placca del Reef Conway",
+      "ja": "コンウェイ暗礁プレート",
+      "ko": "콘웨이 환초판",
+      "zh-Hans": "康威礁板塊",
+      "zh-Hant": "康威礁板塊",
+      "ru": "Плита рифа Конвей",
+      "pl": "Płyta Rafy Conway"
     }
   },
   "Q588314": {
@@ -7657,6 +8602,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Juan Fernández plate",
+      "de": "Juan-Fernández-Platte",
+      "es": "Placa de Juan Fernández",
+      "fr": "Plaque Juan Fernández",
+      "it": "Placca Juan Fernández",
+      "ja": "ファン・フェルナンデスプレート",
+      "ko": "후안페르난데스판",
+      "zh-Hans": "胡安·斐南迪茲板塊",
+      "zh-Hant": "胡安·斐南迪茲板塊",
+      "pl": "Płyta Juan Fernandez"
     }
   },
   "Q1345043": {
@@ -7751,6 +8708,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Manus plate",
+      "de": "Manusplatte",
+      "es": "Placa de Manus",
+      "fr": "Plaque de Manus",
+      "it": "Placca di Manus",
+      "ja": "マヌスプレート",
+      "ko": "마누스판",
+      "zh-Hans": "馬努斯板塊",
+      "zh-Hant": "馬努斯板塊",
+      "ru": "Плита Манус",
+      "pl": "Płyta Manus"
     }
   },
   "Q1200990": {
@@ -7863,6 +8833,20 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Mariana plate",
+      "fr": "Plaque des Mariannes",
+      "it": "Placca delle Marianne",
+      "ja": "マリアナプレート",
+      "ko": "마리아나판",
+      "zh-Hans": "馬里亞納板塊",
+      "zh-Hant": "馬里亞納板塊",
+      "pt": "Placa das Marianas",
+      "ru": "Марианская плита",
+      "pl": "Płyta mariańska",
+      "he": "לוח מריאנה",
+      "mk": "Маријанска Плоча"
     }
   },
   "Q2657846": {
@@ -7927,6 +8911,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Molucca Sea plate",
+      "es": "Placa del mar de las Molucas",
+      "fr": "Plaque de la mer des Moluques",
+      "it": "Placca del Mare delle Molucche",
+      "ja": "モルッカ海プレート",
+      "zh-Hans": "摩鹿加海板塊",
+      "zh-Hant": "摩鹿加海板塊",
+      "ru": "Плита Молуккского моря",
+      "pl": "Płyta Morza Moluckiego"
     }
   },
   "Q1340352": {
@@ -8033,6 +9028,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "North Andes plate",
+      "es": "Placa de los Andes del Norte",
+      "fr": "Plaque des Andes du Nord",
+      "it": "Placca delle Ande del Nord",
+      "ja": "北アンデスプレート",
+      "ko": "북안데스판",
+      "zh-Hans": "北安地斯板塊",
+      "zh-Hant": "北安地斯板塊",
+      "pt": "Placa do Norte dos Andes",
+      "ru": "Северноандская плита",
+      "pl": "Płyta północnoandyjska"
     }
   },
   "Q1371610": {
@@ -8145,6 +9153,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "North Bismarck plate",
+      "fr": "Plaque de Bismarck Nord",
+      "it": "Placca delle Bismarck Nord",
+      "ja": "北ビスマルクプレート",
+      "ko": "북비스마르크판",
+      "zh-Hans": "北俾斯麥板塊",
+      "zh-Hant": "北俾斯麥板塊",
+      "ru": "Северная плита Бисмарка",
+      "pl": "Płyta Bismarcka północna"
     }
   },
   "Q1201001": {
@@ -8257,6 +9276,22 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Okinawa plate",
+      "de": "Okinawa-Platte",
+      "es": "Placa de Okinawa",
+      "fr": "Plaque d'Okinawa",
+      "it": "Placca di Okinawa",
+      "ja": "沖縄プレート",
+      "ko": "오키나와판",
+      "zh-Hans": "沖繩板塊",
+      "zh-Hant": "沖繩板塊",
+      "pt": "Placa de Okinawa",
+      "ru": "Окинавская плита",
+      "pl": "Płyta okinawska",
+      "he": "לוח אוקינאווה",
+      "sv": "Okinawaplattan"
     }
   },
   "Q1344938": {
@@ -8345,6 +9380,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "South Bismarck plate",
+      "fr": "Plaque de Bismarck Sud",
+      "it": "Placca delle Bismarck Sud",
+      "ja": "南ビスマルクプレート",
+      "ko": "남비스마르크판",
+      "zh-Hans": "南俾斯麥板塊",
+      "zh-Hant": "南俾斯麥板塊",
+      "ru": "Южная плита Бисмарка",
+      "pl": "Płyta Bismarcka południowa"
     }
   },
   "Q4671480": {
@@ -8392,6 +9438,14 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Philippine Mobile Belt",
+      "it": "Cintura mobile delle Filippine",
+      "ko": "필리핀 변동대",
+      "zh-Hans": "菲律宾移动板块",
+      "zh-Hant": "菲律宾移动板块",
+      "pl": "Mobilna strefa Filipin"
     }
   },
   "Q5643256": {
@@ -8421,6 +9475,11 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Halmahera plate",
+      "zh-Hans": "哈馬黑拉板塊",
+      "zh-Hant": "哈馬黑拉板塊"
     }
   },
   "Q6726144": {
@@ -8456,6 +9515,12 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Madagascar plate",
+      "it": "Placca del Madagascar",
+      "zh-Hans": "马达加斯加板块",
+      "zh-Hant": "马达加斯加板块"
     }
   },
   "Q5604222": {
@@ -8521,6 +9586,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Greenland plate",
+      "es": "Placa de Groenlandia",
+      "fr": "Plaque du Groenland",
+      "it": "Placca groenlandese",
+      "zh-Hans": "格陵蘭板塊",
+      "zh-Hant": "格陵蘭板塊",
+      "pt": "Placa da Gronelândia",
+      "pl": "Tarcza grenlandzka",
+      "sv": "Grönländska plattan"
     }
   },
   "Q2105037": {
@@ -8578,6 +9654,15 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Iberian plate",
+      "es": "Placa ibérica",
+      "fr": "Plaque ibérique",
+      "it": "Placca iberica",
+      "zh-Hans": "伊比利亞板塊",
+      "zh-Hant": "伊比利亞板塊",
+      "nl": "Iberische Plaat"
     }
   },
   "Q941323": {
@@ -8613,6 +9698,13 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pelso plate",
+      "zh-Hans": "佩索板塊",
+      "zh-Hant": "佩索板塊",
+      "hu": "Pelso-blokk",
+      "mk": "Пелсовска Плоча"
     }
   },
   "Q1321456": {
@@ -8666,6 +9758,15 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Tisza plate",
+      "zh-Hans": "蒂薩板塊",
+      "zh-Hant": "蒂薩板塊",
+      "pl": "Płyta Tisza",
+      "hu": "Tisza (mikrokontinens)",
+      "lv": "Tisas plātne",
+      "mk": "Тиска Плоча"
     }
   },
   "Q7418004": {
@@ -8689,6 +9790,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sangihe plate"
     }
   },
   "Q28224929": {
@@ -8700,6 +9804,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Geological deformation of Iceland"
     }
   },
   "Q39058577": {
@@ -8716,7 +9823,17 @@
           "name": "馬爾佩洛板塊",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "placa de Malpelo",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Malpelo plate",
+      "es": "Placa de Malpelo"
     }
   },
   "Q55607867": {
@@ -8727,7 +9844,17 @@
           "name": "Coiba Plate",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "placa de Coiba",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Coiba plate",
+      "es": "Placa de Coiba"
     }
   },
   "Q60755163": {
@@ -8767,6 +9894,13 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Azores Plateau",
+      "es": "Meseta de las Azores",
+      "it": "Plateau delle Azzorre",
+      "pt": "Plataforma dos Açores",
+      "ru": "Асориш (плато)"
     }
   },
   "Q65041789": {
@@ -8778,6 +9912,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Queen Elizabeth Islands Subplate"
     }
   },
   "Q121879187": {
@@ -8795,6 +9932,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Trobriand plate"
     }
   },
   "Q1059335": {
@@ -8870,6 +10010,16 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Izanagi plate",
+      "es": "Placa de Izanagi",
+      "fr": "Plaque Izanagi",
+      "it": "Placca Izanagi",
+      "ja": "イザナギプレート",
+      "ko": "이자나기판",
+      "zh-Hans": "伊邪那岐板块",
+      "zh-Hant": "伊邪那岐板块"
     }
   },
   "Q1187892": {
@@ -8941,6 +10091,16 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Iranian Plate",
+      "de": "Iranische Platte",
+      "ja": "イランプレート",
+      "ko": "이란판",
+      "zh-Hans": "伊朗板塊",
+      "zh-Hant": "伊朗板塊",
+      "pl": "Płyta irańska",
+      "mk": "Иранска Плоча"
     }
   },
   "Q1200986": {
@@ -9040,6 +10200,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "es": "Placa del Altiplano",
+      "fr": "Plaque de l'Altiplano",
+      "it": "Placca Altiplano",
+      "ja": "アルティプラーノプレート",
+      "ko": "알티플라노판",
+      "zh-Hans": "阿爾蒂普拉諾板塊",
+      "zh-Hant": "阿爾蒂普拉諾板塊",
+      "pt": "Placa do Altiplano",
+      "ru": "Плита Альтиплано",
+      "pl": "Płyta altiplano",
+      "no": "Altiplano Plate"
     }
   },
   "Q1203170": {
@@ -9181,6 +10354,24 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Farallon plate",
+      "de": "Farallon-Platte",
+      "es": "Placa de Farallón",
+      "fr": "Plaque Farallon",
+      "it": "Placca Farallon",
+      "ja": "ファラロンプレート",
+      "ko": "패럴론판",
+      "zh-Hans": "法拉龙板块",
+      "zh-Hant": "法拉龙板块",
+      "ru": "Плита Фараллон",
+      "pl": "Płyta Farallon",
+      "nl": "Farallonplaat",
+      "fi": "Farallonin laatta",
+      "he": "לוח פרלון",
+      "mk": "Фараљонска Плоча",
+      "sr": "Фаралонска плоча"
     }
   },
   "Q2043096": {
@@ -9220,6 +10411,11 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "fr": "Plaque de Futuna",
+      "it": "Placca Futuna",
+      "ru": "Футуна (плита)"
     }
   },
   "Q3391669": {
@@ -9271,6 +10467,14 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Bellingshausen plate",
+      "fr": "Plaque Bellingshausen",
+      "it": "Placca Bellingshausen",
+      "zh-Hans": "別林斯高晉板塊",
+      "zh-Hant": "別林斯高晉板塊",
+      "ru": "Плита Беллинсгаузена"
     }
   },
   "Q3906097": {
@@ -9288,6 +10492,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "it": "Placca della Georgia del Sud"
     }
   },
   "Q3906099": {
@@ -9339,6 +10546,14 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Jan Mayen Microcontinent",
+      "fr": "Microcontinent Jan Mayen",
+      "it": "Placca di Jan Mayen",
+      "ja": "ヤンマイエンプレート",
+      "pt": "Microcontinente Jan Mayen",
+      "no": "Jan Mayen mikrokontinent"
     }
   },
   "Q4465710": {
@@ -9362,6 +10577,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "ru": "Туранская плита"
     }
   },
   "Q5361664": {
@@ -9397,6 +10615,13 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "North Galapagos microplate",
+      "ja": "北ガラパゴスプレート",
+      "ko": "북갈라파고스 미판",
+      "zh-Hans": "北加拉帕戈斯板塊",
+      "zh-Hant": "北加拉帕戈斯板塊"
     }
   },
   "Q7853562": {
@@ -9407,6 +10632,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "ru": "Тимано-Печорская плита"
     }
   },
   "Q17115739": {
@@ -9428,6 +10656,9 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "ru": "Западно-Сибирская плита"
     }
   },
   "Q19848929": {
@@ -9451,6 +10682,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "nl": "Europese Plaat"
     }
   },
   "Q125635643": {
@@ -9462,6 +10696,9 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Kshiroda plate"
     }
   },
   "Q1320205": {
@@ -9531,6 +10768,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Kula plate",
+      "es": "Placa de Kula",
+      "fr": "Plaque de Kula",
+      "it": "Placca di Kula",
+      "ja": "クラプレート",
+      "ko": "쿨라판",
+      "zh-Hans": "庫拉板塊",
+      "zh-Hant": "庫拉板塊",
+      "ru": "Плита Кула"
     }
   },
   "Q13542800": {
@@ -9554,6 +10802,10 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Baltic plate",
+      "it": "Placca baltica"
     }
   },
   "Q5074185": {
@@ -9577,6 +10829,10 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Charcot plate",
+      "it": "Placca Charcot"
     }
   },
   "Q5120147": {
@@ -9636,6 +10892,14 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cimmerian Plate",
+      "fr": "Plaque cimmérienne",
+      "it": "Placca cimmeriana",
+      "ru": "Киммерийская плита",
+      "fi": "Kimmerian laatta",
+      "hu": "Kimmériai lemez"
     }
   },
   "Q6886313": {
@@ -9659,6 +10923,10 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Moa plate",
+      "it": "Placca Moa"
     }
   },
   "Q798790": {
@@ -9698,6 +10966,11 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Insular plate",
+      "fr": "Plaque Insulaire",
+      "it": "Placca Insulare"
     }
   },
   "Q902322": {
@@ -9773,6 +11046,13 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Phoenix plate",
+      "es": "Placa de Phoenix",
+      "fr": "Plaque de Phœnix",
+      "it": "Placca di Phoenix",
+      "ko": "피닉스판"
     }
   }
 }

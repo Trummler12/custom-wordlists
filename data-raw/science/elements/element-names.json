@@ -316,7 +316,49 @@
           "name": "hidroheno",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "H",
+          "pref": true
+        },
+        {
+          "name": "₁H",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Hydrogen",
+      "de": "Wasserstoff",
+      "es": "Hidrógeno",
+      "fr": "Hydrogène",
+      "it": "Idrogeno",
+      "ja": "水素",
+      "ko": "수소",
+      "zh-Hans": "氢",
+      "zh-Hant": "氢",
+      "pt": "Hidrogénio",
+      "ru": "Водород",
+      "tr": "Hidrojen",
+      "pl": "Wodór",
+      "nl": "Waterstof (element)",
+      "bg": "Водород",
+      "cs": "Vodík",
+      "da": "Brint",
+      "et": "Vesinik",
+      "fi": "Vety",
+      "el": "Υδρογόνο",
+      "he": "מימן",
+      "hu": "Hidrogén",
+      "lv": "Ūdeņradis",
+      "mk": "Водород",
+      "no": "Hydrogen",
+      "ro": "Hidrogen",
+      "sr": "Водоник",
+      "sk": "Vodík",
+      "sv": "Väte",
+      "tl": "Idrohino"
     }
   },
   "Q560": {
@@ -612,7 +654,49 @@
           "name": "Helyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "He",
+          "pref": true
+        },
+        {
+          "name": "₂He",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Helium",
+      "de": "Helium",
+      "es": "Helio",
+      "fr": "Hélium",
+      "it": "Elio",
+      "ja": "ヘリウム",
+      "ko": "헬륨",
+      "zh-Hans": "氦",
+      "zh-Hant": "氦",
+      "pt": "Hélio",
+      "ru": "Гелий",
+      "tr": "Helyum",
+      "pl": "Hel (pierwiastek)",
+      "nl": "Helium",
+      "bg": "Хелий",
+      "cs": "Helium",
+      "da": "Helium",
+      "et": "Heelium",
+      "fi": "Helium",
+      "el": "Ήλιο",
+      "he": "הליום",
+      "hu": "Hélium",
+      "lv": "Hēlijs",
+      "mk": "Хелиум",
+      "no": "Helium",
+      "ro": "Heliu",
+      "sr": "Хелијум",
+      "sk": "Hélium",
+      "sv": "Helium",
+      "tl": "Elyo"
     }
   },
   "Q568": {
@@ -884,7 +968,49 @@
           "name": "lityo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Li",
+          "pref": true
+        },
+        {
+          "name": "₃Li",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Lithium",
+      "de": "Lithium",
+      "es": "Litio",
+      "fr": "Lithium",
+      "it": "Litio",
+      "ja": "リチウム",
+      "ko": "리튬",
+      "zh-Hans": "锂",
+      "zh-Hant": "锂",
+      "pt": "Lítio",
+      "ru": "Литий",
+      "tr": "Lityum",
+      "pl": "Lit",
+      "nl": "Lithium (element)",
+      "bg": "Литий",
+      "cs": "Lithium",
+      "da": "Lithium",
+      "et": "Liitium",
+      "fi": "Litium",
+      "el": "Λίθιο",
+      "he": "ליתיום",
+      "hu": "Lítium",
+      "lv": "Litijs",
+      "mk": "Литиум",
+      "no": "Litium",
+      "ro": "Litiu",
+      "sr": "Литијум",
+      "sk": "Lítium",
+      "sv": "Litium",
+      "tl": "Lityo"
     }
   },
   "Q569": {
@@ -1180,7 +1306,49 @@
           "name": "berilyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Be",
+          "alias": true
+        },
+        {
+          "name": "₄Be",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Beryllium",
+      "de": "Beryllium",
+      "es": "Berilio",
+      "fr": "Béryllium",
+      "it": "Berillio",
+      "ja": "ベリリウム",
+      "ko": "베릴륨",
+      "zh-Hans": "铍",
+      "zh-Hant": "铍",
+      "pt": "Berílio",
+      "ru": "Бериллий",
+      "tr": "Berilyum",
+      "pl": "Beryl (pierwiastek)",
+      "nl": "Beryllium",
+      "bg": "Берилий",
+      "cs": "Beryllium",
+      "da": "Beryllium",
+      "et": "Berüllium",
+      "fi": "Beryllium",
+      "el": "Βηρύλλιο",
+      "he": "בריליום",
+      "hu": "Berillium",
+      "lv": "Berilijs",
+      "mk": "Берилиум",
+      "no": "Beryllium",
+      "ro": "Beriliu",
+      "sr": "Берилијум",
+      "sk": "Berýlium",
+      "sv": "Beryllium",
+      "tl": "Berilyo"
     }
   },
   "Q618": {
@@ -1532,7 +1700,45 @@
           "name": "Boron",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "B",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Boron",
+      "de": "Bor",
+      "es": "Boro",
+      "fr": "Bore",
+      "it": "Boro",
+      "ja": "ホウ素",
+      "ko": "붕소",
+      "zh-Hans": "硼",
+      "zh-Hant": "硼",
+      "pt": "Boro",
+      "ru": "Бор (элемент)",
+      "tr": "Bor",
+      "pl": "Bor",
+      "nl": "Boor (element)",
+      "bg": "Бор (елемент)",
+      "cs": "Bor (prvek)",
+      "da": "Bor (grundstof)",
+      "et": "Boor",
+      "fi": "Boori",
+      "el": "Βόριο",
+      "he": "בור (יסוד)",
+      "hu": "Bór",
+      "lv": "Bors",
+      "mk": "Бор (елемент)",
+      "no": "Bor (grunnstoff)",
+      "ro": "Bor (element)",
+      "sr": "Бор (хемијски елемент)",
+      "sk": "Bór",
+      "sv": "Bor",
+      "tl": "Boron"
     }
   },
   "Q623": {
@@ -1864,7 +2070,45 @@
           "name": "Karbon",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "C",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Carbon",
+      "de": "Kohlenstoff",
+      "es": "Carbono",
+      "fr": "Carbone",
+      "it": "Carbonio",
+      "ja": "炭素",
+      "ko": "탄소",
+      "zh-Hans": "碳",
+      "zh-Hant": "碳",
+      "pt": "Carbono",
+      "ru": "Углерод",
+      "tr": "Karbon",
+      "pl": "Węgiel (pierwiastek)",
+      "nl": "Koolstof",
+      "bg": "Въглерод",
+      "cs": "Uhlík",
+      "da": "Carbon",
+      "et": "Süsinik",
+      "fi": "Hiili",
+      "el": "Άνθρακας",
+      "he": "פחמן",
+      "hu": "Szén",
+      "lv": "Ogleklis",
+      "mk": "Јаглерод",
+      "no": "Karbon",
+      "ro": "Carbon",
+      "sr": "Угљеник",
+      "sk": "Uhlík",
+      "sv": "Kol",
+      "tl": "Karbon"
     }
   },
   "Q627": {
@@ -2208,7 +2452,45 @@
           "name": "Nitroheno",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "N",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Nitrogen",
+      "de": "Stickstoff",
+      "es": "Nitrógeno",
+      "fr": "Azote",
+      "it": "Azoto",
+      "ja": "窒素",
+      "ko": "질소",
+      "zh-Hans": "氮",
+      "zh-Hant": "氮",
+      "pt": "Azoto",
+      "ru": "Азот",
+      "tr": "Azot",
+      "pl": "Azot",
+      "nl": "Stikstof (element)",
+      "bg": "Азот",
+      "cs": "Dusík",
+      "da": "Kvælstof",
+      "et": "Lämmastik",
+      "fi": "Typpi",
+      "el": "Άζωτο",
+      "he": "חנקן",
+      "hu": "Nitrogén",
+      "lv": "Slāpeklis",
+      "mk": "Азот",
+      "no": "Nitrogen",
+      "ro": "Azot",
+      "sr": "Азот",
+      "sk": "Dusík",
+      "sv": "Kväve",
+      "tl": "Nitroheno"
     }
   },
   "Q629": {
@@ -2536,7 +2818,49 @@
           "name": "Oksiheno",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "O",
+          "pref": true
+        },
+        {
+          "name": "₈O",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Oxygen",
+      "de": "Sauerstoff",
+      "es": "Oxígeno",
+      "fr": "Oxygène",
+      "it": "Ossigeno",
+      "ja": "酸素",
+      "ko": "산소",
+      "zh-Hans": "氧",
+      "zh-Hant": "氧",
+      "pt": "Oxigénio",
+      "ru": "Кислород",
+      "tr": "Oksijen",
+      "pl": "Tlen",
+      "nl": "Zuurstof (element)",
+      "bg": "Кислород",
+      "cs": "Kyslík",
+      "da": "Ilt",
+      "et": "Hapnik",
+      "fi": "Happi",
+      "el": "Οξυγόνο",
+      "he": "חמצן",
+      "hu": "Oxigén",
+      "lv": "Skābeklis",
+      "mk": "Кислород",
+      "no": "Oksygen",
+      "ro": "Oxigen",
+      "sr": "Кисеоник",
+      "sk": "Kyslík",
+      "sv": "Syre",
+      "tl": "Oksiheno"
     }
   },
   "Q650": {
@@ -2848,7 +3172,45 @@
           "name": "plurina",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "F",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Fluorine",
+      "de": "Fluor",
+      "es": "Flúor",
+      "fr": "Fluor",
+      "it": "Fluoro",
+      "ja": "フッ素",
+      "ko": "플루오린",
+      "zh-Hans": "氟",
+      "zh-Hant": "氟",
+      "pt": "Flúor",
+      "ru": "Фтор",
+      "tr": "Flor",
+      "pl": "Fluor",
+      "nl": "Fluor (element)",
+      "bg": "Флуор",
+      "cs": "Fluor",
+      "da": "Fluor",
+      "et": "Fluor",
+      "fi": "Fluori",
+      "el": "Φθόριο",
+      "he": "פלואור",
+      "hu": "Fluor",
+      "lv": "Fluors",
+      "mk": "Флуор",
+      "no": "Fluor",
+      "ro": "Fluor",
+      "sr": "Флуор",
+      "sk": "Fluór",
+      "sv": "Fluor",
+      "tl": "Plurina"
     }
   },
   "Q654": {
@@ -3144,7 +3506,49 @@
           "name": "neon",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "₁₀Ne",
+          "alias": true
+        },
+        {
+          "name": "Ne",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Neon",
+      "de": "Neon",
+      "es": "Neón",
+      "fr": "Néon",
+      "it": "Neon",
+      "ja": "ネオン",
+      "ko": "네온",
+      "zh-Hans": "氖",
+      "zh-Hant": "氖",
+      "pt": "Néon",
+      "ru": "Неон",
+      "tr": "Neon",
+      "pl": "Neon (pierwiastek)",
+      "nl": "Neon (element)",
+      "bg": "Неон",
+      "cs": "Neon",
+      "da": "Neon",
+      "et": "Neoon",
+      "fi": "Neon",
+      "el": "Νέον",
+      "he": "ניאון",
+      "hu": "Neon",
+      "lv": "Neons",
+      "mk": "Неон",
+      "no": "Neon",
+      "ro": "Neon",
+      "sr": "Неон",
+      "sk": "Neón",
+      "sv": "Neon",
+      "tl": "Niyon"
     }
   },
   "Q658": {
@@ -3444,7 +3848,49 @@
           "name": "sodyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Na",
+          "alias": true
+        },
+        {
+          "name": "11Na",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Sodium",
+      "de": "Natrium",
+      "es": "Sodio",
+      "fr": "Sodium",
+      "it": "Sodio",
+      "ja": "ナトリウム",
+      "ko": "나트륨",
+      "zh-Hans": "钠",
+      "zh-Hant": "钠",
+      "pt": "Sódio",
+      "ru": "Натрий",
+      "tr": "Sodyum",
+      "pl": "Sód",
+      "nl": "Natrium",
+      "bg": "Натрий",
+      "cs": "Sodík",
+      "da": "Natrium",
+      "et": "Naatrium",
+      "fi": "Natrium",
+      "el": "Νάτριο",
+      "he": "נתרן",
+      "hu": "Nátrium",
+      "lv": "Nātrijs",
+      "mk": "Натриум",
+      "no": "Natrium",
+      "ro": "Sodiu",
+      "sr": "Натријум",
+      "sk": "Sodík",
+      "sv": "Natrium",
+      "tl": "Sodyo"
     }
   },
   "Q660": {
@@ -3748,7 +4194,49 @@
           "name": "magnesyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Mg",
+          "pref": true
+        },
+        {
+          "name": "₁₂Mg",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Magnesium",
+      "de": "Magnesium",
+      "es": "Magnesio",
+      "fr": "Magnésium",
+      "it": "Magnesio",
+      "ja": "マグネシウム",
+      "ko": "마그네슘",
+      "zh-Hans": "镁",
+      "zh-Hant": "镁",
+      "pt": "Magnésio",
+      "ru": "Магний",
+      "tr": "Magnezyum",
+      "pl": "Magnez",
+      "nl": "Magnesium",
+      "bg": "Магнезий",
+      "cs": "Hořčík",
+      "da": "Magnesium",
+      "et": "Magneesium",
+      "fi": "Magnesium",
+      "el": "Μαγνήσιο",
+      "he": "מגנזיום",
+      "hu": "Magnézium",
+      "lv": "Magnijs",
+      "mk": "Магнезиум",
+      "no": "Magnesium",
+      "ro": "Magneziu",
+      "sr": "Магнезијум",
+      "sk": "Horčík",
+      "sv": "Magnesium",
+      "tl": "Magnesyo"
     }
   },
   "Q663": {
@@ -4064,7 +4552,45 @@
           "name": "aluminyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Al",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Aluminium",
+      "de": "Aluminium",
+      "es": "Aluminio",
+      "fr": "Aluminium",
+      "it": "Alluminio",
+      "ja": "アルミニウム",
+      "ko": "알루미늄",
+      "zh-Hans": "铝",
+      "zh-Hant": "铝",
+      "pt": "Alumínio",
+      "ru": "Алюминий",
+      "tr": "Alüminyum",
+      "pl": "Glin",
+      "nl": "Aluminium",
+      "bg": "Алуминий",
+      "cs": "Hliník",
+      "da": "Aluminium",
+      "et": "Alumiinium",
+      "fi": "Alumiini",
+      "el": "Αργίλιο",
+      "he": "אלומיניום",
+      "hu": "Alumínium",
+      "lv": "Alumīnijs",
+      "mk": "Алуминиум",
+      "no": "Aluminium",
+      "ro": "Aluminiu",
+      "sr": "Алуминијум",
+      "sk": "Hliník",
+      "sv": "Aluminium",
+      "tl": "Aluminyo"
     }
   },
   "Q670": {
@@ -4376,7 +4902,49 @@
           "name": "silicon",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Si",
+          "alias": true
+        },
+        {
+          "name": "14Si",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Silicon",
+      "de": "Silicium",
+      "es": "Silicio",
+      "fr": "Silicium",
+      "it": "Silicio",
+      "ja": "ケイ素",
+      "ko": "규소",
+      "zh-Hans": "硅",
+      "zh-Hant": "硅",
+      "pt": "Silício",
+      "ru": "Кремний",
+      "tr": "Silisyum",
+      "pl": "Krzem",
+      "nl": "Silicium",
+      "bg": "Силиций",
+      "cs": "Křemík",
+      "da": "Silicium",
+      "et": "Räni",
+      "fi": "Pii (alkuaine)",
+      "el": "Πυρίτιο",
+      "he": "צורן",
+      "hu": "Szilícium",
+      "lv": "Silīcijs",
+      "mk": "Силициум",
+      "no": "Silisium",
+      "ro": "Siliciu",
+      "sr": "Силицијум",
+      "sk": "Kremík",
+      "sv": "Kisel",
+      "tl": "Silikon"
     }
   },
   "Q674": {
@@ -4684,7 +5252,45 @@
           "name": "posporo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "P",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Phosphorus",
+      "de": "Phosphor",
+      "es": "Fósforo",
+      "fr": "Phosphore",
+      "it": "Fosforo",
+      "ja": "リン",
+      "ko": "인",
+      "zh-Hans": "磷",
+      "zh-Hant": "磷",
+      "pt": "Fósforo",
+      "ru": "Фосфор",
+      "tr": "Fosfor",
+      "pl": "Fosfor",
+      "nl": "Fosfor",
+      "bg": "Фосфор",
+      "cs": "Fosfor",
+      "da": "Fosfor",
+      "et": "Fosfor",
+      "fi": "Fosfori",
+      "el": "Φωσφόρος",
+      "he": "זרחן",
+      "hu": "Foszfor",
+      "lv": "Fosfors",
+      "mk": "Фосфор",
+      "no": "Fosfor",
+      "ro": "Fosfor",
+      "sr": "Фосфор",
+      "sk": "Fosfor",
+      "sv": "Fosfor",
+      "tl": "Posporo (elemento)"
     }
   },
   "Q682": {
@@ -4988,7 +5594,53 @@
           "name": "asupre",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "₁₆S",
+          "alias": true
+        },
+        {
+          "name": "16S",
+          "alias": true
+        },
+        {
+          "name": "S",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Sulfur",
+      "de": "Schwefel",
+      "es": "Azufre",
+      "fr": "Soufre",
+      "it": "Zolfo",
+      "ja": "硫黄",
+      "ko": "황",
+      "zh-Hans": "硫",
+      "zh-Hant": "硫",
+      "pt": "Enxofre",
+      "ru": "Сера",
+      "tr": "Kükürt",
+      "pl": "Siarka",
+      "nl": "Zwavel",
+      "bg": "Сяра",
+      "cs": "Síra",
+      "da": "Svovl",
+      "et": "Väävel",
+      "fi": "Rikki",
+      "el": "Θείο",
+      "he": "גופרית",
+      "hu": "Kén",
+      "lv": "Sērs",
+      "mk": "Сулфур",
+      "no": "Svovel",
+      "ro": "Sulf",
+      "sr": "Сумпор",
+      "sk": "Síra",
+      "sv": "Svavel",
+      "tl": "Asupre"
     }
   },
   "Q688": {
@@ -5270,7 +5922,45 @@
           "name": "kloro",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Cl",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Chlorine",
+      "de": "Chlor",
+      "es": "Cloro",
+      "fr": "Chlore",
+      "it": "Cloro",
+      "ja": "塩素",
+      "ko": "염소 (원소)",
+      "zh-Hans": "氯",
+      "zh-Hant": "氯",
+      "pt": "Cloro",
+      "ru": "Хлор",
+      "tr": "Klor",
+      "pl": "Chlor",
+      "nl": "Chloor (element)",
+      "bg": "Хлор",
+      "cs": "Chlor",
+      "da": "Klor",
+      "et": "Kloor",
+      "fi": "Kloori",
+      "el": "Χλώριο",
+      "he": "כלור",
+      "hu": "Klór",
+      "lv": "Hlors",
+      "mk": "Хлор",
+      "no": "Klor",
+      "ro": "Clor",
+      "sr": "Хлор",
+      "sk": "Chlór",
+      "sv": "Klor",
+      "tl": "Klorina"
     }
   },
   "Q696": {
@@ -5578,7 +6268,45 @@
           "name": "Argon",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Ar",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Argon",
+      "de": "Argon",
+      "es": "Argón",
+      "fr": "Argon",
+      "it": "Argon",
+      "ja": "アルゴン",
+      "ko": "아르곤",
+      "zh-Hans": "氩",
+      "zh-Hant": "氩",
+      "pt": "Árgon",
+      "ru": "Аргон",
+      "tr": "Argon",
+      "pl": "Argon",
+      "nl": "Argon",
+      "bg": "Аргон",
+      "cs": "Argon",
+      "da": "Argon",
+      "et": "Argoon",
+      "fi": "Argon",
+      "el": "Αργό",
+      "he": "ארגון (יסוד)",
+      "hu": "Argon",
+      "lv": "Argons",
+      "mk": "Аргон",
+      "no": "Argon",
+      "ro": "Argon",
+      "sr": "Аргон",
+      "sk": "Argón",
+      "sv": "Argon",
+      "tl": "Argon"
     }
   },
   "Q703": {
@@ -5856,7 +6584,49 @@
           "name": "potasyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "19K",
+          "alias": true
+        },
+        {
+          "name": "K",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Potassium",
+      "de": "Kalium",
+      "es": "Potasio",
+      "fr": "Potassium",
+      "it": "Potassio",
+      "ja": "カリウム",
+      "ko": "칼륨",
+      "zh-Hans": "钾",
+      "zh-Hant": "钾",
+      "pt": "Potássio",
+      "ru": "Калий",
+      "tr": "Potasyum",
+      "pl": "Potas",
+      "nl": "Kalium",
+      "bg": "Калий",
+      "cs": "Draslík",
+      "da": "Kalium",
+      "et": "Kaalium",
+      "fi": "Kalium",
+      "el": "Κάλιο",
+      "he": "אשלגן",
+      "hu": "Kálium",
+      "lv": "Kālijs",
+      "mk": "Калиум",
+      "no": "Kalium",
+      "ro": "Potasiu",
+      "sr": "Калијум",
+      "sk": "Draslík",
+      "sv": "Kalium",
+      "tl": "Potasyo"
     }
   },
   "Q706": {
@@ -6264,7 +7034,45 @@
           "name": "Ca",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Ca",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Calcium",
+      "de": "Calcium",
+      "es": "Calcio",
+      "fr": "Calcium",
+      "it": "Calcio (elemento chimico)",
+      "ja": "カルシウム",
+      "ko": "칼슘",
+      "zh-Hans": "钙",
+      "zh-Hant": "钙",
+      "pt": "Cálcio",
+      "ru": "Кальций",
+      "tr": "Kalsiyum",
+      "pl": "Wapń",
+      "nl": "Calcium",
+      "bg": "Калций",
+      "cs": "Vápník",
+      "da": "Calcium",
+      "et": "Kaltsium",
+      "fi": "Kalsium",
+      "el": "Ασβέστιο",
+      "he": "סידן",
+      "hu": "Kalcium",
+      "lv": "Kalcijs",
+      "mk": "Калциум",
+      "no": "Kalsium",
+      "ro": "Calciu",
+      "sr": "Калцијум",
+      "sk": "Vápnik",
+      "sv": "Kalcium",
+      "tl": "Kalsiyo"
     }
   },
   "Q713": {
@@ -6685,6 +7493,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Scandium",
+      "de": "Scandium",
+      "es": "Escandio",
+      "fr": "Scandium",
+      "it": "Scandio",
+      "ja": "スカンジウム",
+      "ko": "스칸듐",
+      "zh-Hans": "钪",
+      "zh-Hant": "钪",
+      "pt": "Escândio",
+      "ru": "Скандий",
+      "tr": "Skandiyum",
+      "pl": "Skand",
+      "nl": "Scandium",
+      "bg": "Скандий",
+      "cs": "Skandium",
+      "da": "Scandium",
+      "et": "Skandium",
+      "fi": "Skandium",
+      "el": "Σκάνδιο",
+      "he": "סקנדיום",
+      "hu": "Szkandium",
+      "lv": "Skandijs",
+      "mk": "Скандиум",
+      "no": "Scandium",
+      "ro": "Scandiu",
+      "sr": "Скандијум",
+      "sk": "Skandium",
+      "sv": "Skandium",
+      "tl": "Eskandiyo"
     }
   },
   "Q716": {
@@ -6962,7 +7802,49 @@
           "name": "titanyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Ti",
+          "alias": true
+        },
+        {
+          "name": "22Ti",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Titanium",
+      "de": "Titan (Element)",
+      "es": "Titanio",
+      "fr": "Titane",
+      "it": "Titanio",
+      "ja": "チタン",
+      "ko": "타이타늄",
+      "zh-Hans": "钛",
+      "zh-Hant": "钛",
+      "pt": "Titânio",
+      "ru": "Титан (элемент)",
+      "tr": "Titanyum",
+      "pl": "Tytan (pierwiastek)",
+      "nl": "Titanium",
+      "bg": "Титан (елемент)",
+      "cs": "Titan (prvek)",
+      "da": "Titan (grundstof)",
+      "et": "Titaan",
+      "fi": "Titaani",
+      "el": "Τιτάνιο",
+      "he": "טיטניום",
+      "hu": "Titán (elem)",
+      "lv": "Titāns",
+      "mk": "Титан",
+      "no": "Titan (grunnstoff)",
+      "ro": "Titan",
+      "sr": "Титанијум",
+      "sk": "Titán (chemický prvok)",
+      "sv": "Titan",
+      "tl": "Titanyo"
     }
   },
   "Q722": {
@@ -7232,7 +8114,49 @@
           "name": "banadyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "V",
+          "alias": true
+        },
+        {
+          "name": "23V",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Vanadium",
+      "de": "Vanadium",
+      "es": "Vanadio",
+      "fr": "Vanadium",
+      "it": "Vanadio",
+      "ja": "バナジウム",
+      "ko": "바나듐",
+      "zh-Hans": "钒",
+      "zh-Hant": "钒",
+      "pt": "Vanádio",
+      "ru": "Ванадий",
+      "tr": "Vanadyum",
+      "pl": "Wanad",
+      "nl": "Vanadium",
+      "bg": "Ванадий",
+      "cs": "Vanad",
+      "da": "Vanadium",
+      "et": "Vanaadium",
+      "fi": "Vanadiini",
+      "el": "Βανάδιο",
+      "he": "ונדיום",
+      "hu": "Vanádium",
+      "lv": "Vanādijs",
+      "mk": "Ванадиум",
+      "no": "Vanadium",
+      "ro": "Vanadiu",
+      "sr": "Ванадијум",
+      "sk": "Vanád",
+      "sv": "Vanadin",
+      "tl": "Vanadyo"
     }
   },
   "Q725": {
@@ -7666,7 +8590,45 @@
           "name": "Cr",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Cr",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Chromium",
+      "de": "Chrom",
+      "es": "Cromo",
+      "fr": "Chrome",
+      "it": "Cromo",
+      "ja": "クロム",
+      "ko": "크로뮴",
+      "zh-Hans": "铬",
+      "zh-Hant": "铬",
+      "pt": "Cromo",
+      "ru": "Хром",
+      "tr": "Krom",
+      "pl": "Chrom",
+      "nl": "Chroom (element)",
+      "bg": "Хром",
+      "cs": "Chrom",
+      "da": "Krom",
+      "et": "Kroom",
+      "fi": "Kromi",
+      "el": "Χρώμιο",
+      "he": "כרום",
+      "hu": "Króm",
+      "lv": "Hroms",
+      "mk": "Хром",
+      "no": "Krom",
+      "ro": "Crom",
+      "sr": "Хром",
+      "sk": "Chróm",
+      "sv": "Krom",
+      "tl": "Kromo"
     }
   },
   "Q731": {
@@ -7936,7 +8898,49 @@
           "name": "mangganeso",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Mn",
+          "alias": true
+        },
+        {
+          "name": "25Mn",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Manganese",
+      "de": "Mangan",
+      "es": "Manganeso",
+      "fr": "Manganèse",
+      "it": "Manganese",
+      "ja": "マンガン",
+      "ko": "망가니즈",
+      "zh-Hans": "锰",
+      "zh-Hant": "锰",
+      "pt": "Manganês",
+      "ru": "Марганец",
+      "tr": "Manganez",
+      "pl": "Mangan",
+      "nl": "Mangaan",
+      "bg": "Манган",
+      "cs": "Mangan",
+      "da": "Mangan",
+      "et": "Mangaan",
+      "fi": "Mangaani",
+      "el": "Μαγγάνιο",
+      "he": "מנגן",
+      "hu": "Mangán",
+      "lv": "Mangāns",
+      "mk": "Манган",
+      "no": "Mangan",
+      "ro": "Mangan",
+      "sr": "Манган",
+      "sk": "Mangán",
+      "sv": "Mangan",
+      "tl": "Mangganiso"
     }
   },
   "Q677": {
@@ -8220,7 +9224,49 @@
           "name": "bakal",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Fe",
+          "alias": true
+        },
+        {
+          "name": "26Fe",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Iron",
+      "de": "Eisen",
+      "es": "Hierro",
+      "fr": "Fer",
+      "it": "Ferro",
+      "ja": "鉄",
+      "ko": "철",
+      "zh-Hans": "铁",
+      "zh-Hant": "铁",
+      "pt": "Ferro",
+      "ru": "Железо",
+      "tr": "Demir",
+      "pl": "Żelazo",
+      "nl": "IJzer (element)",
+      "bg": "Желязо",
+      "cs": "Železo",
+      "da": "Jern",
+      "et": "Raud",
+      "fi": "Rauta",
+      "el": "Σίδηρος",
+      "he": "ברזל",
+      "hu": "Vas",
+      "lv": "Dzelzs",
+      "mk": "Железо",
+      "no": "Jern",
+      "ro": "Fier",
+      "sr": "Гвожђе",
+      "sk": "Železo",
+      "sv": "Järn",
+      "tl": "Bakal"
     }
   },
   "Q740": {
@@ -8650,7 +9696,45 @@
           "name": "Co",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Co",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Cobalt",
+      "de": "Cobalt",
+      "es": "Cobalto",
+      "fr": "Cobalt",
+      "it": "Cobalto",
+      "ja": "コバルト",
+      "ko": "코발트",
+      "zh-Hans": "钴",
+      "zh-Hant": "钴",
+      "pt": "Cobalto",
+      "ru": "Кобальт",
+      "tr": "Kobalt",
+      "pl": "Kobalt",
+      "nl": "Kobalt",
+      "bg": "Кобалт",
+      "cs": "Kobalt",
+      "da": "Kobolt",
+      "et": "Koobalt",
+      "fi": "Koboltti",
+      "el": "Κοβάλτιο",
+      "he": "קובלט",
+      "hu": "Kobalt",
+      "lv": "Kobalts",
+      "mk": "Кобалт",
+      "no": "Kobolt",
+      "ro": "Cobalt",
+      "sr": "Кобалт",
+      "sk": "Kobalt",
+      "sv": "Kobolt",
+      "tl": "Kobalto"
     }
   },
   "Q744": {
@@ -8924,7 +10008,49 @@
           "name": "nickel",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Ni",
+          "alias": true
+        },
+        {
+          "name": "₂₈Ni",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Nickel",
+      "de": "Nickel",
+      "es": "Níquel",
+      "fr": "Nickel",
+      "it": "Nichel",
+      "ja": "ニッケル",
+      "ko": "니켈",
+      "zh-Hans": "镍",
+      "zh-Hant": "镍",
+      "pt": "Níquel",
+      "ru": "Никель",
+      "tr": "Nikel",
+      "pl": "Nikiel",
+      "nl": "Nikkel",
+      "bg": "Никел",
+      "cs": "Nikl",
+      "da": "Nikkel",
+      "et": "Nikkel",
+      "fi": "Nikkeli",
+      "el": "Νικέλιο",
+      "he": "ניקל",
+      "hu": "Nikkel",
+      "lv": "Niķelis",
+      "mk": "Никел",
+      "no": "Nikkel",
+      "ro": "Nichel",
+      "sr": "Никл",
+      "sk": "Nikel",
+      "sv": "Nickel",
+      "tl": "Nikel"
     }
   },
   "Q753": {
@@ -9398,7 +10524,45 @@
           "name": "Cu",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Cu",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Copper",
+      "de": "Kupfer",
+      "es": "Cobre",
+      "fr": "Cuivre",
+      "it": "Rame",
+      "ja": "銅",
+      "ko": "구리",
+      "zh-Hans": "铜",
+      "zh-Hant": "铜",
+      "pt": "Cobre",
+      "ru": "Медь",
+      "tr": "Bakır",
+      "pl": "Miedź",
+      "nl": "Koper (element)",
+      "bg": "Мед",
+      "cs": "Měď",
+      "da": "Kobber",
+      "et": "Vask",
+      "fi": "Kupari",
+      "el": "Χαλκός",
+      "he": "נחושת",
+      "hu": "Réz",
+      "lv": "Varš",
+      "mk": "Бакар",
+      "no": "Kobber",
+      "ro": "Cupru",
+      "sr": "Бакар",
+      "sk": "Meď",
+      "sv": "Koppar",
+      "tl": "Tanso (elemento)"
     }
   },
   "Q758": {
@@ -9833,6 +10997,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Zinc",
+      "de": "Zink",
+      "es": "Zinc",
+      "fr": "Zinc",
+      "it": "Zinco",
+      "ja": "亜鉛",
+      "ko": "아연",
+      "zh-Hans": "锌",
+      "zh-Hant": "锌",
+      "pt": "Zinco",
+      "ru": "Цинк",
+      "tr": "Çinko",
+      "pl": "Cynk",
+      "nl": "Zink (element)",
+      "bg": "Цинк",
+      "cs": "Zinek",
+      "da": "Zink",
+      "et": "Tsink",
+      "fi": "Sinkki",
+      "el": "Ψευδάργυρος",
+      "he": "אבץ",
+      "hu": "Cink",
+      "lv": "Cinks",
+      "mk": "Цинк",
+      "no": "Sink",
+      "ro": "Zinc",
+      "sr": "Цинк",
+      "sk": "Zinok",
+      "sv": "Zink",
+      "tl": "Zinc"
     }
   },
   "Q861": {
@@ -10247,6 +11443,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Gallium",
+      "de": "Gallium",
+      "es": "Galio",
+      "fr": "Gallium",
+      "it": "Gallio (elemento chimico)",
+      "ja": "ガリウム",
+      "ko": "갈륨",
+      "zh-Hans": "镓",
+      "zh-Hant": "镓",
+      "pt": "Gálio",
+      "ru": "Галлий",
+      "tr": "Galyum",
+      "pl": "Gal",
+      "nl": "Gallium",
+      "bg": "Галий",
+      "cs": "Gallium",
+      "da": "Gallium",
+      "et": "Gallium",
+      "fi": "Gallium",
+      "el": "Γάλλιο",
+      "he": "גליום",
+      "hu": "Gallium",
+      "lv": "Gallijs",
+      "mk": "Галиум",
+      "no": "Gallium",
+      "ro": "Galiu",
+      "sr": "Галијум",
+      "sk": "Gálium",
+      "sv": "Gallium",
+      "tl": "Galyo (elemento)"
     }
   },
   "Q867": {
@@ -10673,6 +11901,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Germanium",
+      "de": "Germanium",
+      "es": "Germanio",
+      "fr": "Germanium",
+      "it": "Germanio",
+      "ja": "ゲルマニウム",
+      "ko": "저마늄",
+      "zh-Hans": "锗",
+      "zh-Hant": "锗",
+      "pt": "Germânio",
+      "ru": "Германий",
+      "tr": "Germanyum",
+      "pl": "German",
+      "nl": "Germanium",
+      "bg": "Германий",
+      "cs": "Germanium",
+      "da": "Germanium",
+      "et": "Germaanium",
+      "fi": "Germanium",
+      "el": "Γερμάνιο",
+      "he": "גרמניום",
+      "hu": "Germánium",
+      "lv": "Germānijs",
+      "mk": "Германиум",
+      "no": "Germanium",
+      "ro": "Germaniu",
+      "sr": "Германијум",
+      "sk": "Germánium",
+      "sv": "Germanium",
+      "tl": "Hermanyo"
     }
   },
   "Q871": {
@@ -10958,7 +12218,49 @@
           "name": "arsenic",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "As",
+          "alias": true
+        },
+        {
+          "name": "33As",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Arsenic",
+      "de": "Arsen",
+      "es": "Arsénico",
+      "fr": "Arsenic",
+      "it": "Arsenico",
+      "ja": "ヒ素",
+      "ko": "비소",
+      "zh-Hans": "砷",
+      "zh-Hant": "砷",
+      "pt": "Arsênio",
+      "ru": "Мышьяк",
+      "tr": "Arsenik",
+      "pl": "Arsen",
+      "nl": "Arseen",
+      "bg": "Арсен",
+      "cs": "Arsen",
+      "da": "Arsen",
+      "et": "Arseen",
+      "fi": "Arseeni",
+      "el": "Αρσενικό (στοιχείο)",
+      "he": "ארסן",
+      "hu": "Arzén (elem)",
+      "lv": "Arsēns",
+      "mk": "Арсен",
+      "no": "Arsen",
+      "ro": "Arsen",
+      "sr": "Арсен",
+      "sk": "Arzén",
+      "sv": "Arsenik",
+      "tl": "Arseniko"
     }
   },
   "Q876": {
@@ -11232,7 +12534,49 @@
           "name": "selenio",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Se",
+          "alias": true
+        },
+        {
+          "name": "34Se",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Selenium",
+      "de": "Selen",
+      "es": "Selenio",
+      "fr": "Sélénium",
+      "it": "Selenio",
+      "ja": "セレン",
+      "ko": "셀레늄",
+      "zh-Hans": "硒",
+      "zh-Hant": "硒",
+      "pt": "Selênio",
+      "ru": "Селен",
+      "tr": "Selenyum",
+      "pl": "Selen",
+      "nl": "Seleen",
+      "bg": "Селен",
+      "cs": "Selen",
+      "da": "Selen",
+      "et": "Seleen",
+      "fi": "Seleeni",
+      "el": "Σελήνιο",
+      "he": "סלניום",
+      "hu": "Szelén",
+      "lv": "Selēns",
+      "mk": "Селен",
+      "no": "Selen",
+      "ro": "Seleniu",
+      "sr": "Селен",
+      "sk": "Selén",
+      "sv": "Selen",
+      "tl": "Silinyo"
     }
   },
   "Q879": {
@@ -11654,7 +12998,45 @@
           "name": "bromine",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Br",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Bromine",
+      "de": "Brom",
+      "es": "Bromo",
+      "fr": "Brome",
+      "it": "Bromo",
+      "ja": "臭素",
+      "ko": "브로민",
+      "zh-Hans": "溴",
+      "zh-Hant": "溴",
+      "pt": "Bromo",
+      "ru": "Бром",
+      "tr": "Brom",
+      "pl": "Brom",
+      "nl": "Broom (element)",
+      "bg": "Бром",
+      "cs": "Brom",
+      "da": "Brom",
+      "et": "Broom",
+      "fi": "Bromi",
+      "el": "Βρώμιο",
+      "he": "ברום",
+      "hu": "Bróm",
+      "lv": "Broms",
+      "mk": "Бром",
+      "no": "Brom",
+      "ro": "Brom",
+      "sr": "Бром",
+      "sk": "Bróm",
+      "sv": "Brom",
+      "tl": "Bromina"
     }
   },
   "Q888": {
@@ -12078,7 +13460,45 @@
           "name": "Kr",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Kr",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Krypton",
+      "de": "Krypton",
+      "es": "Kriptón",
+      "fr": "Krypton",
+      "it": "Kripton",
+      "ja": "クリプトン",
+      "ko": "크립톤",
+      "zh-Hans": "氪",
+      "zh-Hant": "氪",
+      "pt": "Crípton",
+      "ru": "Криптон",
+      "tr": "Kripton",
+      "pl": "Krypton",
+      "nl": "Krypton (element)",
+      "bg": "Криптон",
+      "cs": "Krypton",
+      "da": "Krypton",
+      "et": "Krüptoon",
+      "fi": "Krypton",
+      "el": "Κρυπτό",
+      "he": "קריפטון",
+      "hu": "Kripton",
+      "lv": "Kriptons",
+      "mk": "Криптон",
+      "no": "Krypton",
+      "ro": "Kripton",
+      "sr": "Криптон",
+      "sk": "Kryptón",
+      "sv": "Krypton",
+      "tl": "Kripton"
     }
   },
   "Q895": {
@@ -12318,7 +13738,49 @@
           "name": "rubidio",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Rb",
+          "alias": true
+        },
+        {
+          "name": "37Rb",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Rubidium",
+      "de": "Rubidium",
+      "es": "Rubidio",
+      "fr": "Rubidium",
+      "it": "Rubidio",
+      "ja": "ルビジウム",
+      "ko": "루비듐",
+      "zh-Hans": "铷",
+      "zh-Hant": "铷",
+      "pt": "Rubídio",
+      "ru": "Рубидий",
+      "tr": "Rubidyum",
+      "pl": "Rubid",
+      "nl": "Rubidium",
+      "bg": "Рубидий",
+      "cs": "Rubidium",
+      "da": "Rubidium",
+      "et": "Rubiidium",
+      "fi": "Rubidium",
+      "el": "Ρουβίδιο",
+      "he": "רובידיום",
+      "hu": "Rubídium",
+      "lv": "Rubīdijs",
+      "mk": "Рубидиум",
+      "no": "Rubidium",
+      "ro": "Rubidiu",
+      "sr": "Рубидијум",
+      "sk": "Rubídium",
+      "sv": "Rubidium",
+      "tl": "Rubidyo"
     }
   },
   "Q938": {
@@ -12570,7 +14032,49 @@
           "name": "strontium",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Sr",
+          "alias": true
+        },
+        {
+          "name": "38Sr",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Strontium",
+      "de": "Strontium",
+      "es": "Estroncio",
+      "fr": "Strontium",
+      "it": "Stronzio",
+      "ja": "ストロンチウム",
+      "ko": "스트론튬",
+      "zh-Hans": "锶",
+      "zh-Hant": "锶",
+      "pt": "Estrôncio",
+      "ru": "Стронций",
+      "tr": "Stronsiyum",
+      "pl": "Stront",
+      "nl": "Strontium",
+      "bg": "Стронций",
+      "cs": "Stroncium",
+      "da": "Strontium",
+      "et": "Strontsium",
+      "fi": "Strontium",
+      "el": "Στρόντιο",
+      "he": "סטרונציום",
+      "hu": "Stroncium",
+      "lv": "Stroncijs",
+      "mk": "Стронциум",
+      "no": "Strontium",
+      "ro": "Stronțiu",
+      "sr": "Стронцијум",
+      "sk": "Stroncium",
+      "sv": "Strontium",
+      "tl": "Istronsiyo"
     }
   },
   "Q941": {
@@ -12818,7 +14322,53 @@
           "name": "itrio",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Y",
+          "alias": true
+        },
+        {
+          "name": "39Y",
+          "alias": true
+        },
+        {
+          "name": "³⁹Y",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Yttrium",
+      "de": "Yttrium",
+      "es": "Itrio",
+      "fr": "Yttrium",
+      "it": "Ittrio",
+      "ja": "イットリウム",
+      "ko": "이트륨",
+      "zh-Hans": "钇",
+      "zh-Hant": "钇",
+      "pt": "Ítrio",
+      "ru": "Иттрий",
+      "tr": "İtriyum",
+      "pl": "Itr",
+      "nl": "Yttrium",
+      "bg": "Итрий",
+      "cs": "Yttrium",
+      "da": "Yttrium",
+      "et": "Ütrium",
+      "fi": "Yttrium",
+      "el": "Ύττριο",
+      "he": "איטריום",
+      "hu": "Ittrium",
+      "lv": "Itrijs",
+      "mk": "Итриум",
+      "no": "Yttrium",
+      "ro": "Ytriu",
+      "sr": "Итријум",
+      "sk": "Ytrium",
+      "sv": "Yttrium",
+      "tl": "Itriyo"
     }
   },
   "Q1038": {
@@ -13094,7 +14644,49 @@
           "name": "circonio",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "40Zr",
+          "alias": true
+        },
+        {
+          "name": "Zr",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Zirconium",
+      "de": "Zirconium",
+      "es": "Circonio",
+      "fr": "Zirconium",
+      "it": "Zirconio",
+      "ja": "ジルコニウム",
+      "ko": "지르코늄",
+      "zh-Hans": "锆",
+      "zh-Hant": "锆",
+      "pt": "Zircônio",
+      "ru": "Цирконий",
+      "tr": "Zirkonyum",
+      "pl": "Cyrkon (pierwiastek)",
+      "nl": "Zirkonium",
+      "bg": "Цирконий",
+      "cs": "Zirkonium",
+      "da": "Zirconium",
+      "et": "Tsirkoonium",
+      "fi": "Zirkonium",
+      "el": "Ζιρκόνιο",
+      "he": "זירקוניום",
+      "hu": "Cirkónium",
+      "lv": "Cirkonijs",
+      "mk": "Циркониум",
+      "no": "Zirkonium",
+      "ro": "Zirconiu",
+      "sr": "Цирконијум",
+      "sk": "Zirkónium",
+      "sv": "Zirkonium",
+      "tl": "Zirkonyo"
     }
   },
   "Q1046": {
@@ -13384,7 +14976,53 @@
           "name": "niobio",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Nb",
+          "alias": true
+        },
+        {
+          "name": "Cb",
+          "alias": true
+        },
+        {
+          "name": "41Nb",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Niobium",
+      "de": "Niob",
+      "es": "Niobio",
+      "fr": "Niobium",
+      "it": "Niobio",
+      "ja": "ニオブ",
+      "ko": "나이오븀",
+      "zh-Hans": "铌",
+      "zh-Hant": "铌",
+      "pt": "Nióbio",
+      "ru": "Ниобий",
+      "tr": "Niyobyum",
+      "pl": "Niob",
+      "nl": "Niobium",
+      "bg": "Ниобий",
+      "cs": "Niob",
+      "da": "Niobium",
+      "et": "Nioobium",
+      "fi": "Niobium",
+      "el": "Νιόβιο",
+      "he": "ניאוביום",
+      "hu": "Nióbium",
+      "lv": "Niobijs",
+      "mk": "Ниобиум",
+      "no": "Niob",
+      "ro": "Niobiu",
+      "sr": "Ниобијум",
+      "sk": "Niób",
+      "sv": "Niob",
+      "tl": "Niyobyo"
     }
   },
   "Q1053": {
@@ -13682,7 +15320,49 @@
           "name": "molybdenum",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Mo",
+          "alias": true
+        },
+        {
+          "name": "42Mo",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Molybdenum",
+      "de": "Molybdän",
+      "es": "Molibdeno",
+      "fr": "Molybdène",
+      "it": "Molibdeno",
+      "ja": "モリブデン",
+      "ko": "몰리브데넘",
+      "zh-Hans": "钼",
+      "zh-Hant": "钼",
+      "pt": "Molibdênio",
+      "ru": "Молибден",
+      "tr": "Molibden",
+      "pl": "Molibden",
+      "nl": "Molybdeen",
+      "bg": "Молибден",
+      "cs": "Molybden",
+      "da": "Molybdæn",
+      "et": "Molübdeen",
+      "fi": "Molybdeeni",
+      "el": "Μολυβδαίνιο",
+      "he": "מוליבדן",
+      "hu": "Molibdén",
+      "lv": "Molibdēns",
+      "mk": "Молибден",
+      "no": "Molybden",
+      "ro": "Molibden",
+      "sr": "Молибден",
+      "sk": "Molybdén",
+      "sv": "Molybden",
+      "tl": "Molibdeno"
     }
   },
   "Q1054": {
@@ -14006,7 +15686,49 @@
           "name": "tecnecio",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Tc",
+          "alias": true
+        },
+        {
+          "name": "43Tc",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Technetium",
+      "de": "Technetium",
+      "es": "Tecnecio",
+      "fr": "Technétium",
+      "it": "Tecnezio",
+      "ja": "テクネチウム",
+      "ko": "테크네튬",
+      "zh-Hans": "锝",
+      "zh-Hant": "锝",
+      "pt": "Tecnécio",
+      "ru": "Технеций",
+      "tr": "Teknesyum",
+      "pl": "Technet",
+      "nl": "Technetium",
+      "bg": "Технеций",
+      "cs": "Technecium",
+      "da": "Technetium",
+      "et": "Tehneetsium",
+      "fi": "Teknetium",
+      "el": "Τεχνήτιο",
+      "he": "טכנציום",
+      "hu": "Technécium",
+      "lv": "Tehnēcijs",
+      "mk": "Технециум",
+      "no": "Technetium",
+      "ro": "Technețiu",
+      "sr": "Технецијум",
+      "sk": "Technécium",
+      "sv": "Teknetium",
+      "tl": "Teknisyo"
     }
   },
   "Q1086": {
@@ -14266,7 +15988,49 @@
           "name": "rutenio",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Ru",
+          "alias": true
+        },
+        {
+          "name": "44Ru",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Ruthenium",
+      "de": "Ruthenium",
+      "es": "Rutenio",
+      "fr": "Ruthénium",
+      "it": "Rutenio",
+      "ja": "ルテニウム",
+      "ko": "루테늄",
+      "zh-Hans": "钌",
+      "zh-Hant": "钌",
+      "pt": "Rutênio",
+      "ru": "Рутений",
+      "tr": "Rutenyum",
+      "pl": "Ruten",
+      "nl": "Ruthenium",
+      "bg": "Рутений",
+      "cs": "Ruthenium",
+      "da": "Ruthenium",
+      "et": "Ruteenium",
+      "fi": "Rutenium",
+      "el": "Ρουθήνιο",
+      "he": "רותניום",
+      "hu": "Ruténium",
+      "lv": "Rutēnijs",
+      "mk": "Рутениум",
+      "no": "Ruthenium",
+      "ro": "Ruteniu",
+      "sr": "Рутенијум",
+      "sk": "Ruténium",
+      "sv": "Rutenium",
+      "tl": "Rutinyo"
     }
   },
   "Q1087": {
@@ -14508,7 +16272,49 @@
           "name": "rodio",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Rh",
+          "alias": true
+        },
+        {
+          "name": "45Rh",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Rhodium",
+      "de": "Rhodium",
+      "es": "Rodio",
+      "fr": "Rhodium",
+      "it": "Rodio",
+      "ja": "ロジウム",
+      "ko": "로듐",
+      "zh-Hans": "铑",
+      "zh-Hant": "铑",
+      "pt": "Ródio",
+      "ru": "Родий",
+      "tr": "Rodyum",
+      "pl": "Rod (pierwiastek)",
+      "nl": "Rodium",
+      "bg": "Родий",
+      "cs": "Rhodium",
+      "da": "Rhodium",
+      "et": "Roodium",
+      "fi": "Rodium",
+      "el": "Ρόδιο",
+      "he": "רודיום",
+      "hu": "Ródium",
+      "lv": "Rodijs",
+      "mk": "Родиум",
+      "no": "Rhodium",
+      "ro": "Rodiu",
+      "sr": "Родијум",
+      "sk": "Ródium",
+      "sv": "Rodium",
+      "tl": "Rodyo"
     }
   },
   "Q1089": {
@@ -14746,7 +16552,48 @@
           "name": "paladio",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Pd",
+          "alias": true
+        },
+        {
+          "name": "46Pd",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Palladium",
+      "de": "Palladium",
+      "es": "Paladio",
+      "fr": "Palladium",
+      "it": "Palladio (elemento chimico)",
+      "ja": "パラジウム",
+      "ko": "팔라듐",
+      "zh-Hans": "钯",
+      "zh-Hant": "钯",
+      "pt": "Paládio",
+      "ru": "Палладий",
+      "tr": "Paladyum",
+      "pl": "Pallad",
+      "nl": "Palladium (element)",
+      "bg": "Паладий",
+      "cs": "Palladium",
+      "da": "Palladium",
+      "et": "Pallaadium",
+      "fi": "Palladium",
+      "el": "Παλλάδιο",
+      "he": "פלדיום",
+      "hu": "Palládium",
+      "lv": "Pallādijs",
+      "mk": "Паладиум",
+      "no": "Palladium",
+      "ro": "Paladiu",
+      "sr": "Паладијум",
+      "sk": "Paládium",
+      "sv": "Palladium"
     }
   },
   "Q1090": {
@@ -15032,7 +16879,49 @@
           "name": "silver",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Ag",
+          "alias": true
+        },
+        {
+          "name": "₄₇Ag",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Silver",
+      "de": "Silber",
+      "es": "Plata",
+      "fr": "Argent",
+      "it": "Argento",
+      "ja": "銀",
+      "ko": "은",
+      "zh-Hans": "銀",
+      "zh-Hant": "銀",
+      "pt": "Prata",
+      "ru": "Серебро",
+      "tr": "Gümüş",
+      "pl": "Srebro",
+      "nl": "Zilver",
+      "bg": "Сребро",
+      "cs": "Stříbro",
+      "da": "Sølv",
+      "et": "Hõbe",
+      "fi": "Hopea",
+      "el": "Άργυρος",
+      "he": "כסף (יסוד)",
+      "hu": "Ezüst",
+      "lv": "Sudrabs",
+      "mk": "Сребро",
+      "no": "Sølv",
+      "ro": "Argint",
+      "sr": "Сребро",
+      "sk": "Striebro",
+      "sv": "Silver",
+      "tl": "Pilak"
     }
   },
   "Q1091": {
@@ -15441,6 +17330,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cadmium",
+      "de": "Cadmium",
+      "es": "Cadmio",
+      "fr": "Cadmium",
+      "it": "Cadmio",
+      "ja": "カドミウム",
+      "ko": "카드뮴",
+      "zh-Hans": "镉",
+      "zh-Hant": "镉",
+      "pt": "Cádmio",
+      "ru": "Кадмий",
+      "tr": "Kadmiyum",
+      "pl": "Kadm",
+      "nl": "Cadmium",
+      "bg": "Кадмий",
+      "cs": "Kadmium",
+      "da": "Cadmium",
+      "et": "Kaadmium",
+      "fi": "Kadmium",
+      "el": "Κάδμιο",
+      "he": "קדמיום",
+      "hu": "Kadmium",
+      "lv": "Kadmijs",
+      "mk": "Кадмиум",
+      "no": "Kadmium",
+      "ro": "Cadmiu",
+      "sr": "Кадмијум",
+      "sk": "Kadmium",
+      "sv": "Kadmium",
+      "tl": "Kadmiyo"
     }
   },
   "Q1094": {
@@ -15838,7 +17759,53 @@
           "name": "In",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "INE 06PB",
+          "alias": true
+        },
+        {
+          "name": "In",
+          "alias": true
+        },
+        {
+          "name": "INE 07PB",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Indium",
+      "de": "Indium",
+      "es": "Indio (elemento)",
+      "fr": "Indium",
+      "it": "Indio",
+      "ja": "インジウム",
+      "ko": "인듐",
+      "zh-Hans": "铟",
+      "zh-Hant": "铟",
+      "pt": "Índio (elemento químico)",
+      "ru": "Индий",
+      "tr": "İndiyum",
+      "pl": "Ind",
+      "nl": "Indium",
+      "bg": "Индий",
+      "cs": "Indium",
+      "da": "Indium",
+      "et": "Indium",
+      "fi": "Indium",
+      "el": "Ίνδιο",
+      "he": "אינדיום",
+      "hu": "Indium",
+      "lv": "Indijs",
+      "mk": "Индиум",
+      "no": "Indium",
+      "ro": "Indiu",
+      "sr": "Индијум",
+      "sk": "Indium",
+      "sv": "Indium",
+      "tl": "Indiyo (elemento)"
     }
   },
   "Q1096": {
@@ -16092,7 +18059,45 @@
           "name": "tin",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Sn",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Tin",
+      "de": "Zinn",
+      "es": "Estaño",
+      "fr": "Étain",
+      "it": "Stagno (elemento chimico)",
+      "ja": "スズ",
+      "ko": "주석 (원소)",
+      "zh-Hans": "锡",
+      "zh-Hant": "锡",
+      "pt": "Estanho",
+      "ru": "Олово",
+      "tr": "Kalay",
+      "pl": "Cyna",
+      "nl": "Tin (element)",
+      "bg": "Калай",
+      "cs": "Cín",
+      "da": "Tin",
+      "et": "Tina",
+      "fi": "Tina",
+      "el": "Κασσίτερος",
+      "he": "בדיל",
+      "hu": "Ón",
+      "lv": "Alva",
+      "mk": "Калај",
+      "no": "Tinn (grunnstoff)",
+      "ro": "Staniu",
+      "sr": "Калај",
+      "sk": "Cín",
+      "sv": "Tenn",
+      "tl": "Lata"
     }
   },
   "Q1099": {
@@ -16520,7 +18525,45 @@
           "name": "Sb",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Sb",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Antimony",
+      "de": "Antimon",
+      "es": "Antimonio",
+      "fr": "Antimoine",
+      "it": "Antimonio",
+      "ja": "アンチモン",
+      "ko": "안티모니",
+      "zh-Hans": "锑",
+      "zh-Hant": "锑",
+      "pt": "Antimônio",
+      "ru": "Сурьма",
+      "tr": "Antimon",
+      "pl": "Antymon",
+      "nl": "Antimoon",
+      "bg": "Антимон",
+      "cs": "Antimon",
+      "da": "Antimon",
+      "et": "Antimon",
+      "fi": "Antimoni",
+      "el": "Αντιμόνιο",
+      "he": "אנטימון",
+      "hu": "Antimon",
+      "lv": "Antimons",
+      "mk": "Антимон",
+      "no": "Antimon",
+      "ro": "Stibiu",
+      "sr": "Антимон",
+      "sk": "Antimón",
+      "sv": "Antimon",
+      "tl": "Antimonyo"
     }
   },
   "Q1100": {
@@ -16770,7 +18813,49 @@
           "name": "teluryo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Te",
+          "alias": true
+        },
+        {
+          "name": "52Te",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Tellurium",
+      "de": "Tellur",
+      "es": "Telurio",
+      "fr": "Tellure",
+      "it": "Tellurio",
+      "ja": "テルル",
+      "ko": "텔루륨",
+      "zh-Hans": "碲",
+      "zh-Hant": "碲",
+      "pt": "Telúrio",
+      "ru": "Теллур",
+      "tr": "Tellür",
+      "pl": "Tellur",
+      "nl": "Telluur",
+      "bg": "Телур",
+      "cs": "Tellur",
+      "da": "Tellur",
+      "et": "Telluur",
+      "fi": "Telluuri",
+      "el": "Τελλούριο",
+      "he": "טלור",
+      "hu": "Tellúr",
+      "lv": "Telūrs",
+      "mk": "Телур",
+      "no": "Tellur",
+      "ro": "Telur",
+      "sr": "Телур",
+      "sk": "Telúr",
+      "sv": "Tellur",
+      "tl": "Teluryo"
     }
   },
   "Q1103": {
@@ -17072,7 +19157,53 @@
           "name": "yodo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "I",
+          "alias": true
+        },
+        {
+          "name": "₅₃I",
+          "alias": true
+        },
+        {
+          "name": "53I",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Iodine",
+      "de": "Iod",
+      "es": "Yodo",
+      "fr": "Iode",
+      "it": "Iodio",
+      "ja": "ヨウ素",
+      "ko": "아이오딘",
+      "zh-Hans": "碘",
+      "zh-Hant": "碘",
+      "pt": "Iodo",
+      "ru": "Иод",
+      "tr": "İyot",
+      "pl": "Jod",
+      "nl": "Jood (element)",
+      "bg": "Йод",
+      "cs": "Jod",
+      "da": "Jod",
+      "et": "Jood",
+      "fi": "Jodi",
+      "el": "Ιώδιο",
+      "he": "יוד",
+      "hu": "Jód",
+      "lv": "Jods",
+      "mk": "Јод",
+      "no": "Jod",
+      "ro": "Iod",
+      "sr": "Јод",
+      "sk": "Jód",
+      "sv": "Jod",
+      "tl": "Yodo"
     }
   },
   "Q1106": {
@@ -17312,7 +19443,49 @@
           "name": "henon",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Xe",
+          "alias": true
+        },
+        {
+          "name": "54Xe",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Xenon",
+      "de": "Xenon",
+      "es": "Xenón",
+      "fr": "Xénon",
+      "it": "Xenon",
+      "ja": "キセノン",
+      "ko": "제논 (원소)",
+      "zh-Hans": "氙",
+      "zh-Hant": "氙",
+      "pt": "Xenônio",
+      "ru": "Ксенон",
+      "tr": "Ksenon",
+      "pl": "Ksenon",
+      "nl": "Xenon",
+      "bg": "Ксенон",
+      "cs": "Xenon",
+      "da": "Xenon",
+      "et": "Ksenoon",
+      "fi": "Ksenon",
+      "el": "Ξένο",
+      "he": "קסנון",
+      "hu": "Xenon",
+      "lv": "Ksenons",
+      "mk": "Ксенон",
+      "no": "Xenon",
+      "ro": "Xenon",
+      "sr": "Ксенон",
+      "sk": "Xenón",
+      "sv": "Xenon",
+      "tl": "Zinon"
     }
   },
   "Q1108": {
@@ -17730,7 +19903,45 @@
           "name": "Cs",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Cs",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Caesium",
+      "de": "Caesium",
+      "es": "Cesio",
+      "fr": "Césium",
+      "it": "Cesio",
+      "ja": "セシウム",
+      "ko": "세슘",
+      "zh-Hans": "铯",
+      "zh-Hant": "铯",
+      "pt": "Césio",
+      "ru": "Цезий",
+      "tr": "Sezyum",
+      "pl": "Cez",
+      "nl": "Cesium",
+      "bg": "Цезий",
+      "cs": "Cesium",
+      "da": "Cæsium",
+      "et": "Tseesium",
+      "fi": "Cesium",
+      "el": "Καίσιο",
+      "he": "צסיום",
+      "hu": "Cézium",
+      "lv": "Cēzijs",
+      "mk": "Цезиум",
+      "no": "Cesium",
+      "ro": "Cesiu",
+      "sr": "Цезијум",
+      "sk": "Cézium",
+      "sv": "Cesium",
+      "tl": "Sesyo"
     }
   },
   "Q1112": {
@@ -18115,6 +20326,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Barium",
+      "de": "Barium",
+      "es": "Bario",
+      "fr": "Baryum",
+      "it": "Bario",
+      "ja": "バリウム",
+      "ko": "바륨",
+      "zh-Hans": "钡",
+      "zh-Hant": "钡",
+      "pt": "Bário",
+      "ru": "Барий",
+      "tr": "Baryum",
+      "pl": "Bar (pierwiastek)",
+      "nl": "Barium",
+      "bg": "Барий",
+      "cs": "Baryum",
+      "da": "Barium",
+      "et": "Baarium",
+      "fi": "Barium",
+      "el": "Βάριο",
+      "he": "בריום",
+      "hu": "Bárium",
+      "lv": "Bārijs",
+      "mk": "Бариум",
+      "no": "Barium",
+      "ro": "Bariu",
+      "sr": "Баријум",
+      "sk": "Bárium",
+      "sv": "Barium",
+      "tl": "Baryo (elemento)"
     }
   },
   "Q1801": {
@@ -18537,6 +20780,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lanthanum",
+      "de": "Lanthan",
+      "es": "Lantano",
+      "fr": "Lanthane",
+      "it": "Lantanio",
+      "ja": "ランタン",
+      "ko": "란타넘",
+      "zh-Hans": "镧",
+      "zh-Hant": "镧",
+      "pt": "Lantânio",
+      "ru": "Лантан",
+      "tr": "Lantan",
+      "pl": "Lantan",
+      "nl": "Lanthaan",
+      "bg": "Лантан",
+      "cs": "Lanthan",
+      "da": "Lanthan",
+      "et": "Lantaan",
+      "fi": "Lantaani",
+      "el": "Λανθάνιο",
+      "he": "לנתן",
+      "hu": "Lantán",
+      "lv": "Lantāns",
+      "mk": "Лантан",
+      "no": "Lantan",
+      "ro": "Lantan",
+      "sr": "Лантан",
+      "sk": "Lantán",
+      "sv": "Lantan",
+      "tl": "Lantano"
     }
   },
   "Q1385": {
@@ -18945,6 +21220,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cerium",
+      "de": "Cer",
+      "es": "Cerio",
+      "fr": "Cérium",
+      "it": "Cerio",
+      "ja": "セリウム",
+      "ko": "세륨",
+      "zh-Hans": "铈",
+      "zh-Hant": "铈",
+      "pt": "Cério",
+      "ru": "Церий",
+      "tr": "Seryum",
+      "pl": "Cer",
+      "nl": "Cerium",
+      "bg": "Церий",
+      "cs": "Cer",
+      "da": "Cerium",
+      "et": "Tseerium",
+      "fi": "Cerium",
+      "el": "Δημήτριο",
+      "he": "צריום",
+      "hu": "Cérium",
+      "lv": "Cērijs",
+      "mk": "Цериум",
+      "no": "Cerium",
+      "ro": "Ceriu",
+      "sr": "Церијум",
+      "sk": "Cér",
+      "sv": "Cerium",
+      "tl": "Siryo (elemento)"
     }
   },
   "Q1386": {
@@ -19174,7 +21481,49 @@
           "name": "praseodimyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Pr",
+          "alias": true
+        },
+        {
+          "name": "59Pr",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Praseodymium",
+      "de": "Praseodym",
+      "es": "Praseodimio",
+      "fr": "Praséodyme",
+      "it": "Praseodimio",
+      "ja": "プラセオジム",
+      "ko": "프라세오디뮴",
+      "zh-Hans": "镨",
+      "zh-Hant": "镨",
+      "pt": "Praseodímio",
+      "ru": "Празеодим",
+      "tr": "Praseodim",
+      "pl": "Prazeodym",
+      "nl": "Praseodymium",
+      "bg": "Празеодим",
+      "cs": "Praseodym",
+      "da": "Praseodym",
+      "et": "Praseodüüm",
+      "fi": "Praseodyymi",
+      "el": "Πρασεοδύμιο",
+      "he": "פרסאודימיום",
+      "hu": "Prazeodímium",
+      "lv": "Prazeodīms",
+      "mk": "Празеодиум",
+      "no": "Praseodym",
+      "ro": "Praseodim",
+      "sr": "Празеодијум",
+      "sk": "Prazeodým",
+      "sv": "Praseodym",
+      "tl": "Presidimyo"
     }
   },
   "Q1388": {
@@ -19406,7 +21755,49 @@
           "name": "neodimyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Nd",
+          "alias": true
+        },
+        {
+          "name": "60Nd",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Neodymium",
+      "de": "Neodym",
+      "es": "Neodimio",
+      "fr": "Néodyme",
+      "it": "Neodimio",
+      "ja": "ネオジム",
+      "ko": "네오디뮴",
+      "zh-Hans": "钕",
+      "zh-Hant": "钕",
+      "pt": "Neodímio",
+      "ru": "Неодим",
+      "tr": "Neodimyum",
+      "pl": "Neodym",
+      "nl": "Neodymium",
+      "bg": "Неодим",
+      "cs": "Neodym",
+      "da": "Neodym",
+      "et": "Neodüüm",
+      "fi": "Neodyymi",
+      "el": "Νεοδύμιο",
+      "he": "נאודימיום",
+      "hu": "Neodímium",
+      "lv": "Neodīms",
+      "mk": "Неодиум",
+      "no": "Neodym",
+      "ro": "Neodim",
+      "sr": "Неодијум",
+      "sk": "Neodým",
+      "sv": "Neodym",
+      "tl": "Niyodimyo"
     }
   },
   "Q1809": {
@@ -19807,6 +22198,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Promethium",
+      "de": "Promethium",
+      "es": "Prometio",
+      "fr": "Prométhium",
+      "it": "Promezio",
+      "ja": "プロメチウム",
+      "ko": "프로메튬",
+      "zh-Hans": "钷",
+      "zh-Hant": "钷",
+      "pt": "Promécio",
+      "ru": "Прометий",
+      "tr": "Prometyum",
+      "pl": "Promet",
+      "nl": "Promethium",
+      "bg": "Прометий",
+      "cs": "Promethium",
+      "da": "Promethium",
+      "et": "Promeetium",
+      "fi": "Prometium",
+      "el": "Προμήθειο",
+      "he": "פרומתיום",
+      "hu": "Prométium",
+      "lv": "Prometijs",
+      "mk": "Прометиум",
+      "no": "Promethium",
+      "ro": "Promețiu",
+      "sr": "Прометијум",
+      "sk": "Prométium",
+      "sv": "Prometium",
+      "tl": "Promityo"
     }
   },
   "Q1819": {
@@ -20030,7 +22453,49 @@
           "name": "samaryo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Sm",
+          "alias": true
+        },
+        {
+          "name": "62Sm",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Samarium",
+      "de": "Samarium",
+      "es": "Samario",
+      "fr": "Samarium",
+      "it": "Samario",
+      "ja": "サマリウム",
+      "ko": "사마륨",
+      "zh-Hans": "钐",
+      "zh-Hant": "钐",
+      "pt": "Samário",
+      "ru": "Самарий",
+      "tr": "Samaryum",
+      "pl": "Samar",
+      "nl": "Samarium",
+      "bg": "Самарий",
+      "cs": "Samarium",
+      "da": "Samarium",
+      "et": "Samaarium",
+      "fi": "Samarium",
+      "el": "Σαμάριο",
+      "he": "סמריום",
+      "hu": "Szamárium",
+      "lv": "Samārijs",
+      "mk": "Самариум",
+      "no": "Samarium",
+      "ro": "Samariu",
+      "sr": "Самаријум",
+      "sk": "Samárium",
+      "sv": "Samarium",
+      "tl": "Samaryo"
     }
   },
   "Q1396": {
@@ -20405,6 +22870,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Europium",
+      "de": "Europium",
+      "es": "Europio",
+      "fr": "Europium",
+      "it": "Europio",
+      "ja": "ユウロピウム",
+      "ko": "유로퓸",
+      "zh-Hans": "铕",
+      "zh-Hant": "铕",
+      "pt": "Európio",
+      "ru": "Европий",
+      "tr": "Evropiyum",
+      "pl": "Europ",
+      "nl": "Europium",
+      "bg": "Европий",
+      "cs": "Europium",
+      "da": "Europium",
+      "et": "Euroopium",
+      "fi": "Europium",
+      "el": "Ευρώπιο",
+      "he": "אירופיום",
+      "hu": "Európium",
+      "lv": "Eiropijs",
+      "mk": "Европиум",
+      "no": "Europium",
+      "ro": "Europiu",
+      "sr": "Европијум",
+      "sk": "Európium",
+      "sv": "Europium",
+      "tl": "Yuropyo"
     }
   },
   "Q1832": {
@@ -20793,6 +23290,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Gadolinium",
+      "de": "Gadolinium",
+      "es": "Gadolinio",
+      "fr": "Gadolinium",
+      "it": "Gadolinio",
+      "ja": "ガドリニウム",
+      "ko": "가돌리늄",
+      "zh-Hans": "钆",
+      "zh-Hant": "钆",
+      "pt": "Gadolínio",
+      "ru": "Гадолиний",
+      "tr": "Gadolinyum",
+      "pl": "Gadolin",
+      "nl": "Gadolinium",
+      "bg": "Гадолиний",
+      "cs": "Gadolinium",
+      "da": "Gadolinium",
+      "et": "Gadoliinium",
+      "fi": "Gadolinium",
+      "el": "Γαδολίνιο",
+      "he": "גדוליניום",
+      "hu": "Gadolínium",
+      "lv": "Gadolīnijs",
+      "mk": "Гадолиниум",
+      "no": "Gadolinium",
+      "ro": "Gadoliniu",
+      "sr": "Гадолинијум",
+      "sk": "Gadolínium",
+      "sv": "Gadolinium",
+      "tl": "Gadolinyo"
     }
   },
   "Q1838": {
@@ -21164,7 +23693,49 @@
           "name": "Terbiyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Tb",
+          "alias": true
+        },
+        {
+          "name": "₆₅Tb",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Terbium",
+      "de": "Terbium",
+      "es": "Terbio",
+      "fr": "Terbium",
+      "it": "Terbio",
+      "ja": "テルビウム",
+      "ko": "터븀",
+      "zh-Hans": "铽",
+      "zh-Hant": "铽",
+      "pt": "Térbio",
+      "ru": "Тербий",
+      "tr": "Terbiyum",
+      "pl": "Terb",
+      "nl": "Terbium",
+      "bg": "Тербий",
+      "cs": "Terbium",
+      "da": "Terbium",
+      "et": "Terbium",
+      "fi": "Terbium",
+      "el": "Τέρβιο",
+      "he": "טרביום",
+      "hu": "Terbium",
+      "lv": "Terbijs",
+      "mk": "Тербиум",
+      "no": "Terbium",
+      "ro": "Terbiu",
+      "sr": "Тербијум",
+      "sk": "Terbium",
+      "sv": "Terbium",
+      "tl": "Terbiyo"
     }
   },
   "Q1843": {
@@ -21533,6 +24104,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Dysprosium",
+      "de": "Dysprosium",
+      "es": "Disprosio",
+      "fr": "Dysprosium",
+      "it": "Disprosio",
+      "ja": "ジスプロシウム",
+      "ko": "디스프로슘",
+      "zh-Hans": "镝",
+      "zh-Hant": "镝",
+      "pt": "Disprósio",
+      "ru": "Диспрозий",
+      "tr": "Disprozyum",
+      "pl": "Dysproz",
+      "nl": "Dysprosium",
+      "bg": "Диспросий",
+      "cs": "Dysprosium",
+      "da": "Dysprosium",
+      "et": "Düsproosium",
+      "fi": "Dysprosium",
+      "el": "Δυσπρόσιο",
+      "he": "דיספרוסיום",
+      "hu": "Diszprózium",
+      "lv": "Disprozijs",
+      "mk": "Диспрозиум",
+      "no": "Dysprosium",
+      "ro": "Disprosiu",
+      "sr": "Диспрозијум",
+      "sk": "Dysprózium",
+      "sv": "Dysprosium"
     }
   },
   "Q1846": {
@@ -21822,7 +24424,44 @@
           "name": "Holmiyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Ho",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Holmium",
+      "de": "Holmium",
+      "es": "Holmio",
+      "fr": "Holmium",
+      "it": "Olmio",
+      "ja": "ホルミウム",
+      "ko": "홀뮴",
+      "zh-Hans": "钬",
+      "zh-Hant": "钬",
+      "pt": "Hólmio",
+      "ru": "Гольмий",
+      "tr": "Holmiyum",
+      "pl": "Holm (pierwiastek)",
+      "nl": "Holmium",
+      "bg": "Холмий",
+      "cs": "Holmium",
+      "da": "Holmium",
+      "et": "Holmium",
+      "fi": "Holmium",
+      "el": "Όλμιο",
+      "he": "הולמיום",
+      "hu": "Holmium",
+      "lv": "Holmijs",
+      "mk": "Холмиум",
+      "no": "Holmium",
+      "ro": "Holmiu",
+      "sr": "Холмијум",
+      "sk": "Holmium",
+      "sv": "Holmium"
     }
   },
   "Q1849": {
@@ -22068,7 +24707,49 @@
           "name": "erbiyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Er",
+          "alias": true
+        },
+        {
+          "name": "68Er",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Erbium",
+      "de": "Erbium",
+      "es": "Erbio",
+      "fr": "Erbium",
+      "it": "Erbio",
+      "ja": "エルビウム",
+      "ko": "어븀",
+      "zh-Hans": "铒",
+      "zh-Hant": "铒",
+      "pt": "Érbio",
+      "ru": "Эрбий",
+      "tr": "Erbiyum",
+      "pl": "Erb",
+      "nl": "Erbium",
+      "bg": "Ербий",
+      "cs": "Erbium",
+      "da": "Erbium",
+      "et": "Erbium",
+      "fi": "Erbium",
+      "el": "Έρβιο",
+      "he": "ארביום",
+      "hu": "Erbium",
+      "lv": "Erbijs",
+      "mk": "Ербиум",
+      "no": "Erbium",
+      "ro": "Erbiu",
+      "sr": "Ербијум",
+      "sk": "Erbium",
+      "sv": "Erbium",
+      "tl": "Erbiyo"
     }
   },
   "Q1853": {
@@ -22304,7 +24985,48 @@
           "name": "tulyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Tm",
+          "alias": true
+        },
+        {
+          "name": "69Tm",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Thulium",
+      "de": "Thulium",
+      "es": "Tulio",
+      "fr": "Thulium",
+      "it": "Tulio",
+      "ja": "ツリウム",
+      "ko": "툴륨",
+      "zh-Hans": "铥",
+      "zh-Hant": "铥",
+      "pt": "Túlio",
+      "ru": "Тулий",
+      "tr": "Tulyum",
+      "pl": "Tul",
+      "nl": "Thulium",
+      "bg": "Тулий",
+      "cs": "Thulium",
+      "da": "Thulium",
+      "et": "Tuulium",
+      "fi": "Tulium",
+      "el": "Θούλιο",
+      "he": "תוליום",
+      "hu": "Túlium",
+      "lv": "Tūlijs",
+      "mk": "Тулиум",
+      "no": "Thulium",
+      "ro": "Tuliu",
+      "sr": "Тулијум",
+      "sk": "Túlium",
+      "sv": "Tulium"
     }
   },
   "Q1855": {
@@ -22710,7 +25432,49 @@
           "name": "Yb",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Yb",
+          "alias": true
+        },
+        {
+          "name": "₇₀Yb",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Ytterbium",
+      "de": "Ytterbium",
+      "es": "Iterbio",
+      "fr": "Ytterbium",
+      "it": "Itterbio",
+      "ja": "イッテルビウム",
+      "ko": "이터븀",
+      "zh-Hans": "镱",
+      "zh-Hant": "镱",
+      "pt": "Itérbio",
+      "ru": "Иттербий",
+      "tr": "İterbiyum",
+      "pl": "Iterb",
+      "nl": "Ytterbium",
+      "bg": "Итербий",
+      "cs": "Ytterbium",
+      "da": "Ytterbium",
+      "et": "Üterbium",
+      "fi": "Ytterbium",
+      "el": "Υττέρβιο",
+      "he": "איטרביום",
+      "hu": "Itterbium",
+      "lv": "Iterbijs",
+      "mk": "Итербиум",
+      "no": "Ytterbium",
+      "ro": "Yterbiu",
+      "sr": "Итербијум",
+      "sk": "Yterbium",
+      "sv": "Ytterbium",
+      "tl": "Iterbiyo"
     }
   },
   "Q1857": {
@@ -22962,7 +25726,48 @@
           "name": "lutesyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Lu",
+          "alias": true
+        },
+        {
+          "name": "71Lu",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Lutetium",
+      "de": "Lutetium",
+      "es": "Lutecio",
+      "fr": "Lutécium",
+      "it": "Lutezio",
+      "ja": "ルテチウム",
+      "ko": "루테튬",
+      "zh-Hans": "镥",
+      "zh-Hant": "镥",
+      "pt": "Lutécio",
+      "ru": "Лютеций",
+      "tr": "Lutesyum",
+      "pl": "Lutet",
+      "nl": "Lutetium",
+      "bg": "Лутеций",
+      "cs": "Lutecium",
+      "da": "Lutetium",
+      "et": "Luteetsium",
+      "fi": "Lutetium",
+      "el": "Λουτήτιο",
+      "he": "לוטציום",
+      "hu": "Lutécium",
+      "lv": "Lutēcijs",
+      "mk": "Лутециум",
+      "no": "Lutetium",
+      "ro": "Lutețiu",
+      "sr": "Лутецијум",
+      "sk": "Lutécium",
+      "sv": "Lutetium"
     }
   },
   "Q1119": {
@@ -23212,7 +26017,49 @@
           "name": "hapniyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Hf",
+          "alias": true
+        },
+        {
+          "name": "72Hf",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Hafnium",
+      "de": "Hafnium",
+      "es": "Hafnio",
+      "fr": "Hafnium",
+      "it": "Afnio",
+      "ja": "ハフニウム",
+      "ko": "하프늄",
+      "zh-Hans": "铪",
+      "zh-Hant": "铪",
+      "pt": "Háfnio",
+      "ru": "Гафний",
+      "tr": "Hafniyum",
+      "pl": "Hafn",
+      "nl": "Hafnium",
+      "bg": "Хафний",
+      "cs": "Hafnium",
+      "da": "Hafnium",
+      "et": "Hafnium",
+      "fi": "Hafnium",
+      "el": "Άφνιο",
+      "he": "הפניום",
+      "hu": "Hafnium",
+      "lv": "Hafnijs",
+      "mk": "Хафниум",
+      "no": "Hafnium",
+      "ro": "Hafniu",
+      "sr": "Хафнијум",
+      "sk": "Hafnium",
+      "sv": "Hafnium",
+      "tl": "Hafniyo"
     }
   },
   "Q1123": {
@@ -23635,6 +26482,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Tantalum",
+      "de": "Tantal",
+      "es": "Tántalo (elemento)",
+      "fr": "Tantale (chimie)",
+      "it": "Tantalio",
+      "ja": "タンタル",
+      "ko": "탄탈럼",
+      "zh-Hans": "钽",
+      "zh-Hant": "钽",
+      "pt": "Tântalo (elemento químico)",
+      "ru": "Тантал (элемент)",
+      "tr": "Tantal",
+      "pl": "Tantal (pierwiastek)",
+      "nl": "Tantaal",
+      "bg": "Тантал (елемент)",
+      "cs": "Tantal",
+      "da": "Tantal",
+      "et": "Tantaal",
+      "fi": "Tantaali",
+      "el": "Ταντάλιο",
+      "he": "טנטלום",
+      "hu": "Tantál",
+      "lv": "Tantals",
+      "mk": "Тантал",
+      "no": "Tantal",
+      "ro": "Tantal",
+      "sr": "Тантал",
+      "sk": "Tantal",
+      "sv": "Tantal",
+      "tl": "Tantalo"
     }
   },
   "Q743": {
@@ -23946,7 +26825,45 @@
           "name": "Tungsten",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "W",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Tungsten",
+      "de": "Wolfram",
+      "es": "Wolframio",
+      "fr": "Tungstène",
+      "it": "Tungsteno",
+      "ja": "タングステン",
+      "ko": "텅스텐",
+      "zh-Hans": "钨",
+      "zh-Hant": "钨",
+      "pt": "Tungstênio",
+      "ru": "Вольфрам",
+      "tr": "Tungsten",
+      "pl": "Wolfram",
+      "nl": "Wolfraam",
+      "bg": "Волфрам",
+      "cs": "Wolfram",
+      "da": "Wolfram",
+      "et": "Volfram",
+      "fi": "Volframi",
+      "el": "Βολφράμιο",
+      "he": "טונגסטן",
+      "hu": "Volfrám",
+      "lv": "Volframs",
+      "mk": "Волфрам",
+      "no": "Wolfram",
+      "ro": "Wolfram",
+      "sr": "Волфрам",
+      "sk": "Volfrám",
+      "sv": "Volfram",
+      "tl": "Olframyo"
     }
   },
   "Q737": {
@@ -24194,7 +27111,49 @@
           "name": "renyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Re",
+          "alias": true
+        },
+        {
+          "name": "75Re",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Rhenium",
+      "de": "Rhenium",
+      "es": "Renio",
+      "fr": "Rhénium",
+      "it": "Renio",
+      "ja": "レニウム",
+      "ko": "레늄",
+      "zh-Hans": "铼",
+      "zh-Hant": "铼",
+      "pt": "Rênio",
+      "ru": "Рений",
+      "tr": "Renyum",
+      "pl": "Ren (pierwiastek)",
+      "nl": "Renium",
+      "bg": "Рений",
+      "cs": "Rhenium",
+      "da": "Rhenium",
+      "et": "Reenium",
+      "fi": "Renium",
+      "el": "Ρήνιο",
+      "he": "רניום",
+      "hu": "Rénium",
+      "lv": "Rēnijs",
+      "mk": "Рениум",
+      "no": "Rhenium",
+      "ro": "Reniu",
+      "sr": "Ренијум",
+      "sk": "Rénium",
+      "sv": "Rhenium",
+      "tl": "Renyo"
     }
   },
   "Q751": {
@@ -24452,7 +27411,49 @@
           "name": "osmiyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Os",
+          "alias": true
+        },
+        {
+          "name": "76Os",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Osmium",
+      "de": "Osmium",
+      "es": "Osmio",
+      "fr": "Osmium",
+      "it": "Osmio",
+      "ja": "オスミウム",
+      "ko": "오스뮴",
+      "zh-Hans": "锇",
+      "zh-Hant": "锇",
+      "pt": "Ósmio",
+      "ru": "Осмий",
+      "tr": "Osmiyum",
+      "pl": "Osm",
+      "nl": "Osmium",
+      "bg": "Осмий",
+      "cs": "Osmium",
+      "da": "Osmium",
+      "et": "Osmium",
+      "fi": "Osmium",
+      "el": "Όσμιο",
+      "he": "אוסמיום",
+      "hu": "Ozmium",
+      "lv": "Osmijs",
+      "mk": "Осмиум",
+      "no": "Osmium",
+      "ro": "Osmiu",
+      "sr": "Осмијум",
+      "sk": "Osmium",
+      "sv": "Osmium",
+      "tl": "Osmiyo"
     }
   },
   "Q877": {
@@ -24771,6 +27772,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Iridium",
+      "de": "Iridium",
+      "es": "Iridio",
+      "fr": "Iridium",
+      "it": "Iridio",
+      "ja": "イリジウム",
+      "ko": "이리듐",
+      "zh-Hans": "铱",
+      "zh-Hant": "铱",
+      "pt": "Irídio",
+      "ru": "Иридий",
+      "tr": "İridyum",
+      "pl": "Iryd",
+      "nl": "Iridium (element)",
+      "bg": "Иридий",
+      "cs": "Iridium",
+      "da": "Iridium",
+      "et": "Iriidium",
+      "fi": "Iridium",
+      "el": "Ιρίδιο",
+      "he": "אירידיום",
+      "hu": "Irídium",
+      "lv": "Irīdijs",
+      "mk": "Иридиум",
+      "no": "Iridium",
+      "ro": "Iridiu",
+      "sr": "Иридијум",
+      "sk": "Irídium",
+      "sv": "Iridium",
+      "tl": "Iridiyo"
     }
   },
   "Q880": {
@@ -25040,7 +28073,53 @@
           "name": "platino",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Pt",
+          "alias": true
+        },
+        {
+          "name": "78Pt",
+          "alias": true
+        },
+        {
+          "name": "⁷⁸Pt",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Platinum",
+      "de": "Platin",
+      "es": "Platino",
+      "fr": "Platine",
+      "it": "Platino",
+      "ja": "白金",
+      "ko": "백금",
+      "zh-Hans": "铂",
+      "zh-Hant": "铂",
+      "pt": "Platina",
+      "ru": "Платина",
+      "tr": "Platin",
+      "pl": "Platyna",
+      "nl": "Platina",
+      "bg": "Платина",
+      "cs": "Platina",
+      "da": "Platin",
+      "et": "Plaatina",
+      "fi": "Platina",
+      "el": "Λευκόχρυσος",
+      "he": "פלטינה",
+      "hu": "Platina",
+      "lv": "Platīns",
+      "mk": "Платина",
+      "no": "Platina",
+      "ro": "Platină",
+      "sr": "Платина",
+      "sk": "Platina",
+      "sv": "Platina",
+      "tl": "Platino"
     }
   },
   "Q897": {
@@ -25344,7 +28423,49 @@
           "name": "ginto",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Au",
+          "pref": true
+        },
+        {
+          "name": "₇₉Au",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Gold",
+      "de": "Gold",
+      "es": "Oro",
+      "fr": "Or",
+      "it": "Oro",
+      "ja": "金",
+      "ko": "금",
+      "zh-Hans": "金",
+      "zh-Hant": "金",
+      "pt": "Ouro",
+      "ru": "Золото",
+      "tr": "Altın",
+      "pl": "Złoto",
+      "nl": "Goud",
+      "bg": "Злато",
+      "cs": "Zlato",
+      "da": "Guld",
+      "et": "Kuld",
+      "fi": "Kulta",
+      "el": "Χρυσός",
+      "he": "זהב",
+      "hu": "Arany (kémiai elem)",
+      "lv": "Zelts",
+      "mk": "Злато",
+      "no": "Gull",
+      "ro": "Aur",
+      "sr": "Злато",
+      "sk": "Zlato",
+      "sv": "Guld",
+      "tl": "Ginto"
     }
   },
   "Q925": {
@@ -25758,7 +28879,45 @@
           "name": "Asoge",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Hg",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Mercury (element)",
+      "de": "Quecksilber",
+      "es": "Mercurio (elemento)",
+      "fr": "Mercure (chimie)",
+      "it": "Mercurio (elemento chimico)",
+      "ja": "水銀",
+      "ko": "수은",
+      "zh-Hans": "汞",
+      "zh-Hant": "汞",
+      "pt": "Mercúrio (elemento químico)",
+      "ru": "Ртуть",
+      "tr": "Cıva",
+      "pl": "Rtęć",
+      "nl": "Kwik",
+      "bg": "Живак",
+      "cs": "Rtuť",
+      "da": "Kviksølv",
+      "et": "Elavhõbe",
+      "fi": "Elohopea",
+      "el": "Υδράργυρος",
+      "he": "כספית",
+      "hu": "Higany",
+      "lv": "Dzīvsudrabs",
+      "mk": "Жива",
+      "no": "Kvikksølv",
+      "ro": "Mercur (element)",
+      "sr": "Жива",
+      "sk": "Ortuť",
+      "sv": "Kvicksilver",
+      "tl": "Asoge"
     }
   },
   "Q932": {
@@ -26004,7 +29163,53 @@
           "name": "talyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Tl",
+          "alias": true
+        },
+        {
+          "name": "81Tl",
+          "alias": true
+        },
+        {
+          "name": "⁸¹Tl",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Thallium",
+      "de": "Thallium",
+      "es": "Talio",
+      "fr": "Thallium",
+      "it": "Tallio",
+      "ja": "タリウム",
+      "ko": "탈륨",
+      "zh-Hans": "铊",
+      "zh-Hant": "铊",
+      "pt": "Tálio",
+      "ru": "Таллий",
+      "tr": "Talyum",
+      "pl": "Tal",
+      "nl": "Thallium",
+      "bg": "Талий",
+      "cs": "Thallium",
+      "da": "Thallium",
+      "et": "Tallium",
+      "fi": "Tallium",
+      "el": "Θάλλιο",
+      "he": "תליום",
+      "hu": "Tallium",
+      "lv": "Tallijs",
+      "mk": "Талиум",
+      "no": "Thallium",
+      "ro": "Taliu",
+      "sr": "Талијум",
+      "sk": "Tálium",
+      "sv": "Tallium",
+      "tl": "Talyo"
     }
   },
   "Q708": {
@@ -26375,6 +29580,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lead",
+      "de": "Blei",
+      "es": "Plomo",
+      "fr": "Plomb",
+      "it": "Piombo",
+      "ja": "鉛",
+      "ko": "납",
+      "zh-Hans": "铅",
+      "zh-Hant": "铅",
+      "pt": "Chumbo",
+      "ru": "Свинец",
+      "tr": "Kurşun",
+      "pl": "Ołów",
+      "nl": "Lood (element)",
+      "bg": "Олово",
+      "cs": "Olovo",
+      "da": "Bly",
+      "et": "Plii",
+      "fi": "Lyijy",
+      "el": "Μόλυβδος",
+      "he": "עופרת",
+      "hu": "Ólom",
+      "lv": "Svins",
+      "mk": "Олово",
+      "no": "Bly",
+      "ro": "Plumb",
+      "sr": "Олово",
+      "sk": "Olovo",
+      "sv": "Bly",
+      "tl": "Tingga"
     }
   },
   "Q942": {
@@ -26741,6 +29978,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Bismuth",
+      "de": "Bismut",
+      "es": "Bismuto",
+      "fr": "Bismuth",
+      "it": "Bismuto",
+      "ja": "ビスマス",
+      "ko": "비스무트",
+      "zh-Hans": "铋",
+      "zh-Hant": "铋",
+      "pt": "Bismuto",
+      "ru": "Висмут",
+      "tr": "Bizmut",
+      "pl": "Bizmut",
+      "nl": "Bismut",
+      "bg": "Бисмут",
+      "cs": "Bismut",
+      "da": "Bismuth",
+      "et": "Vismut",
+      "fi": "Vismutti",
+      "el": "Βισμούθιο",
+      "he": "ביסמוט",
+      "hu": "Bizmut",
+      "lv": "Bismuts",
+      "mk": "Бизмут",
+      "no": "Vismut",
+      "ro": "Bismut",
+      "sr": "Бизмут",
+      "sk": "Bizmut",
+      "sv": "Vismut"
     }
   },
   "Q979": {
@@ -27000,7 +30268,53 @@
           "name": "polonyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Po",
+          "alias": true
+        },
+        {
+          "name": "84Po",
+          "alias": true
+        },
+        {
+          "name": "⁸⁴Po",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Polonium",
+      "de": "Polonium",
+      "es": "Polonio",
+      "fr": "Polonium",
+      "it": "Polonio",
+      "ja": "ポロニウム",
+      "ko": "폴로늄",
+      "zh-Hans": "钋",
+      "zh-Hant": "钋",
+      "pt": "Polônio",
+      "ru": "Полоний",
+      "tr": "Polonyum",
+      "pl": "Polon",
+      "nl": "Polonium",
+      "bg": "Полоний",
+      "cs": "Polonium",
+      "da": "Polonium",
+      "et": "Poloonium",
+      "fi": "Polonium",
+      "el": "Πολώνιο",
+      "he": "פולוניום",
+      "hu": "Polónium",
+      "lv": "Polonijs",
+      "mk": "Полониум",
+      "no": "Polonium",
+      "ro": "Poloniu",
+      "sr": "Полонијум",
+      "sk": "Polónium",
+      "sv": "Polonium",
+      "tl": "Polonyo (elemento)"
     }
   },
   "Q999": {
@@ -27416,7 +30730,45 @@
           "name": "Astatino",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "At",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Astatine",
+      "de": "Astat",
+      "es": "Astato",
+      "fr": "Astate",
+      "it": "Astato",
+      "ja": "アスタチン",
+      "ko": "아스타틴",
+      "zh-Hans": "砹",
+      "zh-Hant": "砹",
+      "pt": "Ástato",
+      "ru": "Астат",
+      "tr": "Astatin",
+      "pl": "Astat",
+      "nl": "Astaat",
+      "bg": "Астат",
+      "cs": "Astat",
+      "da": "Astat",
+      "et": "Astaat",
+      "fi": "Astatiini",
+      "el": "Άστατο",
+      "he": "אסטטין",
+      "hu": "Asztácium",
+      "lv": "Astats",
+      "mk": "Астат",
+      "no": "Astat",
+      "ro": "Astatin",
+      "sr": "Астат",
+      "sk": "Astát",
+      "sv": "Astat",
+      "tl": "Astato"
     }
   },
   "Q1133": {
@@ -27700,7 +31052,53 @@
           "name": "radon",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Rn",
+          "alias": true
+        },
+        {
+          "name": "86Rn",
+          "alias": true
+        },
+        {
+          "name": "⁸⁶Rn",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Radon",
+      "de": "Radon",
+      "es": "Radón",
+      "fr": "Radon",
+      "it": "Radon",
+      "ja": "ラドン",
+      "ko": "라돈",
+      "zh-Hans": "氡",
+      "zh-Hant": "氡",
+      "pt": "Rádon",
+      "ru": "Радон",
+      "tr": "Radon",
+      "pl": "Radon",
+      "nl": "Radon (element)",
+      "bg": "Радон",
+      "cs": "Radon",
+      "da": "Radon",
+      "et": "Radoon",
+      "fi": "Radon",
+      "el": "Ραδόνιο",
+      "he": "רדון",
+      "hu": "Radon",
+      "lv": "Radons",
+      "mk": "Радон",
+      "no": "Radon",
+      "ro": "Radon",
+      "sr": "Радон",
+      "sk": "Radón",
+      "sv": "Radon",
+      "tl": "Radon"
     }
   },
   "Q671": {
@@ -28085,6 +31483,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Francium",
+      "de": "Francium",
+      "es": "Francio",
+      "fr": "Francium",
+      "it": "Francio",
+      "ja": "フランシウム",
+      "ko": "프랑슘",
+      "zh-Hans": "钫",
+      "zh-Hant": "钫",
+      "pt": "Frâncio",
+      "ru": "Франций",
+      "tr": "Fransiyum",
+      "pl": "Frans",
+      "nl": "Francium",
+      "bg": "Франций",
+      "cs": "Francium",
+      "da": "Francium",
+      "et": "Frantsium",
+      "fi": "Frankium",
+      "el": "Φράγκιο",
+      "he": "פרנציום",
+      "hu": "Francium",
+      "lv": "Francijs",
+      "mk": "Франциум",
+      "no": "Francium",
+      "ro": "Franciu",
+      "sr": "Францијум",
+      "sk": "Francium",
+      "sv": "Francium",
+      "tl": "Fransiyo"
     }
   },
   "Q1128": {
@@ -28437,6 +31867,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Radium",
+      "de": "Radium",
+      "es": "Radio (elemento)",
+      "fr": "Radium",
+      "it": "Radio (elemento chimico)",
+      "ja": "ラジウム",
+      "ko": "라듐",
+      "zh-Hans": "镭",
+      "zh-Hant": "镭",
+      "pt": "Rádio (elemento químico)",
+      "ru": "Радий",
+      "tr": "Radyum",
+      "pl": "Rad (pierwiastek)",
+      "nl": "Radium",
+      "bg": "Радий",
+      "cs": "Radium",
+      "da": "Radium",
+      "et": "Raadium",
+      "fi": "Radium",
+      "el": "Ράδιο",
+      "he": "רדיום",
+      "hu": "Rádium",
+      "lv": "Rādijs",
+      "mk": "Радиум",
+      "no": "Radium",
+      "ro": "Radiu",
+      "sr": "Радијум",
+      "sk": "Rádium",
+      "sv": "Radium",
+      "tl": "Radyo (elemento)"
     }
   },
   "Q1121": {
@@ -28770,7 +32232,45 @@
           "name": "Aktinyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Ac",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Actinium",
+      "de": "Actinium",
+      "es": "Actinio",
+      "fr": "Actinium",
+      "it": "Attinio",
+      "ja": "アクチニウム",
+      "ko": "악티늄",
+      "zh-Hans": "锕",
+      "zh-Hant": "锕",
+      "pt": "Actínio",
+      "ru": "Актиний",
+      "tr": "Aktinyum",
+      "pl": "Aktyn",
+      "nl": "Actinium",
+      "bg": "Актиний",
+      "cs": "Aktinium",
+      "da": "Actinium",
+      "et": "Aktiinium",
+      "fi": "Aktinium",
+      "el": "Ακτίνιο (στοιχείο)",
+      "he": "אקטיניום",
+      "hu": "Aktínium",
+      "lv": "Aktīnijs",
+      "mk": "Актиниум",
+      "no": "Actinium",
+      "ro": "Actiniu",
+      "sr": "Актинијум",
+      "sk": "Aktínium",
+      "sv": "Aktinium",
+      "tl": "Aktinyo"
     }
   },
   "Q1115": {
@@ -29034,7 +32534,53 @@
           "name": "toryo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Th",
+          "alias": true
+        },
+        {
+          "name": "90Th",
+          "alias": true
+        },
+        {
+          "name": "⁹⁰Th",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Thorium",
+      "de": "Thorium",
+      "es": "Torio",
+      "fr": "Thorium",
+      "it": "Torio",
+      "ja": "トリウム",
+      "ko": "토륨",
+      "zh-Hans": "钍",
+      "zh-Hant": "钍",
+      "pt": "Tório",
+      "ru": "Торий",
+      "tr": "Toryum",
+      "pl": "Tor (pierwiastek)",
+      "nl": "Thorium",
+      "bg": "Торий",
+      "cs": "Thorium",
+      "da": "Thorium",
+      "et": "Toorium",
+      "fi": "Torium",
+      "el": "Θόριο",
+      "he": "תוריום",
+      "hu": "Tórium",
+      "lv": "Torijs",
+      "mk": "Ториум",
+      "no": "Thorium",
+      "ro": "Toriu",
+      "sr": "Торијум",
+      "sk": "Tórium",
+      "sv": "Torium",
+      "tl": "Toryo"
     }
   },
   "Q1109": {
@@ -29346,7 +32892,53 @@
           "name": "protaktinyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Pa",
+          "alias": true
+        },
+        {
+          "name": "91Pa",
+          "alias": true
+        },
+        {
+          "name": "⁹¹Pa",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Protactinium",
+      "de": "Protactinium",
+      "es": "Protactinio",
+      "fr": "Protactinium",
+      "it": "Protoattinio",
+      "ja": "プロトアクチニウム",
+      "ko": "프로트악티늄",
+      "zh-Hans": "镤",
+      "zh-Hant": "镤",
+      "pt": "Protactínio",
+      "ru": "Протактиний",
+      "tr": "Protaktinyum",
+      "pl": "Protaktyn",
+      "nl": "Protactinium",
+      "bg": "Протактиний",
+      "cs": "Protaktinium",
+      "da": "Protactinium",
+      "et": "Protaktiinium",
+      "fi": "Protaktinium",
+      "el": "Πρωτακτίνιο",
+      "he": "פרוטקטיניום",
+      "hu": "Protaktínium",
+      "lv": "Protaktīnijs",
+      "mk": "Протактиниум",
+      "no": "Protactinium",
+      "ro": "Protactiniu",
+      "sr": "Протактинијум",
+      "sk": "Protaktínium",
+      "sv": "Protaktinium",
+      "tl": "Protaktinyo"
     }
   },
   "Q1098": {
@@ -29622,7 +33214,49 @@
           "name": "uranyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "U",
+          "alias": true
+        },
+        {
+          "name": "92U",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Uranium",
+      "de": "Uran",
+      "es": "Uranio",
+      "fr": "Uranium",
+      "it": "Uranio",
+      "ja": "ウラン",
+      "ko": "우라늄",
+      "zh-Hans": "鈾",
+      "zh-Hant": "鈾",
+      "pt": "Urânio",
+      "ru": "Уран (элемент)",
+      "tr": "Uranyum",
+      "pl": "Uran (pierwiastek)",
+      "nl": "Uranium",
+      "bg": "Уран (елемент)",
+      "cs": "Uran (prvek)",
+      "da": "Uran",
+      "et": "Uraan",
+      "fi": "Uraani",
+      "el": "Ουράνιο",
+      "he": "אורניום",
+      "hu": "Urán",
+      "lv": "Urāns (elements)",
+      "mk": "Ураниум",
+      "no": "Uran",
+      "ro": "Uraniu",
+      "sr": "Уранијум",
+      "sk": "Urán (chemický prvok)",
+      "sv": "Uran",
+      "tl": "Uranyo"
     }
   },
   "Q1105": {
@@ -29890,7 +33524,49 @@
           "name": "neptunyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Np",
+          "alias": true
+        },
+        {
+          "name": "93Np",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Neptunium",
+      "de": "Neptunium",
+      "es": "Neptunio",
+      "fr": "Neptunium",
+      "it": "Nettunio",
+      "ja": "ネプツニウム",
+      "ko": "넵투늄",
+      "zh-Hans": "镎",
+      "zh-Hant": "镎",
+      "pt": "Neptúnio",
+      "ru": "Нептуний",
+      "tr": "Neptünyum",
+      "pl": "Neptun (pierwiastek)",
+      "nl": "Neptunium",
+      "bg": "Нептуний",
+      "cs": "Neptunium",
+      "da": "Neptunium",
+      "et": "Neptuunium",
+      "fi": "Neptunium",
+      "el": "Ποσειδώνιο",
+      "he": "נפטוניום",
+      "hu": "Neptúnium",
+      "lv": "Neptūnijs",
+      "mk": "Нептуниум",
+      "no": "Neptunium",
+      "ro": "Neptuniu",
+      "sr": "Нептунијум",
+      "sk": "Neptúnium",
+      "sv": "Neptunium",
+      "tl": "Neptunyo"
     }
   },
   "Q1102": {
@@ -30158,7 +33834,49 @@
           "name": "plutonyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Pu",
+          "alias": true
+        },
+        {
+          "name": "94Pu",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Plutonium",
+      "de": "Plutonium",
+      "es": "Plutonio",
+      "fr": "Plutonium",
+      "it": "Plutonio",
+      "ja": "プルトニウム",
+      "ko": "플루토늄",
+      "zh-Hans": "钚",
+      "zh-Hant": "钚",
+      "pt": "Plutónio",
+      "ru": "Плутоний",
+      "tr": "Plütonyum",
+      "pl": "Pluton (pierwiastek)",
+      "nl": "Plutonium",
+      "bg": "Плутоний",
+      "cs": "Plutonium",
+      "da": "Plutonium",
+      "et": "Plutoonium",
+      "fi": "Plutonium",
+      "el": "Πλουτώνιο",
+      "he": "פלוטוניום",
+      "hu": "Plutónium",
+      "lv": "Plutonijs",
+      "mk": "Плутониум",
+      "no": "Plutonium",
+      "ro": "Plutoniu",
+      "sr": "Плутонијум",
+      "sk": "Plutónium",
+      "sv": "Plutonium",
+      "tl": "Plutonyo"
     }
   },
   "Q1872": {
@@ -30418,7 +34136,53 @@
           "name": "amerisyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Am",
+          "alias": true
+        },
+        {
+          "name": "95Am",
+          "alias": true
+        },
+        {
+          "name": "₉₅Am",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Americium",
+      "de": "Americium",
+      "es": "Americio",
+      "fr": "Américium",
+      "it": "Americio",
+      "ja": "アメリシウム",
+      "ko": "아메리슘",
+      "zh-Hans": "镅",
+      "zh-Hant": "镅",
+      "pt": "Amerício",
+      "ru": "Америций",
+      "tr": "Amerikyum",
+      "pl": "Ameryk",
+      "nl": "Americium",
+      "bg": "Америций",
+      "cs": "Americium",
+      "da": "Americium",
+      "et": "Ameriitsium",
+      "fi": "Amerikium",
+      "el": "Αμερίκιο",
+      "he": "אמריציום",
+      "hu": "Amerícium",
+      "lv": "Amerīcijs",
+      "mk": "Америциум",
+      "no": "Americium",
+      "ro": "Americiu",
+      "sr": "Америцијум",
+      "sk": "Amerícium",
+      "sv": "Americium",
+      "tl": "Amerisyo"
     }
   },
   "Q1876": {
@@ -30674,7 +34438,49 @@
           "name": "kuryo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Cm",
+          "alias": true
+        },
+        {
+          "name": "96Cm",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Curium",
+      "de": "Curium",
+      "es": "Curio",
+      "fr": "Curium",
+      "it": "Curio",
+      "ja": "キュリウム",
+      "ko": "퀴륨",
+      "zh-Hans": "锔",
+      "zh-Hant": "锔",
+      "pt": "Cúrio",
+      "ru": "Кюрий",
+      "tr": "Küriyum",
+      "pl": "Kiur (pierwiastek)",
+      "nl": "Curium",
+      "bg": "Кюрий",
+      "cs": "Curium",
+      "da": "Curium",
+      "et": "Kuurium",
+      "fi": "Curium",
+      "el": "Κιούριο",
+      "he": "קוריום",
+      "hu": "Kűrium",
+      "lv": "Kirijs",
+      "mk": "Кириум",
+      "no": "Curium",
+      "ro": "Curiu",
+      "sr": "Киријум",
+      "sk": "Curium",
+      "sv": "Curium",
+      "tl": "Kyuryo"
     }
   },
   "Q1882": {
@@ -31031,6 +34837,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Berkelium",
+      "de": "Berkelium",
+      "es": "Berkelio",
+      "fr": "Berkélium",
+      "it": "Berkelio",
+      "ja": "バークリウム",
+      "ko": "버클륨",
+      "zh-Hans": "锫",
+      "zh-Hant": "锫",
+      "pt": "Berquélio",
+      "ru": "Берклий",
+      "tr": "Berkelyum",
+      "pl": "Berkel",
+      "nl": "Berkelium",
+      "bg": "Берклий",
+      "cs": "Berkelium",
+      "da": "Berkelium",
+      "et": "Berkeelium",
+      "fi": "Berkelium",
+      "el": "Μπερκέλιο",
+      "he": "ברקליום",
+      "hu": "Berkélium",
+      "lv": "Berklijs",
+      "mk": "Берклиум",
+      "no": "Berkelium",
+      "ro": "Berkeliu",
+      "sr": "Берклијум",
+      "sk": "Berkélium",
+      "sv": "Berkelium",
+      "tl": "Berkilyo"
     }
   },
   "Q1888": {
@@ -31379,6 +35217,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Californium",
+      "de": "Californium",
+      "es": "Californio",
+      "fr": "Californium",
+      "it": "Californio",
+      "ja": "カリホルニウム",
+      "ko": "캘리포늄",
+      "zh-Hans": "锎",
+      "zh-Hant": "锎",
+      "pt": "Califórnio",
+      "ru": "Калифорний",
+      "tr": "Kaliforniyum",
+      "pl": "Kaliforn",
+      "nl": "Californium",
+      "bg": "Калифорний",
+      "cs": "Kalifornium",
+      "da": "Californium",
+      "et": "Kalifornium",
+      "fi": "Kalifornium",
+      "el": "Καλιφόρνιο",
+      "he": "קליפורניום",
+      "hu": "Kalifornium",
+      "lv": "Kalifornijs",
+      "mk": "Калифорниум",
+      "no": "Californium",
+      "ro": "Californiu",
+      "sr": "Калифорнијум",
+      "sk": "Kalifornium",
+      "sv": "Californium",
+      "tl": "Kaliforniyo"
     }
   },
   "Q1892": {
@@ -31731,6 +35601,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Einsteinium",
+      "de": "Einsteinium",
+      "es": "Einstenio",
+      "fr": "Einsteinium",
+      "it": "Einsteinio",
+      "ja": "アインスタイニウム",
+      "ko": "아인슈타이늄",
+      "zh-Hans": "锿",
+      "zh-Hant": "锿",
+      "pt": "Einstênio",
+      "ru": "Эйнштейний",
+      "tr": "Aynştaynyum",
+      "pl": "Einstein (pierwiastek)",
+      "nl": "Einsteinium",
+      "bg": "Айнщайний",
+      "cs": "Einsteinium",
+      "da": "Einsteinium",
+      "et": "Einsteinium",
+      "fi": "Einsteinium",
+      "el": "Αϊνσταΐνιο",
+      "he": "איינשטייניום",
+      "hu": "Einsteinium",
+      "lv": "Einšteinijs",
+      "mk": "Ајнштајниум",
+      "no": "Einsteinium",
+      "ro": "Einsteiniu",
+      "sr": "Ајнштајнијум",
+      "sk": "Einsteinium",
+      "sv": "Einsteinium",
+      "tl": "Enstenyo"
     }
   },
   "Q1896": {
@@ -32075,6 +35977,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Fermium",
+      "de": "Fermium",
+      "es": "Fermio",
+      "fr": "Fermium",
+      "it": "Fermio",
+      "ja": "フェルミウム",
+      "ko": "페르뮴",
+      "zh-Hans": "镄",
+      "zh-Hant": "镄",
+      "pt": "Férmio",
+      "ru": "Фермий",
+      "tr": "Fermiyum",
+      "pl": "Ferm (pierwiastek)",
+      "nl": "Fermium",
+      "bg": "Фермий",
+      "cs": "Fermium",
+      "da": "Fermium",
+      "et": "Fermium",
+      "fi": "Fermium",
+      "el": "Φέρμιο",
+      "he": "פרמיום",
+      "hu": "Fermium",
+      "lv": "Fermijs",
+      "mk": "Фермиум",
+      "no": "Fermium",
+      "ro": "Fermiu",
+      "sr": "Фермијум",
+      "sk": "Fermium",
+      "sv": "Fermium",
+      "tl": "Permiyo"
     }
   },
   "Q1898": {
@@ -32350,7 +36284,61 @@
           "name": "mendelebiyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Md",
+          "alias": true
+        },
+        {
+          "name": "Unu",
+          "alias": true
+        },
+        {
+          "name": "101Md",
+          "alias": true
+        },
+        {
+          "name": "Mv",
+          "alias": true
+        },
+        {
+          "name": "unnilunium",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Mendelevium",
+      "de": "Mendelevium",
+      "es": "Mendelevio",
+      "fr": "Mendélévium",
+      "it": "Mendelevio",
+      "ja": "メンデレビウム",
+      "ko": "멘델레븀",
+      "zh-Hans": "钔",
+      "zh-Hant": "钔",
+      "pt": "Mendelévio",
+      "ru": "Менделевий",
+      "tr": "Mendelevyum",
+      "pl": "Mendelew",
+      "nl": "Mendelevium",
+      "bg": "Менделевий",
+      "cs": "Mendelevium",
+      "da": "Mendelevium",
+      "et": "Mendeleevium",
+      "fi": "Mendelevium",
+      "el": "Μεντελέβιο",
+      "he": "מנדלביום",
+      "hu": "Mendelévium",
+      "lv": "Mendeļejevijs",
+      "mk": "Менделевиум",
+      "no": "Mendelevium",
+      "ro": "Mendeleviu",
+      "sr": "Мендељевијум",
+      "sk": "Mendelévium",
+      "sv": "Mendelevium",
+      "tl": "Mendelivyo"
     }
   },
   "Q1901": {
@@ -32614,7 +36602,57 @@
           "name": "nobelyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "No",
+          "alias": true
+        },
+        {
+          "name": "Unb",
+          "alias": true
+        },
+        {
+          "name": "102No",
+          "alias": true
+        },
+        {
+          "name": "unnilbium",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Nobelium",
+      "de": "Nobelium",
+      "es": "Nobelio",
+      "fr": "Nobélium",
+      "it": "Nobelio",
+      "ja": "ノーベリウム",
+      "ko": "노벨륨",
+      "zh-Hans": "锘",
+      "zh-Hant": "锘",
+      "pt": "Nobélio",
+      "ru": "Нобелий",
+      "tr": "Nobelyum",
+      "pl": "Nobel (pierwiastek)",
+      "nl": "Nobelium",
+      "bg": "Нобелий",
+      "cs": "Nobelium",
+      "da": "Nobelium",
+      "et": "Nobeelium",
+      "fi": "Nobelium",
+      "el": "Νομπέλιο",
+      "he": "נובליום",
+      "hu": "Nobélium",
+      "lv": "Nobēlijs",
+      "mk": "Нобелиум",
+      "no": "Nobelium",
+      "ro": "Nobeliu",
+      "sr": "Нобелијум",
+      "sk": "Nobélium",
+      "sv": "Nobelium",
+      "tl": "Nobelyo"
     }
   },
   "Q1905": {
@@ -33007,6 +37045,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lawrencium",
+      "de": "Lawrencium",
+      "es": "Lawrencio",
+      "fr": "Lawrencium",
+      "it": "Laurenzio",
+      "ja": "ローレンシウム",
+      "ko": "로렌슘",
+      "zh-Hans": "鐒",
+      "zh-Hant": "鐒",
+      "pt": "Laurêncio",
+      "ru": "Лоуренсий",
+      "tr": "Lavrensiyum",
+      "pl": "Lorens",
+      "nl": "Lawrencium",
+      "bg": "Лоуренсий",
+      "cs": "Lawrencium",
+      "da": "Lawrencium",
+      "et": "Lavrentsium",
+      "fi": "Lawrencium",
+      "el": "Λωρένσιο",
+      "he": "לורנציום",
+      "hu": "Laurencium",
+      "lv": "Lourensijs",
+      "mk": "Лоренциум",
+      "no": "Lawrencium",
+      "ro": "Lawrenciu",
+      "sr": "Лоренцијум",
+      "sk": "Lawrencium",
+      "sv": "Lawrencium",
+      "tl": "Lawrensiyo"
     }
   },
   "Q1226": {
@@ -33354,7 +37424,61 @@
           "name": "ruterpordiyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Rf",
+          "alias": true
+        },
+        {
+          "name": "Unq",
+          "alias": true
+        },
+        {
+          "name": "Ku",
+          "alias": true
+        },
+        {
+          "name": "unnilquadium",
+          "alias": true
+        },
+        {
+          "name": "104Rf",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Rutherfordium",
+      "de": "Rutherfordium",
+      "es": "Rutherfordio",
+      "fr": "Rutherfordium",
+      "it": "Rutherfordio",
+      "ja": "ラザホージウム",
+      "ko": "러더포듐",
+      "zh-Hans": "鑪",
+      "zh-Hant": "鑪",
+      "pt": "Rutherfórdio",
+      "ru": "Резерфордий",
+      "tr": "Rutherfordyum",
+      "pl": "Rutherford (pierwiastek)",
+      "nl": "Rutherfordium",
+      "bg": "Ръдърфордий",
+      "cs": "Rutherfordium",
+      "da": "Rutherfordium",
+      "et": "Rutherfordium",
+      "fi": "Rutherfordium",
+      "el": "Ραδερφόρντιο",
+      "he": "רתרפורדיום",
+      "hu": "Raderfordium",
+      "lv": "Rezerfordijs",
+      "mk": "Радерфордиум",
+      "no": "Rutherfordium",
+      "ro": "Rutherfordiu",
+      "sr": "Радерфордијум",
+      "sk": "Rutherfordium",
+      "sv": "Rutherfordium",
+      "tl": "Ruderfordiyo"
     }
   },
   "Q1232": {
@@ -33662,7 +37786,49 @@
           "name": "Dubniyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Unp",
+          "alias": true
+        },
+        {
+          "name": "Db",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Dubnium",
+      "de": "Dubnium",
+      "es": "Dubnio",
+      "fr": "Dubnium",
+      "it": "Dubnio",
+      "ja": "ドブニウム",
+      "ko": "더브늄",
+      "zh-Hans": "𨧀",
+      "zh-Hant": "𨧀",
+      "pt": "Dúbnio",
+      "ru": "Дубний",
+      "tr": "Dubniyum",
+      "pl": "Dubn",
+      "nl": "Dubnium",
+      "bg": "Дубний",
+      "cs": "Dubnium",
+      "da": "Dubnium",
+      "et": "Dubnium",
+      "fi": "Dubnium",
+      "el": "Ντούμπνιο",
+      "he": "דובניום",
+      "hu": "Dubnium",
+      "lv": "Dubnijs",
+      "mk": "Дубниум",
+      "no": "Dubnium",
+      "ro": "Dubniu",
+      "sr": "Дубнијум",
+      "sk": "Dubnium",
+      "sv": "Dubnium",
+      "tl": "Dubniyo"
     }
   },
   "Q1234": {
@@ -33970,7 +38136,45 @@
           "name": "Seaborgyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Sg",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Seaborgium",
+      "de": "Seaborgium",
+      "es": "Seaborgio",
+      "fr": "Seaborgium",
+      "it": "Seaborgio",
+      "ja": "シーボーギウム",
+      "ko": "시보귬",
+      "zh-Hans": "𨭎",
+      "zh-Hant": "𨭎",
+      "pt": "Seabórgio",
+      "ru": "Сиборгий",
+      "tr": "Seaborgiyum",
+      "pl": "Seaborg",
+      "nl": "Seaborgium",
+      "bg": "Сиборгий",
+      "cs": "Seaborgium",
+      "da": "Seaborgium",
+      "et": "Seaborgium",
+      "fi": "Seaborgium",
+      "el": "Σιμπόργκιο",
+      "he": "סיבורגיום",
+      "hu": "Sziborgium",
+      "lv": "Sībordžijs",
+      "mk": "Сиборгиум",
+      "no": "Seaborgium",
+      "ro": "Seaborgiu",
+      "sr": "Сиборгијум",
+      "sk": "Seaborgium",
+      "sv": "Seaborgium",
+      "tl": "Siborgiyo"
     }
   },
   "Q1249": {
@@ -34338,7 +38542,57 @@
           "name": "Boryo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "bohrium",
+          "pref": true
+        },
+        {
+          "name": "Bh",
+          "alias": true
+        },
+        {
+          "name": "unnilseptium",
+          "alias": true
+        },
+        {
+          "name": "Uns",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Bohrium",
+      "de": "Bohrium",
+      "es": "Bohrio",
+      "fr": "Bohrium",
+      "it": "Bohrio",
+      "ja": "ボーリウム",
+      "ko": "보륨",
+      "zh-Hans": "𨨏",
+      "zh-Hant": "𨨏",
+      "pt": "Bóhrio",
+      "ru": "Борий",
+      "tr": "Bohriyum",
+      "pl": "Bohr (pierwiastek)",
+      "nl": "Bohrium",
+      "bg": "Борий",
+      "cs": "Bohrium",
+      "da": "Bohrium",
+      "et": "Bohrium",
+      "fi": "Bohrium",
+      "el": "Μπόριο",
+      "he": "בוהריום",
+      "hu": "Bohrium",
+      "lv": "Borijs",
+      "mk": "Бориум",
+      "no": "Bohrium",
+      "ro": "Bohriu",
+      "sr": "Боријум",
+      "sk": "Bohrium",
+      "sv": "Bohrium",
+      "tl": "Boryo"
     }
   },
   "Q1252": {
@@ -34723,6 +38977,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Hassium",
+      "de": "Hassium",
+      "es": "Hasio",
+      "fr": "Hassium",
+      "it": "Hassio",
+      "ja": "ハッシウム",
+      "ko": "하슘",
+      "zh-Hans": "𨭆",
+      "zh-Hant": "𨭆",
+      "pt": "Hássio",
+      "ru": "Хассий",
+      "tr": "Hassiyum",
+      "pl": "Has",
+      "nl": "Hassium",
+      "bg": "Хасий",
+      "cs": "Hassium",
+      "da": "Hassium",
+      "et": "Hassium",
+      "fi": "Hassium",
+      "el": "Χάσιο",
+      "he": "האסיום",
+      "hu": "Hasszium",
+      "lv": "Hasijs",
+      "mk": "Хасиум",
+      "no": "Hassium",
+      "ro": "Hassiu",
+      "sr": "Хасијум",
+      "sk": "Hásium",
+      "sv": "Hassium",
+      "tl": "Hasyo"
     }
   },
   "Q1258": {
@@ -34998,7 +39284,57 @@
           "name": "meitneryo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Mt",
+          "alias": true
+        },
+        {
+          "name": "Une",
+          "alias": true
+        },
+        {
+          "name": "unnilennium",
+          "alias": true
+        },
+        {
+          "name": "109Mt",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Meitnerium",
+      "de": "Meitnerium",
+      "es": "Meitnerio",
+      "fr": "Meitnérium",
+      "it": "Meitnerio",
+      "ja": "マイトネリウム",
+      "ko": "마이트너륨",
+      "zh-Hans": "䥑",
+      "zh-Hant": "䥑",
+      "pt": "Meitnério",
+      "ru": "Мейтнерий",
+      "tr": "Meitneriyum",
+      "pl": "Meitner",
+      "nl": "Meitnerium",
+      "bg": "Майтнерий",
+      "cs": "Meitnerium",
+      "da": "Meitnerium",
+      "et": "Meitneerium",
+      "fi": "Meitnerium",
+      "el": "Μαϊτνέριο",
+      "he": "מייטנריום",
+      "hu": "Meitnérium",
+      "lv": "Meitnerijs",
+      "mk": "Мајтнериум",
+      "no": "Meitnerium",
+      "ro": "Meitneriu",
+      "sr": "Мајтнеријум",
+      "sk": "Meitnérium",
+      "sv": "Meitnerium",
+      "tl": "Metniryo"
     }
   },
   "Q1266": {
@@ -35330,7 +39666,49 @@
           "name": "Darmstadtyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Ds",
+          "alias": true
+        },
+        {
+          "name": "Uun",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Darmstadtium",
+      "de": "Darmstadtium",
+      "es": "Darmstatio",
+      "fr": "Darmstadtium",
+      "it": "Darmstadtio",
+      "ja": "ダームスタチウム",
+      "ko": "다름슈타튬",
+      "zh-Hans": "鐽",
+      "zh-Hant": "鐽",
+      "pt": "Darmstádtio",
+      "ru": "Дармштадтий",
+      "tr": "Darmstadtiyum",
+      "pl": "Darmsztadt",
+      "nl": "Darmstadtium",
+      "bg": "Дармщатий",
+      "cs": "Darmstadtium",
+      "da": "Darmstadtium",
+      "et": "Darmstadtium",
+      "fi": "Darmstadtium",
+      "el": "Νταρμστάντιο",
+      "he": "דרמשטאדטיום",
+      "hu": "Darmstadtium",
+      "lv": "Darmštatijs",
+      "mk": "Дармштатиум",
+      "no": "Darmstadtium",
+      "ro": "Darmstadtiu",
+      "sr": "Дармштатијум",
+      "sk": "Darmštátium",
+      "sv": "Darmstadtium",
+      "tl": "Darmstadyo"
     }
   },
   "Q1272": {
@@ -35747,6 +40125,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Roentgenium",
+      "de": "Roentgenium",
+      "es": "Roentgenio",
+      "fr": "Roentgenium",
+      "it": "Roentgenio",
+      "ja": "レントゲニウム",
+      "ko": "뢴트게늄",
+      "zh-Hans": "錀",
+      "zh-Hant": "錀",
+      "pt": "Roentgênio",
+      "ru": "Рентгений",
+      "tr": "Röntgenyum",
+      "pl": "Roentgen (pierwiastek)",
+      "nl": "Röntgenium",
+      "bg": "Рьонтгений",
+      "cs": "Roentgenium",
+      "da": "Røntgenium",
+      "et": "Röntgeenium",
+      "fi": "Röntgenium",
+      "el": "Ρεντγκένιο",
+      "he": "רנטגניום",
+      "hu": "Röntgénium",
+      "lv": "Rentgenijs",
+      "mk": "Рендгениум",
+      "no": "Røntgenium",
+      "ro": "Roentgeniu",
+      "sr": "Рендгенијум",
+      "sk": "Röntgénium",
+      "sv": "Röntgenium",
+      "tl": "Renggenyo"
     }
   },
   "Q1278": {
@@ -36183,6 +40593,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Copernicium",
+      "de": "Copernicium",
+      "es": "Copernicio",
+      "fr": "Copernicium",
+      "it": "Copernicio",
+      "ja": "コペルニシウム",
+      "ko": "코페르니슘",
+      "zh-Hans": "鎶",
+      "zh-Hant": "鎶",
+      "pt": "Copernício",
+      "ru": "Коперниций",
+      "tr": "Kopernikyum",
+      "pl": "Kopernik (pierwiastek)",
+      "nl": "Copernicium",
+      "bg": "Коперниций",
+      "cs": "Kopernicium",
+      "da": "Copernicium",
+      "et": "Koperniikium",
+      "fi": "Kopernikium",
+      "el": "Κοπερνίκιο",
+      "he": "קופרניקיום",
+      "hu": "Kopernícium",
+      "lv": "Kopernikijs",
+      "mk": "Копернициум",
+      "no": "Copernicium",
+      "ro": "Coperniciu",
+      "sr": "Коперницијум",
+      "sk": "Kopernícium",
+      "sv": "Copernicium"
     }
   },
   "Q1301": {
@@ -36728,7 +41169,49 @@
           "name": "Nihonyo",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Nh",
+          "pref": true
+        },
+        {
+          "name": "Uut",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Nihonium",
+      "de": "Nihonium",
+      "es": "Nihonio",
+      "fr": "Nihonium",
+      "it": "Nihonio",
+      "ja": "ニホニウム",
+      "ko": "니호늄",
+      "zh-Hans": "鉨",
+      "zh-Hant": "鉨",
+      "pt": "Nihonium",
+      "ru": "Нихоний",
+      "tr": "Nihonyum",
+      "pl": "Nihon",
+      "nl": "Nihonium",
+      "bg": "Нихоний",
+      "cs": "Nihonium",
+      "da": "Nihonium",
+      "et": "Nihoonium",
+      "fi": "Nihonium",
+      "el": "Νιχόνιο",
+      "he": "ניהוניום",
+      "hu": "Nihónium",
+      "lv": "Nihonijs",
+      "mk": "Нихониум",
+      "no": "Nihonium",
+      "ro": "Nihoniu",
+      "sr": "Нихонијум",
+      "sk": "Nihónium",
+      "sv": "Nihonium",
+      "tl": "Nihonyo"
     }
   },
   "Q1302": {
@@ -37173,6 +41656,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Flerovium",
+      "de": "Flerovium",
+      "es": "Flerovio",
+      "fr": "Flérovium",
+      "it": "Flerovio",
+      "ja": "フレロビウム",
+      "ko": "플레로븀",
+      "zh-Hans": "鈇",
+      "zh-Hant": "鈇",
+      "pt": "Fleróvio",
+      "ru": "Флеровий",
+      "tr": "Flerovyum",
+      "pl": "Flerow",
+      "nl": "Flerovium",
+      "bg": "Флеровий",
+      "cs": "Flerovium",
+      "da": "Flerovium",
+      "et": "Fleroovium",
+      "fi": "Flerovium",
+      "el": "Φλερόβιο",
+      "he": "פלרוביום",
+      "hu": "Fleróvium",
+      "lv": "Flerovijs",
+      "mk": "Флеровиум",
+      "no": "Flerovium",
+      "ro": "Fleroviu",
+      "sr": "Флеровијум",
+      "sk": "Fleróvium",
+      "sv": "Flerovium",
+      "tl": "Flerovyo"
     }
   },
   "Q1303": {
@@ -37702,7 +42217,49 @@
           "name": "Moscovium",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Mc",
+          "pref": true
+        },
+        {
+          "name": "Uup",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Moscovium",
+      "de": "Moscovium",
+      "es": "Moscovio",
+      "fr": "Moscovium",
+      "it": "Moscovio",
+      "ja": "モスコビウム",
+      "ko": "모스코븀",
+      "zh-Hans": "镆",
+      "zh-Hant": "镆",
+      "pt": "Moscóvio",
+      "ru": "Московий",
+      "tr": "Moskovyum",
+      "pl": "Moskow (pierwiastek)",
+      "nl": "Moscovium",
+      "bg": "Московий",
+      "cs": "Moscovium",
+      "da": "Moscovium",
+      "et": "Moskoovium",
+      "fi": "Moskovium",
+      "el": "Μοσκόβιο",
+      "he": "מוסקוביום",
+      "hu": "Moszkóvium",
+      "lv": "Moskovijs",
+      "mk": "Московиум",
+      "no": "Moscovium",
+      "ro": "Moscoviu",
+      "sr": "Московијум",
+      "sk": "Moskóvium",
+      "sv": "Moskovium",
+      "tl": "Moscovium"
     }
   },
   "Q1304": {
@@ -38414,7 +42971,44 @@
           "name": "Ununhexyo",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Lv",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Livermorium",
+      "de": "Livermorium",
+      "es": "Livermorio",
+      "fr": "Livermorium",
+      "it": "Livermorio",
+      "ja": "リバモリウム",
+      "ko": "리버모륨",
+      "zh-Hans": "鉝",
+      "zh-Hant": "鉝",
+      "pt": "Livermório",
+      "ru": "Ливерморий",
+      "tr": "Livermoryum",
+      "pl": "Liwermor",
+      "nl": "Livermorium",
+      "bg": "Ливерморий",
+      "cs": "Livermorium",
+      "da": "Livermorium",
+      "et": "Livermoorium",
+      "fi": "Livermorium",
+      "el": "Λιβερμόριο",
+      "he": "ליברמוריום",
+      "hu": "Livermórium",
+      "lv": "Livermorijs",
+      "mk": "Ливермориум",
+      "no": "Livermorium",
+      "ro": "Livermoriu",
+      "sr": "Ливерморијум",
+      "sk": "Livermórium",
+      "sv": "Livermorium"
     }
   },
   "Q1306": {
@@ -39125,6 +43719,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Tennessine",
+      "de": "Tenness",
+      "es": "Teneso",
+      "fr": "Tennesse",
+      "it": "Tennesso",
+      "ja": "テネシン",
+      "ko": "테네신",
+      "zh-Hans": "鿬",
+      "zh-Hant": "鿬",
+      "pt": "Tenesso",
+      "ru": "Теннессин",
+      "tr": "Tennesin",
+      "pl": "Tenes",
+      "nl": "Tennessine",
+      "bg": "Тенесин",
+      "cs": "Tennessin",
+      "da": "Tennessin",
+      "et": "Tennessiin",
+      "fi": "Tennessiini",
+      "el": "Τενέσιο",
+      "he": "טנסין",
+      "hu": "Tenesszium",
+      "lv": "Tenesīns",
+      "mk": "Тенесин",
+      "no": "Tenness",
+      "ro": "Tennessin",
+      "sr": "Тенесин",
+      "sk": "Tenés",
+      "sv": "Tenness"
     }
   },
   "Q1307": {
@@ -39827,6 +44452,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Oganesson",
+      "de": "Oganesson",
+      "es": "Oganesón",
+      "fr": "Oganesson",
+      "it": "Oganesson",
+      "ja": "オガネソン",
+      "ko": "오가네손",
+      "zh-Hans": "鿫",
+      "zh-Hant": "鿫",
+      "pt": "Oganesson",
+      "ru": "Оганесон",
+      "tr": "Oganesson",
+      "pl": "Oganeson",
+      "nl": "Oganesson",
+      "bg": "Оганесон",
+      "cs": "Oganesson",
+      "da": "Oganesson",
+      "et": "Oganessoon",
+      "fi": "Oganesson",
+      "el": "Ογκανέσσιο",
+      "he": "אוגאנסון",
+      "hu": "Oganeszon",
+      "lv": "Oganesons",
+      "mk": "Оганесон",
+      "no": "Oganesson",
+      "ro": "Oganesson",
+      "sr": "Оганесон",
+      "sk": "Oganesón",
+      "sv": "Oganesson",
+      "tl": "Oganeson"
     }
   }
 }

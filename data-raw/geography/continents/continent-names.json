@@ -337,6 +337,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Africa",
+      "de": "Afrika",
+      "es": "África",
+      "fr": "Afrique",
+      "it": "Africa",
+      "ja": "アフリカ",
+      "ko": "아프리카",
+      "zh-Hans": "非洲",
+      "zh-Hant": "非洲",
+      "pt": "África",
+      "ru": "Африка",
+      "tr": "Afrika",
+      "pl": "Afryka",
+      "nl": "Afrika",
+      "bg": "Африка",
+      "cs": "Afrika",
+      "da": "Afrika",
+      "et": "Aafrika",
+      "fi": "Afrikka",
+      "el": "Αφρική",
+      "he": "אפריקה",
+      "hu": "Afrika",
+      "lv": "Āfrika",
+      "mk": "Африка",
+      "no": "Afrika",
+      "ro": "Africa",
+      "sr": "Африка",
+      "sk": "Afrika",
+      "sv": "Afrika",
+      "tl": "Aprika"
     }
   },
   "Q51": {
@@ -648,7 +680,49 @@
           "name": "Арктик",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "AQ",
+          "alias": true
+        },
+        {
+          "name": "ATA",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Antarctica",
+      "de": "Antarktika",
+      "es": "Antártida",
+      "fr": "Antarctique",
+      "it": "Antartide",
+      "ja": "南極大陸",
+      "ko": "남극",
+      "zh-Hans": "南极洲",
+      "zh-Hant": "南极洲",
+      "pt": "Antártida",
+      "ru": "Антарктида",
+      "tr": "Antarktika",
+      "pl": "Antarktyda",
+      "nl": "Antarctica",
+      "bg": "Антарктида",
+      "cs": "Antarktida",
+      "da": "Antarktis",
+      "et": "Antarktis",
+      "fi": "Etelämanner",
+      "el": "Ανταρκτική",
+      "he": "אנטארקטיקה",
+      "hu": "Antarktika",
+      "lv": "Antarktīda",
+      "mk": "Антарктик",
+      "no": "Antarktika",
+      "ro": "Antarctida",
+      "sr": "Антарктик",
+      "sk": "Antarktída",
+      "sv": "Antarktis",
+      "tl": "Antartika"
     }
   },
   "Q48": {
@@ -1000,7 +1074,45 @@
           "name": "Азија",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "亞細亞",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Asia",
+      "de": "Asien",
+      "es": "Asia",
+      "fr": "Asie",
+      "it": "Asia",
+      "ja": "アジア",
+      "ko": "아시아",
+      "zh-Hans": "亚洲",
+      "zh-Hant": "亚洲",
+      "pt": "Ásia",
+      "ru": "Азия",
+      "tr": "Asya",
+      "pl": "Azja",
+      "nl": "Azië",
+      "bg": "Азия",
+      "cs": "Asie",
+      "da": "Asien",
+      "et": "Aasia",
+      "fi": "Aasia",
+      "el": "Ασία",
+      "he": "אסיה",
+      "hu": "Ázsia",
+      "lv": "Āzija",
+      "mk": "Азија",
+      "no": "Asia",
+      "ro": "Asia",
+      "sr": "Азија",
+      "sk": "Ázia",
+      "sv": "Asien",
+      "tl": "Asya"
     }
   },
   "Q408": {
@@ -1464,7 +1576,49 @@
           "name": "澳洲",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "AU",
+          "alias": true
+        },
+        {
+          "name": "AUS",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Australia",
+      "de": "Australien",
+      "es": "Australia",
+      "fr": "Australie",
+      "it": "Australia",
+      "ja": "オーストラリア",
+      "ko": "오스트레일리아",
+      "zh-Hans": "澳大利亚",
+      "zh-Hant": "澳大利亚",
+      "pt": "Austrália",
+      "ru": "Австралия",
+      "tr": "Avustralya",
+      "pl": "Australia",
+      "nl": "Australië (land)",
+      "bg": "Австралия",
+      "cs": "Austrálie",
+      "da": "Australien",
+      "et": "Austraalia",
+      "fi": "Australia",
+      "el": "Αυστραλία",
+      "he": "אוסטרליה",
+      "hu": "Ausztrália (ország)",
+      "lv": "Austrālija",
+      "mk": "Австралија",
+      "no": "Australia",
+      "ro": "Australia",
+      "sr": "Аустралија",
+      "sk": "Austrália (štát)",
+      "sv": "Australien",
+      "tl": "Australya"
     }
   },
   "Q5401": {
@@ -1751,6 +1905,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Eurasia",
+      "de": "Eurasien",
+      "es": "Eurasia",
+      "fr": "Eurasie",
+      "it": "Eurasia",
+      "ja": "ユーラシア",
+      "ko": "유라시아",
+      "zh-Hans": "歐亞大陸",
+      "zh-Hant": "歐亞大陸",
+      "pt": "Eurásia",
+      "ru": "Евразия",
+      "tr": "Avrasya",
+      "pl": "Eurazja",
+      "nl": "Eurazië",
+      "bg": "Евразия",
+      "cs": "Eurasie",
+      "da": "Eurasien",
+      "et": "Euraasia",
+      "fi": "Euraasia",
+      "el": "Ευρασία",
+      "he": "אירואסיה",
+      "hu": "Eurázsia",
+      "lv": "Eirāzija",
+      "mk": "Евроазија",
+      "no": "Eurasia",
+      "ro": "Eurasia",
+      "sr": "Евроазија",
+      "sk": "Eurázia",
+      "sv": "Eurasien",
+      "tl": "Eurasya"
     }
   },
   "Q46": {
@@ -2179,6 +2365,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Europe",
+      "de": "Europa",
+      "es": "Europa",
+      "fr": "Europe",
+      "it": "Europa",
+      "ja": "ヨーロッパ",
+      "ko": "유럽",
+      "zh-Hans": "欧洲",
+      "zh-Hant": "欧洲",
+      "pt": "Europa",
+      "ru": "Европа",
+      "tr": "Avrupa",
+      "pl": "Europa",
+      "nl": "Europa (werelddeel)",
+      "bg": "Европа",
+      "cs": "Evropa",
+      "da": "Europa",
+      "et": "Euroopa",
+      "fi": "Eurooppa",
+      "el": "Ευρώπη",
+      "he": "אירופה",
+      "hu": "Európa",
+      "lv": "Eiropa",
+      "mk": "Европа",
+      "no": "Europa",
+      "ro": "Europa",
+      "sr": "Европа",
+      "sk": "Európa",
+      "sv": "Europa",
+      "tl": "Europa"
     }
   },
   "Q668": {
@@ -2670,7 +2888,69 @@
           "name": "印度",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "IN",
+          "alias": true
+        },
+        {
+          "name": "IND",
+          "alias": true
+        },
+        {
+          "name": "India",
+          "alias": true
+        },
+        {
+          "name": "in",
+          "alias": true
+        },
+        {
+          "name": "印度共和國",
+          "alias": true
+        },
+        {
+          "name": "Bharat",
+          "alias": true
+        },
+        {
+          "name": "印度共和国",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "India",
+      "de": "Indien",
+      "es": "India",
+      "fr": "Inde",
+      "it": "India",
+      "ja": "インド",
+      "ko": "인도",
+      "zh-Hans": "印度",
+      "zh-Hant": "印度",
+      "pt": "Índia",
+      "ru": "Индия",
+      "tr": "Hindistan",
+      "pl": "Indie",
+      "nl": "India",
+      "bg": "Индия",
+      "cs": "Indie",
+      "da": "Indien",
+      "et": "India",
+      "fi": "Intia",
+      "el": "Ινδία",
+      "he": "הודו",
+      "hu": "India",
+      "lv": "Indija",
+      "mk": "Индија",
+      "no": "India",
+      "ro": "India",
+      "sr": "Индија",
+      "sk": "India",
+      "sv": "Indien",
+      "tl": "Indiya"
     }
   },
   "Q49": {
@@ -3127,6 +3407,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "North America",
+      "de": "Nordamerika",
+      "es": "América del Norte",
+      "fr": "Amérique du Nord",
+      "it": "America del Nord",
+      "ja": "北アメリカ",
+      "ko": "북아메리카",
+      "zh-Hans": "北美洲",
+      "zh-Hant": "北美洲",
+      "pt": "América do Norte",
+      "ru": "Северная Америка",
+      "tr": "Kuzey Amerika",
+      "pl": "Ameryka Północna",
+      "nl": "Noord-Amerika",
+      "bg": "Северна Америка",
+      "cs": "Severní Amerika",
+      "da": "Nordamerika",
+      "et": "Põhja-Ameerika manner",
+      "fi": "Pohjois-Amerikka",
+      "el": "Βόρεια Αμερική",
+      "he": "אמריקה הצפונית",
+      "hu": "Észak-Amerika",
+      "lv": "Ziemeļamerika",
+      "mk": "Северна Америка",
+      "no": "Nord-Amerika",
+      "ro": "America de Nord",
+      "sr": "Северна Америка",
+      "sk": "Severná Amerika",
+      "sv": "Nordamerika",
+      "tl": "Hilagang Amerika"
     }
   },
   "Q55643": {
@@ -3513,6 +3825,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Oceania",
+      "de": "Australien und Ozeanien",
+      "es": "Oceanía",
+      "fr": "Océanie",
+      "it": "Oceania",
+      "ja": "オセアニア",
+      "ko": "오세아니아",
+      "zh-Hans": "大洋洲",
+      "zh-Hant": "大洋洲",
+      "pt": "Oceânia",
+      "ru": "Австралия и Океания",
+      "tr": "Okyanusya",
+      "pl": "Australia i Oceania",
+      "nl": "Oceanië",
+      "bg": "Океания",
+      "cs": "Oceánie",
+      "da": "Oceanien",
+      "et": "Austraalia ja Okeaania",
+      "fi": "Oseania",
+      "el": "Ωκεανία",
+      "he": "אוקיאניה",
+      "hu": "Ausztrália és Óceánia",
+      "lv": "Austrālija un Okeānija",
+      "mk": "Океанија",
+      "no": "Oseania",
+      "ro": "Oceania",
+      "sr": "Океанија",
+      "sk": "Austrália a Oceánia",
+      "sv": "Oceanien",
+      "tl": "Oseaniya"
     }
   },
   "Q18": {
@@ -3881,6 +4225,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "South America",
+      "de": "Südamerika",
+      "es": "América del Sur",
+      "fr": "Amérique du Sud",
+      "it": "America meridionale",
+      "ja": "南アメリカ",
+      "ko": "남아메리카",
+      "zh-Hans": "南美洲",
+      "zh-Hant": "南美洲",
+      "pt": "América do Sul",
+      "ru": "Южная Америка",
+      "tr": "Güney Amerika",
+      "pl": "Ameryka Południowa",
+      "nl": "Zuid-Amerika",
+      "bg": "Южна Америка",
+      "cs": "Jižní Amerika",
+      "da": "Sydamerika",
+      "et": "Lõuna-Ameerika manner",
+      "fi": "Etelä-Amerikka",
+      "el": "Νότια Αμερική",
+      "he": "אמריקה הדרומית",
+      "hu": "Dél-Amerika",
+      "lv": "Dienvidamerika",
+      "mk": "Јужна Америка",
+      "no": "Sør-Amerika",
+      "ro": "America de Sud",
+      "sr": "Јужна Америка",
+      "sk": "Južná Amerika",
+      "sv": "Sydamerika",
+      "tl": "Timog Amerika"
     }
   }
 }

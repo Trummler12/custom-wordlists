@@ -50,8 +50,8 @@ import { writeCoverage } from "./coverage.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
-import { bucketLangWiki } from "./bucket-names.mjs";
-import { NAME_LANGS, LANG_SRC, labelFor } from "../lib/wikidata.mjs";
+import { bucketLangWiki, pickLang } from "./bucket-names.mjs";
+import { NAME_LANGS, LANG_SRC, labelFor, logMul, mulOf, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const RAW = join(ROOT, "data-raw", "geography");
@@ -69,10 +69,6 @@ const LANGS = ["en", "de", "es", "fr", "it", "ja", "ko", "zh-Hans", "zh-Hant", "
 // until the interface grows into them (see docs/Language-Roadmap.md, src/locale CONTENT_LANGS).
 const TODAY = new Date().toISOString().slice(0, 10);
 
-const pickLang = (names, tag) => {
-  for (const s of LANG_SRC[tag]) if (names?.[s]?.length) return names[s];
-  return undefined;
-};
 
 /** One entity's dumped names (per Wikidata tag) bucketed into our content tags. `keep` is the
  *  abbreviation whitelist (USA, UK) that survives the code filter. */
@@ -354,7 +350,7 @@ async function readContinentNames() {
   for (const [qid, v] of Object.entries(raw)) {
     out[qid] = {};
     for (const lang of NAME_LANGS) {
-      const name = labelFor(v.names, lang);
+      const name = labelFor(withMul(v), lang);
       if (name) out[qid][lang] = name;
     }
   }
@@ -427,9 +423,10 @@ async function main() {
 
   // Every dumped entity's names bucketed into pref/short/long/others per content language.
   const bucketByQid = new Map();
-  for (const [qid, v] of Object.entries(countryNames)) bucketByQid.set(qid, bucketWiki(v.names, KEEP));
+  for (const [qid, v] of Object.entries(countryNames)) bucketByQid.set(qid, bucketWiki(withMul(v), KEEP));
   const capBucketByQid = new Map();
-  for (const [qid, v] of Object.entries(capitalNames)) capBucketByQid.set(qid, bucketWiki(v.names, KEEP));
+  for (const [qid, v] of Object.entries(capitalNames)) capBucketByQid.set(qid, bucketWiki(withMul(v), KEEP));
+  logMul([...Object.values(countryNames), ...Object.values(capitalNames)].map((v) => [v.name ?? mulOf(v), withMul(v)]));
 
   /** A localized name map for one bucketed item: OVERRIDE wins, else the bucket; languages
    *  equal to English dropped, the missing ones listed under `?`. */

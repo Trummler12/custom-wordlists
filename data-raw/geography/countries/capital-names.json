@@ -364,6 +364,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Beijing",
+          "alias": true
+        },
+        {
+          "name": "Běijīng",
+          "alias": true
+        },
+        {
+          "name": "Peking",
+          "alias": true
+        },
+        {
+          "name": "京",
+          "alias": true
+        },
+        {
+          "name": "北京",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Beijing",
@@ -822,6 +844,12 @@
           "name": "Њу Делхи",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "New Delhi",
+          "pref": true
         }
       ],
       "nb": [
@@ -1420,6 +1448,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "D. C.",
+          "alias": true
+        },
+        {
+          "name": "D.C.",
+          "alias": true
+        },
+        {
+          "name": "DC",
+          "alias": true
+        },
+        {
+          "name": "US-DC",
+          "alias": true
+        },
+        {
+          "name": "WDC",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Washington D.C.",
@@ -1509,6 +1559,12 @@
         {
           "name": "Washington, Distrito de Colúmbia",
           "alias": true
+        }
+      ],
+      "pt-br": [
+        {
+          "name": "Washington, D.C.",
+          "pref": true
         }
       ],
       "ro": [
@@ -1910,10 +1966,6 @@
           "title": true
         },
         {
-          "name": "DKI Jakarta",
-          "alias": true
-        },
-        {
           "name": "Hauptstadtregion Jakarta",
           "alias": true
         }
@@ -1930,14 +1982,6 @@
           "name": "Jakarta",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Djakarta",
-          "alias": true
-        },
-        {
-          "name": "DKI Jakarta",
-          "alias": true
         },
         {
           "name": "Jakarta Province",
@@ -1981,18 +2025,6 @@
           "name": "Yakarta",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Batavia",
-          "alias": true
-        },
-        {
-          "name": "Djakarta",
-          "alias": true
-        },
-        {
-          "name": "Jakarta",
-          "alias": true
         }
       ],
       "et": [
@@ -2014,14 +2046,6 @@
           "name": "Jakarta",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Batavia",
-          "alias": true
-        },
-        {
-          "name": "Djakarta",
-          "alias": true
         }
       ],
       "he": [
@@ -2139,6 +2163,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Batavia",
+          "alias": true
+        },
+        {
+          "name": "Djakarta",
+          "alias": true
+        },
+        {
+          "name": "Dki Jakarta",
+          "alias": true
+        },
+        {
+          "name": "DKI Jakarta",
+          "alias": true
+        },
+        {
+          "name": "Jakarta",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Jakarta",
@@ -2153,16 +2199,7 @@
         },
         {
           "name": "Batavia",
-          "official": true,
-          "alias": true
-        },
-        {
-          "name": "Djakarta",
-          "alias": true
-        },
-        {
-          "name": "DKI Jakarta",
-          "alias": true
+          "official": true
         }
       ],
       "nn": [
@@ -2506,6 +2543,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Islāmābād",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Islamabad",
@@ -2819,6 +2862,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Brasilia",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Brasília",
@@ -3106,6 +3155,28 @@
           "name": "Абуџа",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Abuja",
+          "pref": true
+        },
+        {
+          "name": "ABJ",
+          "alias": true
+        },
+        {
+          "name": "ABV",
+          "alias": true
+        },
+        {
+          "name": "FCT",
+          "alias": true
+        },
+        {
+          "name": "Federal Capital Territory",
+          "alias": true
         }
       ],
       "nl": [
@@ -3793,6 +3864,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Moscow",
+          "alias": true
+        },
+        {
+          "name": "Moskva",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Moskva",
@@ -4262,6 +4343,16 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "CDMX",
+          "alias": true
+        },
+        {
+          "name": "Ciudad de México",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Mexico by",
@@ -4564,6 +4655,12 @@
           "name": "Адис Абеба",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Addis Abeba",
+          "alias": true
         }
       ],
       "nb": [
@@ -5113,6 +5210,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Tokyo",
+          "alias": true
+        },
+        {
+          "name": "Tōkyō",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Tokyo",
@@ -5454,10 +5561,6 @@
           "alias": true
         },
         {
-          "name": "ghahere",
-          "alias": true
-        },
-        {
           "name": "Qahira",
           "alias": true
         }
@@ -5561,6 +5664,16 @@
           "name": "Каиро",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "القاهرة",
+          "pref": true
+        },
+        {
+          "name": "al-Qāhira",
+          "alias": true
         }
       ],
       "nb": [
@@ -6268,6 +6381,20 @@
           "name": "Киншаса",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Kinshasa",
+          "alias": true
+        },
+        {
+          "name": "Leopoldville",
+          "alias": true
+        },
+        {
+          "name": "Léopoldville",
+          "alias": true
         }
       ],
       "nb": [
@@ -6983,6 +7110,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Tehrān",
+          "pref": true
+        },
+        {
+          "name": "Teheran",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Teheran",
@@ -7304,6 +7441,20 @@
           "name": "Анкара",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Ankara",
+          "pref": true
+        },
+        {
+          "name": "Ancyra",
+          "alias": true
+        },
+        {
+          "name": "Angora",
+          "alias": true
         }
       ],
       "nb": [
@@ -8222,6 +8373,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Paris",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Paris",
@@ -8740,6 +8897,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "London",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "London",
@@ -9187,6 +9350,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Krung Thep Maha Nakhon",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Bangkok",
@@ -9504,6 +9673,16 @@
           "name": "Преторија",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Pretoria",
+          "pref": true
+        },
+        {
+          "name": "ePitoli",
+          "alias": true
         }
       ],
       "nb": [
@@ -9911,6 +10090,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Cape Town",
+          "alias": true
+        },
+        {
+          "name": "Kaapstad",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Cape Town",
@@ -10257,6 +10446,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Bloemfontein",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Bloemfontein",
@@ -10401,7 +10596,7 @@
   },
   "Q220": {
     "name": "Rome",
-    "population": 2748109,
+    "population": 2743851,
     "country": "Italy",
     "code": "IT",
     "names": {
@@ -10619,6 +10814,12 @@
           "name": "Рим",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Roma",
+          "alias": true
         }
       ],
       "nb": [
@@ -11117,10 +11318,6 @@
           "name": "Naypyidaw",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Pyinmana",
-          "alias": true
         }
       ],
       "de": [
@@ -11748,6 +11945,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Bogotá",
+          "pref": true
+        },
+        {
+          "name": "Bogota",
+          "alias": true
+        },
+        {
+          "name": "Santa Fe de Bogotá",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Bogotá",
@@ -12241,6 +12452,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Seoul",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Seoul",
@@ -12302,18 +12519,6 @@
         },
         {
           "name": "Кэйдзё",
-          "alias": true
-        },
-        {
-          "name": "Столица Кореи",
-          "alias": true
-        },
-        {
-          "name": "Столица Республики Корея",
-          "alias": true
-        },
-        {
-          "name": "Столица Южной Кореи",
           "alias": true
         }
       ],
@@ -12607,6 +12812,16 @@
           "name": "Мадрид",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Madrid",
+          "pref": true
+        },
+        {
+          "name": "Villa de Madrid",
+          "alias": true
         }
       ],
       "nb": [
@@ -13304,6 +13519,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Buenos Ayres",
+          "alias": true
+        },
+        {
+          "name": "Ciudad Autónoma de Buenos Aires",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Buenos Aires",
@@ -13539,10 +13764,6 @@
           "name": "Kampala",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "uganda's Capital city",
-          "alias": true
         }
       ],
       "en-ca": [
@@ -13642,6 +13863,12 @@
           "name": "Кампала",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Kampala",
+          "pref": true
         }
       ],
       "nb": [
@@ -13980,10 +14207,6 @@
         {
           "name": "Алжир (город)",
           "title": true,
-          "alias": true
-        },
-        {
-          "name": "столица Алжира",
           "alias": true
         },
         {
@@ -14741,6 +14964,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Kiev",
+          "alias": true
+        },
+        {
+          "name": "Kyiv",
+          "alias": true
+        },
+        {
+          "name": "Kyjiv",
+          "alias": true
+        },
+        {
+          "name": "Kyyiv",
+          "alias": true
+        },
+        {
+          "name": "Київ",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Kyiv",
@@ -15428,6 +15673,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Baghdad",
+          "pref": true
+        },
+        {
+          "name": "Bagdad",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Bagdad",
@@ -15750,6 +16005,12 @@
           "name": "Варшава",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Warszawa",
+          "alias": true
         }
       ],
       "nb": [
@@ -16150,6 +16411,12 @@
           "name": "Отава",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Ottawa",
+          "pref": true
         }
       ],
       "nb": [
@@ -17649,10 +17916,6 @@
           "name": "Куала-Лумпур",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "КЛ, Федеральная территория Куала-Лумпур, КЛ.",
-          "alias": true
         }
       ],
       "sk": [
@@ -17933,6 +18196,12 @@
           "name": "Лима",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Lima",
+          "pref": true
         }
       ],
       "nb": [
@@ -18609,6 +18878,12 @@
           "name": "Акра",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Accra",
+          "pref": true
         }
       ],
       "nb": [
@@ -19300,6 +19575,12 @@
           "name": "Каракас",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Caracas",
+          "pref": true
         }
       ],
       "nb": [
@@ -20952,6 +21233,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "صنعاء",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Sana",
@@ -21637,6 +21924,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Canberra",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Canberra",
@@ -22028,6 +22321,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Pyongyang",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Pyongyang",
@@ -22080,12 +22379,12 @@
       ],
       "ro": [
         {
-          "name": "Pyongyang",
-          "pref": true
+          "name": "Phenian",
+          "pref": true,
+          "title": true
         },
         {
-          "name": "Phenian",
-          "title": true,
+          "name": "Pyongyang",
           "alias": true
         }
       ],
@@ -22094,10 +22393,6 @@
           "name": "Пхеньян",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Столица КНДР",
-          "alias": true
         }
       ],
       "sk": [
@@ -22808,6 +23103,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "北市",
+          "alias": true
+        },
+        {
+          "name": "台北市",
+          "alias": true
+        },
+        {
+          "name": "臺北",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Taipei",
@@ -23187,6 +23496,12 @@
           "name": "Уагадугу",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Ouagadougou",
+          "pref": true
         }
       ],
       "nb": [
@@ -23765,6 +24080,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Niamey",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Niamey",
@@ -24060,6 +24381,12 @@
           "name": "Коломбо",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Koḷam̆ba",
+          "alias": true
         }
       ],
       "nb": [
@@ -24520,6 +24847,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Kotte",
+          "alias": true
+        },
+        {
+          "name": "Sri Jayawardenapura Kotte",
+          "alias": true
+        },
+        {
+          "name": "Sri Jayawardenapura-Kotte",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Sri Jayawardenapura Kotte",
@@ -24652,10 +24993,6 @@
         },
         {
           "name": "Котте",
-          "alias": true
-        },
-        {
-          "name": "Столица Шри-Ланки",
           "alias": true
         },
         {
@@ -25621,6 +25958,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Lusaka",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Lusaka",
@@ -25976,6 +26319,16 @@
           "name": "Сантјаго",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Santiago",
+          "alias": true
+        },
+        {
+          "name": "Santiago de Chile",
+          "alias": true
         }
       ],
       "nb": [
@@ -26344,6 +26697,12 @@
           "name": "Нџамена",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Niǧāmīnā",
+          "pref": true
         }
       ],
       "nb": [
@@ -28018,11 +28377,8 @@
       ],
       "da": [
         {
-          "name": "Guatamala City",
-          "pref": true
-        },
-        {
           "name": "Guatemala City",
+          "pref": true,
           "title": true
         }
       ],
@@ -28221,6 +28577,12 @@
         {
           "name": "Гватемала (град)",
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Ciudad de Guatemala",
+          "alias": true
         }
       ],
       "nb": [
@@ -28596,6 +28958,12 @@
           "name": "Амстердам",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Amsterdam",
+          "pref": true
         }
       ],
       "nb": [
@@ -29000,6 +29368,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Quito",
+          "alias": true
+        },
+        {
+          "name": "San Francisco de Quito",
+          "alias": true
+        },
+        {
+          "name": "UIO",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Quito",
@@ -29270,6 +29652,12 @@
           "name": "Дакар",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Dakar",
+          "pref": true
         }
       ],
       "nb": [
@@ -29877,6 +30265,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "CoK",
+          "alias": true
+        },
+        {
+          "name": "KGL",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Kigali",
@@ -30146,6 +30544,20 @@
           "name": "Порто Ново",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Porto-Novo",
+          "pref": true
+        },
+        {
+          "name": "Ajashe",
+          "alias": true
+        },
+        {
+          "name": "Hogbonu",
+          "alias": true
         }
       ],
       "nb": [
@@ -31892,6 +32304,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Brussel",
+          "alias": true
+        },
+        {
+          "name": "Bruxelles",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Brussel",
@@ -32608,6 +33030,32 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Mogadishu",
+          "pref": true
+        },
+        {
+          "name": "Hamar",
+          "alias": true
+        },
+        {
+          "name": "Maqadīshū",
+          "alias": true
+        },
+        {
+          "name": "Mogadishu, Somalia",
+          "alias": true
+        },
+        {
+          "name": "The Seat of the Shah",
+          "alias": true
+        },
+        {
+          "name": "Xamar",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Mogadishu",
@@ -33081,7 +33529,7 @@
           "title": true
         },
         {
-          "name": "Столица Кубы",
+          "name": "столица Кубы",
           "alias": true
         },
         {
@@ -33439,6 +33887,20 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Port-au-Prince",
+          "pref": true
+        },
+        {
+          "name": "Port au Prince",
+          "alias": true
+        },
+        {
+          "name": "Pòtoprens",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Port-au-Prince",
@@ -33545,10 +34007,6 @@
           "name": "Порт-о-Пренс",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Столица Гаити",
-          "alias": true
         }
       ],
       "sk": [
@@ -33875,6 +34333,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Prag",
+          "alias": true
+        },
+        {
+          "name": "Praga",
+          "alias": true
+        },
+        {
+          "name": "Prague",
+          "alias": true
+        },
+        {
+          "name": "Praha",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Praha",
@@ -33941,14 +34417,6 @@
           "name": "Прага",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Праг",
-          "alias": true
-        },
-        {
-          "name": "Праге",
-          "alias": true
         }
       ],
       "sk": [
@@ -34330,6 +34798,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Ciudad Trujillo",
+          "alias": true
+        },
+        {
+          "name": "Santo Domingo",
+          "alias": true
+        },
+        {
+          "name": "Santo Domingo de Guzmán",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Santo Domingo",
@@ -34687,6 +35169,12 @@
           "name": "Стокхолм",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Stockholm",
+          "pref": true
         }
       ],
       "nb": [
@@ -35654,6 +36142,13 @@
           "name": "Лисабон",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Lisboa",
+          "pref": true,
+          "alias": true
         }
       ],
       "nb": [
@@ -36779,6 +37274,12 @@
           "alias": true
         }
       ],
+      "ko-kp": [
+        {
+          "name": "알 꾸드스",
+          "pref": true
+        }
+      ],
       "lv": [
         {
           "name": "Jeruzaleme",
@@ -36791,6 +37292,20 @@
           "name": "Ерусалим",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Al-Quds",
+          "alias": true
+        },
+        {
+          "name": "Jerusalem",
+          "alias": true
+        },
+        {
+          "name": "Yerushalayim",
+          "alias": true
         }
       ],
       "nb": [
@@ -37989,6 +38504,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Bern",
+          "pref": true
+        },
+        {
+          "name": "Berne",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Bern",
@@ -38400,6 +38925,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Minsk",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Minsk",
@@ -38733,6 +39264,16 @@
           "name": "Виена",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Vienna",
+          "alias": true
+        },
+        {
+          "name": "Wien",
+          "alias": true
         }
       ],
       "nb": [
@@ -39206,10 +39747,6 @@
         {
           "name": "Порт Морсби",
           "alias": true
-        },
-        {
-          "name": "Столица Папуа — Новой Гвинеи",
-          "alias": true
         }
       ],
       "sk": [
@@ -39493,6 +40030,12 @@
           "name": "Тегусигалпа",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Tegucigalpa",
+          "pref": true
         }
       ],
       "nb": [
@@ -40313,6 +40856,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Trablusgarp",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Tripoli",
@@ -40629,6 +41178,12 @@
           "name": "Бишкек",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Frunze",
+          "alias": true
         }
       ],
       "nb": [
@@ -41410,6 +41965,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Asunción",
+          "pref": true
+        },
+        {
+          "name": "Nuestra Señora Santa María de la Asunción",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Asunción",
@@ -41746,6 +42311,12 @@
           "name": "Белград",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Beograd",
+          "alias": true
         }
       ],
       "nb": [
@@ -43096,6 +43667,40 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Asgabat",
+          "alias": true
+        },
+        {
+          "name": "Ašgabat",
+          "alias": true
+        },
+        {
+          "name": "Aşgabat",
+          "alias": true
+        },
+        {
+          "name": "Ashgabad",
+          "alias": true
+        },
+        {
+          "name": "Ashgabat",
+          "alias": true
+        },
+        {
+          "name": "Ashkhabad",
+          "alias": true
+        },
+        {
+          "name": "Poltoratsk",
+          "alias": true
+        },
+        {
+          "name": "Ашхабад",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Asjkhabad",
@@ -44248,6 +44853,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "København",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "København",
@@ -44637,6 +45248,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "SG",
+          "alias": true
+        },
+        {
+          "name": "SGP",
+          "alias": true
+        },
+        {
+          "name": "SIN",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Singapore",
@@ -44957,12 +45582,13 @@
       ],
       "da": [
         {
-          "name": "Helsingfors",
-          "pref": true
+          "name": "Helsinki",
+          "pref": true,
+          "title": true,
+          "alias": true
         },
         {
-          "name": "Helsinki",
-          "title": true,
+          "name": "Helsingfors",
           "alias": true
         }
       ],
@@ -45119,6 +45745,12 @@
           "name": "Хелсинки",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Helsingfors",
+          "alias": true
         }
       ],
       "nb": [
@@ -45314,7 +45946,6 @@
     }
   },
   "Q585": {
-    "name": "Oslo",
     "population": 717710,
     "country": "Norway",
     "code": "NO",
@@ -45341,7 +45972,16 @@
       "de": [
         {
           "name": "Oslo",
+          "pref": true,
           "title": true
+        },
+        {
+          "name": "Kristiania",
+          "alias": true
+        },
+        {
+          "name": "Uschlo",
+          "alias": true
         }
       ],
       "el": [
@@ -45354,7 +45994,6 @@
       "en": [
         {
           "name": "Oslo",
-          "pref": true,
           "title": true
         },
         {
@@ -45472,6 +46111,20 @@
           "name": "Осло",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Oslo",
+          "pref": true
+        },
+        {
+          "name": "Christiania",
+          "alias": true
+        },
+        {
+          "name": "Kristiania",
+          "alias": true
         }
       ],
       "nb": [
@@ -45799,6 +46452,24 @@
           "name": "Братислава",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Bratislava",
+          "pref": true
+        },
+        {
+          "name": "Pozsony",
+          "alias": true
+        },
+        {
+          "name": "Prešpurk",
+          "alias": true
+        },
+        {
+          "name": "Pressburg",
+          "alias": true
         }
       ],
       "nb": [
@@ -46400,6 +47071,12 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Wellington",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Wellington",
@@ -46783,6 +47460,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "San Jose",
+          "alias": true
+        },
+        {
+          "name": "San José, Costa Rica",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "San José",
@@ -47146,6 +47833,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Ramallah",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Ramallah",
@@ -47199,12 +47892,13 @@
       ],
       "ro": [
         {
-          "name": "Ramala",
-          "pref": true
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
         },
         {
-          "name": "Ramallah",
-          "title": true
+          "name": "Ramala",
+          "alias": true
         }
       ],
       "ru": [
@@ -47839,6 +48533,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Monrovia",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Monrovia",
@@ -48444,6 +49144,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Dublin",
+          "pref": true
+        },
+        {
+          "name": "Baile Átha Cliath",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Dublin",
@@ -48870,6 +49580,12 @@
         {
           "name": "Манагуа (град)",
           "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Managua",
+          "pref": true
         }
       ],
       "nb": [
@@ -50608,7 +51324,7 @@
       ],
       "ro": [
         {
-          "name": "Orașul Kuweit",
+          "name": "Kuweit",
           "pref": true
         },
         {
@@ -50617,6 +51333,10 @@
         },
         {
           "name": "Kuwait City",
+          "alias": true
+        },
+        {
+          "name": "Orașul Kuweit",
           "alias": true
         }
       ],
@@ -51335,6 +52055,28 @@
           "name": "Загреб",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Zagreb",
+          "pref": true
+        },
+        {
+          "name": "Agram",
+          "alias": true
+        },
+        {
+          "name": "Agranum",
+          "alias": true
+        },
+        {
+          "name": "Zagabria",
+          "alias": true
+        },
+        {
+          "name": "Zágráb",
+          "alias": true
         }
       ],
       "nb": [
@@ -52359,6 +53101,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Montevideo",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Montevideo",
@@ -52833,6 +53581,28 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Ulaanbaatar",
+          "alias": true
+        },
+        {
+          "name": "Ulan Bator",
+          "alias": true
+        },
+        {
+          "name": "Ulan-Bator",
+          "alias": true
+        },
+        {
+          "name": "Ulanbator",
+          "alias": true
+        },
+        {
+          "name": "Urga",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Ulan Bator",
@@ -52922,10 +53692,6 @@
         },
         {
           "name": "Их Хүрээ",
-          "alias": true
-        },
-        {
-          "name": "Столица Монголии",
           "alias": true
         },
         {
@@ -53360,6 +54126,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Erevan",
+          "alias": true
+        },
+        {
+          "name": "Yerevan",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Jerevan",
@@ -53786,6 +54562,24 @@
           "name": "Вилнус",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Vilna",
+          "alias": true
+        },
+        {
+          "name": "Wilna",
+          "alias": true
+        },
+        {
+          "name": "Wilno",
+          "alias": true
+        },
+        {
+          "name": "Вилнүс",
+          "alias": true
         }
       ],
       "nb": [
@@ -54218,6 +55012,20 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Tirana",
+          "alias": true
+        },
+        {
+          "name": "Tirane",
+          "alias": true
+        },
+        {
+          "name": "Tiranë",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Tirana",
@@ -54556,6 +55364,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Kingston",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Kingston",
@@ -54628,10 +55442,6 @@
         {
           "name": "Кингстон (Ямайка)",
           "title": true,
-          "alias": true
-        },
-        {
-          "name": "Столица Ямайки",
           "alias": true
         }
       ],
@@ -56595,6 +57405,12 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Chișinău",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Chișinău",
@@ -57173,6 +57989,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Ljubljana",
+          "pref": true
+        },
+        {
+          "name": "Aemona",
+          "alias": true
+        },
+        {
+          "name": "Laibach",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Ljubljana",
@@ -57493,6 +58323,16 @@
           "name": "Либрвил",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Libreville",
+          "pref": true
+        },
+        {
+          "name": "Libreville, Gabon",
+          "alias": true
         }
       ],
       "nb": [
@@ -58196,6 +59036,12 @@
           "title": true
         }
       ],
+      "da": [
+        {
+          "name": "Ciudad de la Paz",
+          "pref": true
+        }
+      ],
       "de": [
         {
           "name": "Ciudad de la Paz",
@@ -58648,6 +59494,20 @@
           "name": "Рига",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Rīga",
+          "pref": true
+        },
+        {
+          "name": "Riga",
+          "alias": true
+        },
+        {
+          "name": "Ryga",
+          "alias": true
         }
       ],
       "nb": [
@@ -59550,10 +60410,6 @@
         {
           "name": "Приштина (город)",
           "alias": true
-        },
-        {
-          "name": "столица Косова",
-          "alias": true
         }
       ],
       "sk": [
@@ -59586,6 +60442,12 @@
       "sr-ec": [
         {
           "name": "Приштина",
+          "pref": true
+        }
+      ],
+      "sr-el": [
+        {
+          "name": "Priština",
           "pref": true
         }
       ],
@@ -60547,6 +61409,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Reval",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Tallinn",
@@ -60972,6 +61840,12 @@
           "name": "Порт оф Спејн",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Port of Spain",
+          "pref": true
         }
       ],
       "nb": [
@@ -61403,6 +62277,16 @@
         },
         {
           "name": "Левкозија",
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Nicosia",
+          "pref": true
+        },
+        {
+          "name": "Lefkoşa",
           "alias": true
         }
       ],
@@ -62028,6 +62912,16 @@
           "name": "Мбабане",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Mbabane",
+          "pref": true
+        },
+        {
+          "name": "Mbabané",
+          "alias": true
         }
       ],
       "nb": [
@@ -62659,6 +63553,12 @@
         {
           "name": "Џибути (град)",
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Ǧībūtī",
+          "pref": true
         }
       ],
       "nb": [
@@ -63665,6 +64565,12 @@
           "title": true
         }
       ],
+      "zh-hant": [
+        {
+          "name": "喬治城",
+          "pref": true
+        }
+      ],
       "zh-hk": [
         {
           "name": "佐治敦",
@@ -63989,13 +64895,13 @@
       ],
       "zh-hk": [
         {
-          "name": "辛布",
+          "name": "廷布",
           "pref": true
         }
       ],
       "zh-mo": [
         {
-          "name": "辛布",
+          "name": "廷布",
           "pref": true
         }
       ],
@@ -64746,6 +65652,32 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Podgorica",
+          "alias": true
+        },
+        {
+          "name": "Podgoritsa",
+          "alias": true
+        },
+        {
+          "name": "Podgoritza",
+          "alias": true
+        },
+        {
+          "name": "Podgorizza",
+          "alias": true
+        },
+        {
+          "name": "Titograd",
+          "alias": true
+        },
+        {
+          "name": "Titogrado",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Podgorica",
@@ -64837,12 +65769,13 @@
       ],
       "ro": [
         {
-          "name": "Podgorica",
-          "pref": true
+          "name": "Podgorița",
+          "pref": true,
+          "title": true,
+          "alias": true
         },
         {
-          "name": "Podgorița",
-          "title": true,
+          "name": "Podgorica",
           "alias": true
         }
       ],
@@ -65174,10 +66107,6 @@
           "name": "Хониара",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Столица Соломоновых Островов",
-          "alias": true
         }
       ],
       "sk": [
@@ -65424,6 +66353,12 @@
           "name": "Парамарибо",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Paramaribo",
+          "pref": true
         }
       ],
       "nb": [
@@ -66199,6 +67134,24 @@
         },
         {
           "name": "華列他",
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "La Valletta",
+          "alias": true
+        },
+        {
+          "name": "Valetta",
+          "alias": true
+        },
+        {
+          "name": "Valleta",
+          "alias": true
+        },
+        {
+          "name": "Valletta",
           "alias": true
         }
       ],
@@ -68576,6 +69529,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Vila",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Port Vila",
@@ -68867,6 +69826,12 @@
           "name": "Саун Томе",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "São Tomé",
+          "pref": true
         }
       ],
       "nb": [
@@ -70310,10 +71275,6 @@
           "name": "Saint George's",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "St. Andrews",
-          "alias": true
         }
       ],
       "de": [
@@ -70534,6 +71495,12 @@
         {
           "name": "Сент Џорџес",
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Saint George's, Grenada",
+          "pref": true
         }
       ],
       "nb": [
@@ -71354,6 +72321,7 @@
     }
   },
   "Q36262": {
+    "name": "St. John's",
     "population": 21394,
     "country": "Antigua and Barbuda",
     "code": "AG",
@@ -71378,6 +72346,7 @@
       "da": [
         {
           "name": "Saint John's",
+          "pref": true,
           "title": true
         }
       ],
@@ -71401,6 +72370,7 @@
       "en": [
         {
           "name": "St. John's",
+          "pref": true,
           "official": true
         },
         {
@@ -71534,6 +72504,20 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "St. John's",
+          "pref": true
+        },
+        {
+          "name": "Saint John's",
+          "alias": true
+        },
+        {
+          "name": "Sen Jaan",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Saint John's",
@@ -71605,10 +72589,6 @@
           "name": "Сент-Джонс",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Столица Антигуа и Барбуды",
-          "alias": true
         }
       ],
       "sk": [
@@ -71907,10 +72887,6 @@
           "name": "Андорра-ла-Велья",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Андорра (го(бю)",
-          "alias": true
         },
         {
           "name": "Андорра-ла-Вьеха",
@@ -72396,6 +73372,12 @@
           "name": "Розо",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Roseau",
+          "pref": true
         }
       ],
       "nb": [
@@ -72941,6 +73923,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Basseterre",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Basseterre",
@@ -73315,6 +74303,24 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "MC",
+          "alias": true
+        },
+        {
+          "name": "MCO",
+          "alias": true
+        },
+        {
+          "name": "MON",
+          "alias": true
+        },
+        {
+          "name": "Monaco",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Monaco",
@@ -73664,6 +74670,12 @@
           "name": "Вадуц",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Vaduz",
+          "pref": true
         }
       ],
       "nb": [
@@ -75395,6 +76407,12 @@
           "alias": true
         }
       ],
+      "ko-kp": [
+        {
+          "name": "바띠까노",
+          "pref": true
+        }
+      ],
       "lv": [
         {
           "name": "Vatikāns",
@@ -75407,6 +76425,28 @@
           "name": "Ватикан",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Civitas Vaticana",
+          "alias": true
+        },
+        {
+          "name": "va",
+          "alias": true
+        },
+        {
+          "name": "VA",
+          "alias": true
+        },
+        {
+          "name": "vat",
+          "alias": true
+        },
+        {
+          "name": "VAT",
+          "alias": true
         }
       ],
       "nb": [
@@ -75986,6 +77026,12 @@
           "pref": true
         }
       ],
+      "mul": [
+        {
+          "name": "Erbil",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Arbil",
@@ -76484,6 +77530,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Mariehamn",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Mariehamn",
@@ -76810,6 +77862,12 @@
         {
           "name": "Орањестад (Аруба)",
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Oranjestad",
+          "pref": true
         }
       ],
       "nb": [
@@ -77157,6 +78215,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Willemstad",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Willemstad",
@@ -77335,6 +78399,12 @@
           "title": true
         }
       ],
+      "da": [
+        {
+          "name": "Philipsburg",
+          "pref": true
+        }
+      ],
       "de": [
         {
           "name": "Philipsburg",
@@ -77494,8 +78564,11 @@
       ],
       "ro": [
         {
+          "name": "Philipsburg",
+          "pref": true
+        },
+        {
           "name": "Philipsburg, Sint Maarten",
-          "pref": true,
           "title": true
         }
       ],
@@ -77723,6 +78796,16 @@
         {
           "name": "Даглас (Ман)",
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Doolish",
+          "alias": true
+        },
+        {
+          "name": "Douglas",
+          "alias": true
         }
       ],
       "nb": [
@@ -78054,6 +79137,12 @@
         {
           "name": "Сен Елје",
           "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Saint Helier",
+          "pref": true
         }
       ],
       "nb": [
@@ -78404,6 +79493,20 @@
           "name": "Сент Питер Порт",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Saint Peter Port",
+          "pref": true
+        },
+        {
+          "name": "St Peter Port",
+          "alias": true
+        },
+        {
+          "name": "St. Peter Port",
+          "alias": true
         }
       ],
       "nb": [
@@ -79676,7 +80779,7 @@
     }
   },
   "Q79863": {
-    "name": "Tskhinval",
+    "name": "Tskhinvali",
     "population": 32699,
     "country": "South Ossetia",
     "names": {
@@ -79741,13 +80844,9 @@
       ],
       "en": [
         {
-          "name": "Tskhinval",
-          "pref": true
-        },
-        {
           "name": "Tskhinvali",
-          "title": true,
-          "alias": true
+          "pref": true,
+          "title": true
         },
         {
           "name": "Chreba",
@@ -79767,6 +80866,10 @@
         },
         {
           "name": "Staliniri",
+          "alias": true
+        },
+        {
+          "name": "Tskhinval",
           "alias": true
         }
       ],
@@ -80713,8 +81816,11 @@
       ],
       "ro": [
         {
+          "name": "San Juan",
+          "pref": true
+        },
+        {
           "name": "San Juan, Puerto Rico",
-          "pref": true,
           "title": true
         }
       ],
@@ -80839,11 +81945,8 @@
       ],
       "da": [
         {
-          "name": "Noumea",
-          "pref": true
-        },
-        {
           "name": "Nouméa",
+          "pref": true,
           "title": true
         }
       ],
@@ -81470,6 +82573,12 @@
           "alias": true
         }
       ],
+      "mul": [
+        {
+          "name": "Saipan",
+          "pref": true
+        }
+      ],
       "nl": [
         {
           "name": "Saipan",
@@ -81994,6 +83103,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Tiraspol",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Tiraspol",
@@ -82504,6 +83619,12 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "Nuuk",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "Nuuk",
@@ -82952,6 +84073,12 @@
           "name": "Торсхавн",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Tórshavn",
+          "pref": true
         }
       ],
       "nb": [
@@ -84730,8 +85857,11 @@
       ],
       "ro": [
         {
+          "name": "George Town",
+          "pref": true
+        },
+        {
           "name": "George Town, Insulele Cayman",
-          "pref": true,
           "title": true
         }
       ],
@@ -84868,6 +85998,12 @@
           "name": "Cockburn Town",
           "pref": true,
           "title": true
+        }
+      ],
+      "da": [
+        {
+          "name": "Cockburn Town",
+          "pref": true
         }
       ],
       "de": [
@@ -85597,6 +86733,12 @@
           "name": "The Valley",
           "pref": true,
           "title": true
+        }
+      ],
+      "ro": [
+        {
+          "name": "The Valley",
+          "pref": true
         }
       ],
       "ru": [
@@ -86806,7 +87948,7 @@
           "pref": true
         },
         {
-          "name": "San Pedro (San Pedro y Miquelón)",
+          "name": "Saint Pierre (San Pedro y Miquelón)",
           "title": true
         },
         {
@@ -86956,6 +88098,12 @@
         {
           "name": "Сен Пјер (Свети Петар и Микелон)",
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Saint-Pierre, Saint-Pierre et Miquelon",
+          "alias": true
         }
       ],
       "nb": [
@@ -87329,6 +88477,20 @@
           "name": "Гибралтар",
           "pref": true,
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Gibraltar",
+          "pref": true
+        },
+        {
+          "name": "GI",
+          "alias": true
+        },
+        {
+          "name": "GIB",
+          "alias": true
         }
       ],
       "nb": [
@@ -88690,12 +89852,13 @@
       ],
       "it": [
         {
-          "name": "Mata Utu",
-          "pref": true
+          "name": "Matāʻutu",
+          "pref": true,
+          "title": true
         },
         {
-          "name": "Matāʻutu",
-          "title": true
+          "name": "Mata Utu",
+          "alias": true
         }
       ],
       "ja": [
@@ -88735,6 +89898,28 @@
         {
           "name": "Мата Уту",
           "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Mata-Utu",
+          "pref": true
+        },
+        {
+          "name": "Mata Utu",
+          "alias": true
+        },
+        {
+          "name": "Mata'utu",
+          "alias": true
+        },
+        {
+          "name": "Matāʻutu",
+          "alias": true
+        },
+        {
+          "name": "Мата Уту",
+          "alias": true
         }
       ],
       "nb": [
@@ -88795,12 +89980,13 @@
       ],
       "ro": [
         {
-          "name": "Mata-Utu",
-          "pref": true
+          "name": "Mata Utu",
+          "pref": true,
+          "title": true
         },
         {
-          "name": "Mata Utu",
-          "title": true
+          "name": "Mata-Utu",
+          "alias": true
         }
       ],
       "ru": [

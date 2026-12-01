@@ -128,8 +128,9 @@ export default defineConfig(({ command }) => ({
   test: {
     // Anything that runs without mounting: lib/ and the locale markup parser.
     // The rule is "no DOM, no runes", not a folder — dom.ts is the one module
-    // that needs one, for two functions not worth pulling jsdom in for.
-    include: ["src/**/*.test.ts"],
+    // that needs one, for two functions not worth pulling jsdom in for. The build
+    // scripts' shared lib is tested too, where a rule decides what lands in the data.
+    include: ["src/**/*.test.ts", "scripts/lib/**/*.test.mjs"],
     environment: "node",
   },
 }));

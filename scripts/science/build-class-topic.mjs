@@ -31,7 +31,7 @@ import { fileURLToPath } from "node:url";
 import { writeCoverage } from "../geography/coverage.mjs";
 import { capitalize, entryOf, formsOf } from "../lib/entries.mjs";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
-import { LANG_SRC, NAME_LANGS, labelFor } from "../lib/wikidata.mjs";
+import { LANG_SRC, NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
 import { CLASS_TOPICS } from "./class-topics.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -67,7 +67,9 @@ async function main() {
 
   const sources = Object.entries(dump)
     .filter(([q]) => /^Q\d+$/.test(q) && !(q in excluded))
-    .map(([q, it]) => ({ qid: q, ...it }))
+    // `names` with the checked `mul` fallback in, `hard` the labels as Wikidata has them: the
+    // coverage page counts only the latter.
+    .map(([q, it]) => ({ qid: q, ...it, names: withMul(it), hard: it.names }))
     .sort((a, b) => b.wikipedias - a.wikipedias || Number(a.qid.slice(1)) - Number(b.qid.slice(1)));
   const items = sources.filter((it) => labelFor(it.names, "en"));
   const unnamed = sources.filter((it) => !labelFor(it.names, "en")).map((it) => it.qid);
@@ -84,7 +86,7 @@ async function main() {
   const coverage = Object.fromEntries(
     sources.map((it) => {
       const tag = NAME_LANGS.find((t) => labelFor(it.names, t));
-      return [it.qid, { name: tag && labelFor(it.names, tag), wikipedias: it.wikipedias, names: it.names }];
+      return [it.qid, { name: tag && labelFor(it.names, tag), wikipedias: it.wikipedias, names: it.hard }];
     }),
   );
 
@@ -99,6 +101,7 @@ async function main() {
       return false;
     });
 
+  logMul(items.map((it) => [labelFor(it.names, "en"), it.names]));
   const entries = tiers.flat();
   const except = Object.fromEntries(rules.map((r) => [r.id, []]));
   for (const r of rules) {
