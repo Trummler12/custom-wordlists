@@ -169,8 +169,6 @@ export interface LanguageTypeStrings {
   toggle: (included: boolean) => string;
 }
 
-/** The Olympic sports' inclusion panel (☑️): the rule labels come from the data, so
- *  only the heading is here. */
 /** The ✅ panel of a list whose tiers can be reordered ("Southern before northern"). */
 export interface TierOrderStrings {
   /** Button aria-label and popup heading; the boxes' labels come from the topic file. */
@@ -187,6 +185,8 @@ export interface ElementGroupStrings {
   selectAll: string;
 }
 
+/** The Olympic sports' inclusion panel (☑️): the rule labels come from the data, so
+ *  only the heading is here. */
 export interface SportTypeStrings {
   /** Button aria-label and popup heading. */
   label: string;
