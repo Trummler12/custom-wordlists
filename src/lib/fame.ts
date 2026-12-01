@@ -31,6 +31,13 @@ export function fameGroups(g: Group): number {
   return g.tiers?.length ?? 0;
 }
 
+/** Whether a ruler depth takes every tier the group shows. At or past the last one, not
+ *  only at it: a longer tier order keeps its depth while a shorter one is in force, so
+ *  switching back restores it. */
+export function isFullDepth(g: Group, depth: number): boolean {
+  return depth >= fameGroups(g);
+}
+
 /** Sizes of the steps a ruler has. A flat group is one step holding everything,
  *  so every group gets a ruler and the geometry below needs no special case. */
 export function tierSizes(g: Group): number[] {

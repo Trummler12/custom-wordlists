@@ -12,7 +12,14 @@
 // the languages the file lacks; the icon is only seeded. The same for the folder's
 // _category.json, from the config's `category` (its own title, or the labels of its `qid`).
 //
-// AN ITEM WITH NO ENGLISH LABEL IS LEFT OUT and reported: English is an entry's identity.
+// AN ITEM WITH NO ENGLISH LABEL IS LEFT OUT of the list and reported: English is an entry's
+// identity. It stays on the coverage page, which treats every language alike and is where
+// the missing label shows.
+//
+// AN EMPTY TIER TAKES NO PLACE IN A TIER ORDER: it would hold a ruler stop with nothing behind
+// it, and in an option put ahead of others it would push a full tier off that stop. An option
+// that is the default order once its empty tiers are out is not written. Only topics with a
+// `tierOrder` or `tierOrderOptions` are touched; a list without them keeps an empty tier.
 //
 // A RULE MATCHES ANY LANGUAGE FORM of an entry (src/lib/omitted.ts), so a member's English
 // name that another entry carries in some language would hide that entry too (Chinese *Net*
@@ -58,23 +65,39 @@ async function main() {
   const old = await readJson(path).catch(() => null);
   const today = new Date().toISOString().slice(0, 10);
 
-  const unnamed = [];
-  const items = Object.entries(dump)
+  const sources = Object.entries(dump)
     .filter(([q]) => /^Q\d+$/.test(q) && !(q in excluded))
     .map(([q, it]) => ({ qid: q, ...it }))
-    .filter((it) => labelFor(it.names, "en") || !unnamed.push(it.qid))
     .sort((a, b) => b.wikipedias - a.wikipedias || Number(a.qid.slice(1)) - Number(b.qid.slice(1)));
+  const items = sources.filter((it) => labelFor(it.names, "en"));
+  const unnamed = sources.filter((it) => !labelFor(it.names, "en")).map((it) => it.qid);
 
   const tiers = cfg.tiers.map(() => []);
   const members = Object.fromEntries(rules.map((r) => [r.id, []]));
-  const coverage = {};
   for (const it of items) {
     const entry = entryOf(it.names);
     const en = typeof entry === "string" ? entry : entry.en;
     tiers[cfg.tiers.findIndex((t) => t.test(it))].push(entry);
     for (const r of rules) if (r.test(it)) members[r.id].push(en);
-    coverage[it.qid] = { name: en, wikipedias: it.wikipedias, names: it.names };
   }
+  // Named by the first language that has a label; none at all leaves the QID to the page.
+  const coverage = Object.fromEntries(
+    sources.map((it) => {
+      const tag = NAME_LANGS.find((t) => labelFor(it.names, t));
+      return [it.qid, { name: tag && labelFor(it.names, tag), wikipedias: it.wikipedias, names: it.names }];
+    }),
+  );
+
+  const filled = (order) => order.filter((i) => tiers[i].length);
+  const tierOrder = cfg.tierOrder && filled(cfg.tierOrder);
+  const baseOrder = (tierOrder ?? tiers.map((_, i) => i)).join();
+  const tierOrderOptions = (cfg.tierOrderOptions ?? [])
+    .map((o) => ({ ...o, order: filled(o.order) }))
+    .filter((o) => {
+      if (o.order.join() !== baseOrder) return true;
+      console.log(`  tier order "${o.id}" left out: the default order once its empty tiers are out`);
+      return false;
+    });
 
   const entries = tiers.flat();
   const except = Object.fromEntries(rules.map((r) => [r.id, []]));
@@ -129,8 +152,8 @@ async function main() {
     tiers,
     tierConditions: cfg.tiers.map((t) => t.condition),
     ...(cfg.rulerTooltip ? { rulerTooltip: cfg.rulerTooltip } : {}),
-    ...(cfg.tierOrder ? { tierOrder: cfg.tierOrder } : {}),
-    ...(cfg.tierOrderOptions ? { tierOrderOptions: cfg.tierOrderOptions } : {}),
+    ...(tierOrder ? { tierOrder } : {}),
+    ...(tierOrderOptions.length ? { tierOrderOptions } : {}),
   };
   // A rebuild that changes nothing keeps its dates.
   if (old && serializeTopic({ ...old, lastUpdated: topic.lastUpdated, lastChecked: topic.lastChecked }) !== serializeTopic(topic)) {

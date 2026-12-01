@@ -3,6 +3,7 @@ import {
   depthFromKey,
   depthFromPointer,
   fameGroups,
+  isFullDepth,
   nearestIndex,
   rulerTip,
   skipCollapsed,
@@ -27,6 +28,15 @@ describe("fameGroups", () => {
   it("counts tiers, and reports a flat list as none", () => {
     expect(fameGroups(tiered(3, 4))).toBe(2);
     expect(fameGroups(flat(10))).toBe(0);
+  });
+});
+
+describe("isFullDepth", () => {
+  it("takes a depth past the last tier as full, as a longer tier order leaves it", () => {
+    const g = tiered(3, 4);
+    expect(isFullDepth(g, 1)).toBe(false);
+    expect(isFullDepth(g, 2)).toBe(true);
+    expect(isFullDepth(g, 3)).toBe(true);
   });
 });
 

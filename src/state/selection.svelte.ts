@@ -25,7 +25,7 @@ import {
 } from "../lib/omitted";
 import { fitSeparator, type SeparatorRules } from "../lib/separator";
 import { groupEntries, groupHasNames, renderCount } from "../lib/words";
-import { depthFromKey, depthFromPointer, skipCollapsed, snapPositions } from "../lib/fame";
+import { depthFromKey, depthFromPointer, isFullDepth, skipCollapsed, snapPositions } from "../lib/fame";
 import { rulerHiddenByDefault } from "../lib/rulers";
 import { opensByDefault, unfoldingWith, type CatNode } from "../lib/tree";
 import type { Group, NamesMode, TopicSummary, WordEntry } from "../lib/types";
@@ -233,7 +233,7 @@ class SelectionState {
       return cs.length > 0 && cs.every(({ t, g }) => this.groupFull(t.id, g));
     }
     const k = this.key(tid, g.id);
-    return g.tiers ? (this.depthByGroup[k] ?? 0) === g.tiers.length : !!this.selected[k];
+    return g.tiers ? isFullDepth(g, this.depthByGroup[k] ?? 0) : !!this.selected[k];
   }
   groupPartial(tid: string, g: Group): boolean {
     if (topics.isSynth(tid)) {

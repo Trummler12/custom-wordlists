@@ -164,6 +164,5 @@
     "text": {"en":"{condition}","de":"{condition}"},
     "empty": {"en":"Ordered by division: the symbols, the mansions, the enclosures, the enclosures' asterisms.","de":"Nach Gliederung geordnet: Symbole, Mondhäuser, Einfriedungen, die Asterismen der Einfriedungen."}
   },
-  "tierOrder": [0,1,2,4,5,6],
-  "tierOrderOptions": [{"id":"south-first","label":{"en":"Southern before northern","de":"Südliche vor nördlichen"},"order":[0,1,2,3,4,5,6]}]
+  "tierOrder": [0,1,2,4,5,6]
 }
