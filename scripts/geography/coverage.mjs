@@ -15,8 +15,9 @@ const BRACKETED = /[(（][^()（）]*[)）]\s*$/;
 const LATIN = /\p{Script=Latin}/u;
 
 /** One cell's state, the first that applies (see src/coverage/states.ts for the page's
- *  side): a label, bracketed or not; else the `mul` label confirmed by the article (the
- *  builds' fallback, the same functions); else an alias; else the article title as a
+ *  side): a label, bracketed or not; else an alias, whatever `mul` and the article say (a
+ *  term in the language itself, waiting to be the label); else the `mul` label confirmed by
+ *  the article (the builds' fallback, the same functions); else the article title as a
  *  candidate; else `mul` as a suggestion, in a Latin-script language only, and marked when
  *  it is itself written in another script; else nothing. Returns `[field, value?]`, with
  *  no field for a plain label. A label is an rdfs:label (`pref`) down the LANG_SRC chain:
@@ -25,12 +26,12 @@ function cellOf(entry, tag, chain) {
   const terms = chain.flatMap((src) => entry.names?.[src] ?? []);
   const label = terms.find((t) => t.pref)?.name;
   if (label) return BRACKETED.test(label) ? ["d", label] : [];
+  const aliases = terms.filter((t) => t.alias).map((t) => t.name);
+  if (aliases.length) return ["a", aliases];
   const mul = mulOf(entry);
   const latin = LATIN_LANGS.has(tag);
   const title = titleOf(entry, tag);
   if (latin && titleConfirms(title, mul)) return ["o"];
-  const aliases = terms.filter((t) => t.alias).map((t) => t.name);
-  if (aliases.length) return ["a", aliases];
   if (title) return ["t", title];
   if (mul && latin) return [LATIN.test(mul) ? "m" : "q"];
   return ["miss"];

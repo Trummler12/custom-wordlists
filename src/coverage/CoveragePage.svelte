@@ -138,10 +138,55 @@
     if (legendOpen && !(e.target as Element | null)?.closest?.(".legend-host")) legendOpen = false;
   };
   let legendBtn = $state<HTMLButtonElement>();
+  let legendHeadH = $state(0);
   let mainEl = $state<HTMLElement>();
   const rem = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
   const CORE: CellState[] = ["label", "mul", "title", "suggest", "none"];
   const SPECIAL: CellState[] = ["alias", "foreign", "bracket"];
+
+  // The legend's table view: per sign, what label, `mul`, article and special case must be,
+  // each named by its hover (see the locale's legend.table.hovers). Mirrors the order the
+  // build checks a cell in (scripts/geography/coverage.mjs).
+  type Condition = keyof ReturnType<typeof strings>["coveragePage"]["legend"]["table"]["hovers"];
+  const COLUMNS = ["cell", "label", "mul", "wiki", "special"] as const;
+  const CONDITIONS: Record<CellState, [Condition, Condition, Condition, Condition]> = {
+    label: ["labelYes", "any", "any", "any"],
+    mul: ["labelNo", "mulYes", "wikiEqual", "any"],
+    title: ["labelNo", "any", "wikiOther", "any"],
+    suggest: ["labelNo", "mulLatin", "wikiNone", "any"],
+    none: ["labelNo", "mulNone", "wikiNone", "any"],
+    alias: ["labelNo", "any", "any", "alias"],
+    foreign: ["labelNo", "mulForeign", "wikiNone", "any"],
+    bracket: ["labelBracket", "any", "any", "any"],
+  };
+  const conditionText = (c: Condition): string => {
+    const t = ui.legend.table;
+    const signs: Partial<Record<Condition, string>> = {
+      any: "-", notO: "!O", labelYes: "✓", labelNo: "✗", labelBracket: "(✓)", mulYes: "✓", mulNone: "✗",
+      mulForeign: "なに？", wikiEqual: "= mul", wikiOther: "≠ mul", wikiNone: "✗",
+    };
+    return signs[c] ?? (c === "mulLatin" ? plain(t.latin) : plain(t.alias));
+  };
+
+  // Which view the legend opens in, remembered per viewer; the text stays the default.
+  const LEGEND_VIEW_KEY = "wordlists:coverageLegendTable";
+  let legendTable = $state(
+    (() => {
+      try {
+        return localStorage.getItem(LEGEND_VIEW_KEY) === "1";
+      } catch {
+        return false;
+      }
+    })(),
+  );
+  function setLegendTable(on: boolean) {
+    legendTable = on;
+    try {
+      localStorage.setItem(LEGEND_VIEW_KEY, on ? "1" : "0");
+    } catch {
+      /* storage blocked: the choice lasts for this visit */
+    }
+  }
 
   // The name's hover: the full name (the cell may cut it off), and on a row framed for its
   // non-Latin `mul` label, why.
@@ -335,20 +380,45 @@
             class="legend-panel"
             role="dialog"
             aria-label={plain(ui.legend.heading)}
+            style:--legend-head-h={`${legendHeadH}px`}
             use:placement={{ trigger: legendBtn, frame: mainEl, horizontal: "frame-left", vertical: "more-room", maxWidth: 36 * rem() }}
           >
-            <div class="legend-head">
+            <div class="legend-head" bind:clientHeight={legendHeadH}>
               <strong><Msg text={ui.legend.heading} /></strong>
+              <label class="legend-toggle"><input type="checkbox" checked={legendTable} onchange={(e) => setLegendTable(e.currentTarget.checked)} />{plain(ui.legend.table.toggle)}</label>
               <button type="button" class="legend-close" aria-label={plain(ui.legend.close)} title={plain(ui.legend.close)} onclick={() => (legendOpen = false)}>✕</button>
             </div>
-            <ul>
-              {#each CORE as s (s)}<li><span class="cell chip {s}">{SIGN[s]}</span><Msg text={ui.legend.states[s]} /></li>{/each}
-            </ul>
-            <p><Msg text={ui.legend.action} /></p>
-            <strong><Msg text={ui.legend.special} /></strong>
-            <ul>
-              {#each SPECIAL as s (s)}<li><span class="cell chip {s}">{SIGN[s]}</span><Msg text={ui.legend.states[s]} /></li>{/each}
-            </ul>
+            {#if legendTable}
+              {@const t = ui.legend.table}
+              <table class="legend-table">
+                <thead>
+                  <tr>
+                    {#each COLUMNS as c (c)}<th>{plain(t.columns[c])}</th>{/each}
+                  </tr>
+                </thead>
+                {#each [CORE, SPECIAL] as group, gi (gi)}
+                  <tbody class:special={gi === 1}>
+                    {#each group as s (s)}
+                      <tr>
+                        <td><span class="cell chip {s}" title={plain(ui.legend.states[s])}>{SIGN[s]}</span></td>
+                        {#each CONDITIONS[s] as hover, ci (ci)}
+                          <td class:any={hover === "any"} title={plain(t.hovers[hover])}>{conditionText(hover)}</td>
+                        {/each}
+                      </tr>
+                    {/each}
+                  </tbody>
+                {/each}
+              </table>
+            {:else}
+              <ul>
+                {#each CORE as s (s)}<li><span class="cell chip {s}">{SIGN[s]}</span><Msg text={ui.legend.states[s]} /></li>{/each}
+              </ul>
+              <p><Msg text={ui.legend.action} /></p>
+              <strong><Msg text={ui.legend.special} /></strong>
+              <ul>
+                {#each SPECIAL as s (s)}<li><span class="cell chip {s}">{SIGN[s]}</span><Msg text={ui.legend.states[s]} /></li>{/each}
+              </ul>
+            {/if}
           </div>
         {/if}
       </div>
@@ -790,6 +860,7 @@
   .legend-head {
     position: sticky;
     top: 0;
+    z-index: 2; /* over the table's chips and its own sticky header */
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -797,7 +868,46 @@
     padding: 0.6rem 0 0.2rem;
     background: Canvas;
   }
+  /* Right after the heading, not pushed to the right edge: the panel's width changes with the
+     view, and the toggle should stay under the pointer that just clicked it. */
+  .legend-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    cursor: pointer;
+    font-size: 0.85rem;
+  }
+  /* The table view: a sign per row, its conditions beside it; the special cases below a
+     thicker rule; "-" (any) greyed, since it is the condition that doesn't count. */
+  .legend-table {
+    border-collapse: collapse;
+    margin: 0.4rem 0 0.2rem;
+  }
+  .legend-table th,
+  .legend-table td {
+    padding: 0.2rem 0.5rem;
+    text-align: center;
+    border-bottom: 1px solid var(--grid, rgba(128, 128, 128, 0.35));
+  }
+  /* The table's header row stays right under the panel's head while the rows scroll. */
+  .legend-table thead th {
+    position: sticky;
+    top: var(--legend-head-h, 0);
+    z-index: 1;
+    background: Canvas;
+    font-weight: 600;
+  }
+  .legend-table tbody.special {
+    border-top: 3px solid rgba(128, 128, 128, 0.6);
+  }
+  .legend-table td.any {
+    opacity: 0.45;
+  }
+  .legend-table td[title] {
+    cursor: help;
+  }
   .legend-close {
+    margin-left: auto;
     background: none;
     border: none;
     cursor: pointer;

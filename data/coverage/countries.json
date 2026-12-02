@@ -204,7 +204,7 @@
     {"qid":"Q25279","name":"Curaçao","num":152849},
     {"qid":"Q26273","name":"Sint Maarten","num":43847},
     {"qid":"Q9676","name":"I.O.M.","num":84523},
-    {"qid":"Q785","name":"Jersey","num":103267,"o":["de","es","pt","tr","pl","nl","cs","da","fi","no","ro","tl"],"a":{"it":["baliato di Jersey"],"hu":["Jersey Bailiffség"]}},
+    {"qid":"Q785","name":"Jersey","num":103267,"o":["pt","tr","pl","fi","no","ro","tl"],"a":{"de":["Vogtei Jersey"],"es":["bailía de Jersey","Bailiazgo de Jersey"],"it":["baliato di Jersey"],"nl":["Baljuwschap Jersey"],"cs":["Balliwick of Jersey","Rychtářství Jersey"],"da":["Jersey Kanalø"],"hu":["Jersey Bailiffség"]}},
     {"qid":"Q25230","name":"Guernsey","num":67787},
     {"qid":"Q26988","name":"Cook Islands","num":14222},
     {"qid":"Q34020","name":"Niue","num":1821},

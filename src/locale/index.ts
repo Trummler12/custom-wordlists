@@ -383,6 +383,20 @@ export interface CoveragePageStrings {
     /** The line under the core states: which of them ask for work. */
     action: string;
     special: string;
+    /** The table view behind its toggle: one row per sign, what each condition must be. */
+    table: {
+      toggle: string;
+      columns: Record<"cell" | "label" | "mul" | "wiki" | "special", string>;
+      /** Cell values that are words rather than signs. */
+      latin: string;
+      alias: string;
+      /** A cell's hover, by what the cell says. */
+      hovers: Record<
+        | "any" | "notO" | "labelYes" | "labelNo" | "labelBracket" | "mulYes" | "mulLatin" | "mulNone"
+        | "mulForeign" | "wikiEqual" | "wikiOther" | "wikiNone" | "alias",
+        string
+      >;
+    };
   };
   /** A cell's hover beyond its sign: the candidate to check (an article title, the `mul`
    *  label, the aliases, or a label carrying a disambiguator). */
