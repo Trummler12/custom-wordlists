@@ -372,11 +372,18 @@ export interface CoveragePageStrings {
   /** The table view's lead paragraph: where the data comes from and what the table shows.
    *  Carries a [Wikidata](url) link, so it renders through html/Msg. */
   lead: string;
-  /** The ℹ️ after the lead: what each cell sign means, the core states first, then the
-   *  special cases. `{br}` breaks, shown as newlines in a plain `title`. */
-  legend: string;
-  /** The ℹ️'s aria-label. */
-  legendLabel: string;
+  /** The legend behind its own button: a panel that stays open until its ✕, one line per
+   *  cell sign (shown beside it in its colour), the core states first, then the special
+   *  cases. Keyed by the states of src/coverage/states.ts. */
+  legend: {
+    button: string;
+    heading: string;
+    close: string;
+    states: Record<"label" | "mul" | "title" | "suggest" | "none" | "alias" | "foreign" | "bracket", string>;
+    /** The line under the core states: which of them ask for work. */
+    action: string;
+    special: string;
+  };
   /** A cell's hover beyond its sign: the candidate to check (an article title, the `mul`
    *  label, the aliases, or a label carrying a disambiguator). */
   cellHover: {

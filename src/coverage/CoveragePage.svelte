@@ -4,6 +4,7 @@
   // item — sortable by any column, paged, its chrome localized and switchable in place.
   import { COVERAGE_TOPICS, coverageTopicOf, resolveRoute, type CoverageTopic } from "./route";
   import { firstDir, sortItems, type SortKey, type SortState } from "./sort";
+  import { placement } from "../components/shared/placement";
   import { nameLanding, numberLanding, parseJump } from "./jump";
   import { tick } from "svelte";
   import { plain } from "../locale/html/plain";
@@ -16,7 +17,7 @@
   import { plainText } from "../locale/html/markup";
   import SiteFooter from "../components/layout/SiteFooter.svelte";
 
-  import { type CoverageItem, cellState, foreignMul, hoverValue, SIGN } from "./states";
+  import { type CellState, type CoverageItem, cellState, foreignMul, hoverValue, SIGN } from "./states";
   interface Coverage {
     meta: { topic: string; numeric: string | null; langs: string[] };
     items: CoverageItem[];
@@ -130,6 +131,18 @@
 
   const wikidata = (qid: string) => `https://www.wikidata.org/wiki/${qid}`;
   const topicHref = (t: string) => `${base}coverage/${t}`;
+  // The legend: its own panel, open until its ✕, the core states first, then the special cases.
+  let legendOpen = $state(false);
+  // A press outside the button and its panel closes it, as the main app's panels do.
+  const closeLegendOutside = (e: PointerEvent) => {
+    if (legendOpen && !(e.target as Element | null)?.closest?.(".legend-host")) legendOpen = false;
+  };
+  let legendBtn = $state<HTMLButtonElement>();
+  let mainEl = $state<HTMLElement>();
+  const rem = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+  const CORE: CellState[] = ["label", "mul", "title", "suggest", "none"];
+  const SPECIAL: CellState[] = ["alias", "foreign", "bracket"];
+
   // The name's hover: the full name (the cell may cut it off), and on a row framed for its
   // non-Latin `mul` label, why.
   const nameHover = (item: CoverageItem) => {
@@ -138,9 +151,13 @@
   };
 
   // A cell's hover: the language, then the candidate it offers to check, if any.
+  // On a row framed for its non-Latin `mul`, every cell also says why.
   function cellHover(item: CoverageItem, lang: string): string {
     const h = hoverValue(item, lang);
-    return h ? `${langTitle(lang)}\n${ui.cellHover[h.kind](h.value)}` : langTitle(lang);
+    const lines = [langTitle(lang)];
+    if (h) lines.push(ui.cellHover[h.kind](h.value));
+    if (foreignMul(item)) lines.push(plain(ui.foreignMulRow(item.mul ?? "")));
+    return lines.join("\n");
   }
 
   // Clicking a header sorts by it: a new column takes its natural first direction, the
@@ -253,6 +270,8 @@
   }
 </script>
 
+<svelte:window onpointerdown={closeLegendOutside} />
+
 <header>
   <a class="home" href={base}>← <Msg text={ui.home} /></a>
   <div class="controls">
@@ -290,13 +309,9 @@
   <main><p><Msg text={ui.loading(topicName)} /></p></main>
 {:else}
   <div class="wrap" style:--lang-count={displayLangs.length}>
-  <main>
+  <main bind:this={mainEl}>
     <h1><Msg text={ui.title} /> — {topicName}</h1>
-    <p class="lead">
-      <Msg text={ui.lead} />
-      <!-- A button only so a keyboard reaches the hover; it does nothing on click. -->
-      <button type="button" class="legend" aria-label={plain(ui.legendLabel)} title={plainText(ui.legend, "\n")}>ℹ️</button>
-    </p>
+    <p class="lead"><Msg text={ui.lead} /></p>
     <details class="notes">
       <summary><Msg text={ui.notesTitle} /></summary>
       <ul>
@@ -308,6 +323,35 @@
     </details>
     <div class="bar">
       <span class="count"><Msg text={ui.itemCount(data.items.length)} /></span>
+      <div class="legend-host">
+        <button bind:this={legendBtn} type="button" class="legend-btn" aria-expanded={legendOpen} aria-controls="coverage-legend" onclick={() => (legendOpen = !legendOpen)}
+          >{plain(ui.legend.button)}</button
+        >
+        {#if legendOpen}
+          <!-- Placed by the main app's panel rules: framed by the page's column, towards the side
+               with more room, at most half the viewport tall and scrolling inside. -->
+          <div
+            id="coverage-legend"
+            class="legend-panel"
+            role="dialog"
+            aria-label={plain(ui.legend.heading)}
+            use:placement={{ trigger: legendBtn, frame: mainEl, horizontal: "frame-left", vertical: "more-room", maxWidth: 36 * rem() }}
+          >
+            <div class="legend-head">
+              <strong><Msg text={ui.legend.heading} /></strong>
+              <button type="button" class="legend-close" aria-label={plain(ui.legend.close)} title={plain(ui.legend.close)} onclick={() => (legendOpen = false)}>✕</button>
+            </div>
+            <ul>
+              {#each CORE as s (s)}<li><span class="cell chip {s}">{SIGN[s]}</span><Msg text={ui.legend.states[s]} /></li>{/each}
+            </ul>
+            <p><Msg text={ui.legend.action} /></p>
+            <strong><Msg text={ui.legend.special} /></strong>
+            <ul>
+              {#each SPECIAL as s (s)}<li><span class="cell chip {s}">{SIGN[s]}</span><Msg text={ui.legend.states[s]} /></li>{/each}
+            </ul>
+          </div>
+        {/if}
+      </div>
       <div class="bar-right">
         <label class="uionly" title={plainText(ui.uiOnlyHint, "\n")}>
           <input type="checkbox" bind:checked={uiOnly} />
@@ -696,21 +740,81 @@
   }
   /* A non-Latin `mul` concerns the whole item: the row is framed in purple, drawn as inset
      shadows on its cells so nothing shifts (a border would add width). */
-  tr.foreign-mul > * {
-    box-shadow: inset 0 2px 0 var(--fill-foreign), inset 0 -2px 0 var(--fill-foreign);
+  /* The frame comes first in each list, so it is drawn over the grey layer the hovered row
+     adds (the frame keeps priority over the hover). */
+  tbody tr.foreign-mul > * {
+    --frame: inset 0 3px 0 var(--fill-foreign), inset 0 -3px 0 var(--fill-foreign);
+    box-shadow: var(--frame);
   }
-  tr.foreign-mul > :first-child {
-    box-shadow: inset 2px 2px 0 var(--fill-foreign), inset 0 -2px 0 var(--fill-foreign);
+  tbody tr.foreign-mul > :first-child {
+    --frame: inset 3px 3px 0 var(--fill-foreign), inset 0 -3px 0 var(--fill-foreign);
   }
-  tr.foreign-mul > :last-child {
-    box-shadow: inset -2px 2px 0 var(--fill-foreign), inset 0 -2px 0 var(--fill-foreign);
+  tbody tr.foreign-mul > :last-child {
+    --frame: inset -3px 3px 0 var(--fill-foreign), inset 0 -3px 0 var(--fill-foreign);
   }
-  .legend {
-    cursor: help;
-    font-size: smaller;
+  tbody tr.foreign-mul:hover > * {
+    box-shadow: var(--frame), inset 0 0 0 100px rgba(127, 127, 127, 0.18);
+  }
+  /* The legend: a panel below its button that stays until its ✕, so it can be read beside
+     the table. */
+  .legend-host {
+    position: relative;
+    margin-right: auto; /* beside the count, not centred in the bar */
+  }
+  .legend-panel {
+    position: absolute; /* top, left and the caps written by `placement` */
+    z-index: 10; /* over the sticky table header */
+    overscroll-behavior: contain;
+    padding: 0 0.8rem 0.6rem;
+    background: Canvas;
+    border: 1px solid var(--panel-border);
+    border-radius: var(--radius);
+    box-shadow: 0 0.3rem 1rem rgba(0, 0, 0, 0.25);
+    font-size: 0.9rem;
+  }
+  .legend-panel ul {
+    list-style: none;
+    margin: 0.4rem 0 0.6rem;
+    padding: 0;
+  }
+  .legend-panel li {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    margin: 0.25rem 0;
+  }
+  .legend-panel p {
+    margin: 0 0 0.6rem;
+  }
+  /* The heading and its ✕ stay at the top while the panel scrolls inside. */
+  .legend-head {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.6rem 0 0.2rem;
+    background: Canvas;
+  }
+  .legend-close {
     background: none;
     border: none;
-    padding: 0;
+    cursor: pointer;
+    font-size: 1rem;
+    color: inherit;
+  }
+  /* Square and of one size whatever the sign (in rem, so the smaller ✗ doesn't shrink its
+     box), the sign centred in it: a table cell in miniature. */
+  .chip {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    line-height: 1;
+    border-radius: var(--radius-sm);
   }
   .noname {
     font-style: italic; /* a bare Q-id: Wikidata has no label in any of these languages */
