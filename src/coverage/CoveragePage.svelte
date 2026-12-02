@@ -2,7 +2,9 @@
   // The "Language Coverage" page (strand W1). Reads the topic/lang from the URL, loads its
   // data/coverage/<topic>.json, and renders which languages Wikidata has a label for, per
   // item — sortable by any column, paged, its chrome localized and switchable in place.
-  import { COVERAGE_TOPICS, coverageTopicOf, resolveRoute, type CoverageTopic } from "./route";
+  import { COVERAGE_TOPICS, resolveRoute, type CoverageTopic } from "./route";
+  import { categoryName, coverageTree, pageName, pathTo } from "./tree";
+  import CoverageTree from "./CoverageTree.svelte";
   import { firstDir, sortItems, type SortKey, type SortState } from "./sort";
   import { placement } from "../components/shared/placement";
   import { nameLanding, numberLanding, parseJump } from "./jump";
@@ -10,8 +12,7 @@
   import { plain } from "../locale/html/plain";
   import { FALLBACK_LANG, strings, UI_LANGS } from "../locale";
   import { loadManifest } from "../lib/data";
-  import { resolveStr } from "../lib/words";
-  import type { LocalizedString, Manifest } from "../lib/types";
+  import type { Manifest } from "../lib/types";
   import { PAGE_SIZE } from "../lib/_tunables";
   import Msg from "../locale/html/Msg.svelte";
   import { plainText } from "../locale/html/markup";
@@ -61,21 +62,29 @@
   const numLabel = (key: string): string => (ui.numeric as Record<string, string>)[key] ?? key;
 
   // Topic names come from the topic data, not a duplicated locale table (the "locale-like
-  // data" rule): the manifest carries each topic's localized title. `coverageTopicOf` is the
-  // shared topic⇒coverage mapping (also drives the app's omission-row link); countries/
-  // capitals are split across the per-continent topics, so any one of them stands in (their
-  // titles are identical). Continents uses its short form.
+  // data" rule): the manifest carries each topic's localized title, and the pages hang in
+  // its category tree (tree.ts), named by their long titles.
   let manifest = $state<Manifest | null>(null);
   loadManifest().then((m) => (manifest = m)).catch(() => {});
+  const tree = $derived(manifest ? coverageTree(manifest.topics, COVERAGE_TOPICS) : null);
+  const trail = $derived(tree && route.topic ? pathTo(tree, route.topic) : []);
+  /** A page's name; the bare id until the manifest is in. */
   function topicTitle(topic: CoverageTopic, lang: string): string {
-    const summary = manifest?.topics.find((t) => coverageTopicOf(t) === topic);
-    if (!summary) return topic; // manifest not in yet — the id shows briefly
-    const title = summary.title;
-    const loc: LocalizedString =
-      title && typeof title === "object" && "short" in title ? (title.short as LocalizedString) : (title as LocalizedString);
-    return resolveStr(loc, lang);
+    const t = tree && [...pathTo(tree, topic).at(-1)?.topics ?? tree.topics].find((x) => x.id === topic);
+    return t ? pageName(t, lang) : topic;
   }
   const topicName = $derived(route.topic ? topicTitle(route.topic, uiLang) : "");
+  /** The current page's place in the tree: its categories, then itself. */
+  const crumbs = $derived([...trail.map((c) => categoryName(c, manifest?.categories, uiLang)), topicName]);
+
+  // The topic menu: a button with the current page's path, opening the tree below it, the
+  // path to the current page unfolded; a press outside closes it, as the legend does.
+  let navOpen = $state(false);
+  let navBtn = $state<HTMLButtonElement>();
+  const openPaths = $derived(new Set(trail.map((c) => c.path)));
+  const closeNavOutside = (e: PointerEvent) => {
+    if (navOpen && !(e.target as Element | null)?.closest?.(".topic-nav")) navOpen = false;
+  };
 
   // The dropdown lists each UI language under its own name (endonym), computed once.
   const endonym = (code: string): string => {
@@ -307,27 +316,47 @@
 
   if (route.topic) void load(route.topic);
 
-  // Switching topic is a plain navigation to its route (the entry reloads and refetches);
-  // the content language, if any, is carried across.
-  function goTopic(event: Event) {
-    const topic = (event.currentTarget as HTMLSelectElement).value;
-    if (topic) location.assign(`${base}coverage/${topic}${route.lang ? `/${route.lang}` : ""}`);
-  }
 </script>
 
-<svelte:window onpointerdown={closeLegendOutside} />
+<svelte:window
+  onpointerdown={(e) => {
+    closeLegendOutside(e);
+    closeNavOutside(e);
+  }}
+/>
 
 <header>
   <a class="home" href={base}>← <Msg text={ui.home} /></a>
   <div class="controls">
     <!-- Captions, not <label>s: a label hands its hover to the dropdown, which then
          lights up under a pointer that can't open it. -->
-    <span class="control"
+    <span class="control topic-nav"
       ><span id="coverage-topic-label"><Msg text={ui.topicLabel} /></span>
-      <select aria-labelledby="coverage-topic-label" value={route.topic ?? ""} onchange={goTopic}>
-        {#if !route.topic}<option value="" disabled>—</option>{/if}
-        {#each COVERAGE_TOPICS as t}<option value={t}>{topicTitle(t, uiLang)}</option>{/each}
-      </select></span
+      <button
+        bind:this={navBtn}
+        type="button"
+        class="nav-btn"
+        aria-labelledby="coverage-topic-label"
+        aria-expanded={navOpen}
+        aria-controls="coverage-topic-tree"
+        title={crumbs.join(" › ")}
+        onclick={() => (navOpen = !navOpen)}>{route.topic ? topicName : "—"} ▾</button
+      >
+      {#if navOpen && tree}
+        <div
+          id="coverage-topic-tree"
+          class="nav-panel"
+          use:placement={{ trigger: navBtn, horizontal: "trigger-right", vertical: "below" }}
+        >
+          <CoverageTree node={tree} categories={manifest?.categories} lang={uiLang} current={route.topic} open={(p) => openPaths.has(p)} href={topicHref} />
+          <!-- The whole tree unfolded, laid out but zero tall and unseen: it holds the menu at
+               the width its widest branch needs in this language, so unfolding one doesn't
+               make the menu jump. -->
+          <div class="nav-sizer" aria-hidden="true" inert>
+            <CoverageTree node={tree} categories={manifest?.categories} lang={uiLang} current={null} open={() => true} href={topicHref} />
+          </div>
+        </div>
+      {/if}</span
     >
     <span class="control uilang"
       ><span aria-hidden="true">🌐</span>
@@ -342,11 +371,11 @@
   <main class="index">
     <h1><Msg text={ui.title} /></h1>
     <p><Msg text={ui.intro} /></p>
-    <ul>
-      {#each COVERAGE_TOPICS as t}
-        <li><a href={topicHref(t)}>{topicTitle(t, uiLang)}</a></li>
-      {/each}
-    </ul>
+    {#if tree}
+      <div class="cov-tree-root">
+        <CoverageTree node={tree} categories={manifest?.categories} lang={uiLang} current={null} open={() => true} href={topicHref} />
+      </div>
+    {/if}
   </main>
 {:else if error}
   <main><p class="error"><Msg text={ui.loadError(topicName, error)} /></p></main>
@@ -690,7 +719,7 @@
   .error {
     color: #c0392b;
   }
-  .index ul {
+  .index .cov-tree-root {
     line-height: 1.9;
   }
   .scroll {
@@ -827,6 +856,35 @@
   }
   /* The legend: a panel below its button that stays until its ✕, so it can be read beside
      the table. */
+  /* The topic menu's tree, placed like the legend (below its button, half the viewport tall
+     at most, scrolling inside). */
+  .topic-nav {
+    position: relative;
+  }
+  .nav-btn {
+    max-width: 60vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .nav-sizer {
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+  }
+  .nav-panel {
+    position: absolute;
+    z-index: 20; /* over the sticky header and the legend */
+    overscroll-behavior: contain;
+    padding: 0.5rem 0.8rem;
+    background: Canvas;
+    color: CanvasText;
+    border: 1px solid var(--panel-border);
+    border-radius: var(--radius);
+    box-shadow: 0 0.3rem 1rem rgba(0, 0, 0, 0.25);
+    font-size: 0.9rem;
+    text-align: left;
+  }
   .legend-host {
     position: relative;
     margin-right: auto; /* beside the count, not centred in the bar */

@@ -5,7 +5,7 @@
 import { defineConfig } from "vitest/config";
 import type { Plugin, ResolvedConfig } from "vite";
 import { svelte } from "@sveltejs/vite-plugin-svelte";
-import { createReadStream } from "node:fs";
+import { createReadStream, readdirSync } from "node:fs";
 import { cp, readFile, stat, writeFile } from "node:fs/promises";
 import { join, resolve, extname, relative, isAbsolute } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -21,6 +21,13 @@ const REPO_BASE = "/custom-wordlists/";
 // into the build output on `build`. The manifest (data/index.json) is generated
 // by the build script before `vite build`, so the copy picks it up.
 const DATA_DIR = fileURLToPath(new URL("./data", import.meta.url));
+
+// The Language Coverage pages there are: one per data/coverage/<page>.json, read when
+// the config loads, so a new Wikidata topic gets its page without a code change.
+const COVERAGE_PAGES = readdirSync(join(DATA_DIR, "coverage"))
+  .filter((f) => f.endsWith(".json"))
+  .map((f) => f.slice(0, -".json".length))
+  .sort();
 
 function serveData(): Plugin {
   let outDir = "dist";
@@ -124,6 +131,7 @@ export default defineConfig(({ command }) => ({
       },
     },
   },
+  define: { __COVERAGE_PAGES__: JSON.stringify(COVERAGE_PAGES) },
   plugins: [svelte(), serveData(), serveCoverageRoutes()],
   test: {
     // Anything that runs without mounting: lib/ and the locale markup parser.
