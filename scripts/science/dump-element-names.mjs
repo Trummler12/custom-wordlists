@@ -43,7 +43,7 @@ async function main() {
   for (const q of ids) {
     // The atomic number beside the English name, so the file reads as a table of elements;
     // the build joins on the number.
-    out[q] = { name: labelFor(byId[q].names, "en") ?? q, atomicNumber: zOf.get(q), names: byId[q].names };
+    out[q] = { name: labelFor(byId[q].names, "en") ?? q, atomicNumber: zOf.get(q), names: byId[q].names, ...(byId[q].titles ? { titles: byId[q].titles } : {}) };
   }
 
   await mkdir(dirname(OUT), { recursive: true });

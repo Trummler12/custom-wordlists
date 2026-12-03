@@ -138,6 +138,7 @@ async function main() {
       ...(demonstrations.length ? { demonstrations } : {}),
       ...(parents.has(q) ? { parents: [...new Set(parents.get(q))].sort() } : {}),
       names: byId[q].names,
+      ...(byId[q].titles ? { titles: byId[q].titles } : {}),
     };
   }
 

@@ -319,6 +319,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Boötes",
+      "de": "Bärenhüter",
+      "es": "Bootes",
+      "fr": "Bouvier (constellation)",
+      "it": "Boote",
+      "ja": "うしかい座",
+      "ko": "목동자리",
+      "zh-Hans": "牧夫座",
+      "zh-Hant": "牧夫座",
+      "pt": "Boötes",
+      "ru": "Волопас",
+      "tr": "Boötes (takımyıldız)",
+      "pl": "Gwiazdozbiór Wolarza",
+      "nl": "Ossenhoeder (sterrenbeeld)",
+      "bg": "Воловар",
+      "cs": "Souhvězdí Pastýře",
+      "da": "Bjørnevogteren",
+      "et": "Karjane (tähtkuju)",
+      "fi": "Karhunvartija",
+      "el": "Βοώτης",
+      "he": "רועה דובים",
+      "hu": "Ökörhajcsár csillagkép",
+      "lv": "Vēršu Dzinējs",
+      "mk": "Воловар (соѕвездие)",
+      "no": "Bjørnevokteren",
+      "ro": "Boarul",
+      "sr": "Волар (сазвежђе)",
+      "sk": "Pastier (súhvezdie)",
+      "sv": "Björnvaktaren"
     }
   },
   "Q8675": {
@@ -615,6 +646,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Draco (constellation)",
+      "de": "Drache (Sternbild)",
+      "es": "Draco (constelación)",
+      "fr": "Dragon (constellation)",
+      "it": "Dragone (costellazione)",
+      "ja": "りゅう座",
+      "ko": "용자리",
+      "zh-Hans": "天龙座",
+      "zh-Hant": "天龙座",
+      "pt": "Draco",
+      "ru": "Дракон (созвездие)",
+      "tr": "Draco (takımyıldız)",
+      "pl": "Gwiazdozbiór Smoka",
+      "nl": "Draak (sterrenbeeld)",
+      "bg": "Дракон (съзвездие)",
+      "cs": "Souhvězdí Draka",
+      "da": "Dragen",
+      "et": "Lohe (tähtkuju)",
+      "fi": "Lohikäärme (tähdistö)",
+      "el": "Δράκων (αστερισμός)",
+      "he": "דרקון (קבוצת כוכבים)",
+      "hu": "Sárkány csillagkép",
+      "lv": "Pūķis (zvaigznājs)",
+      "mk": "Змеј (соѕвездие)",
+      "no": "Dragen",
+      "ro": "Dragonul (constelație)",
+      "sr": "Змај (сазвежђе)",
+      "sk": "Drak (súhvezdie)",
+      "sv": "Draken (stjärnbild)"
     }
   },
   "Q8679": {
@@ -874,6 +936,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pisces (constellation)",
+      "de": "Fische (Sternbild)",
+      "es": "Piscis (constelación)",
+      "fr": "Poissons (constellation)",
+      "it": "Pesci (costellazione)",
+      "ja": "うお座",
+      "ko": "물고기자리",
+      "zh-Hans": "双鱼座",
+      "zh-Hant": "双鱼座",
+      "pt": "Peixes (constelação)",
+      "ru": "Рыбы (созвездие)",
+      "tr": "Pisces (takımyıldız)",
+      "pl": "Gwiazdozbiór Ryb",
+      "nl": "Vissen (sterrenbeeld)",
+      "bg": "Риби (съзвездие)",
+      "cs": "Souhvězdí Ryb",
+      "da": "Fiskene",
+      "et": "Kalad (tähtkuju)",
+      "fi": "Kalat (tähdistö)",
+      "el": "Ιχθύες (αστερισμός)",
+      "he": "דגים (קבוצת כוכבים)",
+      "hu": "Halak csillagkép",
+      "lv": "Zivis (zvaigznājs)",
+      "mk": "Риби (соѕвездие)",
+      "no": "Fiskene",
+      "ro": "Peștii (constelație)",
+      "sr": "Рибе (сазвежђе)",
+      "sk": "Ryby (súhvezdie)",
+      "sv": "Fiskarna (stjärnbild)"
     }
   },
   "Q8832": {
@@ -1139,6 +1232,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Camelopardalis",
+      "de": "Giraffe (Sternbild)",
+      "es": "Camelopardalis",
+      "fr": "Girafe (constellation)",
+      "it": "Giraffa (costellazione)",
+      "ja": "きりん座",
+      "ko": "기린자리",
+      "zh-Hans": "鹿豹座",
+      "zh-Hant": "鹿豹座",
+      "pt": "Camelopardalis",
+      "ru": "Жираф (созвездие)",
+      "tr": "Camelopardalis (takımyıldız)",
+      "pl": "Gwiazdozbiór Żyrafy",
+      "nl": "Giraffe (sterrenbeeld)",
+      "bg": "Жираф (съзвездие)",
+      "cs": "Souhvězdí Žirafy",
+      "da": "Giraffen",
+      "et": "Kaelkirjak (tähtkuju)",
+      "fi": "Kirahvi (tähdistö)",
+      "el": "Καμηλοπάρδαλις (αστερισμός)",
+      "he": "ג'ירף (קבוצת כוכבים)",
+      "hu": "Zsiráf csillagkép",
+      "lv": "Žirafe (zvaigznājs)",
+      "mk": "Жирафа (соѕвездие)",
+      "no": "Sjiraffen",
+      "ro": "Girafa (constelație)",
+      "sr": "Жирафа (сазвежђе)",
+      "sk": "Žirafa (súhvezdie)",
+      "sv": "Giraffen"
     }
   },
   "Q8837": {
@@ -1416,6 +1540,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Dorado",
+      "de": "Schwertfisch (Sternbild)",
+      "es": "Dorado (constelación)",
+      "fr": "Dorade (constellation)",
+      "it": "Dorado (costellazione)",
+      "ja": "かじき座",
+      "ko": "황새치자리",
+      "zh-Hans": "劍魚座",
+      "zh-Hant": "劍魚座",
+      "pt": "Dorado",
+      "ru": "Золотая Рыба",
+      "tr": "Dorado (takımyıldız)",
+      "pl": "Złota Ryba",
+      "nl": "Goudvis (sterrenbeeld)",
+      "bg": "Златна рибка (съзвездие)",
+      "cs": "Souhvězdí Mečouna",
+      "da": "Guldfisken",
+      "et": "Kuldkala (tähtkuju)",
+      "fi": "Kultakala (tähdistö)",
+      "el": "Δοράς",
+      "he": "דג זהב (קבוצת כוכבים)",
+      "hu": "Aranyhal csillagkép",
+      "lv": "Zelta Zivs",
+      "mk": "Златна Рипка (соѕвездие)",
+      "no": "Gullfisken (stjernebilde)",
+      "ro": "Peștele de Aur (constelație)",
+      "sr": "Златна риба (сазвежђе)",
+      "sk": "Mečiar (súhvezdie)",
+      "sv": "Svärdfisken",
+      "tl": "Dorado (talampad)"
     }
   },
   "Q8839": {
@@ -1691,7 +1847,49 @@
           "name": "Cetus",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Cetus",
+          "pref": true
+        },
+        {
+          "name": "Cet",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Cetus (constellation)",
+      "de": "Walfisch (Sternbild)",
+      "es": "Cetus",
+      "fr": "Baleine (constellation)",
+      "it": "Balena (costellazione)",
+      "ja": "くじら座",
+      "ko": "고래자리",
+      "zh-Hans": "鲸鱼座",
+      "zh-Hant": "鲸鱼座",
+      "pt": "Cetus",
+      "ru": "Кит (созвездие)",
+      "tr": "Cetus (takımyıldız)",
+      "pl": "Gwiazdozbiór Wieloryba",
+      "nl": "Walvis (sterrenbeeld)",
+      "bg": "Кит (съзвездие)",
+      "cs": "Souhvězdí Velryby",
+      "da": "Hvalfisken",
+      "et": "Vaal (tähtkuju)",
+      "fi": "Valaskala",
+      "el": "Κήτος (αστερισμός)",
+      "he": "לווייתן (קבוצת כוכבים)",
+      "hu": "Cet csillagkép",
+      "lv": "Valis (zvaigznājs)",
+      "mk": "Кит (соѕвездие)",
+      "no": "Hvalfisken",
+      "ro": "Balena (constelație)",
+      "sr": "Кит (сазвежђе)",
+      "sk": "Veľryba (súhvezdie)",
+      "sv": "Valfisken (stjärnbild)",
+      "tl": "Cetus"
     }
   },
   "Q8842": {
@@ -1951,6 +2149,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Virgo (constellation)",
+      "de": "Jungfrau (Sternbild)",
+      "es": "Virgo (constelación)",
+      "fr": "Vierge (constellation)",
+      "it": "Vergine (costellazione)",
+      "ja": "おとめ座",
+      "ko": "처녀자리",
+      "zh-Hans": "室女座",
+      "zh-Hant": "室女座",
+      "pt": "Virgo",
+      "ru": "Дева (созвездие)",
+      "tr": "Virgo (takımyıldız)",
+      "pl": "Gwiazdozbiór Panny",
+      "nl": "Maagd (sterrenbeeld)",
+      "bg": "Дева (съзвездие)",
+      "cs": "Souhvězdí Panny",
+      "da": "Jomfruen",
+      "et": "Neitsi (tähtkuju)",
+      "fi": "Neitsyt (tähdistö)",
+      "el": "Παρθένος (αστερισμός)",
+      "he": "בתולה (קבוצת כוכבים)",
+      "hu": "Szűz csillagkép",
+      "lv": "Jaunava (zvaigznājs)",
+      "mk": "Девица (соѕвездие)",
+      "no": "Jomfruen",
+      "ro": "Fecioara (constelație)",
+      "sr": "Девица (сазвежђе)",
+      "sk": "Panna (súhvezdie)",
+      "sv": "Jungfrun (stjärnbild)"
     }
   },
   "Q8844": {
@@ -2233,6 +2462,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Centaurus",
+      "de": "Zentaur (Sternbild)",
+      "es": "Centaurus",
+      "fr": "Centaure (constellation)",
+      "it": "Centauro (costellazione)",
+      "ja": "ケンタウルス座",
+      "ko": "센타우루스자리",
+      "zh-Hans": "半人马座",
+      "zh-Hant": "半人马座",
+      "pt": "Centaurus",
+      "ru": "Центавр (созвездие)",
+      "tr": "Centaurus (takımyıldız)",
+      "pl": "Gwiazdozbiór Centaura",
+      "nl": "Centaur (sterrenbeeld)",
+      "bg": "Кентавър (съзвездие)",
+      "cs": "Souhvězdí Kentaura",
+      "da": "Kentauren",
+      "et": "Kentaur (tähtkuju)",
+      "fi": "Kentauri",
+      "el": "Κένταυρος (αστερισμός)",
+      "he": "קנטאור (קבוצת כוכבים)",
+      "hu": "Kentaur csillagkép",
+      "lv": "Centaurs (zvaigznājs)",
+      "mk": "Кентаур (соѕвездие)",
+      "no": "Kentauren",
+      "ro": "Centaurul (constelație)",
+      "sr": "Кентаур (сазвежђе)",
+      "sk": "Centaurus (súhvezdie)",
+      "sv": "Kentauren"
     }
   },
   "Q8849": {
@@ -2467,6 +2727,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cancer (constellation)",
+      "de": "Krebs (Sternbild)",
+      "es": "Cáncer (constelación)",
+      "fr": "Cancer (constellation)",
+      "it": "Cancro (costellazione)",
+      "ja": "かに座",
+      "ko": "게자리",
+      "zh-Hans": "巨蟹座",
+      "zh-Hant": "巨蟹座",
+      "pt": "Cancer",
+      "ru": "Рак (созвездие)",
+      "tr": "Cancer (takımyıldız)",
+      "pl": "Gwiazdozbiór Raka",
+      "nl": "Kreeft (sterrenbeeld)",
+      "bg": "Рак (съзвездие)",
+      "cs": "Souhvězdí Raka",
+      "da": "Krebsen",
+      "et": "Vähk (tähtkuju)",
+      "fi": "Krapu",
+      "el": "Καρκίνος (αστερισμός)",
+      "he": "סרטן (קבוצת כוכבים)",
+      "hu": "Rák csillagkép",
+      "lv": "Vēzis (zvaigznājs)",
+      "mk": "Рак (соѕвездие)",
+      "no": "Krepsen",
+      "ro": "Racul (constelație)",
+      "sr": "Рак (сазвежђе)",
+      "sk": "Rak (súhvezdie)",
+      "sv": "Kräftan (stjärnbild)"
     }
   },
   "Q8853": {
@@ -2698,6 +2989,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Leo (constellation)",
+      "de": "Löwe (Sternbild)",
+      "es": "Leo (constelación)",
+      "fr": "Lion (constellation)",
+      "it": "Leone (costellazione)",
+      "ja": "しし座",
+      "ko": "사자자리",
+      "zh-Hans": "狮子座",
+      "zh-Hant": "狮子座",
+      "pt": "Leo",
+      "ru": "Лев (созвездие)",
+      "tr": "Leo (takımyıldız)",
+      "pl": "Gwiazdozbiór Lwa",
+      "nl": "Leeuw (sterrenbeeld)",
+      "bg": "Лъв (съзвездие)",
+      "cs": "Souhvězdí Lva",
+      "da": "Løven (stjernebillede)",
+      "et": "Lõvi (tähtkuju)",
+      "fi": "Leijona (tähdistö)",
+      "el": "Λέων (αστερισμός)",
+      "he": "אריה (קבוצת כוכבים)",
+      "hu": "Oroszlán csillagkép",
+      "lv": "Lauva (zvaigznājs)",
+      "mk": "Лав (соѕвездие)",
+      "no": "Løven",
+      "ro": "Leul (constelație)",
+      "sr": "Лав (сазвежђе)",
+      "sk": "Lev (súhvezdie)",
+      "sv": "Lejonet (stjärnbild)"
     }
   },
   "Q8860": {
@@ -2957,7 +3279,49 @@
           "name": "Orion",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Orion",
+          "pref": true
+        },
+        {
+          "name": "Ori",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Orion (constellation)",
+      "de": "Orion (Sternbild)",
+      "es": "Orión (constelación)",
+      "fr": "Orion (constellation)",
+      "it": "Orione (costellazione)",
+      "ja": "オリオン座",
+      "ko": "오리온자리",
+      "zh-Hans": "獵戶座",
+      "zh-Hant": "獵戶座",
+      "pt": "Orion (constelação)",
+      "ru": "Орион (созвездие)",
+      "tr": "Orion (takımyıldız)",
+      "pl": "Gwiazdozbiór Oriona",
+      "nl": "Orion (sterrenbeeld)",
+      "bg": "Орион (съзвездие)",
+      "cs": "Souhvězdí Orionu",
+      "da": "Orion (stjernebillede)",
+      "et": "Orion (tähtkuju)",
+      "fi": "Orion (tähdistö)",
+      "el": "Ωρίων (αστερισμός)",
+      "he": "אוריון (קבוצת כוכבים)",
+      "hu": "Orion csillagkép",
+      "lv": "Orions (zvaigznājs)",
+      "mk": "Орион (соѕвездие)",
+      "no": "Orion (stjernebilde)",
+      "ro": "Orion (constelație)",
+      "sr": "Орион (сазвежђе)",
+      "sk": "Orión (súhvezdie)",
+      "sv": "Orion (stjärnbild)",
+      "tl": "Orion (talampad)"
     }
   },
   "Q8864": {
@@ -3236,6 +3600,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pegasus (constellation)",
+      "de": "Pegasus (Sternbild)",
+      "es": "Pegaso (constelación)",
+      "fr": "Pégase (constellation)",
+      "it": "Pegaso (costellazione)",
+      "ja": "ペガスス座",
+      "ko": "페가수스자리",
+      "zh-Hans": "飞马座",
+      "zh-Hant": "飞马座",
+      "pt": "Pegasus",
+      "ru": "Пегас (созвездие)",
+      "tr": "Pegasus (takımyıldız)",
+      "pl": "Gwiazdozbiór Pegaza",
+      "nl": "Pegasus (sterrenbeeld)",
+      "bg": "Пегас (съзвездие)",
+      "cs": "Souhvězdí Pegase",
+      "da": "Pegasus (stjernebillede)",
+      "et": "Pegasus (tähtkuju)",
+      "fi": "Pegasus",
+      "el": "Πήγασος (αστερισμός)",
+      "he": "פגסוס (קבוצת כוכבים)",
+      "hu": "Pegasus csillagkép",
+      "lv": "Pegazs (zvaigznājs)",
+      "mk": "Пегаз (соѕвездие)",
+      "no": "Pegasus (stjernebilde)",
+      "ro": "Pegas (constelație)",
+      "sr": "Пегаз (сазвежђе)",
+      "sk": "Pegas (súhvezdie)",
+      "sv": "Pegasus (stjärnbild)"
     }
   },
   "Q8865": {
@@ -3487,6 +3882,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Scorpius",
+      "de": "Skorpion (Sternbild)",
+      "es": "Escorpio (constelación)",
+      "fr": "Scorpion (constellation)",
+      "it": "Scorpione (costellazione)",
+      "ja": "さそり座",
+      "ko": "전갈자리",
+      "zh-Hans": "天蝎座",
+      "zh-Hant": "天蝎座",
+      "pt": "Scorpius",
+      "ru": "Скорпион (созвездие)",
+      "tr": "Scorpius (takımyıldız)",
+      "pl": "Gwiazdozbiór Skorpiona",
+      "nl": "Schorpioen (sterrenbeeld)",
+      "bg": "Скорпион (съзвездие)",
+      "cs": "Souhvězdí Štíra",
+      "da": "Skorpionen",
+      "et": "Skorpion (tähtkuju)",
+      "fi": "Skorpioni (tähdistö)",
+      "el": "Σκορπιός (αστερισμός)",
+      "he": "עקרב (קבוצת כוכבים)",
+      "hu": "Skorpió csillagkép",
+      "lv": "Skorpions (zvaigznājs)",
+      "mk": "Скорпија (соѕвездие)",
+      "no": "Skorpionen",
+      "ro": "Scorpionul (constelație)",
+      "sr": "Шкорпија (сазвежђе)",
+      "sk": "Škorpión (súhvezdie)",
+      "sv": "Skorpionen (stjärnbild)"
     }
   },
   "Q8866": {
@@ -3774,6 +4200,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sagittarius (constellation)",
+      "de": "Schütze (Sternbild)",
+      "es": "Sagitario (constelación)",
+      "fr": "Sagittaire (constellation)",
+      "it": "Sagittario (costellazione)",
+      "ja": "いて座",
+      "ko": "궁수자리",
+      "zh-Hans": "人马座",
+      "zh-Hant": "人马座",
+      "pt": "Sagittarius",
+      "ru": "Стрелец (созвездие)",
+      "tr": "Sagittarius (takımyıldız)",
+      "pl": "Gwiazdozbiór Strzelca",
+      "nl": "Boogschutter (sterrenbeeld)",
+      "bg": "Стрелец (съзвездие)",
+      "cs": "Souhvězdí Střelce",
+      "da": "Skytten (stjernebillede)",
+      "et": "Ambur (tähtkuju)",
+      "fi": "Jousimies",
+      "el": "Τοξότης (αστερισμός)",
+      "he": "קשת (קבוצת כוכבים)",
+      "hu": "Nyilas csillagkép",
+      "lv": "Strēlnieks (zvaigznājs)",
+      "mk": "Стрелец (соѕвездие)",
+      "no": "Skytten",
+      "ro": "Săgetătorul (constelație)",
+      "sr": "Стрелац (сазвежђе)",
+      "sk": "Strelec (súhvezdie)",
+      "sv": "Skytten (stjärnbild)"
     }
   },
   "Q8906": {
@@ -4054,7 +4511,48 @@
           "name": "Ophiuchus",
           "alias": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Ophiuchus",
+          "pref": true
+        },
+        {
+          "name": "Oph",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Ophiuchus",
+      "de": "Schlangenträger",
+      "es": "Ofiuco",
+      "fr": "Ophiuchus",
+      "it": "Ofiuco",
+      "ja": "へびつかい座",
+      "ko": "땅꾼자리",
+      "zh-Hans": "蛇夫座",
+      "zh-Hant": "蛇夫座",
+      "pt": "Ophiuchus",
+      "ru": "Змееносец",
+      "tr": "Ophiuchus (takımyıldız)",
+      "pl": "Gwiazdozbiór Wężownika",
+      "nl": "Slangendrager",
+      "bg": "Змиеносец (съзвездие)",
+      "cs": "Souhvězdí Hadonoše",
+      "da": "Slangeholderen",
+      "et": "Maokandja",
+      "fi": "Käärmeenkantaja",
+      "el": "Οφιούχος",
+      "he": "נושא הנחש",
+      "hu": "Kígyótartó csillagkép",
+      "lv": "Čūsknesis",
+      "mk": "Змијоносец (соѕвездие)",
+      "no": "Slangebæreren",
+      "ro": "Ofiucus (constelație)",
+      "sr": "Змијоноша (сазвежђе)",
+      "sk": "Hadonos (súhvezdie)",
+      "sv": "Ormbäraren"
     }
   },
   "Q8910": {
@@ -4279,6 +4777,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Serpens",
+      "de": "Schlange (Sternbild)",
+      "es": "Serpens",
+      "fr": "Serpent (constellation)",
+      "it": "Serpente (costellazione)",
+      "ja": "へび座",
+      "ko": "뱀자리",
+      "zh-Hans": "巨蛇座",
+      "zh-Hant": "巨蛇座",
+      "pt": "Serpens",
+      "ru": "Змея (созвездие)",
+      "tr": "Serpens (takımyıldız)",
+      "pl": "Gwiazdozbiór Węża",
+      "nl": "Slang (sterrenbeeld)",
+      "bg": "Змия (съзвездие)",
+      "cs": "Souhvězdí Hada",
+      "da": "Slangen",
+      "et": "Madu (tähtkuju)",
+      "fi": "Käärme (tähdistö)",
+      "el": "Όφις (αστερισμός)",
+      "he": "נחש (קבוצת כוכבים)",
+      "hu": "Kígyó csillagkép",
+      "lv": "Čūska (zvaigznājs)",
+      "mk": "Змија (соѕвездие)",
+      "no": "Slangen",
+      "ro": "Șarpele (constelație)",
+      "sr": "Змија (сазвежђе)",
+      "sk": "Had (súhvezdie)",
+      "sv": "Ormen (stjärnbild)"
     }
   },
   "Q8913": {
@@ -4524,6 +5053,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Fornax",
+      "de": "Chemischer Ofen",
+      "es": "Fornax (constelación)",
+      "fr": "Fourneau (constellation)",
+      "it": "Fornace (costellazione)",
+      "ja": "ろ座",
+      "ko": "화로자리",
+      "zh-Hans": "天炉座",
+      "zh-Hant": "天炉座",
+      "pt": "Fornax",
+      "ru": "Печь (созвездие)",
+      "tr": "Fornax (takımyıldız)",
+      "pl": "Gwiazdozbiór Pieca",
+      "nl": "Oven (sterrenbeeld)",
+      "bg": "Пещ (съзвездие)",
+      "cs": "Souhvězdí Pece",
+      "da": "Kemiske Ovn",
+      "et": "Ahi (tähtkuju)",
+      "fi": "Sulatusuuni",
+      "el": "Κάμινος (αστερισμός)",
+      "he": "תנור (קבוצת כוכבים)",
+      "hu": "Kemence csillagkép",
+      "lv": "Krāsns (zvaigznājs)",
+      "mk": "Печка (соѕвездие)",
+      "no": "Smelteovnen",
+      "ro": "Cuptorul (constelație)",
+      "sr": "Пећ (сазвежђе)",
+      "sk": "Pec (súhvezdie)",
+      "sv": "Ugnen"
     }
   },
   "Q8918": {
@@ -4815,7 +5375,45 @@
           "name": "Ursa Mayor",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Ursa Maior",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Ursa Major",
+      "de": "Großer Bär",
+      "es": "Osa Mayor",
+      "fr": "Grande Ourse",
+      "it": "Orsa Maggiore",
+      "ja": "おおぐま座",
+      "ko": "큰곰자리",
+      "zh-Hans": "大熊座",
+      "zh-Hant": "大熊座",
+      "pt": "Ursa Maior",
+      "ru": "Большая Медведица",
+      "tr": "Ursa Major (takımyıldız)",
+      "pl": "Wielka Niedźwiedzica",
+      "nl": "Grote Beer",
+      "bg": "Голяма мечка (съзвездие)",
+      "cs": "Souhvězdí Velké medvědice",
+      "da": "Store Bjørn",
+      "et": "Suur Vanker",
+      "fi": "Iso karhu",
+      "el": "Μεγάλη Άρκτος",
+      "he": "הדובה הגדולה",
+      "hu": "Nagy Medve csillagkép",
+      "lv": "Lielais Lācis",
+      "mk": "Голема Мечка (соѕвездие)",
+      "no": "Store bjørn",
+      "ro": "Ursa Mare",
+      "sr": "Велики медвед",
+      "sk": "Veľká medvedica",
+      "sv": "Stora björnen",
+      "tl": "Ursa Mayor"
     }
   },
   "Q8921": {
@@ -5076,6 +5674,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cygnus (constellation)",
+      "de": "Schwan (Sternbild)",
+      "es": "Cygnus (constelación)",
+      "fr": "Cygne (constellation)",
+      "it": "Cigno (costellazione)",
+      "ja": "はくちょう座",
+      "ko": "백조자리",
+      "zh-Hans": "天鹅座",
+      "zh-Hant": "天鹅座",
+      "pt": "Cygnus (constelação)",
+      "ru": "Лебедь (созвездие)",
+      "tr": "Cygnus (takımyıldız)",
+      "pl": "Gwiazdozbiór Łabędzia",
+      "nl": "Zwaan (sterrenbeeld)",
+      "bg": "Лебед (съзвездие)",
+      "cs": "Souhvězdí Labutě",
+      "da": "Svanen",
+      "et": "Luik (tähtkuju)",
+      "fi": "Joutsen (tähdistö)",
+      "el": "Κύκνος (αστερισμός)",
+      "he": "ברבור (קבוצת כוכבים)",
+      "hu": "Hattyú csillagkép",
+      "lv": "Gulbis (zvaigznājs)",
+      "mk": "Лебед (соѕвездие)",
+      "no": "Svanen",
+      "ro": "Lebăda (constelație)",
+      "sr": "Лабуд (сазвежђе)",
+      "sk": "Labuť (súhvezdie)",
+      "sv": "Svanen (stjärnbild)",
+      "tl": "Cygnus (konstelasyon)"
     }
   },
   "Q8923": {
@@ -5400,7 +6030,48 @@
           "name": "Tvillingarna",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Gemini",
+          "pref": true
+        },
+        {
+          "name": "Gem",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Gemini (constellation)",
+      "de": "Zwillinge (Sternbild)",
+      "es": "Géminis (constelación)",
+      "fr": "Gémeaux",
+      "it": "Gemelli (costellazione)",
+      "ja": "ふたご座",
+      "ko": "쌍둥이자리",
+      "zh-Hans": "双子座",
+      "zh-Hant": "双子座",
+      "pt": "Gemini (constelação)",
+      "ru": "Близнецы (созвездие)",
+      "tr": "Gemini (takımyıldız)",
+      "pl": "Gwiazdozbiór Bliźniąt",
+      "nl": "Tweelingen (sterrenbeeld)",
+      "bg": "Близнаци (съзвездие)",
+      "cs": "Souhvězdí Blíženců",
+      "da": "Tvillingerne (stjernebillede)",
+      "et": "Kaksikud (tähtkuju)",
+      "fi": "Kaksoset (tähdistö)",
+      "el": "Δίδυμοι (αστερισμός)",
+      "he": "תאומים (קבוצת כוכבים)",
+      "hu": "Ikrek csillagkép",
+      "lv": "Dvīņi (zvaigznājs)",
+      "mk": "Близнаци (соѕвездие)",
+      "no": "Tvillingene (stjernebilde)",
+      "ro": "Gemenii (constelație)",
+      "sr": "Близанци (сазвежђе)",
+      "sk": "Blíženci (súhvezdie)",
+      "sv": "Tvillingarna (stjärnbild)"
     }
   },
   "Q9251": {
@@ -5647,7 +6318,48 @@
           "name": "Akterskeppet",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Puppis",
+          "pref": true
+        },
+        {
+          "name": "Pup",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Puppis",
+      "de": "Achterdeck des Schiffs",
+      "es": "Puppis",
+      "fr": "Poupe (constellation)",
+      "it": "Poppa (costellazione)",
+      "ja": "とも座",
+      "ko": "고물자리",
+      "zh-Hans": "船尾座",
+      "zh-Hant": "船尾座",
+      "pt": "Puppis",
+      "ru": "Корма (созвездие)",
+      "tr": "Puppis (takımyıldız)",
+      "pl": "Gwiazdozbiór Rufy",
+      "nl": "Achtersteven (sterrenbeeld)",
+      "bg": "Кърма (съзвездие)",
+      "cs": "Souhvězdí Lodní zádě",
+      "da": "Agterstavnen",
+      "et": "Ahter (tähtkuju)",
+      "fi": "Peräkeula",
+      "el": "Πρύμνη (αστερισμός)",
+      "he": "ירכתי הספינה (קבוצת כוכבים)",
+      "hu": "Hajófara csillagkép",
+      "lv": "Pūpe (zvaigznājs)",
+      "mk": "Крма (соѕвездие)",
+      "no": "Akterstavnen",
+      "ro": "Pupa (constelație)",
+      "sr": "Крма (сазвежђе)",
+      "sk": "Korma (súhvezdie)",
+      "sv": "Akterskeppet"
     }
   },
   "Q9253": {
@@ -5938,6 +6650,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ara (constellation)",
+      "de": "Altar (Sternbild)",
+      "es": "Ara (constelación)",
+      "fr": "Autel (constellation)",
+      "it": "Altare (costellazione)",
+      "ja": "さいだん座",
+      "ko": "제단자리",
+      "zh-Hans": "天坛座",
+      "zh-Hant": "天坛座",
+      "pt": "Ara",
+      "ru": "Жертвенник (созвездие)",
+      "tr": "Ara (takımyıldız)",
+      "pl": "Gwiazdozbiór Ołtarza",
+      "nl": "Altaar (sterrenbeeld)",
+      "bg": "Жертвеник (съзвездие)",
+      "cs": "Souhvězdí Oltáře",
+      "da": "Alteret",
+      "et": "Altar (tähtkuju)",
+      "fi": "Alttari (tähdistö)",
+      "el": "Βωμός (αστερισμός)",
+      "he": "מזבח (קבוצת כוכבים)",
+      "hu": "Oltár csillagkép",
+      "lv": "Altāris (zvaigznājs)",
+      "mk": "Олтар (соѕвездие)",
+      "no": "Alteret",
+      "ro": "Altarul (constelație)",
+      "sr": "Олтар (сазвежђе)",
+      "sk": "Oltár (súhvezdie)",
+      "sv": "Altaret"
     }
   },
   "Q9256": {
@@ -6184,6 +6927,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Andromeda (constellation)",
+      "de": "Andromeda (Sternbild)",
+      "es": "Andrómeda (constelación)",
+      "fr": "Andromède (constellation)",
+      "it": "Andromeda (costellazione)",
+      "ja": "アンドロメダ座",
+      "ko": "안드로메다자리",
+      "zh-Hans": "仙女座",
+      "zh-Hant": "仙女座",
+      "pt": "Andrômeda (constelação)",
+      "ru": "Андромеда (созвездие)",
+      "tr": "Andromeda (takımyıldız)",
+      "pl": "Gwiazdozbiór Andromedy",
+      "nl": "Andromeda (sterrenbeeld)",
+      "bg": "Андромеда (съзвездие)",
+      "cs": "Souhvězdí Andromedy",
+      "da": "Andromeda (stjernebillede)",
+      "et": "Andromeeda",
+      "fi": "Andromeda (tähdistö)",
+      "el": "Ανδρομέδα (αστερισμός)",
+      "he": "אנדרומדה (קבוצת כוכבים)",
+      "hu": "Andromeda csillagkép",
+      "lv": "Andromeda (zvaigznājs)",
+      "mk": "Андромеда (соѕвездие)",
+      "no": "Andromeda (stjernebilde)",
+      "ro": "Andromeda (constelație)",
+      "sr": "Андромеда (сазвежђе)",
+      "sk": "Andromeda (súhvezdie)",
+      "sv": "Andromeda (stjärnbild)",
+      "tl": "Andromeda (talampad)"
     }
   },
   "Q9258": {
@@ -6422,6 +7197,33 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Argo Navis",
+      "de": "Schiff Argo",
+      "es": "Argo Navis",
+      "fr": "Navire Argo (constellation)",
+      "it": "Nave Argo (costellazione)",
+      "ja": "アルゴ座",
+      "ko": "아르고자리",
+      "zh-Hans": "南船座",
+      "zh-Hant": "南船座",
+      "pt": "Argo Navis",
+      "ru": "Корабль Арго (созвездие)",
+      "tr": "Argo Navis",
+      "pl": "Gwiazdozbiór Argo",
+      "nl": "Schip Argo",
+      "bg": "Арго (съзвездие)",
+      "cs": "Souhvězdí Lodi Argo",
+      "da": "Argo Navis",
+      "et": "Argo Laev",
+      "fi": "Argo-laiva",
+      "el": "Αργώ (αστερισμός)",
+      "mk": "Брод Арго (соѕвездие)",
+      "no": "Argo Navis",
+      "ro": "Nava Argo (constelație)",
+      "sk": "Loď Argo (súhvezdie)",
+      "sv": "Skeppet Argo"
     }
   },
   "Q9282": {
@@ -6658,6 +7460,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Crater (constellation)",
+      "de": "Becher (Sternbild)",
+      "es": "Crater (constelación)",
+      "fr": "Coupe (constellation)",
+      "it": "Cratere (costellazione)",
+      "ja": "コップ座",
+      "ko": "컵자리",
+      "zh-Hans": "巨爵座",
+      "zh-Hant": "巨爵座",
+      "pt": "Crater",
+      "ru": "Чаша (созвездие)",
+      "tr": "Crater (takımyıldız)",
+      "pl": "Gwiazdozbiór Pucharu",
+      "nl": "Beker (sterrenbeeld)",
+      "bg": "Чаша (съзвездие)",
+      "cs": "Souhvězdí Poháru",
+      "da": "Bægeret",
+      "et": "Karikas (tähtkuju)",
+      "fi": "Malja (tähdistö)",
+      "el": "Κρατήρ",
+      "he": "גביע (קבוצת כוכבים)",
+      "hu": "Serleg csillagkép",
+      "lv": "Kauss (zvaigznājs)",
+      "mk": "Пехар (соѕвездие)",
+      "no": "Begeret",
+      "ro": "Cupa (constelație)",
+      "sr": "Пехар (сазвежђе)",
+      "sk": "Pohár (súhvezdie)",
+      "sv": "Bägaren"
     }
   },
   "Q9285": {
@@ -6911,7 +7744,48 @@
           "name": "Berenikes hår",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Coma Berenices",
+          "pref": true
+        },
+        {
+          "name": "Com",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Coma Berenices",
+      "de": "Haar der Berenike",
+      "es": "Coma Berenices",
+      "fr": "Chevelure de Bérénice",
+      "it": "Chioma di Berenice (costellazione)",
+      "ja": "かみのけ座",
+      "ko": "머리털자리",
+      "zh-Hans": "后发座",
+      "zh-Hant": "后发座",
+      "pt": "Coma Berenices",
+      "ru": "Волосы Вероники",
+      "tr": "Coma Berenices (takımyıldız)",
+      "pl": "Warkocz Bereniki",
+      "nl": "Hoofdhaar (sterrenbeeld)",
+      "bg": "Косите на Вероника",
+      "cs": "Souhvězdí Vlasů Bereniky",
+      "da": "Berenikes Lokker",
+      "et": "Berenike Juuksed",
+      "fi": "Bereniken hiukset",
+      "el": "Κόμη Βερενίκης",
+      "he": "שערות ברניקי",
+      "hu": "Bereniké Haja csillagkép",
+      "lv": "Berenikes Mati",
+      "mk": "Береникина Коса (соѕвездие)",
+      "no": "Berenikes hår",
+      "ro": "Părul-Berenicei",
+      "sr": "Береникина коса (сазвежђе)",
+      "sk": "Vlasy Bereniky",
+      "sv": "Berenikes hår"
     }
   },
   "Q9286": {
@@ -7183,6 +8057,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sculptor (constellation)",
+      "de": "Bildhauer (Sternbild)",
+      "es": "Sculptor",
+      "fr": "Sculpteur (constellation)",
+      "it": "Scultore (costellazione)",
+      "ja": "ちょうこくしつ座",
+      "ko": "조각가자리",
+      "zh-Hans": "玉夫座",
+      "zh-Hant": "玉夫座",
+      "pt": "Sculptor",
+      "ru": "Скульптор (созвездие)",
+      "tr": "Yontar (takımyıldız)",
+      "pl": "Gwiazdozbiór Rzeźbiarza",
+      "nl": "Beeldhouwer (sterrenbeeld)",
+      "bg": "Скулптор (съзвездие)",
+      "cs": "Souhvězdí Sochaře",
+      "da": "Billedhuggerværkstedet",
+      "et": "Kujur (tähtkuju)",
+      "fi": "Kuvanveistäjä (tähdistö)",
+      "el": "Γλύπτης (αστερισμός)",
+      "he": "פסל (קבוצת כוכבים)",
+      "hu": "Szobrász csillagkép",
+      "lv": "Tēlnieks (zvaigznājs)",
+      "mk": "Вајар (соѕвездие)",
+      "no": "Billedhuggeren",
+      "ro": "Sculptorul (constelație)",
+      "sr": "Вајар (сазвежђе)",
+      "sk": "Sochár (súhvezdie)",
+      "sv": "Bildhuggaren"
     }
   },
   "Q9289": {
@@ -7472,6 +8377,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Mensa (constellation)",
+      "de": "Tafelberg (Sternbild)",
+      "es": "Mensa (constelación)",
+      "fr": "Table (constellation)",
+      "it": "Mensa (costellazione)",
+      "ja": "テーブルさん座",
+      "ko": "테이블산자리",
+      "zh-Hans": "山案座",
+      "zh-Hant": "山案座",
+      "pt": "Mensa",
+      "ru": "Столовая Гора",
+      "tr": "Mensa (takımyıldız)",
+      "pl": "Gwiazdozbiór Góry Stołowej",
+      "nl": "Tafelberg (sterrenbeeld)",
+      "bg": "Маса (съзвездие)",
+      "cs": "Souhvězdí Tabulové hory",
+      "da": "Taffelbjerget (stjernebillede)",
+      "et": "Lavamägi (tähtkuju)",
+      "fi": "Pöytävuori (tähdistö)",
+      "el": "Τράπεζα (αστερισμός)",
+      "he": "הר השולחן (קבוצת כוכבים)",
+      "hu": "Táblahegy csillagkép",
+      "lv": "Galds (zvaigznājs)",
+      "mk": "Маса (соѕвездие)",
+      "no": "Bordet",
+      "ro": "Platoul (constelație)",
+      "sr": "Трпеза (сазвежђе)",
+      "sk": "Stolový vrch (súhvezdie)",
+      "sv": "Taffelberget (stjärnbild)"
     }
   },
   "Q9302": {
@@ -7746,6 +8682,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Delphinus",
+      "de": "Delphin (Sternbild)",
+      "es": "Delphinus (constelación)",
+      "fr": "Dauphin (constellation)",
+      "it": "Delfino (costellazione)",
+      "ja": "いるか座",
+      "ko": "돌고래자리",
+      "zh-Hans": "海豚座",
+      "zh-Hant": "海豚座",
+      "pt": "Delphinus",
+      "ru": "Дельфин (созвездие)",
+      "tr": "Delphinus (takımyıldız)",
+      "pl": "Gwiazdozbiór Delfina",
+      "nl": "Dolfijn (sterrenbeeld)",
+      "bg": "Делфин (съзвездие)",
+      "cs": "Souhvězdí Delfína",
+      "da": "Delfinen",
+      "et": "Delfiin (tähtkuju)",
+      "fi": "Delfiini (tähdistö)",
+      "el": "Δελφίν (αστερισμός)",
+      "he": "דולפין (קבוצת כוכבים)",
+      "hu": "Delfin csillagkép",
+      "lv": "Delfīns (zvaigznājs)",
+      "mk": "Делфин (соѕвездие)",
+      "no": "Delfinen",
+      "ro": "Delfinul (constelație)",
+      "sr": "Делфин (сазвежђе)",
+      "sk": "Delfín (súhvezdie)",
+      "sv": "Delfinen"
     }
   },
   "Q9305": {
@@ -7960,6 +8927,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Canis Minor",
+      "de": "Kleiner Hund",
+      "es": "Canis Minor",
+      "fr": "Petit Chien (constellation)",
+      "it": "Cane Minore",
+      "ja": "こいぬ座",
+      "ko": "작은개자리",
+      "zh-Hans": "小犬座",
+      "zh-Hant": "小犬座",
+      "pt": "Canis Minor",
+      "ru": "Малый Пёс",
+      "tr": "Canis Minor",
+      "pl": "Mały Pies",
+      "nl": "Kleine Hond",
+      "bg": "Малко куче",
+      "cs": "Souhvězdí Malého psa",
+      "da": "Lille Hund",
+      "et": "Väike Peni",
+      "fi": "Pieni koira",
+      "el": "Μικρός Κύων",
+      "he": "כלב קטן",
+      "hu": "Kis Kutya csillagkép",
+      "lv": "Mazais Suns",
+      "mk": "Мало Куче (соѕвездие)",
+      "no": "Den lille hund",
+      "ro": "Câinele Mic (constelație)",
+      "sr": "Мали пас (сазвежђе)",
+      "sk": "Malý pes",
+      "sv": "Lilla hunden"
     }
   },
   "Q10403": {
@@ -8199,6 +9197,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Leo Minor",
+      "de": "Kleiner Löwe",
+      "es": "Leo Minor",
+      "fr": "Petit Lion",
+      "it": "Leone Minore",
+      "ja": "こじし座",
+      "ko": "작은사자자리",
+      "zh-Hans": "小狮座",
+      "zh-Hant": "小狮座",
+      "pt": "Leo Minor",
+      "ru": "Малый Лев",
+      "tr": "Leo Minor (takımyıldız)",
+      "pl": "Mały Lew",
+      "nl": "Kleine Leeuw",
+      "bg": "Малък лъв",
+      "cs": "Souhvězdí Malého lva",
+      "da": "Lille Løve",
+      "et": "Väike Lõvi",
+      "fi": "Pieni leijona",
+      "el": "Λέων Μικρός",
+      "he": "אריה קטן",
+      "hu": "Kis Oroszlán csillagkép",
+      "lv": "Mazais Lauva",
+      "mk": "Мал Лав (соѕвездие)",
+      "no": "Den lille løve",
+      "ro": "Leul Mic (constelație)",
+      "sr": "Мали лав (сазвежђе)",
+      "sk": "Malý lev",
+      "sv": "Lilla lejonet"
     }
   },
   "Q10406": {
@@ -8519,6 +9548,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Corona Borealis",
+      "de": "Nördliche Krone",
+      "es": "Corona Borealis",
+      "fr": "Couronne boréale",
+      "it": "Corona Boreale",
+      "ja": "かんむり座",
+      "ko": "북쪽왕관자리",
+      "zh-Hans": "北冕座",
+      "zh-Hant": "北冕座",
+      "pt": "Corona Borealis",
+      "ru": "Северная Корона",
+      "tr": "Corona Borealis (takımyıldız)",
+      "pl": "Korona Północna",
+      "nl": "Noorderkroon",
+      "bg": "Северна корона",
+      "cs": "Souhvězdí Severní koruny",
+      "da": "Nordlige Krone",
+      "et": "Põhjakroon",
+      "fi": "Pohjan kruunu",
+      "el": "Στέφανος Βόρειος",
+      "he": "כתר צפוני",
+      "hu": "Északi Korona csillagkép",
+      "lv": "Ziemeļu Vainags",
+      "mk": "Северна Круна (соѕвездие)",
+      "no": "Den nordlige krone",
+      "ro": "Coroana Boreală (constelație)",
+      "sr": "Северна круна (сазвежђе)",
+      "sk": "Severná koruna",
+      "sv": "Norra kronan"
     }
   },
   "Q10409": {
@@ -8781,6 +9841,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Piscis Austrinus",
+      "de": "Südlicher Fisch",
+      "es": "Piscis Austrinus",
+      "fr": "Poisson austral",
+      "it": "Pesce Australe",
+      "ja": "みなみのうお座",
+      "ko": "남쪽물고기자리",
+      "zh-Hans": "南魚座",
+      "zh-Hant": "南魚座",
+      "pt": "Piscis Austrinus",
+      "ru": "Южная Рыба",
+      "tr": "Piscis Austrinus (takımyıldız)",
+      "pl": "Ryba Południowa",
+      "nl": "Zuidervis",
+      "bg": "Южна риба",
+      "cs": "Souhvězdí Jižní ryby",
+      "da": "Sydlige Fisk",
+      "et": "Lõunakala",
+      "fi": "Etelän kala",
+      "el": "Νότιος Ιχθύς",
+      "he": "דג דרומי",
+      "hu": "Déli Hal csillagkép",
+      "lv": "Dienvidu Zivs",
+      "mk": "Јужна Риба (соѕвездие)",
+      "no": "Den sørlige fisken",
+      "ro": "Peștele Austral (constelație)",
+      "sr": "Јужна риба (сазвежђе)",
+      "sk": "Južná ryba",
+      "sv": "Södra fisken"
     }
   },
   "Q10413": {
@@ -9049,6 +10140,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Corona Australis",
+      "de": "Südliche Krone",
+      "es": "Corona Australis",
+      "fr": "Couronne australe",
+      "it": "Corona Australe",
+      "ja": "みなみのかんむり座",
+      "ko": "남쪽왕관자리",
+      "zh-Hans": "南冕座",
+      "zh-Hant": "南冕座",
+      "pt": "Corona Australis",
+      "ru": "Южная Корона",
+      "tr": "Corona Australis (takımyıldız)",
+      "pl": "Korona Południowa",
+      "nl": "Zuiderkroon",
+      "bg": "Южна корона",
+      "cs": "Souhvězdí Jižní koruny",
+      "da": "Sydlige Krone",
+      "et": "Lõunakroon",
+      "fi": "Etelän kruunu",
+      "el": "Νότιος Στέφανος",
+      "he": "כתר דרומי",
+      "hu": "Déli Korona csillagkép",
+      "lv": "Dienvidu Vainags",
+      "mk": "Јужна Круна (соѕвездие)",
+      "no": "Den sørlige krone",
+      "ro": "Coroana Australă (constelație)",
+      "sr": "Јужна круна (сазвежђе)",
+      "sk": "Južná koruna",
+      "sv": "Södra kronan"
     }
   },
   "Q10416": {
@@ -9300,6 +10422,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Hydrus",
+      "de": "Kleine Wasserschlange",
+      "es": "Hydrus",
+      "fr": "Hydre mâle",
+      "it": "Idra Maschio",
+      "ja": "みずへび座",
+      "ko": "물뱀자리",
+      "zh-Hans": "水蛇座",
+      "zh-Hant": "水蛇座",
+      "pt": "Hydrus",
+      "ru": "Южная Гидра",
+      "tr": "Hydrus (takımyıldız)",
+      "pl": "Wąż Wodny",
+      "nl": "Kleine Waterslang",
+      "bg": "Водна змия (съзвездие)",
+      "cs": "Souhvězdí Malého vodního hada",
+      "da": "Lille Søslange",
+      "et": "Lõunahüdra",
+      "fi": "Etelän vesikäärme",
+      "el": "Ύδρος",
+      "he": "נחש מים קטן",
+      "hu": "Déli Vízikígyó csillagkép",
+      "lv": "Dienvidu Hidra",
+      "mk": "Мала Водна Змија (соѕвездие)",
+      "no": "Den sørlige vannslangen",
+      "ro": "Hidra Australă (constelație)",
+      "sr": "Мала хидра",
+      "sk": "Vodný had (súhvezdie)",
+      "sv": "Lilla vattenormen"
     }
   },
   "Q10422": {
@@ -9537,6 +10690,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Triangulum Australe",
+      "de": "Südliches Dreieck",
+      "es": "Triangulum Australe",
+      "fr": "Triangle austral",
+      "it": "Triangolo Australe",
+      "ja": "みなみのさんかく座",
+      "ko": "남쪽삼각형자리",
+      "zh-Hans": "南三角座",
+      "zh-Hant": "南三角座",
+      "pt": "Triangulum Australe",
+      "ru": "Южный Треугольник",
+      "tr": "Triangulum Australe (takımyıldız)",
+      "pl": "Trójkąt Południowy",
+      "nl": "Zuiderdriehoek",
+      "bg": "Южен триъгълник",
+      "cs": "Souhvězdí Jižního trojúhelníku",
+      "da": "Sydlige Trekant",
+      "et": "Lõunakolmnurk",
+      "fi": "Etelän kolmio",
+      "el": "Τρίγωνον Νότιον",
+      "he": "משולש דרומי",
+      "hu": "Déli Háromszög csillagkép",
+      "lv": "Dienvidu Trīsstūris",
+      "mk": "Јужен Триаголник (соѕвездие)",
+      "no": "Det sørlige triangelet",
+      "ro": "Triunghiul Austral (constelație)",
+      "sr": "Јужни троугао (сазвежђе)",
+      "sk": "Južný trojuholník",
+      "sv": "Södra triangeln"
     }
   },
   "Q10425": {
@@ -9796,6 +10980,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Columba (constellation)",
+      "de": "Taube (Sternbild)",
+      "es": "Columba (constelación)",
+      "fr": "Colombe (constellation)",
+      "it": "Colomba (costellazione)",
+      "ja": "はと座",
+      "ko": "비둘기자리",
+      "zh-Hans": "天鸽座",
+      "zh-Hant": "天鸽座",
+      "pt": "Columba (constelação)",
+      "ru": "Голубь (созвездие)",
+      "tr": "Columba (takımyıldız)",
+      "pl": "Gwiazdozbiór Gołębia",
+      "nl": "Duif (sterrenbeeld)",
+      "bg": "Гълъб (съзвездие)",
+      "cs": "Souhvězdí Holubice",
+      "da": "Duen",
+      "et": "Tuvi (tähtkuju)",
+      "fi": "Kyyhkynen (tähdistö)",
+      "el": "Περιστερά",
+      "he": "יונה (קבוצת כוכבים)",
+      "hu": "Galamb csillagkép",
+      "lv": "Balodis (zvaigznājs)",
+      "mk": "Гулаб (соѕвездие)",
+      "no": "Duen",
+      "ro": "Porumbelul (constelație)",
+      "sr": "Голуб (сазвежђе)",
+      "sk": "Holubica (súhvezdie)",
+      "sv": "Duvan (stjärnbild)"
     }
   },
   "Q10428": {
@@ -10047,6 +11262,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Monoceros",
+      "de": "Einhorn (Sternbild)",
+      "es": "Monoceros",
+      "fr": "Licorne (constellation)",
+      "it": "Unicorno (costellazione)",
+      "ja": "いっかくじゅう座",
+      "ko": "외뿔소자리",
+      "zh-Hans": "麒麟座",
+      "zh-Hant": "麒麟座",
+      "pt": "Monoceros",
+      "ru": "Единорог (созвездие)",
+      "tr": "Monoceros (takımyıldız)",
+      "pl": "Gwiazdozbiór Jednorożca",
+      "nl": "Eenhoorn (sterrenbeeld)",
+      "bg": "Еднорог (съзвездие)",
+      "cs": "Souhvězdí Jednorožce",
+      "da": "Enhjørningen",
+      "et": "Ükssarvik (tähtkuju)",
+      "fi": "Yksisarvinen (tähdistö)",
+      "el": "Μονόκερως (αστερισμός)",
+      "he": "חד-קרן (קבוצת כוכבים)",
+      "hu": "Egyszarvú csillagkép",
+      "lv": "Vienradzis (zvaigznājs)",
+      "mk": "Еднорог (соѕвездие)",
+      "no": "Enhjørningen",
+      "ro": "Licornul (constelație)",
+      "sr": "Једнорог (сазвежђе)",
+      "sk": "Jednorožec (súhvezdie)",
+      "sv": "Enhörningen (stjärnbild)"
     }
   },
   "Q10430": {
@@ -10290,6 +11536,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lacerta",
+      "de": "Eidechse (Sternbild)",
+      "es": "Lacerta",
+      "fr": "Lézard (constellation)",
+      "it": "Lucertola (costellazione)",
+      "ja": "とかげ座",
+      "ko": "도마뱀자리",
+      "zh-Hans": "蝎虎座",
+      "zh-Hant": "蝎虎座",
+      "pt": "Lacerta",
+      "ru": "Ящерица (созвездие)",
+      "tr": "Lacerta (takımyıldız)",
+      "pl": "Gwiazdozbiór Jaszczurki",
+      "nl": "Hagedis (sterrenbeeld)",
+      "bg": "Гущер (съзвездие)",
+      "cs": "Souhvězdí Ještěrky",
+      "da": "Firbenet",
+      "et": "Sisalik (tähtkuju)",
+      "fi": "Sisilisko (tähdistö)",
+      "el": "Σαύρα (αστερισμός)",
+      "he": "לטאה (קבוצת כוכבים)",
+      "hu": "Gyík csillagkép",
+      "lv": "Ķirzaka (zvaigznājs)",
+      "mk": "Гуштер (соѕвездие)",
+      "no": "Firfislen",
+      "ro": "Șopârla (constelație)",
+      "sr": "Гуштер (сазвежђе)",
+      "sk": "Jašterica (súhvezdie)",
+      "sv": "Ödlan"
     }
   },
   "Q10433": {
@@ -10528,6 +11805,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Eridanus",
+      "de": "Eridanus (Sternbild)",
+      "es": "Eridanus",
+      "fr": "Éridan (constellation)",
+      "it": "Eridano (costellazione)",
+      "ja": "エリダヌス座",
+      "ko": "에리다누스자리",
+      "zh-Hans": "波江座",
+      "zh-Hant": "波江座",
+      "pt": "Eridanus",
+      "ru": "Эридан (созвездие)",
+      "tr": "Eridanus (takımyıldız)",
+      "pl": "Gwiazdozbiór Erydanu",
+      "nl": "Eridanus (sterrenbeeld)",
+      "bg": "Еридан (съзвездие)",
+      "cs": "Souhvězdí Eridanu",
+      "da": "Floden",
+      "et": "Eriidanus",
+      "fi": "Eridanus",
+      "el": "Ηριδανός (αστερισμός)",
+      "he": "ארידנוס (קבוצת כוכבים)",
+      "hu": "Eridanus csillagkép",
+      "lv": "Eridāna",
+      "mk": "Еридан (соѕвездие)",
+      "no": "Floden",
+      "ro": "Eridanul (constelație)",
+      "sr": "Еридан (сазвежђе)",
+      "sk": "Eridanus (súhvezdie)",
+      "sv": "Eridanus"
     }
   },
   "Q10435": {
@@ -10764,6 +12072,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Musca",
+      "de": "Fliege (Sternbild)",
+      "es": "Musca",
+      "fr": "Mouche (constellation)",
+      "it": "Mosca (costellazione)",
+      "ja": "はえ座",
+      "ko": "파리자리",
+      "zh-Hans": "苍蝇座",
+      "zh-Hant": "苍蝇座",
+      "pt": "Musca",
+      "ru": "Муха (созвездие)",
+      "tr": "Musca (takımyıldız)",
+      "pl": "Gwiazdozbiór Muchy",
+      "nl": "Vlieg (sterrenbeeld)",
+      "bg": "Муха (съзвездие)",
+      "cs": "Souhvězdí Mouchy",
+      "da": "Fluen (stjernebillede)",
+      "et": "Kärbes (tähtkuju)",
+      "fi": "Kärpänen (tähdistö)",
+      "el": "Μυία (αστερισμός)",
+      "he": "זבוב (קבוצת כוכבים)",
+      "hu": "Légy csillagkép",
+      "lv": "Muša (zvaigznājs)",
+      "mk": "Мува (соѕвездие)",
+      "no": "Fluen (stjernebilde)",
+      "ro": "Musca (constelație)",
+      "sr": "Мува (сазвежђе)",
+      "sk": "Mucha (súhvezdie)",
+      "sv": "Flugan (stjärnbild)"
     }
   },
   "Q10437": {
@@ -11007,6 +12346,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Volans",
+      "de": "Fliegender Fisch (Sternbild)",
+      "es": "Volans",
+      "fr": "Poisson volant (constellation)",
+      "it": "Pesce Volante (costellazione)",
+      "ja": "とびうお座",
+      "ko": "날치자리",
+      "zh-Hans": "飞鱼座",
+      "zh-Hant": "飞鱼座",
+      "pt": "Volans",
+      "ru": "Летучая Рыба (созвездие)",
+      "tr": "Volans (takımyıldız)",
+      "pl": "Ryba Latająca",
+      "nl": "Vliegende Vis (sterrenbeeld)",
+      "bg": "Летяща риба (съзвездие)",
+      "cs": "Souhvězdí Létající ryby",
+      "da": "Flyvefisken",
+      "et": "Lendkala (tähtkuju)",
+      "fi": "Lentokala (tähdistö)",
+      "el": "Ιχθύς Ιπτάμενος",
+      "he": "דג מעופף (קבוצת כוכבים)",
+      "hu": "Repülőhal csillagkép",
+      "lv": "Lidojošā Zivs (zvaigznājs)",
+      "mk": "Летечка Риба (соѕвездие)",
+      "no": "Flygefisken",
+      "ro": "Peștele Zburător (constelație)",
+      "sr": "Летећа риба (сазвежђе)",
+      "sk": "Lietajúca ryba (súhvezdie)",
+      "sv": "Flygfisken"
     }
   },
   "Q10438": {
@@ -11245,6 +12615,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Equuleus",
+      "de": "Füllen (Sternbild)",
+      "es": "Equuleus",
+      "fr": "Petit Cheval",
+      "it": "Cavallino (costellazione)",
+      "ja": "こうま座",
+      "ko": "조랑말자리",
+      "zh-Hans": "小马座",
+      "zh-Hant": "小马座",
+      "pt": "Equuleus",
+      "ru": "Малый Конь",
+      "tr": "Equuleus (takımyıldız)",
+      "pl": "Gwiazdozbiór Źrebięcia",
+      "nl": "Veulen (sterrenbeeld)",
+      "bg": "Жребче (съзвездие)",
+      "cs": "Souhvězdí Koníčka",
+      "da": "Føllet",
+      "et": "Hobu",
+      "fi": "Pieni hevonen",
+      "el": "Ιππάριον",
+      "he": "סוסון (קבוצת כוכבים)",
+      "hu": "Csikó csillagkép",
+      "lv": "Mazais Zirgs",
+      "mk": "Ждребе (соѕвездие)",
+      "no": "Føllet",
+      "ro": "Calul Mic (constelație)",
+      "sr": "Ждребе (сазвежђе)",
+      "sk": "Koník (súhvezdie)",
+      "sv": "Lilla hästen"
     }
   },
   "Q10441": {
@@ -11492,6 +12893,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Phoenix (constellation)",
+      "de": "Phönix (Sternbild)",
+      "es": "Fénix (constelación)",
+      "fr": "Phénix (constellation)",
+      "it": "Fenice (costellazione)",
+      "ja": "ほうおう座",
+      "ko": "봉황자리",
+      "zh-Hans": "凤凰座",
+      "zh-Hant": "凤凰座",
+      "pt": "Phoenix (constelação)",
+      "ru": "Феникс (созвездие)",
+      "tr": "Phoenix (takımyıldız)",
+      "pl": "Gwiazdozbiór Feniksa",
+      "nl": "Phoenix (sterrenbeeld)",
+      "bg": "Феникс (съзвездие)",
+      "cs": "Souhvězdí Fénixe",
+      "da": "Føniks (stjernebillede)",
+      "et": "Fööniks (tähtkuju)",
+      "fi": "Feeniks (tähdistö)",
+      "el": "Φοίνιξ (αστερισμός)",
+      "he": "עוף החול (קבוצת כוכבים)",
+      "hu": "Főnix csillagkép",
+      "lv": "Fēnikss (zvaigznājs)",
+      "mk": "Феникс (соѕвездие)",
+      "no": "Føniks (stjernebilde)",
+      "ro": "Phoenix (constelație)",
+      "sr": "Феникс (сазвежђе)",
+      "sk": "Fénix (súhvezdie)",
+      "sv": "Fenix (stjärnbild)"
     }
   },
   "Q10443": {
@@ -11747,6 +13179,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lynx (constellation)",
+      "de": "Luchs (Sternbild)",
+      "es": "Lynx (constelación)",
+      "fr": "Lynx (constellation)",
+      "it": "Lince (costellazione)",
+      "ja": "やまねこ座",
+      "ko": "살쾡이자리",
+      "zh-Hans": "天猫座",
+      "zh-Hant": "天猫座",
+      "pt": "Lynx (constelação)",
+      "ru": "Рысь (созвездие)",
+      "tr": "Lynx (takımyıldız)",
+      "pl": "Gwiazdozbiór Rysia",
+      "nl": "Lynx (sterrenbeeld)",
+      "bg": "Рис (съзвездие)",
+      "cs": "Souhvězdí Rysa",
+      "da": "Lossen",
+      "et": "Ilves (tähtkuju)",
+      "fi": "Ilves (tähdistö)",
+      "el": "Λυγξ (αστερισμός)",
+      "he": "לינקס (קבוצת כוכבים)",
+      "hu": "Hiúz csillagkép",
+      "lv": "Lūsis (zvaigznājs)",
+      "mk": "Рис (соѕвездие)",
+      "no": "Gaupen",
+      "ro": "Linxul (constelație)",
+      "sr": "Рис (сазвежђе)",
+      "sk": "Rys (súhvezdie)",
+      "sv": "Lodjuret"
     }
   },
   "Q10446": {
@@ -11977,6 +13440,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lepus (constellation)",
+      "de": "Hase (Sternbild)",
+      "es": "Lepus (constelación)",
+      "fr": "Lièvre (constellation)",
+      "it": "Lepre (costellazione)",
+      "ja": "うさぎ座",
+      "ko": "토끼자리",
+      "zh-Hans": "天兔座",
+      "zh-Hant": "天兔座",
+      "pt": "Lepus",
+      "ru": "Заяц (созвездие)",
+      "tr": "Lepus (takımyıldız)",
+      "pl": "Gwiazdozbiór Zająca",
+      "nl": "Haas (sterrenbeeld)",
+      "bg": "Заек (съзвездие)",
+      "cs": "Souhvězdí Zajíce",
+      "da": "Haren (stjernebillede)",
+      "et": "Jänes (tähtkuju)",
+      "fi": "Jänis (tähdistö)",
+      "el": "Λαγωός (αστερισμός)",
+      "he": "ארנבת (קבוצת כוכבים)",
+      "hu": "Nyúl csillagkép",
+      "lv": "Zaķis (zvaigznājs)",
+      "mk": "Зајак (соѕвездие)",
+      "no": "Haren (stjernebilde)",
+      "ro": "Iepurele (constelație)",
+      "sr": "Зец (сазвежђе)",
+      "sk": "Zajac (súhvezdie)",
+      "sv": "Haren (stjärnbild)"
     }
   },
   "Q10448": {
@@ -12219,6 +13713,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Hercules (constellation)",
+      "de": "Herkules (Sternbild)",
+      "es": "Hércules (constelación)",
+      "fr": "Hercule (constellation)",
+      "it": "Ercole (costellazione)",
+      "ja": "ヘルクレス座",
+      "ko": "허큘리스자리",
+      "zh-Hans": "武仙座",
+      "zh-Hant": "武仙座",
+      "pt": "Hércules (constelação)",
+      "ru": "Геркулес (созвездие)",
+      "tr": "Hercules (takımyıldız)",
+      "pl": "Gwiazdozbiór Herkulesa",
+      "nl": "Hercules (sterrenbeeld)",
+      "bg": "Херкулес (съзвездие)",
+      "cs": "Souhvězdí Herkula",
+      "da": "Herkules (stjernebillede)",
+      "et": "Herkules (tähtkuju)",
+      "fi": "Herkules (tähdistö)",
+      "el": "Ηρακλής (αστερισμός)",
+      "he": "הרקולס (קבוצת כוכבים)",
+      "hu": "Hercules csillagkép",
+      "lv": "Herkuless (zvaigznājs)",
+      "mk": "Херкул (соѕвездие)",
+      "no": "Herkules (stjernebilde)",
+      "ro": "Hercule (constelație)",
+      "sr": "Херкул (сазвежђе)",
+      "sk": "Herkules (súhvezdie)",
+      "sv": "Herkules (stjärnbild)"
     }
   },
   "Q10450": {
@@ -12462,6 +13987,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Indus (constellation)",
+      "de": "Indianer (Sternbild)",
+      "es": "Indus (constelación)",
+      "fr": "Indien (constellation)",
+      "it": "Indiano (costellazione)",
+      "ja": "インディアン座",
+      "ko": "인디언자리",
+      "zh-Hans": "印第安座",
+      "zh-Hant": "印第安座",
+      "pt": "Indus",
+      "ru": "Индеец (созвездие)",
+      "tr": "Indus (takımyıldız)",
+      "pl": "Gwiazdozbiór Indianina",
+      "nl": "Indiaan (sterrenbeeld)",
+      "bg": "Индианец (съзвездие)",
+      "cs": "Souhvězdí Indiána",
+      "da": "Indianeren",
+      "et": "Indiaanlane (tähtkuju)",
+      "fi": "Intiaani (tähdistö)",
+      "el": "Ινδός (αστερισμός)",
+      "he": "אינדיאני (קבוצת כוכבים)",
+      "hu": "Hindu csillagkép",
+      "lv": "Indiānis (zvaigznājs)",
+      "mk": "Индијанец (соѕвездие)",
+      "no": "Indianeren",
+      "ro": "Indianul (constelație)",
+      "sr": "Индус (сазвежђе)",
+      "sk": "Indián (súhvezdie)",
+      "sv": "Indianen"
     }
   },
   "Q10452": {
@@ -12718,7 +14274,44 @@
           "name": "Jakthundarna",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Canes Venatici",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Canes Venatici",
+      "de": "Jagdhunde (Sternbild)",
+      "es": "Canes Venatici",
+      "fr": "Chiens de chasse",
+      "it": "Cani da Caccia (costellazione)",
+      "ja": "りょうけん座",
+      "ko": "사냥개자리",
+      "zh-Hans": "猎犬座",
+      "zh-Hant": "猎犬座",
+      "pt": "Canes Venatici",
+      "ru": "Гончие Псы",
+      "tr": "Canes Venatici (takımyıldız)",
+      "pl": "Gwiazdozbiór Psów Gończych",
+      "nl": "Jachthonden",
+      "bg": "Ловджийски кучета",
+      "cs": "Souhvězdí Honicích psů",
+      "da": "Jagthundene",
+      "et": "Jahipenid",
+      "fi": "Ajokoirat",
+      "el": "Κύνες Θηρευτικοί",
+      "he": "כלבי ציד (קבוצת כוכבים)",
+      "hu": "Vadászebek csillagkép",
+      "lv": "Medību Suņi",
+      "mk": "Ловечки Кучиња (соѕвездие)",
+      "no": "Jakthundene",
+      "ro": "Câinii de Vânătoare (constelație)",
+      "sr": "Ловачки пси (сазвежђе)",
+      "sk": "Poľovné psy (súhvezdie)",
+      "sv": "Jakthundarna"
     }
   },
   "Q10457": {
@@ -12966,6 +14559,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Chamaeleon",
+      "de": "Chamäleon (Sternbild)",
+      "es": "Chamaeleon",
+      "fr": "Caméléon (constellation)",
+      "it": "Camaleonte (costellazione)",
+      "ja": "カメレオン座",
+      "ko": "카멜레온자리",
+      "zh-Hans": "蝘蜓座",
+      "zh-Hant": "蝘蜓座",
+      "pt": "Chamaeleon",
+      "ru": "Хамелеон (созвездие)",
+      "tr": "Chamaeleon (takımyıldız)",
+      "pl": "Gwiazdozbiór Kameleona",
+      "nl": "Kameleon (sterrenbeeld)",
+      "bg": "Хамелеон (съзвездие)",
+      "cs": "Souhvězdí Chameleona",
+      "da": "Kamæleonen",
+      "et": "Kameeleon (tähtkuju)",
+      "fi": "Kameleontti (tähdistö)",
+      "el": "Χαμαιλέων (αστερισμός)",
+      "he": "זיקית (קבוצת כוכבים)",
+      "hu": "Kaméleon csillagkép",
+      "lv": "Hameleons (zvaigznājs)",
+      "mk": "Камелеон (соѕвездие)",
+      "no": "Kameleonen",
+      "ro": "Cameleonul (constelație)",
+      "sr": "Камелеон (сазвежђе)",
+      "sk": "Chameleón (súhvezdie)",
+      "sv": "Kameleonten"
     }
   },
   "Q10464": {
@@ -13228,6 +14852,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cassiopeia (constellation)",
+      "de": "Kassiopeia (Sternbild)",
+      "es": "Casiopea (constelación)",
+      "fr": "Cassiopée (constellation)",
+      "it": "Cassiopea (costellazione)",
+      "ja": "カシオペヤ座",
+      "ko": "카시오페이아자리",
+      "zh-Hans": "仙后座",
+      "zh-Hant": "仙后座",
+      "pt": "Cassiopeia (constelação)",
+      "ru": "Кассиопея (созвездие)",
+      "tr": "Cassiopeia (takımyıldız)",
+      "pl": "Gwiazdozbiór Kasjopei",
+      "nl": "Cassiopeia (sterrenbeeld)",
+      "bg": "Касиопея (съзвездие)",
+      "cs": "Souhvězdí Kasiopeji",
+      "da": "Cassiopeia",
+      "et": "Kassiopeia (tähtkuju)",
+      "fi": "Kassiopeia (tähdistö)",
+      "el": "Κασσιόπη (αστερισμός)",
+      "he": "קסיופאה (קבוצת כוכבים)",
+      "hu": "Cassiopeia csillagkép",
+      "lv": "Kasiopeja",
+      "mk": "Касиопеја (соѕвездие)",
+      "no": "Kassiopeia",
+      "ro": "Cassiopeia (constelație)",
+      "sr": "Касиопеја (сазвежђе)",
+      "sk": "Kasiopeja (súhvezdie)",
+      "sv": "Cassiopeja"
     }
   },
   "Q10468": {
@@ -13474,6 +15129,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cepheus (constellation)",
+      "de": "Kepheus (Sternbild)",
+      "es": "Cefeo (constelación)",
+      "fr": "Céphée (constellation)",
+      "it": "Cefeo (costellazione)",
+      "ja": "ケフェウス座",
+      "ko": "세페우스자리",
+      "zh-Hans": "仙王座",
+      "zh-Hant": "仙王座",
+      "pt": "Cepheus",
+      "ru": "Цефей (созвездие)",
+      "tr": "Cepheus (takımyıldız)",
+      "pl": "Gwiazdozbiór Cefeusza",
+      "nl": "Cepheus (sterrenbeeld)",
+      "bg": "Цефей (съзвездие)",
+      "cs": "Souhvězdí Cefea",
+      "da": "Cepheus",
+      "et": "Kefeus",
+      "fi": "Kefeus (tähdistö)",
+      "el": "Κηφεύς (αστερισμός)",
+      "he": "קפאוס (קבוצת כוכבים)",
+      "hu": "Cepheus csillagkép",
+      "lv": "Cefejs (zvaigznājs)",
+      "mk": "Кефеј (соѕвездие)",
+      "no": "Kefeus",
+      "ro": "Cefeu (constelație)",
+      "sr": "Цефеј (сазвежђе)",
+      "sk": "Cefeus (súhvezdie)",
+      "sv": "Cepheus"
     }
   },
   "Q10470": {
@@ -13761,6 +15447,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Carina (constellation)",
+      "de": "Kiel des Schiffs",
+      "es": "Carina",
+      "fr": "Carène (constellation)",
+      "it": "Carena (costellazione)",
+      "ja": "りゅうこつ座",
+      "ko": "용골자리",
+      "zh-Hans": "船底座",
+      "zh-Hant": "船底座",
+      "pt": "Carina (constelação)",
+      "ru": "Киль (созвездие)",
+      "tr": "Carina (takımyıldız)",
+      "pl": "Gwiazdozbiór Kila",
+      "nl": "Kiel (sterrenbeeld)",
+      "bg": "Кил (съзвездие)",
+      "cs": "Souhvězdí Lodního kýlu",
+      "da": "Kølen",
+      "et": "Kiil (tähtkuju)",
+      "fi": "Köli (tähdistö)",
+      "el": "Τρόπις (αστερισμός)",
+      "he": "שדרית (קבוצת כוכבים)",
+      "hu": "Hajógerinc csillagkép",
+      "lv": "Kuģa Ķīlis",
+      "mk": "Кобилица (соѕвездие)",
+      "no": "Kjølen (stjernebilde)",
+      "ro": "Carena (constelație)",
+      "sr": "Прамац (сазвежђе)",
+      "sk": "Kýl (súhvezdie)",
+      "sv": "Kölen (stjärnbild)"
     }
   },
   "Q10473": {
@@ -14030,6 +15747,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pyxis (constellation)",
+      "de": "Schiffskompass (Sternbild)",
+      "es": "Brújula (constelación)",
+      "fr": "Boussole (constellation)",
+      "it": "Bussola (costellazione)",
+      "ja": "らしんばん座",
+      "ko": "나침반자리",
+      "zh-Hans": "罗盘座",
+      "zh-Hant": "罗盘座",
+      "pt": "Pyxis",
+      "ru": "Компас (созвездие)",
+      "tr": "Pyxis (takımyıldız)",
+      "pl": "Gwiazdozbiór Kompasu",
+      "nl": "Kompas (sterrenbeeld)",
+      "bg": "Компас (съзвездие)",
+      "cs": "Souhvězdí Kompasu",
+      "da": "Kompasset",
+      "et": "Kompass (tähtkuju)",
+      "fi": "Kompassi (tähdistö)",
+      "el": "Πυξίς",
+      "he": "מצפן (קבוצת כוכבים)",
+      "hu": "Tájoló csillagkép",
+      "lv": "Kompass (zvaigznājs)",
+      "mk": "Компас (соѕвездие)",
+      "no": "Kompasset",
+      "ro": "Busola (constelație)",
+      "sr": "Компас (сазвежђе)",
+      "sk": "Kompas (súhvezdie)",
+      "sv": "Kompassen (stjärnbild)"
     }
   },
   "Q10476": {
@@ -14293,7 +16041,48 @@
           "name": "Kusken",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Auriga",
+          "pref": true
+        },
+        {
+          "name": "Aur",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Auriga",
+      "de": "Fuhrmann (Sternbild)",
+      "es": "Auriga (constelación)",
+      "fr": "Cocher (constellation)",
+      "it": "Auriga (costellazione)",
+      "ja": "ぎょしゃ座",
+      "ko": "마차부자리",
+      "zh-Hans": "御夫座",
+      "zh-Hant": "御夫座",
+      "pt": "Auriga (constelação)",
+      "ru": "Возничий",
+      "tr": "Auriga (takımyıldız)",
+      "pl": "Gwiazdozbiór Woźnicy",
+      "nl": "Voerman (sterrenbeeld)",
+      "bg": "Колар (съзвездие)",
+      "cs": "Souhvězdí Vozky",
+      "da": "Kusken",
+      "et": "Veomees",
+      "fi": "Ajomies (tähdistö)",
+      "el": "Ηνίοχος (αστερισμός)",
+      "he": "עגלון (קבוצת כוכבים)",
+      "hu": "Szekeres csillagkép",
+      "lv": "Vedējs",
+      "mk": "Кочијаш (соѕвездие)",
+      "no": "Kusken",
+      "ro": "Vizitiul (constelație)",
+      "sr": "Кочијаш (сазвежђе)",
+      "sk": "Povozník (súhvezdie)",
+      "sv": "Kusken"
     }
   },
   "Q10478": {
@@ -14632,6 +16421,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ursa Minor",
+      "de": "Kleiner Bär",
+      "es": "Osa Menor",
+      "fr": "Petite Ourse",
+      "it": "Orsa Minore",
+      "ja": "こぐま座",
+      "ko": "작은곰자리",
+      "zh-Hans": "小熊座",
+      "zh-Hant": "小熊座",
+      "pt": "Ursa Minor",
+      "ru": "Малая Медведица",
+      "tr": "Ursa Minor (takımyıldız)",
+      "pl": "Mała Niedźwiedzica",
+      "nl": "Kleine Beer (sterrenbeeld)",
+      "bg": "Малка мечка",
+      "cs": "Souhvězdí Malého medvěda",
+      "da": "Lille Bjørn",
+      "et": "Väike Vanker",
+      "fi": "Pieni karhu",
+      "el": "Μικρά Άρκτος",
+      "he": "הדובה הקטנה",
+      "hu": "Kis Medve csillagkép",
+      "lv": "Mazais Lācis",
+      "mk": "Мала Мечка (соѕвездие)",
+      "no": "Lille bjørn",
+      "ro": "Ursa Mică",
+      "sr": "Мали медвед (сазвежђе)",
+      "sk": "Malý medveď",
+      "sv": "Lilla björnen",
+      "tl": "Ursa Menor"
     }
   },
   "Q10481": {
@@ -14879,6 +16700,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Antlia",
+      "de": "Luftpumpe (Sternbild)",
+      "es": "Antlia",
+      "fr": "Machine pneumatique",
+      "it": "Macchina Pneumatica",
+      "ja": "ポンプ座",
+      "ko": "공기펌프자리",
+      "zh-Hans": "唧筒座",
+      "zh-Hant": "唧筒座",
+      "pt": "Antlia",
+      "ru": "Насос (созвездие)",
+      "tr": "Antlia (takımyıldız)",
+      "pl": "Gwiazdozbiór Pompy",
+      "nl": "Luchtpomp (sterrenbeeld)",
+      "bg": "Помпа (съзвездие)",
+      "cs": "Souhvězdí Vývěvy",
+      "da": "Luftpumpen",
+      "et": "Pump (tähtkuju)",
+      "fi": "Ilmapumppu (tähdistö)",
+      "el": "Αντλία (αστερισμός)",
+      "he": "משאבה (קבוצת כוכבים)",
+      "hu": "Légszivattyú csillagkép",
+      "lv": "Sūknis (zvaigznājs)",
+      "mk": "Пумпа (соѕвездие)",
+      "no": "Luftpumpen",
+      "ro": "Mașina Pneumatică (constelație)",
+      "sr": "Pumpa (sazviježđe)",
+      "sk": "Výveva (súhvezdie)",
+      "sv": "Luftpumpen"
     }
   },
   "Q10484": {
@@ -15137,6 +16989,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lyra",
+      "de": "Leier (Sternbild)",
+      "es": "Lyra",
+      "fr": "Lyre (constellation)",
+      "it": "Lira (costellazione)",
+      "ja": "こと座",
+      "ko": "거문고자리",
+      "zh-Hans": "天琴座",
+      "zh-Hant": "天琴座",
+      "pt": "Lyra",
+      "ru": "Лира (созвездие)",
+      "tr": "Lyra (takımyıldız)",
+      "pl": "Gwiazdozbiór Lutni",
+      "nl": "Lier (sterrenbeeld)",
+      "bg": "Лира (съзвездие)",
+      "cs": "Souhvězdí Lyry",
+      "da": "Lyren",
+      "et": "Lüüra (tähtkuju)",
+      "fi": "Lyyra (tähdistö)",
+      "el": "Λύρα (αστερισμός)",
+      "he": "נבל (קבוצת כוכבים)",
+      "hu": "Lant csillagkép",
+      "lv": "Lira (zvaigznājs)",
+      "mk": "Лира (соѕвездие)",
+      "no": "Lyren",
+      "ro": "Lira (constelație)",
+      "sr": "Лира (сазвежђе)",
+      "sk": "Lýra (súhvezdie)",
+      "sv": "Lyran (stjärnbild)",
+      "tl": "Lyra"
     }
   },
   "Q10486": {
@@ -15372,6 +17256,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pictor",
+      "de": "Maler (Sternbild)",
+      "es": "Pictor",
+      "fr": "Peintre (constellation)",
+      "it": "Pittore (costellazione)",
+      "ja": "がか座",
+      "ko": "화가자리",
+      "zh-Hans": "绘架座",
+      "zh-Hant": "绘架座",
+      "pt": "Pictor",
+      "ru": "Живописец (созвездие)",
+      "tr": "Pictor (takımyıldız)",
+      "pl": "Gwiazdozbiór Malarza",
+      "nl": "Schilder (sterrenbeeld)",
+      "bg": "Живописец (съзвездие)",
+      "cs": "Souhvězdí Malíře",
+      "da": "Staffeliet",
+      "et": "Maalija",
+      "fi": "Maalari (tähdistö)",
+      "el": "Οκρίβας",
+      "he": "כן ציור (קבוצת כוכבים)",
+      "hu": "Festő csillagkép",
+      "lv": "Gleznotājs (zvaigznājs)",
+      "mk": "Сликар (соѕвездие)",
+      "no": "Maleren",
+      "ro": "Pictorul (constelație)",
+      "sr": "Сликар (сазвежђе)",
+      "sk": "Maliar (súhvezdie)",
+      "sv": "Målaren"
     }
   },
   "Q10488": {
@@ -15639,6 +17554,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Caelum",
+      "de": "Grabstichel (Sternbild)",
+      "es": "Caelum",
+      "fr": "Burin (constellation)",
+      "it": "Bulino (costellazione)",
+      "ja": "ちょうこくぐ座",
+      "ko": "조각칼자리",
+      "zh-Hans": "雕具座",
+      "zh-Hant": "雕具座",
+      "pt": "Caelum",
+      "ru": "Резец (созвездие)",
+      "tr": "Caelum (takımyıldız)",
+      "pl": "Gwiazdozbiór Rylca",
+      "nl": "Graveerstift (sterrenbeeld)",
+      "bg": "Длето (съзвездие)",
+      "cs": "Souhvězdí Rydla",
+      "da": "Mejslen",
+      "et": "Uurits (tähtkuju)",
+      "fi": "Veistotaltta",
+      "el": "Γλυφείον (αστερισμός)",
+      "he": "מפסלת (קבוצת כוכבים)",
+      "hu": "Véső csillagkép",
+      "lv": "Greblis",
+      "mk": "Длето (соѕвездие)",
+      "no": "Meiselen",
+      "ro": "Dalta (constelație)",
+      "sr": "Длето (сазвежђе)",
+      "sk": "Rydlo (súhvezdie)",
+      "sv": "Gravstickeln"
     }
   },
   "Q10492": {
@@ -15890,6 +17836,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Microscopium",
+      "de": "Mikroskop (Sternbild)",
+      "es": "Microscopium",
+      "fr": "Microscope (constellation)",
+      "it": "Microscopio (costellazione)",
+      "ja": "けんびきょう座",
+      "ko": "현미경자리",
+      "zh-Hans": "显微镜座",
+      "zh-Hant": "显微镜座",
+      "pt": "Microscopium",
+      "ru": "Микроскоп (созвездие)",
+      "tr": "Microscopium (takımyıldız)",
+      "pl": "Gwiazdozbiór Mikroskopu",
+      "nl": "Microscoop (sterrenbeeld)",
+      "bg": "Микроскоп (съзвездие)",
+      "cs": "Souhvězdí Mikroskopu",
+      "da": "Mikroskopet",
+      "et": "Mikroskoop (tähtkuju)",
+      "fi": "Mikroskooppi (tähdistö)",
+      "el": "Μικροσκόπιον (αστερισμός)",
+      "he": "מיקרוסקופ (קבוצת כוכבים)",
+      "hu": "Mikroszkóp csillagkép",
+      "lv": "Mikroskops (zvaigznājs)",
+      "mk": "Микроскоп (соѕвездие)",
+      "no": "Mikroskopet (stjernebilde)",
+      "ro": "Microscopul (constelație)",
+      "sr": "Микроскоп (сазвежђе)",
+      "sk": "Mikroskop (súhvezdie)",
+      "sv": "Mikroskopet"
     }
   },
   "Q10495": {
@@ -16031,6 +18008,26 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Quadrans Muralis",
+      "de": "Mauerquadrant (Sternbild)",
+      "es": "Quadrans Muralis",
+      "fr": "Quadrant (constellation)",
+      "it": "Quadrante Murale",
+      "ja": "しぶんぎ座",
+      "ko": "사분의자리",
+      "zh-Hans": "象限儀座",
+      "zh-Hant": "象限儀座",
+      "pt": "Quadrans Muralis",
+      "ru": "Стенной Квадрант (созвездие)",
+      "tr": "Quadrans Muralis",
+      "pl": "Kwadrant Ścienny",
+      "fi": "Quadrans Muralis",
+      "no": "Murkvadranten",
+      "ro": "Cvadrantul (constelație)",
+      "sk": "Nástenný kvadrant (súhvezdie)",
+      "sv": "Murkvadranten"
     }
   },
   "Q10498": {
@@ -16270,6 +18267,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Reticulum",
+      "de": "Netz (Sternbild)",
+      "es": "Reticulum",
+      "fr": "Réticule (constellation)",
+      "it": "Reticolo (costellazione)",
+      "ja": "レチクル座",
+      "ko": "그물자리",
+      "zh-Hans": "网罟座",
+      "zh-Hant": "网罟座",
+      "pt": "Reticulum",
+      "ru": "Сетка (созвездие)",
+      "tr": "Reticulum (takımyıldız)",
+      "pl": "Gwiazdozbiór Sieci",
+      "nl": "Net (sterrenbeeld)",
+      "bg": "Мрежичка (съзвездие)",
+      "cs": "Souhvězdí Sítě",
+      "da": "Nettet",
+      "et": "Võrk (tähtkuju)",
+      "fi": "Verkko (tähdistö)",
+      "el": "Δίκτυον",
+      "he": "רשת (קבוצת כוכבים)",
+      "hu": "Háló csillagkép",
+      "lv": "Tīkliņš",
+      "mk": "Мрежичка (соѕвездие)",
+      "no": "Nettet (stjernebilde)",
+      "ro": "Reticulul (constelație)",
+      "sr": "Мрежица (сазвежђе)",
+      "sk": "Sieť (súhvezdie)",
+      "sv": "Rombiska nätet"
     }
   },
   "Q10503": {
@@ -16501,6 +18529,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Octans",
+      "de": "Oktant (Sternbild)",
+      "es": "Octans",
+      "fr": "Octant (constellation)",
+      "it": "Ottante (costellazione)",
+      "ja": "はちぶんぎ座",
+      "ko": "팔분의자리",
+      "zh-Hans": "南极座",
+      "zh-Hant": "南极座",
+      "pt": "Octans",
+      "ru": "Октант (созвездие)",
+      "tr": "Octans (takımyıldız)",
+      "pl": "Gwiazdozbiór Oktanta",
+      "nl": "Octant (sterrenbeeld)",
+      "bg": "Октант (съзвездие)",
+      "cs": "Souhvězdí Oktantu",
+      "da": "Oktanten",
+      "et": "Oktant (tähtkuju)",
+      "fi": "Oktantti",
+      "el": "Οκτάς",
+      "he": "אוקטנט (קבוצת כוכבים)",
+      "hu": "Oktáns csillagkép",
+      "lv": "Oktants (zvaigznājs)",
+      "mk": "Октант (соѕвездие)",
+      "no": "Oktanten",
+      "ro": "Octantul (constelație)",
+      "sr": "Октант (сазвежђе)",
+      "sk": "Oktant (súhvezdie)",
+      "sv": "Oktanten"
     }
   },
   "Q10506": {
@@ -16738,6 +18797,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Apus",
+      "de": "Paradiesvogel (Sternbild)",
+      "es": "Apus",
+      "fr": "Oiseau de paradis (constellation)",
+      "it": "Uccello del Paradiso (costellazione)",
+      "ja": "ふうちょう座",
+      "ko": "극락조자리",
+      "zh-Hans": "天燕座",
+      "zh-Hant": "天燕座",
+      "pt": "Apus",
+      "ru": "Райская Птица (созвездие)",
+      "tr": "Apus (takımyıldız)",
+      "pl": "Ptak Rajski",
+      "nl": "Paradijsvogel (sterrenbeeld)",
+      "bg": "Райска птица (съзвездие)",
+      "cs": "Souhvězdí Rajky",
+      "da": "Paradisfuglen",
+      "et": "Paradiisilind (tähtkuju)",
+      "fi": "Paratiisilintu (tähdistö)",
+      "el": "Πτηνόν (αστερισμός)",
+      "he": "ציפור גן עדן (קבוצת כוכבים)",
+      "hu": "Paradicsommadár csillagkép",
+      "lv": "Paradīzes Putns",
+      "mk": "Рајска Птица (соѕвездие)",
+      "no": "Paradisfuglen",
+      "ro": "Pasărea Paradisului (constelație)",
+      "sr": "Рајска птица (сазвежђе)",
+      "sk": "Rajka (súhvezdie)",
+      "sv": "Paradisfågeln"
     }
   },
   "Q10508": {
@@ -16981,6 +19071,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Circinus",
+      "de": "Zirkel (Sternbild)",
+      "es": "Circinus",
+      "fr": "Compas (constellation)",
+      "it": "Compasso (costellazione)",
+      "ja": "コンパス座",
+      "ko": "컴퍼스자리",
+      "zh-Hans": "圆规座",
+      "zh-Hant": "圆规座",
+      "pt": "Circinus",
+      "ru": "Циркуль (созвездие)",
+      "tr": "Circinus (takımyıldız)",
+      "pl": "Gwiazdozbiór Cyrkla",
+      "nl": "Passer (sterrenbeeld)",
+      "bg": "Пергел (съзвездие)",
+      "cs": "Souhvězdí Kružítka",
+      "da": "Passeren",
+      "et": "Sirkel (tähtkuju)",
+      "fi": "Harppi (tähdistö)",
+      "el": "Διαβήτης (αστερισμός)",
+      "he": "מחוגה (קבוצת כוכבים)",
+      "hu": "Körző csillagkép",
+      "lv": "Cirkulis (zvaigznājs)",
+      "mk": "Шестар (соѕвездие)",
+      "no": "Passeren",
+      "ro": "Compasul (constelație)",
+      "sr": "Шестар (сазвежђе)",
+      "sk": "Kružidlo (súhvezdie)",
+      "sv": "Cirkelpassaren"
     }
   },
   "Q10511": {
@@ -17233,6 +19354,38 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Perseus (constellation)",
+      "de": "Perseus (Sternbild)",
+      "es": "Perseo (constelación)",
+      "fr": "Persée (constellation)",
+      "it": "Perseo (costellazione)",
+      "ja": "ペルセウス座",
+      "ko": "페르세우스자리",
+      "zh-Hans": "英仙座",
+      "zh-Hant": "英仙座",
+      "pt": "Perseus",
+      "ru": "Персей (созвездие)",
+      "tr": "Perseus (takımyıldız)",
+      "pl": "Gwiazdozbiór Perseusza",
+      "nl": "Perseus (sterrenbeeld)",
+      "bg": "Персей (съзвездие)",
+      "cs": "Souhvězdí Persea",
+      "da": "Perseus (stjernebillede)",
+      "et": "Perseus (tähtkuju)",
+      "fi": "Perseus (tähdistö)",
+      "el": "Περσεύς (αστερισμός)",
+      "he": "פרסאוס (קבוצת כוכבים)",
+      "hu": "Perseus csillagkép",
+      "lv": "Persejs (zvaigznājs)",
+      "mk": "Персеј (соѕвездие)",
+      "no": "Persevs (stjernebilde)",
+      "ro": "Perseu (constelație)",
+      "sr": "Персеј (сазвежђе)",
+      "sk": "Perzeus (súhvezdie)",
+      "sv": "Perseus (stjärnbild)",
+      "tl": "Perseus (konstelasyon)"
     }
   },
   "Q10513": {
@@ -17483,6 +19636,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sagitta",
+      "de": "Pfeil (Sternbild)",
+      "es": "Sagitta",
+      "fr": "Flèche (constellation)",
+      "it": "Freccia (costellazione)",
+      "ja": "や座",
+      "ko": "화살자리",
+      "zh-Hans": "天箭座",
+      "zh-Hant": "天箭座",
+      "pt": "Sagitta",
+      "ru": "Стрела (созвездие)",
+      "tr": "Sagitta (takımyıldız)",
+      "pl": "Gwiazdozbiór Strzały",
+      "nl": "Pijl (sterrenbeeld)",
+      "bg": "Стрела (съзвездие)",
+      "cs": "Souhvězdí Šípu",
+      "da": "Pilen",
+      "et": "Nool (tähtkuju)",
+      "fi": "Nuoli (tähdistö)",
+      "el": "Βέλος (αστερισμός)",
+      "he": "חץ (קבוצת כוכבים)",
+      "hu": "Nyíl csillagkép",
+      "lv": "Bulta (zvaigznājs)",
+      "mk": "Стрела (соѕвездие)",
+      "no": "Pilen",
+      "ro": "Săgeata (constelație)",
+      "sr": "Стрела (сазвежђе)",
+      "sk": "Šíp (súhvezdie)",
+      "sv": "Pilen"
     }
   },
   "Q10515": {
@@ -17718,6 +19902,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pavo (constellation)",
+      "de": "Pfau (Sternbild)",
+      "es": "Pavo (constelación)",
+      "fr": "Paon (constellation)",
+      "it": "Pavone (costellazione)",
+      "ja": "くじゃく座",
+      "ko": "공작자리",
+      "zh-Hans": "孔雀座",
+      "zh-Hant": "孔雀座",
+      "pt": "Pavo",
+      "ru": "Павлин (созвездие)",
+      "tr": "Pavo (takımyıldız)",
+      "pl": "Gwiazdozbiór Pawia",
+      "nl": "Pauw (sterrenbeeld)",
+      "bg": "Паун (съзвездие)",
+      "cs": "Souhvězdí Páva",
+      "da": "Påfuglen",
+      "et": "Paabulind (tähtkuju)",
+      "fi": "Riikinkukko (tähdistö)",
+      "el": "Ταώς (αστερισμός)",
+      "he": "טווס (קבוצת כוכבים)",
+      "hu": "Páva csillagkép",
+      "lv": "Pāvs (zvaigznājs)",
+      "mk": "Паун (соѕвездие)",
+      "no": "Påfuglen",
+      "ro": "Păunul (constelație)",
+      "sr": "Паун (сазвежђе)",
+      "sk": "Páv (súhvezdie)",
+      "sv": "Påfågeln"
     }
   },
   "Q10517": {
@@ -17966,6 +20181,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Corvus (constellation)",
+      "de": "Rabe (Sternbild)",
+      "es": "Corvus (constelación)",
+      "fr": "Corbeau (constellation)",
+      "it": "Corvo (costellazione)",
+      "ja": "からす座",
+      "ko": "까마귀자리",
+      "zh-Hans": "乌鸦座",
+      "zh-Hant": "乌鸦座",
+      "pt": "Corvus (constelação)",
+      "ru": "Ворон (созвездие)",
+      "tr": "Corvus (takımyıldız)",
+      "pl": "Gwiazdozbiór Kruka",
+      "nl": "Raaf (sterrenbeeld)",
+      "bg": "Гарван (съзвездие)",
+      "cs": "Souhvězdí Havrana",
+      "da": "Ravnen (stjernebillede)",
+      "et": "Kaaren (tähtkuju)",
+      "fi": "Korppi (tähdistö)",
+      "el": "Κόραξ (αστερισμός)",
+      "he": "עורב (קבוצת כוכבים)",
+      "hu": "Holló csillagkép",
+      "lv": "Krauklis (zvaigznājs)",
+      "mk": "Гавран (соѕвездие)",
+      "no": "Ravnen",
+      "ro": "Corbul (constelație)",
+      "sr": "Гавран (сазвежђе)",
+      "sk": "Havran (súhvezdie)",
+      "sv": "Korpen (stjärnbild)"
     }
   },
   "Q10519": {
@@ -18237,6 +20483,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Vulpecula",
+      "de": "Fuchs (Sternbild)",
+      "es": "Vulpecula",
+      "fr": "Petit Renard",
+      "it": "Volpetta (costellazione)",
+      "ja": "こぎつね座",
+      "ko": "여우자리",
+      "zh-Hans": "狐狸座",
+      "zh-Hant": "狐狸座",
+      "pt": "Vulpecula",
+      "ru": "Лисичка (созвездие)",
+      "tr": "Vulpecula (takımyıldız)",
+      "pl": "Gwiazdozbiór Liska",
+      "nl": "Vosje (sterrenbeeld)",
+      "bg": "Малка лисица",
+      "cs": "Souhvězdí Lištičky",
+      "da": "Ræven",
+      "et": "Rebane (tähtkuju)",
+      "fi": "Kettu (tähdistö)",
+      "el": "Αλώπηξ (αστερισμός)",
+      "he": "שועלון (קבוצת כוכבים)",
+      "hu": "Kis Róka csillagkép",
+      "lv": "Lapsiņa",
+      "mk": "Лисица (соѕвездие)",
+      "no": "Reven",
+      "ro": "Vulpea (constelație)",
+      "sr": "Лисица (сазвежђе)",
+      "sk": "Líška (súhvezdie)",
+      "sv": "Räven"
     }
   },
   "Q10521": {
@@ -18494,6 +20771,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Vela (constellation)",
+      "de": "Segel des Schiffs",
+      "es": "Vela (constelación)",
+      "fr": "Voiles (constellation)",
+      "it": "Vele (costellazione)",
+      "ja": "ほ座",
+      "ko": "돛자리",
+      "zh-Hans": "船帆座",
+      "zh-Hant": "船帆座",
+      "pt": "Vela (constelação)",
+      "ru": "Паруса (созвездие)",
+      "tr": "Vela (takımyıldız)",
+      "pl": "Gwiazdozbiór Żagla",
+      "nl": "Zeilen (sterrenbeeld)",
+      "bg": "Корабни платна (съзвездие)",
+      "cs": "Souhvězdí Plachet",
+      "da": "Sejlet",
+      "et": "Purjed (tähtkuju)",
+      "fi": "Purje (tähdistö)",
+      "el": "Ιστία (αστερισμός)",
+      "he": "מפרש (קבוצת כוכבים)",
+      "hu": "Vitorla csillagkép",
+      "lv": "Buras (zvaigznājs)",
+      "mk": "Едро (соѕвездие)",
+      "no": "Seilet",
+      "ro": "Velele (constelație)",
+      "sr": "Једра (сазвежђе)",
+      "sk": "Plachty (súhvezdie)",
+      "sv": "Seglet"
     }
   },
   "Q10525": {
@@ -18729,6 +21037,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sextans",
+      "de": "Sextant (Sternbild)",
+      "es": "Sextans",
+      "fr": "Sextant (constellation)",
+      "it": "Sestante (costellazione)",
+      "ja": "ろくぶんぎ座",
+      "ko": "육분의자리",
+      "zh-Hans": "六分仪座",
+      "zh-Hant": "六分仪座",
+      "pt": "Sextans",
+      "ru": "Секстант (созвездие)",
+      "tr": "Sextans (takımyıldız)",
+      "pl": "Gwiazdozbiór Sekstantu",
+      "nl": "Sextant (sterrenbeeld)",
+      "bg": "Секстант (съзвездие)",
+      "cs": "Souhvězdí Sextantu",
+      "da": "Sekstanten",
+      "et": "Sekstant (tähtkuju)",
+      "fi": "Sekstantti (tähdistö)",
+      "el": "Εξάς",
+      "he": "סקסטנט (קבוצת כוכבים)",
+      "hu": "Szextáns csillagkép",
+      "lv": "Sekstants (zvaigznājs)",
+      "mk": "Секстант (соѕвездие)",
+      "no": "Sekstanten",
+      "ro": "Sextantul (constelație)",
+      "sr": "Секстант (сазвежђе)",
+      "sk": "Sextant (súhvezdie)",
+      "sv": "Sextanten"
     }
   },
   "Q10529": {
@@ -19034,6 +21373,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Scutum (constellation)",
+      "de": "Schild (Sternbild)",
+      "es": "Scutum (constelación)",
+      "fr": "Écu de Sobieski",
+      "it": "Scudo (costellazione)",
+      "ja": "たて座",
+      "ko": "방패자리",
+      "zh-Hans": "盾牌座",
+      "zh-Hant": "盾牌座",
+      "pt": "Scutum",
+      "ru": "Щит (созвездие)",
+      "tr": "Scutum (takımyıldız)",
+      "pl": "Tarcza (gwiazdozbiór)",
+      "nl": "Schild (sterrenbeeld)",
+      "bg": "Щит (съзвездие)",
+      "cs": "Souhvězdí Štítu",
+      "da": "Skjoldet",
+      "et": "Kilp (tähtkuju)",
+      "fi": "Kilpi (tähdistö)",
+      "el": "Ασπίς (αστερισμός)",
+      "he": "מגן (קבוצת כוכבים)",
+      "hu": "Pajzs csillagkép",
+      "lv": "Vairogs (zvaigznājs)",
+      "mk": "Штит (соѕвездие)",
+      "no": "Skjoldet",
+      "ro": "Scutul (constelație)",
+      "sr": "Штит (сазвежђе)",
+      "sk": "Štít (súhvezdie)",
+      "sv": "Skölden"
     }
   },
   "Q10535": {
@@ -19331,6 +21701,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Capricornus",
+      "de": "Steinbock (Sternbild)",
+      "es": "Capricornio (constelación)",
+      "fr": "Capricorne (constellation)",
+      "it": "Capricorno (costellazione)",
+      "ja": "やぎ座",
+      "ko": "염소자리",
+      "zh-Hans": "摩羯座",
+      "zh-Hant": "摩羯座",
+      "pt": "Capricornus",
+      "ru": "Козерог (созвездие)",
+      "tr": "Capricornus (takımyıldız)",
+      "pl": "Gwiazdozbiór Koziorożca",
+      "nl": "Steenbok (sterrenbeeld)",
+      "bg": "Козирог (съзвездие)",
+      "cs": "Souhvězdí Kozoroha",
+      "da": "Stenbukken",
+      "et": "Kaljukits (tähtkuju)",
+      "fi": "Kauris (tähdistö)",
+      "el": "Αιγόκερως (αστερισμός)",
+      "he": "גדי (קבוצת כוכבים)",
+      "hu": "Bak csillagkép",
+      "lv": "Mežāzis",
+      "mk": "Јарец (соѕвездие)",
+      "no": "Steinbukken",
+      "ro": "Capricornul (constelație)",
+      "sr": "Јарац (сазвежђе)",
+      "sk": "Kozorožec (súhvezdie)",
+      "sv": "Stenbocken (stjärnbild)"
     }
   },
   "Q10538": {
@@ -19615,6 +22016,38 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Canis Major",
+      "de": "Großer Hund",
+      "es": "Canis Maior",
+      "fr": "Grand Chien",
+      "it": "Cane Maggiore",
+      "ja": "おおいぬ座",
+      "ko": "큰개자리",
+      "zh-Hans": "大犬座",
+      "zh-Hant": "大犬座",
+      "pt": "Canis Major",
+      "ru": "Большой Пёс",
+      "tr": "Canis Major",
+      "pl": "Wielki Pies",
+      "nl": "Grote Hond",
+      "bg": "Голямо куче",
+      "cs": "Souhvězdí Velkého psa",
+      "da": "Store Hund",
+      "et": "Suur Peni",
+      "fi": "Iso koira",
+      "el": "Μέγας Κύων",
+      "he": "כלב גדול",
+      "hu": "Nagy Kutya csillagkép",
+      "lv": "Lielais Suns",
+      "mk": "Големо Куче (соѕвездие)",
+      "no": "Store hund",
+      "ro": "Câinele Mare",
+      "sr": "Велики пас (сазвежђе)",
+      "sk": "Veľký pes",
+      "sv": "Stora hunden",
+      "tl": "Canis Major"
     }
   },
   "Q10542": {
@@ -19899,7 +22332,44 @@
           "name": "Södra korset",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Southern Cross",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Crux",
+      "de": "Kreuz des Südens",
+      "es": "Crux",
+      "fr": "Croix du Sud",
+      "it": "Croce del Sud",
+      "ja": "みなみじゅうじ座",
+      "ko": "남십자자리",
+      "zh-Hans": "南十字座",
+      "zh-Hant": "南十字座",
+      "pt": "Crux",
+      "ru": "Южный Крест",
+      "tr": "Crux (takımyıldız)",
+      "pl": "Gwiazdozbiór Krzyża Południa",
+      "nl": "Zuiderkruis (sterrenbeeld)",
+      "bg": "Южен кръст (съзвездие)",
+      "cs": "Souhvězdí Jižního kříže",
+      "da": "Sydkorset",
+      "et": "Lõunarist",
+      "fi": "Etelän risti",
+      "el": "Σταυρός του Νότου",
+      "he": "הצלב הדרומי",
+      "hu": "Dél Keresztje csillagkép",
+      "lv": "Dienvidu Krusts",
+      "mk": "Јужен Крст (соѕвездие)",
+      "no": "Sørkorset (stjernebilde)",
+      "ro": "Crucea Sudului (constelație)",
+      "sr": "Јужни крст",
+      "sk": "Južný kríž",
+      "sv": "Södra korset"
     }
   },
   "Q10546": {
@@ -20135,6 +22605,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Telescopium",
+      "de": "Teleskop (Sternbild)",
+      "es": "Telescopium",
+      "fr": "Télescope (constellation)",
+      "it": "Telescopio (costellazione)",
+      "ja": "ぼうえんきょう座",
+      "ko": "망원경자리",
+      "zh-Hans": "望远镜座",
+      "zh-Hant": "望远镜座",
+      "pt": "Telescopium",
+      "ru": "Телескоп (созвездие)",
+      "tr": "Telescopium (takımyıldız)",
+      "pl": "Gwiazdozbiór Lunety",
+      "nl": "Telescoop (sterrenbeeld)",
+      "bg": "Телескоп (съзвездие)",
+      "cs": "Souhvězdí Dalekohledu",
+      "da": "Kikkerten",
+      "et": "Teleskoop (tähtkuju)",
+      "fi": "Kaukoputki (tähdistö)",
+      "el": "Τηλεσκόπιον",
+      "he": "טלסקופ (קבוצת כוכבים)",
+      "hu": "Távcső csillagkép",
+      "lv": "Teleskops (zvaigznājs)",
+      "mk": "Телескоп (соѕвездие)",
+      "no": "Teleskopet",
+      "ro": "Telescopul (constelație)",
+      "sr": "Телескоп (сазвежђе)",
+      "sk": "Ďalekohľad (súhvezdie)",
+      "sv": "Kikaren"
     }
   },
   "Q10563": {
@@ -20374,6 +22875,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Grus (constellation)",
+      "de": "Kranich (Sternbild)",
+      "es": "Grus (constelación)",
+      "fr": "Grue (constellation)",
+      "it": "Gru (costellazione)",
+      "ja": "つる座",
+      "ko": "두루미자리",
+      "zh-Hans": "天鹤座",
+      "zh-Hant": "天鹤座",
+      "pt": "Grus",
+      "ru": "Журавль (созвездие)",
+      "tr": "Grus (takımyıldız)",
+      "pl": "Gwiazdozbiór Żurawia",
+      "nl": "Kraanvogel (sterrenbeeld)",
+      "bg": "Жерав (съзвездие)",
+      "cs": "Souhvězdí Jeřába",
+      "da": "Tranen",
+      "et": "Kurg (tähtkuju)",
+      "fi": "Kurki (tähdistö)",
+      "el": "Γερανός (αστερισμός)",
+      "he": "עגור (קבוצת כוכבים)",
+      "hu": "Daru csillagkép",
+      "lv": "Dzērve (zvaigznājs)",
+      "mk": "Жерав (соѕвездие)",
+      "no": "Tranen (stjernebilde)",
+      "ro": "Cocorul (constelație)",
+      "sr": "Ждрал (сазвежђе)",
+      "sk": "Žeriav (súhvezdie)",
+      "sv": "Tranan (stjärnbild)"
     }
   },
   "Q10565": {
@@ -20634,6 +23166,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Triangulum",
+      "de": "Dreieck (Sternbild)",
+      "es": "Triangulum",
+      "fr": "Triangle (constellation)",
+      "it": "Triangolo (costellazione)",
+      "ja": "さんかく座",
+      "ko": "삼각형자리",
+      "zh-Hans": "三角座",
+      "zh-Hant": "三角座",
+      "pt": "Triangulum",
+      "ru": "Треугольник (созвездие)",
+      "tr": "Triangulum (takımyıldız)",
+      "pl": "Gwiazdozbiór Trójkąta",
+      "nl": "Driehoek (sterrenbeeld)",
+      "bg": "Триъгълник (съзвездие)",
+      "cs": "Souhvězdí Trojúhelníku",
+      "da": "Trekanten",
+      "et": "Kolmnurk (tähtkuju)",
+      "fi": "Kolmio (tähdistö)",
+      "el": "Τρίγωνον",
+      "he": "משולש (קבוצת כוכבים)",
+      "hu": "Háromszög csillagkép",
+      "lv": "Trīsstūris (zvaigznājs)",
+      "mk": "Триаголник (соѕвездие)",
+      "no": "Triangelet",
+      "ro": "Triunghiul (constelație)",
+      "sr": "Троугао (сазвежђе)",
+      "sk": "Trojuholník (súhvezdie)",
+      "sv": "Triangeln (stjärnbild)"
     }
   },
   "Q10567": {
@@ -20869,6 +23432,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Tucana",
+      "de": "Tukan (Sternbild)",
+      "es": "Tucana",
+      "fr": "Toucan (constellation)",
+      "it": "Tucano (costellazione)",
+      "ja": "きょしちょう座",
+      "ko": "큰부리새자리",
+      "zh-Hans": "杜鵑座",
+      "zh-Hant": "杜鵑座",
+      "pt": "Tucana",
+      "ru": "Тукан (созвездие)",
+      "tr": "Tucana (takımyıldız)",
+      "pl": "Gwiazdozbiór Tukana",
+      "nl": "Toekan (sterrenbeeld)",
+      "bg": "Тукан (съзвездие)",
+      "cs": "Souhvězdí Tukana",
+      "da": "Peberfuglen (stjernebillede)",
+      "et": "Tuukan (tähtkuju)",
+      "fi": "Tukaani (tähdistö)",
+      "el": "Τουκάνα",
+      "he": "טוקן (קבוצת כוכבים)",
+      "hu": "Tukán csillagkép",
+      "lv": "Tukāns (zvaigznājs)",
+      "mk": "Тукан (соѕвездие)",
+      "no": "Tukanen",
+      "ro": "Tucanul (constelație)",
+      "sr": "Тукан (сазвежђе)",
+      "sk": "Tukan (súhvezdie)",
+      "sv": "Tukanen"
     }
   },
   "Q10570": {
@@ -21149,7 +23743,48 @@
           "name": "Oxen",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Taurus",
+          "pref": true
+        },
+        {
+          "name": "Tau",
+          "alias": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Taurus (constellation)",
+      "de": "Stier (Sternbild)",
+      "es": "Tauro (constelación)",
+      "fr": "Taureau (constellation)",
+      "it": "Toro (costellazione)",
+      "ja": "おうし座",
+      "ko": "황소자리",
+      "zh-Hans": "金牛座",
+      "zh-Hant": "金牛座",
+      "pt": "Taurus",
+      "ru": "Телец (созвездие)",
+      "tr": "Taurus (takımyıldız)",
+      "pl": "Gwiazdozbiór Byka",
+      "nl": "Stier (sterrenbeeld)",
+      "bg": "Бик (съзвездие)",
+      "cs": "Souhvězdí Býka",
+      "da": "Tyren (stjernebillede)",
+      "et": "Sõnn (tähtkuju)",
+      "fi": "Härkä (tähdistö)",
+      "el": "Ταύρος (αστερισμός)",
+      "he": "שור (קבוצת כוכבים)",
+      "hu": "Bika csillagkép",
+      "lv": "Vērsis (zvaigznājs)",
+      "mk": "Бик (соѕвездие)",
+      "no": "Tyren",
+      "ro": "Taurul (constelație)",
+      "sr": "Бик (сазвежђе)",
+      "sk": "Býk (súhvezdie)",
+      "sv": "Oxen (stjärnbild)"
     }
   },
   "Q10571": {
@@ -21372,6 +24007,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lupus (constellation)",
+      "de": "Wolf (Sternbild)",
+      "es": "Lupus (constelación)",
+      "fr": "Loup (constellation)",
+      "it": "Lupo (costellazione)",
+      "ja": "おおかみ座",
+      "ko": "이리자리",
+      "zh-Hans": "豺狼座",
+      "zh-Hant": "豺狼座",
+      "pt": "Lupus (constelação)",
+      "ru": "Волк (созвездие)",
+      "tr": "Lupus (takımyıldız)",
+      "pl": "Gwiazdozbiór Wilka",
+      "nl": "Wolf (sterrenbeeld)",
+      "bg": "Вълк (съзвездие)",
+      "cs": "Souhvězdí Vlka",
+      "da": "Ulven",
+      "et": "Hunt (tähtkuju)",
+      "fi": "Susi (tähdistö)",
+      "el": "Λύκος (αστερισμός)",
+      "he": "זאב (קבוצת כוכבים)",
+      "hu": "Farkas csillagkép",
+      "lv": "Vilks (zvaigznājs)",
+      "mk": "Волк (соѕвездие)",
+      "no": "Ulven",
+      "ro": "Lupul (constelație)",
+      "sr": "Вук (сазвежђе)",
+      "sk": "Vlk (súhvezdie)",
+      "sv": "Vargen (stjärnbild)"
     }
   },
   "Q10574": {
@@ -21611,6 +24277,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Horologium (constellation)",
+      "de": "Pendeluhr (Sternbild)",
+      "es": "Horologium",
+      "fr": "Horloge (constellation)",
+      "it": "Orologio (costellazione)",
+      "ja": "とけい座",
+      "ko": "시계자리",
+      "zh-Hans": "时钟座",
+      "zh-Hant": "时钟座",
+      "pt": "Horologium",
+      "ru": "Часы (созвездие)",
+      "tr": "Horologium (takımyıldız)",
+      "pl": "Gwiazdozbiór Zegara",
+      "nl": "Slingeruurwerk (sterrenbeeld)",
+      "bg": "Часовник (съзвездие)",
+      "cs": "Souhvězdí Hodin",
+      "da": "Uret (stjernebillede)",
+      "et": "Kell (tähtkuju)",
+      "fi": "Heilurikello (tähdistö)",
+      "el": "Ωρολόγιον (αστερισμός)",
+      "he": "שעון מטוטלת (קבוצת כוכבים)",
+      "hu": "Ingaóra csillagkép",
+      "lv": "Pulkstenis (zvaigznājs)",
+      "mk": "Часовник (соѕвездие)",
+      "no": "Uret",
+      "ro": "Orologiul (constelație)",
+      "sr": "Часовник (сазвежђе)",
+      "sk": "Hodiny (súhvezdie)",
+      "sv": "Pendeluret"
     }
   },
   "Q10576": {
@@ -21880,6 +24577,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Aquarius (constellation)",
+      "de": "Wassermann (Sternbild)",
+      "es": "Acuario (constelación)",
+      "fr": "Verseau",
+      "it": "Aquario (costellazione)",
+      "ja": "みずがめ座",
+      "ko": "물병자리",
+      "zh-Hans": "寶瓶座",
+      "zh-Hant": "寶瓶座",
+      "pt": "Aquarius",
+      "ru": "Водолей (созвездие)",
+      "tr": "Aquarius (takımyıldız)",
+      "pl": "Gwiazdozbiór Wodnika",
+      "nl": "Waterman (sterrenbeeld)",
+      "bg": "Водолей (съзвездие)",
+      "cs": "Souhvězdí Vodnáře",
+      "da": "Vandmanden (stjernebillede)",
+      "et": "Veevalaja",
+      "fi": "Vesimies (tähdistö)",
+      "el": "Υδροχόος (αστερισμός)",
+      "he": "דלי (קבוצת כוכבים)",
+      "hu": "Vízöntő csillagkép",
+      "lv": "Ūdensvīrs",
+      "mk": "Водолија (соѕвездие)",
+      "no": "Vannmannen (stjernebilde)",
+      "ro": "Vărsătorul (constelație)",
+      "sr": "Водолија",
+      "sk": "Vodnár (súhvezdie)",
+      "sv": "Vattumannen (stjärnbild)"
     }
   },
   "Q10578": {
@@ -22109,7 +24837,44 @@
           "name": "Vattenormen",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Hydra",
+          "pref": true
+        }
       ]
+    },
+    "titles": {
+      "en": "Hydra (constellation)",
+      "de": "Wasserschlange (Sternbild)",
+      "es": "Hidra (constelación)",
+      "fr": "Hydre (constellation)",
+      "it": "Idra (costellazione)",
+      "ja": "うみへび座",
+      "ko": "바다뱀자리",
+      "zh-Hans": "长蛇座",
+      "zh-Hant": "长蛇座",
+      "pt": "Hydra",
+      "ru": "Гидра (созвездие)",
+      "tr": "Hydra (takımyıldız)",
+      "pl": "Gwiazdozbiór Hydry",
+      "nl": "Waterslang",
+      "bg": "Хидра (съзвездие)",
+      "cs": "Souhvězdí Hydry",
+      "da": "Søslangen",
+      "et": "Hüdra (tähtkuju)",
+      "fi": "Vesikäärme (tähdistö)",
+      "el": "Ύδρα (αστερισμός)",
+      "he": "נחש מים (קבוצת כוכבים)",
+      "hu": "Hydra csillagkép",
+      "lv": "Hidra (zvaigznājs)",
+      "mk": "Водна Змија (соѕвездие)",
+      "no": "Vannslangen",
+      "ro": "Hidra (constelație)",
+      "sr": "Хидра (сазвежђе)",
+      "sk": "Hydra (súhvezdie)",
+      "sv": "Vattenormen"
     }
   },
   "Q10580": {
@@ -22371,6 +25136,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Libra (constellation)",
+      "de": "Waage (Sternbild)",
+      "es": "Libra (constelación)",
+      "fr": "Balance (constellation)",
+      "it": "Bilancia (costellazione)",
+      "ja": "てんびん座",
+      "ko": "천칭자리",
+      "zh-Hans": "天秤座",
+      "zh-Hant": "天秤座",
+      "pt": "Libra (constelação)",
+      "ru": "Весы (созвездие)",
+      "tr": "Libra (takımyıldız)",
+      "pl": "Gwiazdozbiór Wagi",
+      "nl": "Weegschaal (sterrenbeeld)",
+      "bg": "Везни (съзвездие)",
+      "cs": "Souhvězdí Vah",
+      "da": "Vægten",
+      "et": "Kaalud",
+      "fi": "Vaaka (tähdistö)",
+      "el": "Ζυγός (αστερισμός)",
+      "he": "מאזניים (קבוצת כוכבים)",
+      "hu": "Mérleg csillagkép",
+      "lv": "Svari (zvaigznājs)",
+      "mk": "Вага (соѕвездие)",
+      "no": "Vekten",
+      "ro": "Balanța (constelație)",
+      "sr": "Вага (сазвежђе)",
+      "sk": "Váhy (súhvezdie)",
+      "sv": "Vågen (stjärnbild)"
     }
   },
   "Q10582": {
@@ -22626,6 +25422,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Norma (constellation)",
+      "de": "Winkelmaß (Sternbild)",
+      "es": "Norma (constelación)",
+      "fr": "Règle (constellation)",
+      "it": "Regolo (costellazione)",
+      "ja": "じょうぎ座",
+      "ko": "직각자자리",
+      "zh-Hans": "矩尺座",
+      "zh-Hant": "矩尺座",
+      "pt": "Norma (constelação)",
+      "ru": "Наугольник",
+      "tr": "Norma (takımyıldız)",
+      "pl": "Gwiazdozbiór Węgielnicy",
+      "nl": "Winkelhaak (sterrenbeeld)",
+      "bg": "Ъгломер (съзвездие)",
+      "cs": "Souhvězdí Pravítka",
+      "da": "Vinkelmåleren",
+      "et": "Vinkel (tähtkuju)",
+      "fi": "Kulmaviivoitin (tähdistö)",
+      "el": "Γνώμων (αστερισμός)",
+      "he": "סרגל (קבוצת כוכבים)",
+      "hu": "Szögmérő csillagkép",
+      "lv": "Leņķmērs (zvaigznājs)",
+      "mk": "Рамнило (соѕвездие)",
+      "no": "Vinkelhaken",
+      "ro": "Echerul (constelație)",
+      "sr": "Угломер (сазвежђе)",
+      "sk": "Pravítko (súhvezdie)",
+      "sv": "Vinkelhaken"
     }
   },
   "Q10584": {
@@ -22881,6 +25708,37 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Aries (constellation)",
+      "de": "Widder (Sternbild)",
+      "es": "Aries (constelación)",
+      "fr": "Bélier (constellation)",
+      "it": "Ariete (costellazione)",
+      "ja": "おひつじ座",
+      "ko": "양자리",
+      "zh-Hans": "白羊座",
+      "zh-Hant": "白羊座",
+      "pt": "Áries (constelação)",
+      "ru": "Овен (созвездие)",
+      "tr": "Aries (takımyıldız)",
+      "pl": "Gwiazdozbiór Barana",
+      "nl": "Ram (sterrenbeeld)",
+      "bg": "Овен (съзвездие)",
+      "cs": "Souhvězdí Berana",
+      "da": "Vædderen",
+      "et": "Jäär (tähtkuju)",
+      "fi": "Oinas (tähdistö)",
+      "el": "Κριός (αστερισμός)",
+      "he": "טלה (קבוצת כוכבים)",
+      "hu": "Kos csillagkép",
+      "lv": "Auns (zvaigznājs)",
+      "mk": "Овен (соѕвездие)",
+      "no": "Væren",
+      "ro": "Berbecul (constelație)",
+      "sr": "Ован (сазвежђе)",
+      "sk": "Baran (súhvezdie)",
+      "sv": "Väduren (stjärnbild)"
     }
   },
   "Q10586": {
@@ -23127,6 +25985,37 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Aquila (constellation)",
+      "de": "Adler (Sternbild)",
+      "es": "Aquila (constelación)",
+      "fr": "Aigle (constellation)",
+      "it": "Aquila (costellazione)",
+      "ja": "わし座",
+      "ko": "독수리자리",
+      "zh-Hans": "天鷹座",
+      "zh-Hant": "天鷹座",
+      "pt": "Aquila",
+      "ru": "Орёл (созвездие)",
+      "tr": "Aquila (takımyıldız)",
+      "pl": "Gwiazdozbiór Orła",
+      "nl": "Arend (sterrenbeeld)",
+      "bg": "Орел (съзвездие)",
+      "cs": "Souhvězdí Orla",
+      "da": "Ørnen (stjernebillede)",
+      "et": "Kotkas (tähtkuju)",
+      "fi": "Kotka (tähdistö)",
+      "el": "Αετός (αστερισμός)",
+      "he": "נשר (קבוצת כוכבים)",
+      "hu": "Sas csillagkép",
+      "lv": "Ērglis (zvaigznājs)",
+      "mk": "Орел (соѕвездие)",
+      "no": "Ørnen (stjernebilde)",
+      "ro": "Vulturul (constelație)",
+      "sr": "Орао (сазвежђе)",
+      "sk": "Orol (súhvezdie)",
+      "sv": "Örnen (stjärnbild)"
     }
   },
   "Q579051": {
@@ -23256,6 +26145,21 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Antinous (constellation)",
+      "de": "Antinoos (Sternbild)",
+      "es": "Antínoo (constelación)",
+      "fr": "Antinoüs (constellation)",
+      "it": "Antinoo (costellazione)",
+      "ja": "アンティノウス座",
+      "zh-Hans": "安提诺座",
+      "zh-Hant": "安提诺座",
+      "ru": "Антиной (созвездие)",
+      "pl": "Antinous (gwiazdozbiór)",
+      "cs": "Souhvězdí Antinoa",
+      "fi": "Antinous (tähdistö)",
+      "sk": "Antinous (súhvezdie)"
     }
   },
   "Q819291": {
@@ -23334,6 +26238,17 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Mons Maenalus",
+      "de": "Berg Mänalus",
+      "es": "Mons Maenalus",
+      "fr": "Mont Mainalos",
+      "it": "Monte Menalo",
+      "ja": "マエナルスさん座",
+      "ru": "Гора Менала (созвездие)",
+      "pl": "Mons Maenalus",
+      "sk": "Vrch (súhvezdie)"
     }
   },
   "Q1329289": {
@@ -23440,6 +26355,20 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Triangulum Minus",
+      "es": "Triangulum Minor",
+      "fr": "Petit Triangle",
+      "it": "Triangolo Minore",
+      "ja": "しょうさんかく座",
+      "ko": "작은삼각형자리",
+      "zh-Hans": "小三角座",
+      "zh-Hant": "小三角座",
+      "ru": "Малый Треугольник",
+      "pl": "Triangulum Minus",
+      "sk": "Malý trojuholník",
+      "sv": "Triangulum Minus"
     }
   },
   "Q1373743": {
@@ -23526,6 +26455,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Noctua (constellation)",
+      "de": "Eule (Sternbild)",
+      "fr": "Chouette (constellation)",
+      "ja": "ふくろう座",
+      "zh-Hans": "猫头鹰座",
+      "zh-Hant": "猫头鹰座",
+      "ru": "Сова (созвездие)",
+      "pl": "Gwiazdozbiór Sowy",
+      "sk": "Sova (súhvezdie)",
+      "sv": "Ugglan (stjärnbild)"
     }
   },
   "Q1614554": {
@@ -23664,6 +26605,19 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Telescopium Herschelii",
+      "de": "Herschels Teleskop (Sternbild)",
+      "es": "Telescopium Herschelii",
+      "fr": "Télescope de Herschel",
+      "it": "Telescopio di Herschel (costellazione)",
+      "ja": "ハーシェルのぼうえんきょう座",
+      "zh-Hans": "反射望远镜座",
+      "zh-Hant": "反射望远镜座",
+      "ru": "Большой и Малый Телескопы Гершеля (созвездия)",
+      "pl": "Telescopium Herschelii",
+      "sk": "Herschelov ďalekohľad"
     }
   },
   "Q1636450": {
@@ -23796,6 +26750,20 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Rangifer (constellation)",
+      "de": "Rentier (Sternbild)",
+      "es": "Tarandus vel Rangifer",
+      "fr": "Renne (constellation)",
+      "it": "Renna (costellazione)",
+      "ja": "となかい座",
+      "zh-Hans": "驯鹿座",
+      "zh-Hant": "驯鹿座",
+      "ru": "Северный Олень (созвездие)",
+      "pl": "Rangifer (gwiazdozbiór)",
+      "fi": "Poro (tähdistö)",
+      "sk": "Sob (súhvezdie)"
     }
   },
   "Q1642433": {
@@ -23922,6 +26890,23 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Felis (constellation)",
+      "de": "Katze (Sternbild)",
+      "es": "Felis (constelación)",
+      "fr": "Chat (constellation)",
+      "it": "Gatto (costellazione)",
+      "ja": "ねこ座",
+      "ko": "고양이자리",
+      "zh-Hans": "猫座",
+      "zh-Hant": "猫座",
+      "pt": "Gato (constelação)",
+      "ru": "Кошка (созвездие)",
+      "pl": "Felis (gwiazdozbiór)",
+      "fi": "Felis (tähtikuvio)",
+      "sk": "Mačka (súhvezdie)",
+      "sv": "Katten (stjärnbild)"
     }
   },
   "Q1703606": {
@@ -23996,6 +26981,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Jordanus (constellation)",
+      "de": "Jordan (Sternbild)",
+      "es": "Jordanus (constelación)",
+      "fr": "Jourdain (constellation)",
+      "it": "Giordano (costellazione)",
+      "ja": "ヨルダン座",
+      "zh-Hans": "约旦河座",
+      "zh-Hant": "约旦河座",
+      "ru": "Река Иордан (созвездие)",
+      "pl": "Jordanis"
     }
   },
   "Q1733940": {
@@ -24104,6 +27101,19 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Robur Carolinum",
+      "de": "Karlseiche",
+      "es": "Robur Carolinum",
+      "fr": "Chêne de Charles",
+      "it": "Quercia di Carlo",
+      "ja": "チャールズのかしのき座",
+      "zh-Hans": "查尔斯橡树座",
+      "zh-Hant": "查尔斯橡树座",
+      "ru": "Дуб Карла (созвездие)",
+      "pl": "Robur Carolinum",
+      "sk": "Dub Karola II."
     }
   },
   "Q1755736": {
@@ -24262,6 +27272,21 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Taurus Poniatovii",
+      "de": "Königlicher Stier von Poniatowski",
+      "es": "Taurus Poniatovii",
+      "fr": "Taureau de Poniatowski",
+      "it": "Toro di Poniatowski",
+      "ja": "ポニアトフスキーのおうし座",
+      "zh-Hans": "波尼亚托夫斯基的金牛座",
+      "zh-Hant": "波尼亚托夫斯基的金牛座",
+      "ru": "Телец Понятовского (созвездие)",
+      "pl": "Ciołek Poniatowskiego",
+      "cs": "Souhvězdí Poniatowského býka",
+      "sk": "Býk Poniatowského",
+      "sv": "Poniatowskis tjur"
     }
   },
   "Q1849014": {
@@ -24374,6 +27399,20 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "River Tigris (constellation)",
+      "de": "Tigris (Sternbild)",
+      "es": "Tigris (constelación)",
+      "fr": "Tigre (constellation)",
+      "it": "Tigri (costellazione)",
+      "ja": "チグリス座",
+      "zh-Hans": "底格里斯河座",
+      "zh-Hant": "底格里斯河座",
+      "ru": "Река Тигр (созвездие)",
+      "pl": "Tigris (gwiazdozbiór)",
+      "sk": "Tigris (súhvezdie)",
+      "sv": "Tigris (stjärnbild)"
     }
   },
   "Q1939728": {
@@ -24502,6 +27541,21 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Musca Borealis",
+      "de": "Nördliche Fliege",
+      "es": "Musca Borealis",
+      "fr": "Guêpe (constellation)",
+      "it": "Mosca Boreale",
+      "ja": "きたばえ座",
+      "zh-Hans": "北蝇座",
+      "zh-Hant": "北蝇座",
+      "ru": "Северная Муха",
+      "tr": "Musca Borealis",
+      "pl": "Musca Borealis",
+      "sk": "Severná mucha",
+      "sv": "Musca Borealis"
     }
   },
   "Q2313294": {
@@ -24610,6 +27664,19 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Machina Electrica",
+      "es": "Machina Electrica",
+      "fr": "Machine électrique (constellation)",
+      "it": "Macchina Elettrica (costellazione)",
+      "ja": "でんききかい座",
+      "zh-Hans": "电气机械座",
+      "zh-Hant": "电气机械座",
+      "ru": "Электрическая Машина (созвездие)",
+      "pl": "Machina Electrica",
+      "fi": "Machina Electrica",
+      "sk": "Elektrický stroj (súhvezdie)"
     }
   },
   "Q2317731": {
@@ -24732,6 +27799,20 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Globus Aerostaticus",
+      "es": "Globus Aerostaticus",
+      "fr": "Montgolfière (constellation)",
+      "it": "Mongolfiera (costellazione)",
+      "ja": "けいききゅう座",
+      "zh-Hans": "轻气球座",
+      "zh-Hant": "轻气球座",
+      "ru": "Воздушный Шар (созвездие)",
+      "pl": "Globus Aerostaticus",
+      "fi": "Globus Aerostaticus",
+      "sk": "Balón (súhvezdie)",
+      "sv": "Luftballongen"
     }
   },
   "Q2321626": {
@@ -24852,6 +27933,20 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cerberus (constellation)",
+      "es": "Cerberus (constelación)",
+      "fr": "Cerbère (constellation)",
+      "it": "Cerbero (costellazione)",
+      "ja": "ケルベルス座",
+      "zh-Hans": "地獄犬座",
+      "zh-Hant": "地獄犬座",
+      "pt": "Cérbero (constelação)",
+      "ru": "Цербер (созвездие)",
+      "pl": "Cerberus (gwiazdozbiór)",
+      "sk": "Cerberus (súhvezdie)",
+      "sv": "Kerberos (stjärnbild)"
     }
   },
   "Q2365334": {
@@ -24914,6 +28009,15 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Polophylax",
+      "es": "Polophylax",
+      "fr": "Polophylax",
+      "it": "Guardiano del Polo",
+      "ja": "ポロフィラックス",
+      "ru": "Страж Полюса (созвездие)",
+      "pl": "Polophylax"
     }
   },
   "Q2449482": {
@@ -25012,6 +28116,17 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sceptrum et Manus Iustitiae",
+      "es": "Sceptrum et Manus Iustitiae",
+      "fr": "Sceptre et Main de la Justice",
+      "it": "Scettro e Mano della Giustizia",
+      "ja": "おうしゃく座",
+      "zh-Hans": "正义王笏座",
+      "zh-Hant": "正义王笏座",
+      "ru": "Скипетр и Рука Правосудия",
+      "sk": "Žezlo a Ruka Spravodlivosti"
     }
   },
   "Q2450097": {
@@ -25122,6 +28237,19 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Officina Typographica",
+      "es": "Officina Typographica",
+      "fr": "Imprimerie (constellation)",
+      "it": "Officina Tipografica (costellazione)",
+      "ja": "いんさつしつ座",
+      "zh-Hans": "印刷室座",
+      "zh-Hant": "印刷室座",
+      "ru": "Типографский Станок (созвездие)",
+      "pl": "Officina Typographica",
+      "fi": "Officina Typographica",
+      "sk": "Tlačiarenská dielňa (súhvezdie)"
     }
   },
   "Q2450120": {
@@ -25230,6 +28358,18 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Psalterium Georgii",
+      "es": "Psalterium Georgii",
+      "fr": "Harpe de George",
+      "it": "Arpa di Giorgio",
+      "ja": "ジョージのこと座",
+      "zh-Hans": "乔治国王竖琴座",
+      "zh-Hant": "乔治国王竖琴座",
+      "ru": "Лютня Георга (созвездие)",
+      "pl": "Psalterium Georgianum",
+      "sk": "Jurajova harfa"
     }
   },
   "Q2450177": {
@@ -25322,6 +28462,18 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Gallus (constellation)",
+      "es": "Gallus (constelación)",
+      "fr": "Coq (constellation)",
+      "it": "Gallo (costellazione)",
+      "ja": "おんどり座",
+      "zh-Hans": "公鸡座",
+      "zh-Hant": "公鸡座",
+      "ru": "Петух (созвездие)",
+      "pl": "Gallus (gwiazdozbiór)",
+      "sk": "Kohút (súhvezdie)"
     }
   },
   "Q2450212": {
@@ -25460,6 +28612,19 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Honores Friderici",
+      "es": "Frederici Honores",
+      "fr": "Gloire de Frédéric",
+      "it": "Glorie di Federico",
+      "ja": "フリードリヒのえいよ座",
+      "zh-Hans": "腓特烈荣誉座",
+      "zh-Hant": "腓特烈荣誉座",
+      "pt": "Frederici Honores",
+      "ru": "Слава Фридриха II (созвездие)",
+      "pl": "Honores Frederici",
+      "sk": "Fridrichova česť"
     }
   },
   "Q2454525": {
@@ -25568,6 +28733,18 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sceptrum Brandenburgicum",
+      "es": "Sceptrum Brandenburgicum",
+      "fr": "Sceptre de Brandenburg",
+      "it": "Scettro di Brandeburgo",
+      "ja": "ブランデンブルクのおうしゃく座",
+      "zh-Hans": "勃兰登王笏座",
+      "zh-Hant": "勃兰登王笏座",
+      "ru": "Бранденбургский Скипетр",
+      "pl": "Sceptrum Brandenburgicum",
+      "sk": "Brandenburské žezlo"
     }
   },
   "Q2454539": {
@@ -25674,6 +28851,19 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Custos Messium",
+      "es": "Custos Messium",
+      "fr": "Messier (constellation)",
+      "it": "Custode delle Messi",
+      "ja": "かんししゃメシエ座",
+      "zh-Hans": "彗星猎人座",
+      "zh-Hant": "彗星猎人座",
+      "pt": "Custos Messium",
+      "ru": "Хранитель Урожая",
+      "pl": "Custos Messium",
+      "sk": "Strážca úrody"
     }
   },
   "Q2551087": {
@@ -25776,6 +28966,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Turdus Solitarius",
+      "es": "Turdus Solitarius",
+      "fr": "Grive solitaire (constellation)",
+      "it": "Tordo Solitario",
+      "ja": "つぐみ座",
+      "zh-Hans": "画眉座",
+      "zh-Hant": "画眉座",
+      "pt": "Turdus Solitarius",
+      "ru": "Одинокий Дрозд (созвездие)",
+      "pl": "Turdus Solitarius",
+      "sv": "Turdus Solitarius"
     }
   },
   "Q2553852": {
@@ -25868,6 +29071,18 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Cancer Minor",
+      "es": "Cancer Minor",
+      "it": "Cancro Minore",
+      "ja": "子蟹座",
+      "zh-Hans": "小蟹座",
+      "zh-Hant": "小蟹座",
+      "ru": "Малый Рак",
+      "pl": "Cancer Minor",
+      "sk": "Malý rak",
+      "sv": "Lilla kräftan"
     }
   },
   "Q2626689": {
@@ -25942,6 +29157,16 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Ramus Pomifer",
+      "es": "Ramus Pomifer",
+      "it": "Ramo di Melo",
+      "zh-Hans": "蘋果樹座",
+      "zh-Hant": "蘋果樹座",
+      "pt": "Ramus Pomifer",
+      "ru": "Ветвь Яблони (созвездие)",
+      "sk": "Vetva jablone"
     }
   },
   "Q2629199": {
@@ -26008,6 +29233,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Solarium (constellation)",
+      "es": "Solarium (constelación)",
+      "it": "Solario (costellazione)",
+      "ja": "ひどけい座",
+      "zh-Hans": "日晷座",
+      "zh-Hant": "日晷座",
+      "ru": "Солнечные Часы (созвездие)",
+      "sk": "Slnečné hodiny (súhvezdie)",
+      "sv": "Soluret"
     }
   },
   "Q2994585": {
@@ -26100,6 +29336,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Lochium Funis",
+      "es": "Lochium Funis",
+      "it": "Solcometro e Sagola",
+      "ja": "そくていさく座",
+      "zh-Hans": "测定索座",
+      "zh-Hant": "测定索座",
+      "ru": "Лаг (созвездие)",
+      "sk": "Logaritmické pravítko (súhvezdie)",
+      "sv": "Lochium Funis"
     }
   }
 }

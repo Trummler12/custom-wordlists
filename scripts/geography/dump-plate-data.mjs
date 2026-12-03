@@ -34,7 +34,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { NAME_LANGS, LANG_SRC, WD_TAGS } from "../lib/wikidata.mjs";
+import { NAME_LANGS, LANG_SRC, WD_TAGS, articleTitles } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const OUT = join(ROOT, "data-raw", "geography");
@@ -194,7 +194,7 @@ async function termsFor(ids) {
     const r = await api("www.wikidata.org", {
       action: "wbgetentities",
       props: "labels|aliases",
-      languages: WD_TAGS.join("|"),
+      languages: [...WD_TAGS, "mul"].join("|"),
       ids: ids.slice(i, i + 45).join("|"),
     });
     for (const [q, e] of Object.entries(r.entities)) {
@@ -206,6 +206,12 @@ async function termsFor(ids) {
     }
   }
   return out;
+}
+
+/** The names and the article titles of `ids`, `{ Q…: { names, titles? } }`. */
+async function namesAndTitles(ids) {
+  const [rich, titles] = await Promise.all([termsFor(ids), articleTitles(ids)]);
+  return Object.fromEntries(ids.map((q) => [q, { names: rich[q] ?? {}, ...(titles[q] ? { titles: titles[q] } : {}) }]));
 }
 
 /** A WDQS SPARQL query, returning its result bindings. */
@@ -268,9 +274,9 @@ const STERAD_TO_KM2 = 6371 ** 2;
 
 /** The leading summary ahead of the rich name map, so a reader sees what an entry is at a
  *  glance: `name` (the English preferred label) and, where known, `area` in km². */
-const itemObj = (rich, area) => {
-  const name = (rich.en ?? []).find((t) => t.pref)?.name;
-  return { ...(name ? { name } : {}), ...(area != null ? { area } : {}), names: rich };
+const itemObj = ({ names, titles } = { names: {} }, area) => {
+  const name = (names.en ?? []).find((t) => t.pref)?.name;
+  return { ...(name ? { name } : {}), ...(area != null ? { area } : {}), names, ...(titles ? { titles } : {}) };
 };
 
 /** A single JSON per dump, `{ <Q-id>: { name, area?, names } }` — keyed by Wikidata Q-id
@@ -292,10 +298,10 @@ const logCoverage = (heading, byId, ids) => {
 async function main() {
   // --- Landmasses ------------------------------------------------------------
   const landIds = Object.values(LANDMASSES);
-  const landTerms = await termsFor(landIds);
+  const landTerms = await namesAndTitles(landIds);
   const landAreas = await areasFor(landIds);
   const landNames = Object.fromEntries(
-    landIds.map((q) => [q, itemObj(landTerms[q] ?? {}, landAreas[q])]),
+    landIds.map((q) => [q, itemObj(landTerms[q], landAreas[q])]),
   );
   await writeNames(join(OUT, "continents", "continent-names.json"), landNames);
   logCoverage(`continents — ${landIds.length}`, landNames, landIds);
@@ -340,8 +346,8 @@ async function main() {
   // former alone and so dropped out of the P31 tectonic-plate catch-all.
   const former = (await formerPlateItems()).sort();
   const plateIds = [...new Set([...known, ...extra, ...former])];
-  const plateTerms = await termsFor(plateIds);
-  const enLabel = (q) => (plateTerms[q]?.en ?? []).find((t) => t.pref)?.name ?? q;
+  const plateTerms = await namesAndTitles(plateIds);
+  const enLabel = (q) => (plateTerms[q]?.names.en ?? []).find((t) => t.pref)?.name ?? q;
   const rankedSet = new Set(ranked);
   const extraByKey = new Map();
   for (const q of extra) {
@@ -383,7 +389,7 @@ async function main() {
     if (a && items[t]) birdKm2[items[t]] = Math.round(a.sr * STERAD_TO_KM2);
   }
   const plateNames = Object.fromEntries(
-    nameIds.map((q) => [q, itemObj(plateTerms[q] ?? {}, birdKm2[q] ?? plateP2046[q])]),
+    nameIds.map((q) => [q, itemObj(plateTerms[q], birdKm2[q] ?? plateP2046[q])]),
   );
   await writeNames(join(OUT, "plates", "plate-names.json"), plateNames);
   console.log(
@@ -401,12 +407,12 @@ async function main() {
   // Keyed by Q-id like the rest, in sitelink order, each carrying its sitelink count so the
   // build ranks them without re-querying. No area: a paleocontinent has no present-day extent.
   const paleo = await paleocontinentItems();
-  const paleoTerms = await termsFor(paleo.map((p) => p.id));
+  const paleoTerms = await namesAndTitles(paleo.map((p) => p.id));
   const paleoNames = Object.fromEntries(
     paleo.map((p) => {
-      const rich = paleoTerms[p.id] ?? {};
-      const name = (rich.en ?? []).find((t) => t.pref)?.name;
-      return [p.id, { ...(name ? { name } : {}), sitelinks: p.sitelinks, names: rich }];
+      const { names, titles } = paleoTerms[p.id];
+      const name = (names.en ?? []).find((t) => t.pref)?.name;
+      return [p.id, { ...(name ? { name } : {}), sitelinks: p.sitelinks, names, ...(titles ? { titles } : {}) }];
     }),
   );
   await writeNames(join(OUT, "paleocontinents", "paleocontinent-names.json"), paleoNames);

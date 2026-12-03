@@ -31,6 +31,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { articleTitles } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const OUT = join(ROOT, "data-raw", "geography", "languages");
@@ -79,7 +80,7 @@ const NAMES = (values) => `SELECT ?item ?lang ?term ?type WHERE {
   UNION { ?item wdt:P1448 ?term. BIND("official" AS ?type) }
   UNION { ?item wdt:P1813 ?term. BIND("short" AS ?type) }
   BIND(LANG(?term) AS ?lang)
-  FILTER(REGEX(?lang, "^(${SKRIBBL.join("|")})(-|$)"))
+  FILTER(REGEX(?lang, "^(${SKRIBBL.join("|")})(-|$)") || ?lang = "mul")
 }`;
 
 /** The ISO code and type flags for a chunk of items. Bounding ?item with VALUES keeps the ten
@@ -274,6 +275,9 @@ async function dumpNames(qids, order, struct, chunk = 20) {
   // short, plain alias, alphabetical within each, and the flag keys themselves in that same
   // fixed order. The build reads by flag regardless, so this is purely for the file's readers
   // and its diffs.
+  // The article titles ride beside the names, not as a flag among them: the bucketer would
+  // read a title as a name source, which it does for countries but never did for languages.
+  const titles = await articleTitles(qids);
   const FLAGS = ["pref", "official", "short", "alias"];
   const rank = (t) => FLAGS.findIndex((f) => t[f]);
   const canon = (t) => ({ name: t.name, ...Object.fromEntries(FLAGS.filter((f) => t[f]).map((f) => [f, true])) });
@@ -293,6 +297,7 @@ async function dumpNames(qids, order, struct, chunk = 20) {
       ...(s.speakers != null ? { users: s.speakers } : {}),
       ...(s.code ? { code: s.code } : {}),
       names,
+      ...(titles[q] ? { titles: titles[q] } : {}),
     };
   }
   return out;

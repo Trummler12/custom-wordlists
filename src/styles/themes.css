@@ -1,6 +1,7 @@
-/* Maps the raw palette from globals.css onto semantic tokens, per theme.
+/* Maps the raw palette from colors.css onto semantic tokens, per theme.
    Components consume only these semantic variables, never the raw palette, so
-   re-theming happens here alone. Second file in the import chain. */
+   re-theming happens here alone. Third file in the import chain. */
+@import "./colors.css";
 @import "./globals.css";
 
 :root {
@@ -22,7 +23,7 @@
      --range-track = the unfilled rail;
      --range-dot   = the dots on the (blue) fill;
      --range-thumb-ring frames the thumb against the rail. */
-  --range-fill: var(--color-blue-500);
+  --range-fill: var(--color-brand);
   --range-track: var(--color-gray-300);
   --range-dot: #ffffff;
   --range-thumb-ring: #ffffff;
@@ -32,6 +33,13 @@
      so the pair is colour-blind safe and one value serves both themes. */
   --fill-in: var(--color-green-700);
   --fill-out: var(--color-red-600);
+  /* The coverage table's further states, from little work to much (see src/coverage/
+     states.ts), each dark enough for the white sign on top. */
+  --fill-mul: var(--color-lime-600);
+  --fill-title: var(--color-yellow-500);
+  --fill-suggest: var(--color-orange-600);
+  --fill-alias: var(--color-pink-700);
+  --fill-foreign: var(--color-purple-700);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -44,7 +52,7 @@
     --chip-bg: var(--color-slate-800);
     --chip-fg: var(--color-fog-100);
     --danger: var(--color-danger-soft);
-    --range-fill: var(--color-blue-400);
+    --range-fill: var(--color-brand-light);
     --range-track: var(--color-gray-700);
     --range-dot: var(--color-fog-100);
     --range-thumb-ring: var(--color-slate-800);

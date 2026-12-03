@@ -107,6 +107,20 @@ describe("resolveWord", () => {
 describe("renderEntry", () => {
   const pair = { short: "SpongeBob", long: "SpongeBob SquarePants" };
 
+  it("reads the official name, then a full one, then the curated long under 'long'", () => {
+    const country = { pref: "Germany", official: "Federal Republic of Germany", long: "Deutschland (long)" };
+    expect(renderEntry(country, "long", "en")).toEqual(["Federal Republic of Germany"]);
+    expect(renderEntry({ pref: "Goku", full: "Son Goku", long: "Kakarot" }, "long", "en")).toEqual(["Son Goku"]);
+    expect(renderEntry({ pref: "Goku", long: "Kakarot" }, "long", "en")).toEqual(["Kakarot"]);
+  });
+
+  it("adds the old official names under 'all' only, after the current forms", () => {
+    const e = { pref: "Eswatini", official: { en: "Kingdom of Eswatini" }, old: ["Swaziland", "Kingdom of Swaziland"] };
+    expect(renderEntry(e, "pref", "en")).toEqual(["Eswatini"]);
+    expect(renderEntry(e, "both", "en")).toEqual(["Eswatini", "Kingdom of Eswatini"]);
+    expect(renderEntry(e, "all", "en")).toEqual(["Eswatini", "Kingdom of Eswatini", "Swaziland", "Kingdom of Swaziland"]);
+  });
+
   it("emits the requested form of a pair", () => {
     expect(renderEntry(pair, "short", "en")).toEqual(["SpongeBob"]);
     expect(renderEntry(pair, "long", "en")).toEqual(["SpongeBob SquarePants"]);

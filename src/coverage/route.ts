@@ -13,12 +13,10 @@
 /** The path segment that fronts every coverage route (and the built entry filename). */
 const PREFIX = "coverage";
 
-/** The Wikidata-sourced topics that have a coverage dataset (data/coverage/<topic>.json). */
-export const COVERAGE_TOPICS = [
-  "countries", "capitals", "languages", "continents", "elements", "sports",
-  "western-constellations", "chinese-constellations",
-] as const;
-export type CoverageTopic = (typeof COVERAGE_TOPICS)[number];
+/** The Wikidata-sourced topics that have a coverage dataset (data/coverage/<topic>.json),
+ *  read from that folder when the build starts (vite.config.ts). */
+export const COVERAGE_TOPICS: readonly string[] = __COVERAGE_PAGES__;
+export type CoverageTopic = string;
 
 const TOPICS = new Set<string>(COVERAGE_TOPICS);
 

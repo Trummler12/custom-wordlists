@@ -18,13 +18,13 @@
     "Areas: Bird (2003), An updated digital model of plate boundaries — via https://de.wikipedia.org/wiki/Liste_der_tektonischen_Platten",
     "Names: Wikidata labels of the plate articles and of https://www.wikidata.org/wiki/Q215680 — see scripts/geography/dump-plate-data.mjs"
   ],
-  "lastUpdated": "2026-11-12",
-  "lastChecked": "2026-11-12",
+  "lastUpdated": "2026-12-01",
+  "lastChecked": "2026-12-01",
   "defaultNames": "both",
   "omitted": [
     {
       "id": "ancient",
-      "match": ["Izanagi Plate","Farallon Plate","Bellingshausen Plate","Cimmerian Plate","Baltic plate","European plate","Kula Plate","Charcot Plate","Moa Plate","Insular Plate","Phoenix Plate"],
+      "match": ["Izanagi Plate","Farallon Plate","Bellingshausen Plate","European plate","Kula Plate","Baltic plate","Charcot Plate","Cimmerian Plate","Moa Plate","Insular Plate","Phoenix Plate"],
       "count": true,
       "reason": "ancientPlates"
     },
@@ -145,12 +145,12 @@
       {"en":"Bellingshausen Plate","fr":"Plaque Bellingshausen","it":"Placca Bellingshausen","ja":"ベリングスハウゼンプレート","zh-Hans":"別林斯高晉板塊","ru":"Плита Беллинсгаузена","he":"לוח בלינגסהאוזן","?":["de","es","ko","zh-Hant","pt","tr","pl","nl","bg","cs","da","et","fi","el","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"South Georgia Plate","it":"Placca della Georgia del Sud","?":["de","es","fr","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Turan Plate","ru":"Туранская плита","tr":"Turan Ovası","?":["de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pt","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
-      {"en":"Cimmerian Plate","fr":"Plaque cimmérienne","it":"Placca cimmeriana","ja":"キンメリアプレート","zh-Hans":"基梅里板块","zh-Hant":"基梅里板塊","ru":"Киммерийская плита","fi":"Kimmerian laatta","hu":"Kimmériai lemez","?":["de","es","ko","pt","tr","pl","nl","bg","cs","da","et","el","he","lv","mk","no","ro","sr","sk","sv","tl"]},
-      {"en":"Baltic plate","it":"Placca baltica","ja":"バルトプレート","?":["de","es","fr","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"European plate","fr":"Plaque européenne","nl":"Europese Plaat","?":["de","es","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Kshiroda Plate","?":["de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Kula Plate","es":"Placa de Kula","fr":"Plaque de Kula","it":"Placca di Kula","ja":"クラプレート","ko":"쿨라판","zh-Hans":"庫拉板塊","ru":"Плита Кула","bg":"Плоча Кула","he":"לוח קולה","?":["de","zh-Hant","pt","tr","pl","nl","cs","da","et","fi","el","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Baltic plate","it":"Placca baltica","ja":"バルトプレート","?":["de","es","fr","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Charcot Plate","it":"Placca Charcot","zh-Hans":"夏科板塊","?":["de","es","fr","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Cimmerian Plate","fr":"Plaque cimmérienne","it":"Placca cimmeriana","ja":"キンメリアプレート","zh-Hans":"基梅里板块","zh-Hant":"基梅里板塊","ru":"Киммерийская плита","fi":"Kimmerian laatta","hu":"Kimmériai lemez","?":["de","es","ko","pt","tr","pl","nl","bg","cs","da","et","el","he","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Moa Plate","it":"Placca Moa","zh-Hans":"莫阿板塊","?":["de","es","fr","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Insular Plate","fr":"Plaque Insulaire","it":"Placca insulare","ja":"インスラープレート","zh-Hans":"海島板塊","?":["de","es","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Phoenix Plate","es":"Placa de Phoenix","fr":"Plaque de Phœnix","it":"Placca di Phoenix","ja":"フェニックスプレート","ko":"피닉스판","zh-Hans":"菲尼克斯板块","?":["de","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},

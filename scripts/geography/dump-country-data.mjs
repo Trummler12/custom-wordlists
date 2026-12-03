@@ -69,7 +69,7 @@ const NAMES = (values) => `SELECT ?item ?lang ?term ?type WHERE {
   UNION { ?item wdt:P1448 ?term. BIND("official" AS ?type) }
   UNION { ?item wdt:P1813 ?term. BIND("short" AS ?type) }
   BIND(LANG(?term) AS ?lang)
-  FILTER(REGEX(?lang, "^(${SKRIBBL.join("|")})(-|$)"))
+  FILTER(REGEX(?lang, "^(${SKRIBBL.join("|")})(-|$)") || ?lang = "mul")
 }`;
 
 /** SPARQL GET with retry on the transient statuses query.wikidata.org throws under load. */

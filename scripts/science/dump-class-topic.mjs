@@ -80,6 +80,7 @@ async function main() {
         ? { statements: Object.fromEntries(Object.entries(statements[q]).map(([k, v]) => [k, sorted(v)])) }
         : {}),
       names: byId[q].names,
+      ...(byId[q].titles ? { titles: byId[q].titles } : {}),
     };
   }
 

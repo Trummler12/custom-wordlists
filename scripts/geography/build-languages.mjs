@@ -33,8 +33,8 @@ import { writeCoverage } from "./coverage.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serializeTopic } from "../lib/serialize.mjs";
-import { bucketLangWiki } from "./bucket-names.mjs";
-import { NAME_LANGS, LANG_SRC } from "../lib/wikidata.mjs";
+import { bucketLangWiki, pickLang } from "./bucket-names.mjs";
+import { NAME_LANGS, LANG_SRC, logMul, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const RAW = join(ROOT, "data-raw", "geography", "languages");
@@ -48,10 +48,6 @@ const LANGS = ["en", "de", "es", "fr", "it", "ja", "ko", "zh-Hans", "zh-Hant", "
 // for every language the picker may later offer. A superset of LANGS, listed explicitly so
 // its order (which the coverage column order follows) stays put as LANGS grows. See
 // build-country-data.
-const pickLang = (names, tag) => {
-  for (const s of LANG_SRC[tag]) if (names?.[s]?.length) return names[s];
-  return undefined;
-};
 /** One entity's dumped names bucketed into our content tags. */
 const bucketWiki = (names) => {
   const out = {};
@@ -220,7 +216,7 @@ async function main() {
    *  dialects), the first available language's name stands in, so the list never shows a
    *  bare Q-id, and `?` still lists `en`: the stand-in is no English name. */
   const entryOf = (qid) => {
-    const b = bucketWiki(nameData[qid]?.names ?? {});
+    const b = bucketWiki(withMul(nameData[qid]) ?? {});
     const unknown = [];
     if (b.en === undefined) {
       const firstLang = NAME_LANGS.find((l) => b[l] !== undefined);
@@ -336,6 +332,7 @@ async function main() {
   console.log(`tiers: ${tiers.map((t) => t.length).join(" / ")}  (first 5 = >=1M)`);
   for (const t of TYPES) console.log(`  ${t.id.padEnd(16)} ${match[t.id].length}`);
 
+  logMul(Object.values(nameData).map((it) => [it.name, withMul(it)]));
   await writeCoverage(ROOT, "languages", nameData, NAME_LANGS, LANG_SRC, "users", process.argv.includes("--write"));
 
   if (process.argv.includes("--write")) {
