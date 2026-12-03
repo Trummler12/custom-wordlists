@@ -139,7 +139,8 @@
   const pageItems = $derived(sorted.slice(page * PAGE_SIZE, page * PAGE_SIZE + PAGE_SIZE));
 
   const wikidata = (qid: string) => `https://www.wikidata.org/wiki/${qid}`;
-  const topicHref = (t: string) => `${base}coverage/${t}`;
+  // A link to another page keeps the content language the reader came with (/coverage/<page>/<lang>).
+  const topicHref = (t: string) => `${base}coverage/${t}${route.lang ? `/${route.lang}` : ""}`;
   // The legend: its own panel, open until its ✕, the core states first, then the special cases.
   let legendOpen = $state(false);
   // A press outside the button and its panel closes it, as the main app's panels do.
