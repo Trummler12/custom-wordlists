@@ -32,7 +32,8 @@ export async function sparql(query, { fresh = process.env.WD_FRESH === "1" } = {
     // The server also drops the connection mid-answer (a timed-out query), which surfaces
     // as a thrown fetch, not as a status.
     try {
-      res = await fetch(`${ENDPOINT}?format=json&query=${encodeURIComponent(query)}`, {
+      // fresh: a comment makes the URL new, or the endpoint's HTTP cache answers from before the edit (2026-12-04)
+      res = await fetch(`${ENDPOINT}?format=json&query=${encodeURIComponent(fresh ? `${query}\n#${Date.now()}` : query)}`, {
         headers: { "User-Agent": UA, Accept: "application/sparql-results+json" },
       });
       if (res.ok) body = await res.json();

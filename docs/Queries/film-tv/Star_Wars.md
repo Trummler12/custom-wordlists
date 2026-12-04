@@ -34,6 +34,14 @@ SELECT DISTINCT ?item WHERE {
   ?item wdt:P31/wdt:P279* wd:Q95074 .
 }
 ```
+**First appearance (2026-12-01, `_scripts/fandom-1st-debuts.mjs sw`):** Wookieepedia marks it with `{{1st}}` in a page's appearance list.
+- The canon page and its `/Legends` page both count; the earliest work wins (Barriss Offee: the 2002 novel *The Approaching Storm*, before *Attack of the Clones*).
+- Work templates are expanded by the wiki's API. The work is matched:
+  - by its Wookieepedia ID first, since the film titles differ (*Episode II Attack of the Clones* / *Episode II – Attack of the Clones*)
+  - by label only when it names the franchise (otherwise *Before the Storm* found Fontane's 1878 novel)
+  - never to a series item (the KOTOR series carries the first game's ID)
+- `2026-12-01_sw-character-debuts.txt`: 271 lines, sourced to the work. Many come from novelizations, which were out before their films (*A New Hope*, November 1976).
+- Left: about 130 whose work has no item or an ambiguous one (comic issues, episodes), and 26 without the marker.
 **Rating:** ➕. The list's first definition should name P8345.
 
 ## [to Navigation](#navigation)

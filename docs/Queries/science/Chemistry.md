@@ -93,6 +93,14 @@ Candidate since Trummler, 2026-11-03; promoted 2026-11-23 (#39 takes it into the
 - German names: the class labels in de (*Alkohole*), which the build already reads.
 
 **Chemical Elements.** **Decided (Trummler, 2026-11-26):** inclusion groups for the everyday categories (alkali … noble gases, transition metals expandable into lanthanides and actinides, metals / metalloids / nonmetals with double membership for the borderline), `synthetic-elements` (95–118) `omitted` in the omission panel; the group names themselves became a topic of their own, *Periodic Groups*. Both: `_Build_Specs.md#chemical-elements-inclusion-groups`. de labels of the columns fixed (`2026-11-26_element-groups-de-labels.txt`). The points below are the earlier analysis; superseded where they differ.
+<!-- @agent(#38) from #39 · 2026-11-30 · OPEN
+Built, with changes Trummler decided today; please carry them into `_Build_Specs.md#chemical-elements-inclusion-groups`:
+(1) **The groups split the table like a periodic table's colours** (no superset): the panel is a union with every group ticked by default, so a group inside another (halogens inside nonmetals) could never be unticked. *Metals* => **post-transition metals** (Q19591; de label *Metalle des p-Blocks*): the metals outside alkali, alkaline earth, transition, lanthanides, actinides, 14 (Al … Lv, Ts, Og). *Nonmetals* => **other nonmetals** (H, C, N, O, P, S, Se: 7), halogens and noble gases on their own. **Transition metals** = groups 3–12 without lanthanides and actinides (38); lanthanides and actinides shown indented under them, following their box but flippable alone. Double membership stays for the file's borderline (Po, At, Se; Ts and Og metal by the RSC and in their columns).
+(2) **No base box**; a tri-state *Select all groups* box at the foot. A group **unclassified** for what no other group takes: empty with today's file, so the build leaves it out until an element needs it.
+(3) `synthetic-elements` (95–118) in the omission panel as specified, `omitted`.
+Refs: `scripts/science/build-elements.mjs`, `data-raw/science/elements/element-categories.json` (tracked copy of `_data/science/element-categories.json`)
+-->
+
 - *Solid:* group (1–18), period and block follow from the atomic number (P1086): no statement needed, the build computes them.
 - *Not supported:* metal / metalloid / nonmetal. Only a few elements carry such a class (metal 6, nonmetal 4, metalloid 2), and no standard fixes the metalloids (B, Si, Ge, As, Sb, Te, sometimes Po, At): a hand list in the build, the school convention, is the honest form; a P31 batch would claim more certainty than chemistry has.
 - *Worth considering:* *precious* / *noble metals* (3 and 2 elements carry them) and the *platinum group* (6 of 6, complete): a short hand list or a sourced batch.

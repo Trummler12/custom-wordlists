@@ -33,6 +33,13 @@ SELECT DISTINCT ?item WHERE {
   ?item wdt:P31/wdt:P279* wd:Q95074 .
 }
 ```
+**First appearance (2026-12-01, `_scripts/fandom-1st-debuts.mjs hp`):** the Harry Potter Wiki marks it with `{{1st}}`; its templates (`{{PS}}` => *Philosopher's Stone*) are expanded by the wiki's API.
+- A plain title is the book, "(film)" the film.
+- Among same-named items, the earliest that is no edition is taken (otherwise *Deathly Hallows* went to the film).
+- `2026-12-01_hp-character-debuts.txt` (151) and `-2.txt` (13), sourced to the work.
+- Left out:
+  - Queenie Goldstein, Credence Barebone and Frank: marked first in the *Fantastic Beasts* screenplay, which came out the same weekend as the film (its item is dated 2001 by mistake).
+  - 22 without the marker.
 **Rating:** ➕. Wikidata can supply the members and a first fame order; the tiers stay editorial, sitelinks only rank the candidates.
 
 ## [to Navigation](#navigation)

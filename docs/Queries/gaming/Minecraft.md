@@ -31,6 +31,56 @@ Planned topic (Trummler, 2026-11-28), part of Gaming in the PR order. First pass
 
 **On Wikidata:** next to nothing: *Minecraft block type* 8 items, *Minecraft item* 3, no biome class. The game has 1,275 blocks, 590 items, 67 biomes, all named in 144 languages.
 **Open, a decision for Trummler:** whether these become topics, and if so, whether Wikidata should hold them (about 1,900 CREATEs; notability: the game itself and minecraft.wiki as sources, a Project chat question first) or the build reads the game's files directly for them. Many blocks are variants (16 colours of wool, wood types), so a topic would group them (wool, logs, ores) rather than list all.
+**The game's own classification (2026-12-01, `gaming/Minecraft_Classification.md`):** read from 26.3: the kind tags (103 block, 24 item, nested: `#stairs` => `#wooden_stairs`), the code classes (unobfuscated since 26.1), 61 block families, the colour and copper collections, the creative tabs and the item components. Every block with an item but *Air* and the dry grass pair, and every item but three books, sits in an official group. Bedrock's creative groups give 58 of the kind tags translated names (29 languages). The Project chat reply (Infovarius, 2026-11-30: a block type is P31 *block type* and P279 *Minecraft block*) fits it; the reply draft is in `_data/Wikidata/Minecraft_Blocks_Model.md`.
+**Build, first steps (2026-12-01; model and decisions in `gaming/Minecraft_Classification.md`):**
+- **`2026-12-01_minecraft-kind-classes-create_PRE7.txt`** (`mc-kind-classes.mjs`, from `_data/minecraft/kind-classes.json`): 81 kind classes.
+  - Labels: en "Minecraft <kind>", de from the German Minecraft Wiki's titles or the game's names.
+  - Each class carries its minecraft.wiki ID.
+  - The tag goes in as a `mul` alias and as the source only where the class is exactly that tag.
+  - *planks* reuses Keepright! ler's Q141550434 (with *Overworld planks* / *Nether planks* below it).
+- **In the backlog until `_PRE7` is in**, each resolved by `mc-resolve-cls.mjs`:
+  - `_POST7_minecraft-kind-classes-tree.txt`: 18 P279 between the new classes.
+  - `_POST7_minecraft-blocks-items-create-1` to `-10` (`mc-blocks-items-create.mjs`): 1,642 CREATEs, 1,120 blocks with an item and 522 items. Each has:
+    - labels in the game's 39 main languages and the resource ID as a `mul` alias
+    - P31 block type or item type, and P279 its narrowest kind class (343 blocks without one stay under *Minecraft block*)
+    - P462 for the 320 members of the colour sets
+    - P1441 game, Java and Bedrock (1,547 where `bedrock-samples` lists the same ID), plus franchise, universe and creator
+  - `_POST7_minecraft-existing-blocks-items.txt` (`mc-existing-update.mjs`): the 15 blocks and items that already had an item (*Stone*, *Crafting Table*, *Ender Pearl*, four swords, *Diamond Pickaxe* …), completed without replacing anything.
+- **Checked before release:**
+  - lint and the duplicate search
+  - members per class, and en and de label + description unique
+  - every minecraft.wiki ID a real article (no redirect, no disambiguation)
+- **Fixed on the way:**
+  - *Block of Stripped Bamboo* was under *stripped log*.
+  - The filled map was under *explorer map*.
+  - *Map* matched a "Minecraft world" item.
+  - Three language files carry stray line breaks.
+  - Some names were in decomposed Unicode.
+- **Import (2026-12-01):**
+  - Parts 1, 2 and 4 to 7 arrived whole (`verify-batch.mjs`).
+  - In parts 8, 9 and 10, 120 CREATEs timed out ("No success flag set in API result"), and one hung in part 3. None of them exists (`_scripts/mc-create-check.mjs`; the API's list of new items agrees), and none was made twice.
+  - `2026-12-01_minecraft-blocks-items-create-11.txt` repeated those 121. Imported and verified: all 1,642 exist once each.
+  - The Serbian names with quotes landed with a backslash (`Делић грнчарије \"Пецарош\"`): the generator wrote them through `JSON.stringify`, and QuickStatements unescapes nothing. Fixed in the generator; `lint-batch.mjs` now flags `\"`.
+- **P4584** (`mc-block-first-wiki.mjs`, then `mc-block-first-game.mjs`; batch `mc-block-first-batch.mjs`, `MC:` placeholders resolved by `mc-resolve-mc.mjs`): 1,180 of 1,658 decided, released as `2026-12-01_minecraft-blocks-items-first-appearance.txt`.
+  - Game and wiki: the first language key, the wiki's first "Added" line, and the version page naming the item.
+  - The game's version alone, for an item on a shared wiki page (*Bamboo Door* on "Wooden Door"), counts only where that version's own page adds it by name or group ("Added colored beds") and speaks of no rename. The rename can be in words ("Renamed grimstone to deepslate") or in an ID table (`cod_mob_spawn_egg || cod_spawn_egg`).
+  - Not taken:
+    - a release, whose page sums up its snapshots (*Acacia Planks*: key from 1.7, the planks from 13w43a)
+    - oak, the default wood: *Oak Boat* is Indev's boat under the key of 15w41a
+  - Keys of the Flattening (17w47a): the wiki's table of old and new translation keys gives the old key (`tile.redNetherBrick.name`, 16w20a).
+  - On the item's own page (not one shared by name, as the music discs are), the page's first Java line counts, where that version's page names the item and the game's key is no older: 101 more (*End Stone* b1.9-pre3, *Block of Iron* Classic 0.26), `2026-12-01_minecraft-blocks-items-first-appearance-2.txt`. Early versions are matched by their wiki ID (P12473), since they carry no P348 of that form.
+  - Open: 377. Mostly the first member of a shared page under a later key (*Oak Door*, *Red Bed*), and items whose first version's page calls them by an older name (*Poppy* as Rose, *Dirt Path* as Grass Path).
+- **P186 made from material** (`_scripts/mc-materials.mjs`, `2026-12-01_minecraft-materials.txt`, 363 statements):
+  - Blocks of a block family get the family's base (*Andesite Stairs* => *Andesite*, *Oak Sign* => *Oak Planks*). Left out are the logs of a wood family (the planks come from them), hanging signs (made from stripped logs) and cobbled forms (mined from the base, not made of it).
+  - Tools take their material tag (`#diamond_tool_materials` => *Diamond*; the wooden ones take the class *planks*; the stone ones cobblestone, blackstone and cobbled deepslate).
+  - Armour takes its repair tag (`#repairs_leather_armor` => *Leather*); not chainmail, whose repair item is the iron ingot.
+  - The five tool items that existed before carry real-world materials (*diamond* Q5283, *iron* Q677); those stay.
+- **Names over time** (`_scripts/mc-name-history.mjs` reads the language files of all 927 versions into `_data/minecraft/name-history.json`; `mc-name-history-batch.mjs` => `2026-12-01_minecraft-name-history.txt`): 1,842 P1448 in English, with P3415 / P3416 the first and last version under that name, and P580 / P582 their dates. The 184 old names also go in as en aliases (*Wooden Stairs* => *Oak Wood Stairs* => *Oak Stairs*).
+  - **Old keys:** a block's names before 17w47a run through its old key. The wiki's table of old and new translation keys pairs 106 rows wrongly (`tile.cloth.black.name` beside `white_wool`: the colour rows go by another order). A pair holds only where the game agrees (the old key's last name and the new key's first one alike, or sharing a word with no clashing colour). 78 of the 106 were re-paired by name.
+  - **Main line only:** the backports 1.7.6 to 1.7.10 (and 1.5.2, 1.6.4, 1.8.9, 1.16.5, 26.1.2) came out between the next version's snapshots. By date they made *Oak Trapdoor* flip between "Trapdoor" and "Wooden Trapdoor" (`_data/minecraft/backport-versions.json`).
+  - **Slips:** one name between two runs of another, taken from a different block (*Sandstone Slab* read "Red Sandstone Slab" in 14w32a to 14w32d), is dropped.
+  - **German stays out:** from 1.6 on it comes from the asset index, which Mojang updates after the fact (23w16a's index already has 1.20.3's "Niedriges Gras"). Its versions aren't the game's.
+- **Not yet:** copper states (P1552), block sets.
 
 ## Model: what Wikidata can hold
 

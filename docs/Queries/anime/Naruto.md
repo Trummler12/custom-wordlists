@@ -112,7 +112,7 @@ Following My Hero Academia and JoJo (`anime/My_Hero_Academia.md`, `anime/JoJo.md
 - **Classes (33):** the wiki's classifications as subclasses of *jutsu* (Q12697902): Ninjutsu, Taijutsu, Genjutsu, Fūinjutsu, Senjutsu, Space–Time Ninjutsu, Hiden, Kekkei Mōra …, with the kanji from each classification's page (23 of 33) and the romaji as alias. Spelling variants are merged (*Space-Time*, *Fuinjutsu*, *Fighting style*). *Kekkei Genkai* (Q17386632) and *Dōjutsu* (Q4994687) exist already and are used as they are.
 - **Checked against the wiki's own list (2026-11-19, Trummler's question):** the wiki's *Category:Jutsu Type* has 30 types. All 30 are in (*Kinjutsu* is the *Forbidden Technique* / *Forbidden Jutsu*, now as aliases).
   - **Extra items, which the infoboxes use but which are no jutsu types of their own:**
-    - *Collaboration Techniques* is the same type as *Cooperation Ninjutsu* (one wiki page): merged.
+    - *Collaboration Techniques* is the same type as *Cooperation Ninjutsu* (one wiki page): merged. KrBot pointed the remaining links from the redirect Q142213270 to Q142213269 on 2026-12-01 (each one a "link made" notification; 251 items link the class now). The new descriptions were set on the merged-away item and lost in the merge; they are set again in `2026-12-01_naruto-collaboration-techniques-descriptions.txt`.
     - *Kyūjutsu* (archery) is a kind of Bukijutsu: placed under it.
     - *Fighting Style* is kept, as the wiki tags 39 jutsu with it.
     - *General skill* (a soft redirect to the Ninja Academy page) and *Shape Transformation* (a chakra concept, tagging one jutsu) are no types. They go: a hand deletion request for Q142213293 and Q142213317, as QuickStatements can't delete.
@@ -207,6 +207,7 @@ Following My Hero Academia and JoJo (`anime/My_Hero_Academia.md`, `anime/JoJo.md
 - **Names in de / fr / es / it (`chars-l10n.mjs`, `2026-11-20_naruto-character-names-de-fr-es-it.txt`):** per done/Naruto_Names_Other_Languages.md, the title of the character's page in that language's Naruto wiki, by the English wiki's language links: a label where the item has none in that language (325 de, 398 fr, 208 es, 67 it), an alias where it differs from the label.
 - **Land of Water (Q107103741), alias Kirigakure (found 2026-11-20):** the country carries its village's name as en alias, as the Land of Sound carried *Otogakure*. A hand edit (QuickStatements can't remove aliases).
 - **Land of Sound (Q1102030), mixed with its village:** en label *Land of Sound* and the itwiki article (*Paese del Suono*) are the country, but the ja label 音隠れの里, the es label *Aldea Oculta del Sonido* and the en alias *Otogakure* are its village, and the es aliases name characters (*Kimimaro Kaguya*, *Cuatro del Sonido*). The de label *Reisfeld-Reich* is the country's earlier name (the Land of Rice Paddies), which fits. `2026-11-17_naruto-land-of-sound-ja.txt` sets the ja label to 音の国; Otogakure gets its own item in PRE14. The es label and the stray aliases are a hand edit (QuickStatements can't remove aliases).
+- **First appearance (`_scripts/naruto-char-debuts.mjs`, `2026-11-30_naruto-character-debuts.txt`, 463 lines):** none of the 483 character items had P4584; the infobox's `manga debut` (the chapter, in `_data/naruto/infobox.json`) gives it for 463, sourced to the manga chapter (P248 the manga, P792 the chapter). Spot-checked: Naruto 1, Sasuke and Kakashi 3, Gaara 35, Itachi 139. Left out: the `anime debut` number, which counts *Naruto* and *Shippūden* episodes alike (chapter 454 sits beside episode 199), so the 3 anime-only characters wait for a pass over the episode pages; 2 with a databook debut; 15 items without infobox data.
 
 ## Notability (2026-11-23)
 
@@ -230,5 +231,11 @@ Following My Hero Academia and JoJo (`anime/My_Hero_Academia.md`, `anime/JoJo.md
 4. Locations, Affiliations and Abilities once their sources are known.
 
 **Verification pass (2026-11-27, `verify-batch.mjs` over every batch imported from 2026-11-23 on: 25 for Naruto and Attack on Titan):** all lines arrived; the two that didn't (a ja label with wiki ruby markup, an en alias with a double space) had been fixed on the items before.
+
+## Episodes (Wikidata build, 2026-12-03)
+
+Trummler: the whole family. From the Naruto Wiki's episode boxes (`_scripts/fandom-episodes.mjs <key> <n>` `naruto`, `shippuden`, `boruto`; one category, told apart by the box's yes / no fields; the order by number). Existing episodes are matched by wiki ID, label, romaji (*Shutsugeki, Kakashi han* = Shippuden 8), number or date, and get what they lack.
+- `_naruto-episodes-create_PRE3` (199 + 21 existing), `_shippuden-…_PRE3` (497 + 3), `_boruto-…_PRE3` (291 + 2), with `_POST3_*-episodes-order`.
+- No P4908: Wikidata's Naruto seasons 1 to 9 and Shippuden's have no episode ranges the box could map to (open: from enwiki's season lists).
 
 ## [to Navigation](#navigation)

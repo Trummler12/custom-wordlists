@@ -13,37 +13,14 @@
 // items tied to One Piece) get only what they lack.
 //   node onepiece-places-batch.mjs <places.json> [canon|works] [organizations]   (the last names the output: onepiece-organizations…)
 import "./ua.mjs"; import fs from "node:fs"; import { sparql } from "./wd.mjs";
+import { MANGA, ANIME, UNIV, FR, debut as debutOf } from "./onepiece-works.mjs";
 const MODE = process.argv[3] || "canon", T = new Date().toLocaleDateString("sv-SE");
-const MANGA = "Q28667972", ANIME = "Q710324", UNIV = "Q16682047", FR = "Q673";
 const inCanon = o => o.chap && !o.nonCanon;
 // one entry per page (two category members can redirect to the same page)
 const P = [...new Map(JSON.parse(fs.readFileSync(process.argv[2], "utf8")).filter(o => o.box !== "Ship" && (MODE === "canon" ? inCanon(o) : !inCanon(o))).map(o => [o.title, o])).values()];
-const WORK = { "Set Sail Pirate Crew!": "Q3882551", "One Piece Odyssey": "Q111395668", "One Piece: World Seeker": "Q47474014", "One Piece: Unlimited Cruise": "Q2724297",
-  "One Piece Film: Z": "Q860903", "One Piece Film Z": "Q860903", "Dead End Adventure": "Q1207231", "Baron Omatsuri and the Secret Island": "Q1048742", "One Piece: Ocean's Dream!": "Q3882545",
-  "Heart of Gold": "Q108666474", "Clockwork Island Adventure": "Q1186160", "One Piece Film: Red": "Q109638221", "One Piece: The Movie": "Q1209459", "Adventure of Nebulandia": "Q24868707",
-  "The Cursed Holy Sword": "Q1134641", "Cross Epoch": "Q1150929", "One Piece - Defeat Him! The Pirate Ganzack": "Q1048795", "Episode of Luffy": "Q11237364",
-  "Episode of Chopper Plus: Bloom in Winter, Miracle Sakura": "Q1048722", "The Giant Mechanical Soldier of Karakuri Castle": "Q1048739", "One Piece Film: Gold": "Q21646817",
-  "Chopper's Kingdom on the Island of Strange Animals": "Q1134544", "One Piece: Stampede": "Q56313751", "One Piece 3D: Straw Hat Chase": "Q866921", "3D2Y": "Q18217801", "One Piece: Unlimited Adventure": "Q262897", "One Piece: Unlimited World Red": "Q15285503", "One Piece: Treasure Wars 2 Welcome to Buggyland": "Q3882550", "One Piece novel HEROINES": "Q135683949", "J-Stars Victory Vs": "Q15007953", "Jump Super Stars (One-Shot)": "Q2706488",
-  "Legend of the Rainbow Island": "Q3882546", "One Piece: Treasure Wars": "Q3882549", "One Piece: Great Hidden Treasure of the Nanatsu Islands": "Q3882552",
-  // created by onepiece-works-create.mjs (PRE2, imported 2026-11-29)
-  "Vivre Card - One Piece Visual Dictionary": "Q142334407", "One Piece novel Law: The Hour of Kikoku": "Q142334410", "One Piece novel ZORO": "Q142334414" };
-const SERIES = { "One Piece Party": "Q124034224", "Chopperman": "Q10923740", "Chin Piece": "Q60986515" };
-const EP = { 1: "Q43371394", 2: "Q43848000", 3: "Q43965105", 4: "Q43965226", 5: "Q43965235", 6: "Q43965328", 7: "Q43977122", 8: "Q43977130" };
-const VOL = Object.fromEntries((await sparql(`SELECT ?v ?n WHERE { ?v wdt:P179 wd:${MANGA} ; wdt:P31 wd:Q7725634 ; wdt:P478 ?n }`, { fresh: true })).map(b => [b.n, b.v.split("/").pop()]));
 // the debut work: [P1441 values, reference]; null when the work has no item
-const debut = o => {
-  if (MODE === "canon") return [[MANGA, ...(o.ep ? [ANIME] : [])], `|S248|${MANGA}|S792|"${o.chap}"` + (o.page ? `|S304|"${o.page}"` : "")];
-  const f = o.first, mc = f.match(/\[\[Chapter (\d+)\]\]/);
-  if (mc) return [[MANGA], `|S248|${MANGA}|S792|"${mc[1]}"`];
-  const t = (f.match(/\[\[([^\]|#]+)/) || [])[1]?.trim(); if (!t) return null; let m;
-  if ((m = t.match(/^Episode (\d+)$/))) return [[ANIME], EP[m[1]] ? `|S248|${EP[m[1]]}` : `|S248|${ANIME}|S958|"episode ${m[1]}"`];
-  if ((m = t.match(/^Episode Special (\d+)$/))) return [[ANIME], `|S248|${ANIME}|S958|"TV special ${m[1]}"`];
-  if ((m = t.match(/^Chapter (\d+) \((One Piece Party|Chopperman)\)$/))) return [[SERIES[m[2]]], `|S248|${SERIES[m[2]]}|S792|"${m[1]}"`];
-  if (t === "Chin Piece" && (m = f.match(/Chin Piece Volume (\d+)#Chapter (\d+)/))) return [[SERIES[t]], `|S248|${SERIES[t]}|S478|"${m[1]}"|S792|"${m[2]}"`];
-  if ((m = t.match(/^One Piece Party Volume (\d+)$/))) return [[SERIES["One Piece Party"]], `|S248|${SERIES["One Piece Party"]}|S478|"${m[1]}"`];
-  if ((m = t.match(/^SBS Volume (\d+)$/)) && VOL[m[1]]) return [[MANGA], `|S248|${VOL[m[1]]}|S958|"SBS"`];
-  if (WORK[t]) return [[WORK[t]], `|S248|${WORK[t]}`];
-  return null; };
+const debut = o => { if (MODE === "canon") return [[MANGA, ...(o.ep ? [ANIME] : [])], `|S248|${MANGA}|S792|"${o.chap}"` + (o.page ? `|S304|"${o.page}"` : "")];
+  const d = debutOf(o.first); return d && [d.works, d.ref]; };
 const norm = s => (s || "").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 const rows = await sparql(`SELECT ?i ?l (GROUP_CONCAT(DISTINCT ?c; separator=" ") AS ?cs) (GROUP_CONCAT(DISTINCT ?p; separator=" ") AS ?ps) WHERE { { ?i wdt:P1080 wd:${UNIV} } UNION { ?i wdt:P8345 wd:${FR} } UNION { ?i wdt:P1441 wd:${MANGA} }
   { ?i rdfs:label ?l } UNION { ?i skos:altLabel ?l } FILTER(LANG(?l) IN ("en", "ja", "mul")) OPTIONAL { ?i wdt:P31 ?c } OPTIONAL { ?i ?pd [] . ?pp wikibase:directClaim ?pd . BIND(STRAFTER(STR(?pp), "entity/") AS ?p) FILTER(?p IN ("P1080", "P8345", "P1441", "P6262", "P488")) } } GROUP BY ?i ?l`, { fresh: true });

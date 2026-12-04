@@ -84,6 +84,7 @@ What Wikidata offers for the South Park topics, and how far it can serve as thei
 **P1080 corrected (2026-11-27):** *from narrative universe* belongs to *South Park universe* (Q101199114, on 129 characters), not to the show (Q16538); the October batches had the show on 15 characters: `2026-11-27_southpark-universe-fix.txt` moves them, with their page as source, and the new batches use the universe.
 
 **Check after the imports (2026-11-29, `_data/southpark-run5.txt`):** 175 items linked; 110 of our 136 match. Tiers 1 to 3 at 56 of 57 (Shelly, a spelling question), tier 5 at 12 of 12, tier 6 at 11 of 12. The rest: tier 4 are the superhero personas (The Coon, Mosquito, …: the open persona question, `_data/Wikidata/South_Park_Personas.md`), tiers 7 and 8 characters without an official page, plus spellings for PR #39 (our *Vamp Kids* is the official *Vampire Kids*, *DogPoo* is *Dog Poo Petuski*). **Rating:** ➕ (was ✖️): every character with an official page is on Wikidata.
+**First appearance (2026-12-03, `_scripts/fandom-game-debuts.mjs sp`):** the South Park Wiki's box field `appearance`, labelled "First" under "Appearances" (Template:South Park character). `2026-12-03_sp-wiki-debuts.txt`: 86 P4584 to the episode (Stan, Kenny, Liane, Mr. Kitty => "Cartman Gets an Anal Probe"; Tweek => "Gnomes"; Sheila => "Death" …), sourced to the wiki page; the IDs of 45 matched by name go in beside.
 
 ## ✖Families
 

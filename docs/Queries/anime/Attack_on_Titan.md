@@ -71,6 +71,7 @@ Same pattern as Naruto, adjusted to the manga-first wiki:
 - Generated and released 2026-11-23: POST8 (160 minor characters; 235 guidebook-page sources on 151 characters), POST9 (P31 *Nine Titans* on all nine, 23 holder statements with P7528), POST6 (Louise's description).
 
 - `2026-11-24_aot-character-names-de-fr-es-it.txt` (`aot-l10n-existing.mjs`, 82 lines): de / fr / es / it labels from each language's wiki (language links) on the items that lacked them, mostly the 33 that existed before the CREATE (Armin had none in German). *Fritz (Figurehead)* becomes *Fritz* with a description (*king within the Walls*): the bracket gave away a plot twist, and in German both kings would have clashed on label + description.
+- `2026-11-30_aot-character-debuts.txt` (`_scripts/aot-char-debuts.mjs`, 184 lines): P4584 on the character items, none of which had it (190 with the wiki page). The debut chapter had served only as the source of P1441; now it is the statement itself, sourced to the manga (P478 the volume, P792 the overall number; the special chapters *Captain Levi*, s1, for Levi, Hange, Mike and Petra, and *Ilse's Notebook*, s2, by their title). Left out: Claude Duvalier (his debut is the guidebook), Grandfather Arlert and Jean's mother (no debut given), Junichi, Leon and Mikarin (the box links only the chapter list).
 
 ## Decided (Trummler, 2026-11-20)
 
@@ -88,3 +89,9 @@ Same pattern as Naruto, adjusted to the manga-first wiki:
 2. **Titan classes (checked 2026-11-24, nothing to add):** the wiki has no page for *Pure Titan* (a redirect to *Titan*) nor for *Intelligent Titan*, so neither has a source of its own: the pure Titans stay P31 *Titan*, the *Abnormal* ("an uncommon type of Pure Titan") P279 *Titan*, the shifters' powers under *Nine Titans*.
 
 **Verification pass (2026-11-27, `verify-batch.mjs` over every batch imported from 2026-11-23 on: 25 for Naruto and Attack on Titan):** all lines arrived; the two that didn't (a ja label with wiki ruby markup, an en alias with a double space) had been fixed on the items before.
+
+## Episodes (Wikidata build, 2026-12-03)
+
+Trummler: the whole family. From the Attack on Titan Wiki's episode boxes (`_scripts/fandom-episodes.mjs <key> <n>` `aot`, `_scripts/fandom-ovas.mjs aot`):
+- `_aot-episodes-create_PRE7` (97 episodes, with P4908 the season and its number, director / writer where the box links them to Wikipedia; imported and verified), `_aot-episodes-order` (P155 / P156; episode 1's predecessor in the wiki is an OVA, left out).
+- `_aot-ovas-create_PRE9` (7 OVAs, on the model of *Ilse's Notebook*, Q106712766; no P179, the series' numbering is the TV one) with `_POST9_aot-ovas-order`.

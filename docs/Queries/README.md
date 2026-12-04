@@ -81,6 +81,8 @@ Use the relative File Paths/Links provided on the Items listed in the [Overview 
 
 ### Animation
 
+- [Miraculous](./animation/Miraculous.md#navigation)
+  - ❌[Episodes](./animation/Miraculous.md#episodes)
 - [South Park](./animation/South_Park.md#navigation)
   - ➕[Characters](./animation/South_Park.md#characters)
   - ✖️[Families](./animation/South_Park.md#families)
@@ -169,6 +171,16 @@ Fullest character lists per franchise (2026-11-06, `_data/Prompts/done/Character
 - [Digimon](./anime/Digimon.md#navigation) (candidate, 2026-11-29)
   - [Sources](./anime/Digimon.md#sources)
   - ➕[Digimon (species)](./anime/Digimon.md#digimon-species)
+- [Death Note](./anime/Death_Note.md#navigation)
+  - ❌[Episodes](./anime/Death_Note.md#episodes)
+- [Fullmetal Alchemist](./anime/Fullmetal_Alchemist.md#navigation)
+  - ❌[Episodes](./anime/Fullmetal_Alchemist.md#episodes)
+- [Fairy Tail](./anime/Fairy_Tail.md#navigation)
+  - ❌[Episodes](./anime/Fairy_Tail.md#episodes)
+- [Inuyasha](./anime/Inuyasha.md#navigation)
+  - ❌[Episodes](./anime/Inuyasha.md#episodes)
+- [Jujutsu Kaisen](./anime/Jujutsu_Kaisen.md#navigation)
+  - ❌[Episodes](./anime/Jujutsu_Kaisen.md#episodes)
 
 #### Candidates
 

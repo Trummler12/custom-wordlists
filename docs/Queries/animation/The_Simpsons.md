@@ -41,6 +41,9 @@ SELECT DISTINCT ?item WHERE {
   FILTER NOT EXISTS { ?item wdt:P31 wd:Q5516775 }
 }
 ```
+**First appearance (2026-12-01, `_scripts/simpsons-char-debuts.mjs`):** the Simpsons Wiki's infobox field `appearance` (labelled "First appearance" in Template:Character), matched to the episode's item. P4584 sourced to the episode itself: `2026-12-01_simpsons-character-debuts.txt`, 146 lines.
+- Only characters tied to the show or described as from it. For guests (Kool-Aid Man, Family Guy's cast) the field gives their first Simpsons appearance, not their debut.
+- Left: 35 without the field (families, brands, places), and 8 whose episode or short has no item (the *Curse of the Flying Hellfish* film-within, *Bart's Dog Gets an F* …).
 
 ## ➕Locations
 

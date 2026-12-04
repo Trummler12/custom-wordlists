@@ -125,6 +125,7 @@ Each topic has its own; the category node may inherit it (Trummler: yes for this
 ### Labels
 
 - zh-Hant from the Hong Kong Space Museum and Taipei Astronomical Museum (`2026-11-25_constellations-zh-hant.txt`); the Chinese asterisms' zh-Hant from the Hong Kong Space Museum's glossary (`2026-11-25_chinese-asterisms-zh-hant.txt`).
+- pl and hu as the bare name (*Ryby*, *Lew*; *Halak*, *Oroszlán*), the standard form in zpe.gov.pl's and the ELTE Gothard Observatory's lists; the form with the class word (*Gwiazdozbiór Ryb*, *Sárkány csillagkép*) stays as alias (`2026-11-27_constellations-pl-hu-labels.txt`, 73 pl and 75 hu labels, imported).
 - Tagalog: 73 of 88 have no tl label and no source: they stay out of tl, as elsewhere.
 - `mul`: the checked fallback of the general rules above (replacing the topic's earlier "no fallback", 2026-11-24).
 
