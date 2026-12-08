@@ -18,8 +18,8 @@
     "Areas: Bird (2003), An updated digital model of plate boundaries — via https://de.wikipedia.org/wiki/Liste_der_tektonischen_Platten",
     "Names: Wikidata labels of the plate articles and of https://www.wikidata.org/wiki/Q215680 — see scripts/geography/dump-plate-data.mjs"
   ],
-  "lastUpdated": "2026-12-01",
-  "lastChecked": "2026-12-01",
+  "lastUpdated": "2026-12-08",
+  "lastChecked": "2026-12-08",
   "defaultNames": "both",
   "omitted": [
     {
@@ -126,8 +126,8 @@
       {"en":"Sangihe Plate","ja":"サンギヘ・プレート","bg":"Плоча Сангихе","?":["de","es","fr","it","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Pelso Plate","zh-Hans":"佩索板塊","bg":"Плоча Пелсо","hu":"Pelso-blokk","mk":"Пелсовска Плоча","?":["de","es","fr","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","cs","da","et","fi","el","he","lv","no","ro","sr","sk","sv","tl"]},
       {"en":"Tisza Plate","zh-Hans":"蒂薩板塊","zh-Hant":"蒂薩板塊","pl":"Płyta Tisza","bg":"Плоча Тиса","hu":"Tisza mikrokontinens","lv":"Tisas plātne","mk":"Тиса плоча","?":["de","es","fr","it","ja","ko","pt","ru","tr","nl","cs","da","et","fi","el","he","no","ro","sr","sk","sv","tl"]},
-      {"en":"Coiba Plate","?":["de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
-      {"en":"Malpelo Plate","zh-Hans":"馬爾佩洛板塊","?":["de","es","fr","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Coiba Plate","es":"Placa de Coiba","?":["de","fr","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Malpelo Plate","es":"Placa de Malpelo","zh-Hans":"馬爾佩洛板塊","?":["de","fr","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Greenland Plate","es":"Placa de Groenlandia","fr":"Plaque du Groenland","it":"Placca della Groenlandia","ja":"グリーンランドプレート","zh-Hans":"格陵蘭板塊","pt":"Placa da Gronelândia","pl":"Tarcza grenlandzka","bg":"Гренландска плоча","sv":"Grönländska plattan","?":["de","ko","zh-Hant","ru","tr","nl","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","tl"]},
       {"en":"Queen Elizabeth Islands Subplate","?":["de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Explorer Plate","de":"Explorer-Platte","es":"Placa del Explorador","fr":"Plaque Explorer","it":"Placca Explorer","ja":"エクスプローラープレート","zh-Hans":"探险家板块","ru":"Плита Исследователя","pl":"Płyta Explorer","bg":"Плоча Експлорер","mk":"Истражувачка Плоча","?":["ko","zh-Hant","pt","tr","nl","cs","da","et","fi","el","he","hu","lv","no","ro","sr","sk","sv","tl"]},

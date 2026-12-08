@@ -177,7 +177,7 @@
     {"qid":"Q690676","name":"Canoe polo","num":34,"miss":["bg","et","el","lv","mk","ro","sr","tl"]},
     {"qid":"Q11020","name":"Pool","num":33,"miss":["bg","et","hu","lv","ro","sk","tl"],"t":{"zh-Hant":"花式撞球"},"d":{"pl":"Pool (bilard)","no":"pool (biljard)","sr":"Пул (билијар)"}},
     {"qid":"Q738622","name":"Dancesport","num":33,"miss":["el","hu","mk","tl"]},
-    {"qid":"Q19578052","name":"Teqball","num":32,"miss":["mk","sr"],"t":{"zh-Hant":"台克球","tr":"Teqball"},"m":["nl","da","et","lv","sk","tl"],"mul":"teqball"},
+    {"qid":"Q19578052","name":"Teqball","num":32,"miss":["mk","sr"],"o":["tr"],"t":{"zh-Hant":"台克球"},"m":["nl","da","et","lv","sk","tl"],"mul":"teqball"},
     {"qid":"Q936515","name":"Kurash","num":31,"miss":["pl","et","fi","hu","lv","mk","ro","sk","sv","tl"]},
     {"qid":"Q1443621","name":"Artistic roller skating","num":23,"miss":["et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],"t":{"zh-Hant":"花样轮滑"}},
     {"qid":"Q1031445","name":"Cross-country cycling","num":22,"miss":["it","ko","bg","et","fi","he","hu","lv","mk","ro","sr","sk","sv","tl"]},

@@ -15,8 +15,8 @@
     "Names & variants: Wikidata labels, official names (P1448) and short names (P1813) — https://www.wikidata.org/wiki/Q34770 (see scripts/geography/dump-language-data.mjs)",
     "Speakers & type: Wikidata number of speakers (P1098) and instance/subclass of the modern-language family (P31/P279*) — https://www.wikidata.org/wiki/Q34770 (see scripts/geography/dump-language-data.mjs)"
   ],
-  "lastUpdated": "2026-12-01",
-  "lastChecked": "2026-12-01",
+  "lastUpdated": "2026-12-08",
+  "lastChecked": "2026-12-08",
   "defaultNames": "pref",
   "omitted": [
     {
@@ -454,7 +454,7 @@
       {"en":"Bouyei","es":"Idioma buyei","fr":"bouyei","ja":"プイ語","ko":"부이어","zh-Hans":"布依语","pt":"Língua bouyei","ru":"буи","tr":"Buyei dili","pl":"Język buyei","et":"bui keel","no":"Buyei","?":["it","zh-Hant","nl","bg","cs","da","fi","el","he","hu","lv","mk","ro","sr","sk","sv","tl"]},
       {"en":"Cameroon Pidgin","de":"Kamtok","es":"Camerunés criollo","fr":"pidgin camerounais","ja":"カメルーン・ピジン","zh-Hans":"喀麥隆皮欽語","zh-Hant":"喀麥隆皮欽語","ru":"камерунский пиджин","tr":"Kamerun İngilizcesi","pl":"Język kamtok","nl":"Kameroens-Pidgin","et":"Kameruni pidžinkeel","?":["it","ko","pt","bg","cs","da","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Dogri","es":"dogri","fr":"dogri","it":"dogri","ja":"ドーグリー語","ko":"도그리어","zh-Hans":"多格拉语","zh-Hant":"多格拉語","pt":"língua dogri","ru":"догри","pl":"język dogri","bg":"Догри","cs":"dógrí","fi":"dogri","el":"Ντόγκρι","he":"דוגרית","lv":"dogru valoda","mk":"догрански јазик","no":"dogri","sr":"догри језик","tl":"Wikang Dogri","?":["da","et","hu","ro","sk","sv"]},
-      {"en":"Esperanto","es":"esperanto","fr":"espéranto","it":"esperanto","ja":"エスペラント","ko":"에스페란토","zh-Hans":"世界语","zh-Hant":"世界語","pt":"esperanto","ru":"эсперанто","pl":"esperanto","bg":"Есперанто","cs":"esperanto","da":"esperanto","et":"esperanto","fi":"esperanto","el":"Εσπεράντο","he":"אספרנטו","hu":"eszperantó","lv":"esperanto","mk":"есперанто","no":"esperanto","ro":"esperanto","sr":"есперанто","sk":"esperanto","sv":"esperanto","?":["tr"]},
+      {"en":"Esperanto","es":"esperanto","fr":"espéranto","it":"esperanto","ja":"エスペラント","ko":"에스페란토","zh-Hans":"世界语","zh-Hant":"世界語","pt":"esperanto","ru":"эсперанто","tr":"esperanto","pl":"esperanto","bg":"Есперанто","cs":"esperanto","da":"esperanto","et":"esperanto","fi":"esperanto","el":"Εσπεράντο","he":"אספרנטו","hu":"eszperantó","lv":"esperanto","mk":"есперанто","no":"esperanto","ro":"esperanto","sr":"есперанто","sk":"esperanto","sv":"esperanto"},
       {"en":"Gamo-Gofa-Dawro","de":"Gamo","es":"gamo-gofa-dawro","fr":"gamo-gofa-dawro","ja":"ガモ・ゴファ・ダウロ語","zh-Hans":"加莫-戈法-道羅語","ru":"Гамо-гофа-дауро","tl":"Wikang Gamo-Gofa-Dawro","?":["it","ko","zh-Hant","pt","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv"]},
       {"en":"K’iche’","de":"Quiché-Sprache","es":"Idioma quiché","fr":"quiché","it":"lingua k'iche'","ja":"キチェ語","ko":"키체어","zh-Hans":"基切語","zh-Hant":"基切語","pt":"Língua quiché","ru":"киче","tr":"Kiçece","pl":"Język kicze","nl":"K'iche'","cs":"Kʼicheʼ (jazyk)","et":"kitše keel","fi":"k'iche'","he":"קאיצ'ה","mk":"кички јазик","no":"Quiché","ro":"Limba quiché","sv":"quiché","tl":"Wikang K'iche'","?":["bg","da","el","hu","lv","sr","sk"]},
       {"en":"Kurukh","fr":"kurukh","it":"kurukh","ja":"クルク語","ko":"쿠루흐어","zh-Hans":"库鲁克语","zh-Hant":"庫魯克語","pt":"Língua kurux","ru":"курух","pl":"Język kurukh","nl":"Kurux","cs":"kuruchština","fi":"kurukhi","el":"Γλώσσα Κούρουχ","he":"קורוך","sk":"kurukhčina","sv":"kurux","tl":"Wikang Kurukh","?":["es","bg","da","et","hu","lv","mk","no","ro","sr"]},
@@ -1570,7 +1570,7 @@
       {"en":"Balaesang","fr":"balaesang","it":"balaesang","ru":"балэсангский язык","fi":"balaesang","tl":"Wikang Balaesang","?":["ja","ko","zh-Hans","zh-Hant","bg","el","he","lv","mk","sr"]},
       {"en":"Kairiru","fr":"kairiru","zh-Hans":"卡瑞鲁语","zh-Hant":"卡瑞魯語","pt":"Língua kairiru","fi":"kairiru","he":"קאירירו","mk":"Каирируански јазик","?":["de","es","it","ja","ko","ru","pl","bg","cs","da","et","el","hu","lv","no","ro","sr","sk","sv","tl"]},
       {"en":"Dakota","fr":"dakota","it":"lingua dakota","ja":"ダコタ語","zh-Hans":"达科他语","ru":"дакота","et":"dakota keel","fi":"dakota","he":"דקוטה","?":["ko","zh-Hant","pt","pl","bg","cs","da","el","hu","lv","mk","no","ro","sr","sk","tl"]},
-      {"en":"Toki Pona","fr":"toki pona","ja":"トキポナ","ko":"도기 보나","zh-Hans":"道本语","zh-Hant":"道本語","ru":"токи пона","bg":"токи пона","cs":"toki pona","da":"Tokipona","el":"Τόκι Πόνα","he":"טוקי פונה","lv":"tokipona","sr":"токипона","sk":"Toki pona","?":["es","pt","pl","et","fi","hu","mk","no","sv"]},
+      {"en":"Toki Pona","es":"toki pona","fr":"toki pona","ja":"トキポナ","ko":"도기 보나","zh-Hans":"道本语","zh-Hant":"道本語","pt":"toki pona","ru":"токи пона","pl":"toki pona","bg":"токи пона","cs":"toki pona","da":"Tokipona","et":"toki pona","fi":"toki pona","el":"Τόκι Πόνα","he":"טוקי פונה","lv":"tokipona","no":"toki pona","sr":"токипона","sk":"Toki pona","sv":"toki pona","?":["hu","mk"]},
       {"en":"Abellen","pt":"Língua abellen","ru":"абенлен","et":"Abelleni keel","tl":"Wikang Abellen","?":["de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pl","nl","bg","cs","da","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv"]},
       {"en":"Abun","es":"Idioma abun","fr":"abun","ru":"Абун","tr":"Abun dili","pl":"Język abun","?":["de","it","ja","ko","zh-Hans","zh-Hant","pt","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Adang","fr":"adang","it":"adang","et":"adangi keel","fi":"adang","?":["ja","ko","zh-Hans","zh-Hant","ru","bg","el","he","lv","mk","sr","tl"]},

@@ -7,6 +7,11 @@ describe("titleConfirms", () => {
     expect(titleConfirms("Caribou (Maine)", "Caribou")).toBe(true);
     expect(titleConfirms("Caribou, Maine", "Caribou")).toBe(true);
   });
+  it("ignores the case of the first letter only", () => {
+    expect(titleConfirms("Toki pona", "toki pona")).toBe(true);
+    expect(titleConfirms("Esperanto (język)", "esperanto")).toBe(true);
+    expect(titleConfirms("Toki Pona", "toki pona")).toBe(false);
+  });
   it("rejects a title that names the item otherwise, and a missing side", () => {
     expect(titleConfirms("Carl von Linné", "Carl Linnaeus")).toBe(false);
     expect(titleConfirms("Oslo kommune", "Oslo")).toBe(false);

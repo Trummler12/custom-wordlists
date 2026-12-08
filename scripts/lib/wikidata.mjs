@@ -165,7 +165,10 @@ export const mulOf = (item) => item?.names?.mul?.find((t) => t.pref)?.name;
  *  are safe because what is left must still equal `mul`. */
 export function titleConfirms(title, mul) {
   if (!title || !mul) return false;
-  return title === mul || title.replace(/\s*\([^()]*\)$/, "") === mul || title.split(",")[0].trim() === mul;
+  // Wikipedia capitalizes every title's first letter, Wikidata labels follow the language (toki pona)
+  const fold = (s) => { const [first = "", ...rest] = s; return first.toLocaleLowerCase() + rest.join(""); };
+  const m = fold(mul);
+  return [title, title.replace(/\s*\([^()]*\)$/, ""), title.split(",")[0].trim()].some((t) => fold(t) === m);
 }
 
 /** An item's names with the checked `mul` fallback in: for every Latin-script content
