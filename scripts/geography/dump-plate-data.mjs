@@ -34,7 +34,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { NAME_LANGS, LANG_SRC, WD_TAGS, articleTitles } from "../lib/wikidata.mjs";
+import { NAME_LANGS, LANG_SRC, WD_TAGS, addTitleExtras, articleTitles } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const OUT = join(ROOT, "data-raw", "geography");
@@ -282,6 +282,7 @@ const itemObj = ({ names, titles } = { names: {} }, area) => {
 /** A single JSON per dump, `{ <Q-id>: { name, area?, names } }` — keyed by Wikidata Q-id
  *  like the country and language dumps, not a column per language. */
 async function writeNames(path, obj) {
+  await addTitleExtras(obj);
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, JSON.stringify(obj, null, 2) + "\n", "utf8");
 }

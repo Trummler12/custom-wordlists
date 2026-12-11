@@ -401,6 +401,11 @@
       "sk": "Atletika",
       "sv": "Friidrott",
       "tl": "Atletiks"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "田徑"
+      ]
     }
   },
   "Q718": {
@@ -767,6 +772,14 @@
       "sk": "Šach (hra)",
       "sv": "Schack",
       "tl": "Ahedres"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "国际象棋"
+      ],
+      "zh-Hant": [
+        "西洋棋"
+      ]
     }
   },
   "Q847": {
@@ -1188,6 +1201,11 @@
       "sk": "Tenis",
       "sv": "Tennis",
       "tl": "Tennis"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "網球"
+      ]
     }
   },
   "Q1455": {
@@ -2882,6 +2900,11 @@
       "ro": "Ciclism rutier",
       "sr": "Друмски бициклизам",
       "sv": "Landsvägscykling"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "公路自行車賽"
+      ]
     }
   },
   "Q3930": {
@@ -3414,6 +3437,11 @@
       "sk": "Stolný tenis",
       "sv": "Bordtennis",
       "tl": "Pingpong"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "桌球"
+      ]
     }
   },
   "Q4543": {
@@ -3801,6 +3829,11 @@
       "ro": "Volei de plajă",
       "sr": "Одбојка на песку",
       "sv": "Beachvolleyboll"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "沙灘排球"
+      ]
     }
   },
   "Q5367": {
@@ -3893,6 +3926,12 @@
       "ko": [
         {
           "name": "모터스포츠",
+          "pref": true
+        }
+      ],
+      "zh-hans": [
+        {
+          "name": "动力运动",
           "pref": true
         }
       ],
@@ -4105,6 +4144,11 @@
       "ro": "Sport cu motor",
       "sr": "Мото-спорт",
       "sv": "Motorsport"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "动力运动"
+      ]
     }
   },
   "Q5369": {
@@ -4889,6 +4933,11 @@
       "sk": "Basketbal",
       "sv": "Basket",
       "tl": "Basketbol"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "籃球"
+      ]
     }
   },
   "Q5375": {
@@ -5489,6 +5538,11 @@
       "sk": "Golf",
       "sv": "Golf",
       "tl": "Golf"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "高尔夫球"
+      ]
     }
   },
   "Q5378": {
@@ -5821,6 +5875,14 @@
       "sk": "Ragby (skupina hier)",
       "sv": "Rugby",
       "tl": "Rugbi"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "橄榄球类运动"
+      ],
+      "zh-Hant": [
+        "欖球類運動"
+      ]
     }
   },
   "Q5849": {
@@ -6272,6 +6334,14 @@
       "sr": "Рагби јунион",
       "sk": "Ragby (Rugby Union)",
       "sv": "Rugby union"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "橄榄球"
+      ],
+      "zh-Hant": [
+        "欖球"
+      ]
     }
   },
   "Q7291": {
@@ -8340,7 +8410,11 @@
       "lv": "Aeroinženierija",
       "ro": "Aeronautică",
       "tl": "Eronautika"
-    }
+    },
+    "redirects": [
+      "de",
+      "nl"
+    ]
   },
   "Q10980": {
     "name": "triathlon",
@@ -8671,6 +8745,11 @@
       "sr": "Триатлон",
       "sk": "Triatlon",
       "sv": "Triathlon"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "三項全能"
+      ]
     }
   },
   "Q11015": {
@@ -8963,6 +9042,13 @@
       "sr": "Снукер",
       "sk": "Snooker",
       "sv": "Snooker"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "司諾克",
+        "士碌架",
+        "斯諾克"
+      ]
     }
   },
   "Q11020": {
@@ -9173,6 +9259,14 @@
       "mk": "Пул (билјард)",
       "no": "Pool (biljard)",
       "sr": "Пул (билијар)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "花式台球"
+      ],
+      "zh-Hant": [
+        "花式桌球"
+      ]
     }
   },
   "Q11413": {
@@ -9614,6 +9708,11 @@
       "sk": "Go",
       "sv": "Go (brädspel)",
       "tl": "Go (laro)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "圍棋"
+      ]
     }
   },
   "Q11419": {
@@ -10684,6 +10783,12 @@
       "sk": "Športový šerm",
       "sv": "Fäktsport",
       "tl": "Eskrima"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "劍擊",
+        "擊劍"
+      ]
     }
   },
   "Q22857": {
@@ -10949,7 +11054,11 @@
       "ro": "Escaladă",
       "sr": "Пењање",
       "sv": "Klättring"
-    }
+    },
+    "redirects": [
+      "ru",
+      "cs"
+    ]
   },
   "Q29358": {
     "name": "orienteering",
@@ -11291,8 +11400,12 @@
       ],
       "sk": [
         {
-          "name": "orientačný beh",
+          "name": "orientačné športy",
           "pref": true
+        },
+        {
+          "name": "orientačný beh",
+          "alias": true
         }
       ],
       "sv": [
@@ -11348,6 +11461,11 @@
       "sr": "Оријентиринг",
       "sk": "Orientačný beh",
       "sv": "Orientering"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "定向运动"
+      ]
     }
   },
   "Q31920": {
@@ -11795,6 +11913,11 @@
       "ro": "Înot sportiv",
       "sr": "Пливање (спорт)",
       "sv": "Tävlingssimning"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "竞技游泳"
+      ]
     }
   },
   "Q32112": {
@@ -12334,6 +12457,11 @@
       "sk": "Box (šport)",
       "sv": "Boxning",
       "tl": "Boksing"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "拳擊"
+      ]
     }
   },
   "Q32485": {
@@ -12670,6 +12798,11 @@
       "sr": "Модерни петобој",
       "sk": "Moderný päťboj",
       "sv": "Modern femkamp"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "现代五项"
+      ]
     }
   },
   "Q36389": {
@@ -12877,19 +13010,7 @@
           "alias": true
         },
         {
-          "name": "草剛格闘技",
-          "alias": true
-        },
-        {
           "name": "跆拳道",
-          "alias": true
-        },
-        {
-          "name": "手近藤",
-          "alias": true
-        },
-        {
-          "name": "テコンドー機構",
           "alias": true
         }
       ],
@@ -13977,6 +14098,14 @@
       "sk": "Horolezectvo",
       "sv": "Alpin klättring",
       "tl": "Pamumundok"
+    },
+    "redirects": [
+      "sv"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "登山運動"
+      ]
     }
   },
   "Q38108": {
@@ -14479,6 +14608,12 @@
       "sk": "Krasokorčuľovanie",
       "sv": "Konståkning",
       "tl": "Masining na paglalayag sa yelo"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "花式滑冰",
+        "花樣滑冰"
+      ]
     }
   },
   "Q40244": {
@@ -14914,6 +15049,11 @@
       "sr": "Маратон",
       "sk": "Maratón (beh)",
       "sv": "Maraton"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬拉松"
+      ]
     }
   },
   "Q40561": {
@@ -15323,6 +15463,11 @@
       "sr": "Сумо",
       "sk": "Sumo",
       "sv": "Sumo"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "相扑"
+      ]
     }
   },
   "Q41323": {
@@ -15834,6 +15979,11 @@
       "sk": "Americký futbal",
       "sv": "Amerikansk fotboll",
       "tl": "Amerikanong putbol"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "美式橄榄球"
+      ]
     }
   },
   "Q41466": {
@@ -17154,6 +17304,11 @@
       "sk": "Aikido",
       "sv": "Aikido",
       "tl": "Aikido"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "合气道"
+      ]
     }
   },
   "Q43450": {
@@ -17571,6 +17726,11 @@
       "sk": "Gymnastika",
       "sv": "Gymnastik",
       "tl": "Himnastika"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "體操"
+      ]
     }
   },
   "Q50776": {
@@ -18249,6 +18409,15 @@
       "sr": "Бициклизам",
       "sk": "Cyklistika",
       "sv": "Cykling"
+    },
+    "redirects": [
+      "nl",
+      "sv"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "騎車"
+      ]
     }
   },
   "Q57589": {
@@ -18433,6 +18602,11 @@
       "no": "Dragebåt",
       "sk": "Dračia loď",
       "sv": "Drakbåt"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "龙舟"
+      ]
     }
   },
   "Q61065": {
@@ -18799,6 +18973,14 @@
       "no": "Vannsport",
       "ro": "Sport nautic",
       "sv": "Vattensport"
+    },
+    "redirects": [
+      "en"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "水类运动"
+      ]
     }
   },
   "Q61465": {
@@ -19175,6 +19357,11 @@
       "sr": "Ритмичка гимнастика",
       "sk": "Moderná gymnastika",
       "sv": "Rytmisk gymnastik"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "藝術體操"
+      ]
     }
   },
   "Q74542": {
@@ -19335,6 +19522,11 @@
       "zh-Hant": "残疾人高山滑雪",
       "pt": "Esqui alpino paralímpico",
       "et": "Paramäesuusatamine"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "殘疾人高山滑雪"
+      ]
     }
   },
   "Q82232": {
@@ -19981,6 +20173,11 @@
       "sr": "Дизање тегова",
       "sk": "Vzpieranie",
       "sv": "Tyngdlyftning"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "舉重"
+      ]
     }
   },
   "Q102843": {
@@ -21795,6 +21992,11 @@
       "sr": "Мешовите борилачке вештине",
       "sk": "Zmiešané bojové umenia",
       "sv": "Mixed martial arts"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "綜合格鬥"
+      ]
     }
   },
   "Q120931": {
@@ -23712,7 +23914,7 @@
       ],
       "sr": [
         {
-          "name": "Frizbi",
+          "name": "Фризби",
           "pref": true
         },
         {
@@ -23773,6 +23975,11 @@
       "sr": "Frizbi",
       "sk": "Frisbee",
       "sv": "Frisbee"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "飞盘"
+      ]
     }
   },
   "Q133201": {
@@ -24039,7 +24246,7 @@
       ],
       "sr": [
         {
-          "name": "Skvoš",
+          "name": "Сквош",
           "pref": true
         },
         {
@@ -24094,7 +24301,7 @@
   },
   "Q134211": {
     "name": "polo",
-    "wikipedias": 79,
+    "wikipedias": 80,
     "lists": [
       "olympia/summer"
     ],
@@ -24416,6 +24623,11 @@
       "sr": "Поло",
       "sk": "Jazdecké pólo",
       "sv": "Hästpolo"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬球"
+      ]
     }
   },
   "Q136851": {
@@ -24694,6 +24906,11 @@
       "sr": "Карлинг",
       "sk": "Curling",
       "sv": "Curling"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "冰壶"
+      ]
     }
   },
   "Q148636": {
@@ -25482,6 +25699,11 @@
       "sr": "Веслање (спорт)",
       "sk": "Veslovanie",
       "sv": "Rodd"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "賽艇"
+      ]
     }
   },
   "Q159992": {
@@ -25992,6 +26214,11 @@
       "sk": "Surfing (šport)",
       "sv": "Surfing",
       "tl": "Pagsusurp"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "冲浪"
+      ]
     }
   },
   "Q163770": {
@@ -26873,6 +27100,11 @@
       "sk": "Džiu-džicu",
       "sv": "Jujutsu",
       "tl": "Jiujitsu"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "柔术"
+      ]
     }
   },
   "Q165704": {
@@ -27612,6 +27844,11 @@
       "sr": "Biatlon",
       "sk": "Biatlon",
       "sv": "Skidskytte"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "冬季两项"
+      ]
     }
   },
   "Q169737": {
@@ -28282,6 +28519,11 @@
       "sr": "Брејкденс",
       "sk": "Break dance",
       "sv": "Breakdance"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "霹靂舞"
+      ]
     }
   },
   "Q171038": {
@@ -28646,6 +28888,11 @@
       "sr": "Софтбол",
       "sk": "Softbal",
       "sv": "Softboll"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "垒球"
+      ]
     }
   },
   "Q171401": {
@@ -29099,6 +29346,11 @@
       "sr": "Футсал",
       "sk": "Futsal (FIFA)",
       "sv": "Futsal"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "室內五人制足球"
+      ]
     }
   },
   "Q172809": {
@@ -29426,7 +29678,7 @@
       ],
       "sr": [
         {
-          "name": "Kuglanje na deset čunjeva",
+          "name": "Куглање на десет чуњева",
           "pref": true
         }
       ],
@@ -29474,6 +29726,11 @@
       "sr": "Kuglanje na deset čunjeva",
       "sk": "Bowling",
       "sv": "Bowling"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "保龄球"
+      ]
     }
   },
   "Q177275": {
@@ -29899,6 +30156,11 @@
       "sk": "Boby",
       "sv": "Bob (sport)",
       "tl": "Bobsley"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "雪車"
+      ]
     }
   },
   "Q178131": {
@@ -30338,6 +30600,11 @@
       "sr": "Сноубординг",
       "sk": "Snoubording",
       "sv": "Snowboard"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "单板滑雪"
+      ]
     }
   },
   "Q178678": {
@@ -31704,6 +31971,11 @@
       "sr": "Синхроно пливање",
       "sk": "Synchronizované plávanie",
       "sv": "Konstsim"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "花樣游泳"
+      ]
     }
   },
   "Q180935": {
@@ -32071,6 +32343,11 @@
       "sr": "Бацање кугле",
       "sk": "Vrh guľou",
       "sv": "Kulstötning"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "鉛球"
+      ]
     }
   },
   "Q183018": {
@@ -32381,7 +32658,7 @@
       ],
       "sr": [
         {
-          "name": "Bendi",
+          "name": "Бенди",
           "pref": true
         },
         {
@@ -32760,6 +33037,11 @@
       "sr": "Бацање кладива",
       "sk": "Hod kladivom",
       "sv": "Släggkastning"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "链球"
+      ]
     }
   },
   "Q185027": {
@@ -33126,6 +33408,11 @@
       "sr": "Скок мотком",
       "sk": "Skok o žrdi",
       "sv": "Stavhopp"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "撐杆跳高"
+      ]
     }
   },
   "Q185851": {
@@ -33787,6 +34074,11 @@
       "ro": "Scheleton",
       "sr": "Скелетон",
       "sv": "Skeleton"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "鋼架雪車"
+      ]
     }
   },
   "Q186222": {
@@ -34579,6 +34871,11 @@
       "sr": "Троскок",
       "sk": "Trojskok",
       "sv": "Tresteg"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "三級跳遠"
+      ]
     }
   },
   "Q188818": {
@@ -35285,7 +35582,7 @@
       ],
       "sr": [
         {
-          "name": "ugovorni bridž",
+          "name": "уговорни бриџ",
           "pref": true
         }
       ],
@@ -35339,6 +35636,11 @@
       "sr": "Bridž",
       "sk": "Bridž",
       "sv": "Bridge"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "桥牌"
+      ]
     }
   },
   "Q189472": {
@@ -36704,7 +37006,10 @@
       "sr": "Брзо клизање",
       "sk": "Rýchlokorčuľovanie",
       "sv": "Skridskolöpning"
-    }
+    },
+    "redirects": [
+      "nl"
+    ]
   },
   "Q192937": {
     "name": "korfball",
@@ -37440,6 +37745,11 @@
       "ro": "Parașutism",
       "sr": "Падобранство",
       "sk": "Parašutizmus"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "跳傘"
+      ]
     }
   },
   "Q193387": {
@@ -38467,6 +38777,11 @@
       "sr": "Нордијска комбинација",
       "sk": "Severská kombinácia",
       "sv": "Nordisk kombination"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "北欧混合式滑雪"
+      ]
     }
   },
   "Q204632": {
@@ -38820,6 +39135,11 @@
       "sr": "Ирски фудбал",
       "sk": "Írske ragby",
       "sv": "Gaelisk fotboll"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "盖尔式足球"
+      ]
     }
   },
   "Q204686": {
@@ -39200,11 +39520,16 @@
       "ro": "Sport de iarnă",
       "sr": "Зимски спортови",
       "sv": "Vintersport"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "冬季运动"
+      ]
     }
   },
   "Q206763": {
     "name": "floorball",
-    "wikipedias": 44,
+    "wikipedias": 45,
     "lists": [
       "world-games"
     ],
@@ -39594,6 +39919,11 @@
       "sr": "Флорбол",
       "sk": "Florbal",
       "sv": "Innebandy"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "軟式曲棍球"
+      ]
     }
   },
   "Q206989": {
@@ -40064,6 +40394,11 @@
       "sr": "Стрељаштво",
       "sk": "Športová streľba",
       "sv": "Sportskytte"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "射击运动"
+      ]
     }
   },
   "Q210550": {
@@ -40354,6 +40689,11 @@
       "no": "3x3-basketball",
       "sr": "3x3",
       "sv": "3x3"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "3x3篮球"
+      ]
     }
   },
   "Q212434": {
@@ -40633,8 +40973,16 @@
       ],
       "lv": [
         {
-          "name": "olimpiskie sporta veidi",
+          "name": "olimpiskais sporta veids",
           "pref": true
+        },
+        {
+          "name": "olimpiskie sporta veidi",
+          "alias": true
+        },
+        {
+          "name": "olimpiskais sports",
+          "alias": true
         }
       ],
       "mk": [
@@ -40728,6 +41076,11 @@
       "sr": "Olimpijski sportovi",
       "sv": "Olympiska sporter",
       "tl": "Mga palakasang Olimpiko"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "奧林匹克運動會比賽項目"
+      ]
     }
   },
   "Q212845": {
@@ -41328,7 +41681,7 @@
   },
   "Q213796": {
     "name": "powerlifting",
-    "wikipedias": 49,
+    "wikipedias": 50,
     "lists": [
       "commonwealth-games",
       "paralympics/summer",
@@ -41944,7 +42297,10 @@
       "lv": "Smaiļošana un kanoe airēšana",
       "ro": "Caiac-Canoe",
       "sr": "Кајак и кану"
-    }
+    },
+    "redirects": [
+      "en"
+    ]
   },
   "Q215184": {
     "name": "BMX",
@@ -42611,6 +42967,11 @@
       "ro": "Schi nordic",
       "sr": "Нордијско скијање",
       "sv": "Nordisk skidsport"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "北欧式滑雪"
+      ]
     }
   },
   "Q221635": {
@@ -42963,11 +43324,16 @@
       "no": "Banesykling",
       "sr": "Велодромски бициклизам",
       "sv": "Bancykling"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "場地自行車賽"
+      ]
     }
   },
   "Q231200": {
     "name": "netball",
-    "wikipedias": 59,
+    "wikipedias": 60,
     "lists": [
       "commonwealth-games",
       "world-games"
@@ -43254,6 +43620,11 @@
       "sr": "Нетбол",
       "sk": "Netball",
       "sv": "Netball"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "篮网球"
+      ]
     }
   },
   "Q244700": {
@@ -43551,6 +43922,11 @@
       "sr": "Алтимет фризби",
       "sk": "Ultimate frisbee",
       "sv": "Ultimate"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "极限飞盘"
+      ]
     }
   },
   "Q270102": {
@@ -43981,6 +44357,14 @@
       "sr": "Рагби 7",
       "sv": "Sjumannarugby",
       "tl": "Rugby sevens"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "七人制橄榄球"
+      ],
+      "zh-Hant": [
+        "七人制欖球"
+      ]
     }
   },
   "Q271277": {
@@ -44280,6 +44664,11 @@
       "no": "Savate",
       "sr": "Савате",
       "sv": "Savate"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "法国踢腿术"
+      ]
     }
   },
   "Q273285": {
@@ -44650,6 +45039,11 @@
       "sr": "Санкање",
       "sv": "Rodel",
       "tl": "Luge"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "雪橇运动"
+      ]
     }
   },
   "Q283534": {
@@ -45051,11 +45445,16 @@
       "sr": "Спортски риболов",
       "sk": "Rekreačný rybolov",
       "sv": "Sportfiske"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "休閒捕魚"
+      ]
     }
   },
   "Q300920": {
     "name": "esports",
-    "wikipedias": 58,
+    "wikipedias": 59,
     "lists": [
       "asian-games/summer"
     ],
@@ -45669,6 +46068,11 @@
       "sr": "Е-спорт",
       "sk": "Elektronický šport",
       "sv": "E-sport"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "電子競技"
+      ]
     }
   },
   "Q326827": {
@@ -46047,6 +46451,11 @@
       "ro": "Gimnastică artistică",
       "sr": "Спортска гимнастика",
       "sv": "Artistisk gymnastik"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "競技體操"
+      ]
     }
   },
   "Q327742": {
@@ -46414,6 +46823,11 @@
       "ro": "Ștafetă",
       "sr": "Штафета (трка)",
       "sv": "Stafett"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "接力赛跑"
+      ]
     }
   },
   "Q328716": {
@@ -46504,6 +46918,12 @@
         {
           "name": "오토바이경주",
           "alias": true
+        }
+      ],
+      "zh-hans": [
+        {
+          "name": "摩托车运动",
+          "pref": true
         }
       ],
       "zh": [
@@ -46666,7 +47086,7 @@
       ],
       "sr": [
         {
-          "name": "Motociklistički sport",
+          "name": "Мотоциклистички спорт",
           "pref": true
         }
       ],
@@ -46701,6 +47121,11 @@
       "no": "Motorsykkelsport",
       "ro": "Motociclism",
       "sr": "Motociklistički sport"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "摩托车运动"
+      ]
     }
   },
   "Q338208": {
@@ -47182,7 +47607,7 @@
   },
   "Q392409": {
     "name": "freediving",
-    "wikipedias": 41,
+    "wikipedias": 42,
     "lists": [
       "world-games"
     ],
@@ -47548,6 +47973,11 @@
       "sk": "Nádychové potápanie",
       "sv": "Fridykning",
       "tl": "Malayang pagsisid"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "自由潜水"
+      ]
     }
   },
   "Q421790": {
@@ -47818,7 +48248,7 @@
   },
   "Q429006": {
     "name": "duathlon",
-    "wikipedias": 25,
+    "wikipedias": 26,
     "lists": [
       "world-games"
     ],
@@ -48268,6 +48698,12 @@
       "no": "Trampoline (turn)",
       "sr": "Трамбулина (спорт)",
       "sv": "Trampolin (sport)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "彈床體操",
+        "蹦床體操"
+      ]
     }
   },
   "Q472827": {
@@ -48849,6 +49285,11 @@
       "pl": "Piłka nożna siedmioosobowa (MPD)",
       "fi": "CP-jalkapallo",
       "sv": "7 A Side"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "7人制（腦癱）足球"
+      ]
     }
   },
   "Q483693": {
@@ -49487,7 +49928,7 @@
       ],
       "zh-hant": [
         {
-          "name": "Mountain Gear",
+          "name": "山地自行車運動",
           "pref": true
         },
         {
@@ -49706,6 +50147,11 @@
       "no": "Stisykling",
       "ro": "Mountain bike",
       "sr": "Брдски бициклизам"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "山地自行車運動"
+      ]
     }
   },
   "Q535116": {
@@ -49929,6 +50375,11 @@
       "no": "Strandhåndball",
       "sr": "Рукомет на песку",
       "sv": "Beachhandboll"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "沙滩手球"
+      ]
     }
   },
   "Q537769": {
@@ -50148,6 +50599,14 @@
       "no": "Hekkeløp",
       "sr": "Trčanje sa preprekama",
       "sv": "Häcklöpning"
+    },
+    "redirects": [
+      "sr"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "跨栏"
+      ]
     }
   },
   "Q589184": {
@@ -50394,6 +50853,18 @@
       "he": "ספורט פאראלימפי",
       "lv": "Paraolimpiskais sports",
       "ro": "Sporturi paralimpice"
+    },
+    "redirects": [
+      "ja"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "帕拉林匹克运动会比赛项目",
+        "残疾人奥林匹克运动会比赛项目"
+      ],
+      "zh-Hant": [
+        "殘疾人奧林匹克運動會比賽項目"
+      ]
     }
   },
   "Q597628": {
@@ -50682,6 +51153,12 @@
           "pref": true
         }
       ],
+      "zh-hans": [
+        {
+          "name": "竞速轮滑",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "競速輪滑",
@@ -50763,6 +51240,11 @@
       "nl": "Inline-skaten",
       "da": "Inline speed skating",
       "no": "Hurtigløp på inline-skøyter"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "竞速轮滑"
+      ]
     }
   },
   "Q624161": {
@@ -51532,6 +52014,12 @@
           "alias": true
         }
       ],
+      "lv": [
+        {
+          "name": "aviācijas sports",
+          "pref": true
+        }
+      ],
       "mk": [
         {
           "name": "воздухопловен спорт",
@@ -51583,6 +52071,11 @@
       "no": "Luftsport",
       "sr": "Спортско ваздухопловство",
       "sv": "Flygsport"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "空中运动"
+      ]
     }
   },
   "Q647559": {
@@ -51843,6 +52336,11 @@
       "sr": "Голбол",
       "sv": "Goalball",
       "tl": "Goalball"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "盲人門球"
+      ]
     }
   },
   "Q651295": {
@@ -51997,6 +52495,11 @@
       "fi": "Glíma",
       "no": "Glima",
       "sv": "Glima"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "格利瑪"
+      ]
     }
   },
   "Q659707": {
@@ -52220,6 +52723,12 @@
           "pref": true
         }
       ],
+      "zh-hans": [
+        {
+          "name": "轻艇水球",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "輕艇水球",
@@ -52337,6 +52846,11 @@
       "no": "Kanopolo",
       "sk": "Kanoe pólo",
       "sv": "Kanotpolo"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "轻艇水球"
+      ]
     }
   },
   "Q692853": {
@@ -52510,6 +53024,12 @@
       "ro": "Flag Football",
       "sr": "Флег фудбал",
       "sv": "Flaggfotboll"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "腰旗橄欖球",
+        "腰旗欖球"
+      ]
     }
   },
   "Q738622": {
@@ -52754,6 +53274,11 @@
       "ro": "Dans sportiv",
       "sk": "Tanečný šport",
       "sv": "Danssport"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "体育舞蹈"
+      ]
     }
   },
   "Q750080": {
@@ -52990,6 +53515,11 @@
       "no": "Speedway",
       "sk": "Plochá dráha",
       "sv": "Speedway"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "沙地摩托車"
+      ]
     }
   },
   "Q752021": {
@@ -53524,6 +54054,11 @@
       "hu": "Raketball",
       "no": "Racquetball",
       "sv": "Racquetball"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "短柄墙球"
+      ]
     }
   },
   "Q774176": {
@@ -53778,6 +54313,14 @@
       "lv": "Keirins",
       "no": "Keirin",
       "sr": "Кеирин"
+    },
+    "redirects": [
+      "no"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "竞轮赛"
+      ]
     }
   },
   "Q797108": {
@@ -54516,6 +55059,11 @@
       "no": "Idrett for funksjonshemmede",
       "ro": "Parasporturi",
       "sv": "Parasport"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "殘疾人體育"
+      ]
     }
   },
   "Q838089": {
@@ -54758,6 +55306,12 @@
       "zh-Hans": "業餘摔跤",
       "zh-Hant": "業餘摔跤",
       "he": "היאבקות (ספורט)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "业余摔跤",
+        "业馀摔跤"
+      ]
     }
   },
   "Q842284": {
@@ -55129,6 +55683,11 @@
       "lv": "Skeitbordings",
       "sr": "Скејтбординг",
       "sk": "Skejtbording"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "滑板運動"
+      ]
     }
   },
   "Q844443": {
@@ -55371,6 +55930,11 @@
       "no": "Rullestolrugby",
       "sr": "Рагби у колицима",
       "sv": "Rullstolsrugby"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "轮椅榄球"
+      ]
     }
   },
   "Q852989": {
@@ -55615,7 +56179,10 @@
       "no": "Buldring",
       "ro": "Bouldering",
       "sv": "Bouldering"
-    }
+    },
+    "redirects": [
+      "sv"
+    ]
   },
   "Q857999": {
     "name": "canne de combat",
@@ -56134,6 +56701,11 @@
       "no": "Diskgolf",
       "sr": "Диск голф",
       "sv": "Discgolf"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "飛盤高爾夫"
+      ]
     }
   },
   "Q877517": {
@@ -56506,6 +57078,14 @@
       "sr": "Игре са лоптом",
       "sk": "Loptová hra",
       "sv": "Bollsport"
+    },
+    "redirects": [
+      "en"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "球类运动"
+      ]
     }
   },
   "Q884250": {
@@ -56994,6 +57574,11 @@
       "hu": "Golyósport",
       "no": "Boule",
       "sr": "Боћање"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "地掷球"
+      ]
     }
   },
   "Q895471": {
@@ -57291,6 +57876,11 @@
       "he": "כדורת דשא",
       "no": "Bowls",
       "sv": "Bowls"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "草地滚球"
+      ]
     }
   },
   "Q902378": {
@@ -57512,6 +58102,12 @@
           "pref": true
         }
       ],
+      "lv": [
+        {
+          "name": "jāšanas sports",
+          "pref": true
+        }
+      ],
       "mk": [
         {
           "name": "коњички спорт",
@@ -57578,7 +58174,10 @@
       "sr": "Коњички спорт",
       "sk": "Jazdectvo (šport)",
       "sv": "Hästsport"
-    }
+    },
+    "redirects": [
+      "en"
+    ]
   },
   "Q917562": {
     "name": "carom billiards",
@@ -57908,6 +58507,11 @@
       "sr": "Карамбол",
       "sk": "Karambolový biliard",
       "sv": "Carambole (biljard)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "开仑"
+      ]
     }
   },
   "Q926191": {
@@ -58192,7 +58796,10 @@
       "sk": "Tance na ľade",
       "sv": "Isdans",
       "tl": "Pagsasayaw sa yelo"
-    }
+    },
+    "redirects": [
+      "no"
+    ]
   },
   "Q933235": {
     "name": "casting",
@@ -58343,7 +58950,7 @@
       "en": "Casting (fishing)",
       "fr": "Casting (pêche)",
       "ja": "キャスティング (スポーツ)",
-      "ko": "캐스팅 (스포츠)",
+      "ko": "캐스팅 (어로)",
       "zh-Hans": "抛竿",
       "zh-Hant": "抛竿",
       "tr": "Olta atma",
@@ -58351,11 +58958,16 @@
       "fi": "Casting",
       "no": "Casting (sport)",
       "sv": "Casting"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "拋竿"
+      ]
     }
   },
   "Q936515": {
     "name": "Kurash",
-    "wikipedias": 31,
+    "wikipedias": 32,
     "lists": [
       "asian-games/summer"
     ],
@@ -58534,6 +59146,11 @@
       "da": "Kurash",
       "el": "Κουράς",
       "sr": "Куреш"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "克拉术"
+      ]
     }
   },
   "Q946171": {
@@ -59039,6 +59656,11 @@
       "no": "Paraishockey",
       "sk": "Parahokej",
       "sv": "Paraishockey"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "殘疾人冰球"
+      ]
     }
   },
   "Q1031445": {
@@ -59205,6 +59827,11 @@
       "cs": "Cross-country (cyklistika)",
       "da": "Cross country (cykelsport)",
       "no": "Rundbane"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "山地車越野賽"
+      ]
     }
   },
   "Q1049443": {
@@ -59471,11 +60098,16 @@
       "no": "Akrobatisk gymnastikk",
       "ro": "Gimnastica acrobatică",
       "sv": "Akrobatisk gymnastik"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "特技体操"
+      ]
     }
   },
   "Q1050588": {
     "name": "fistball",
-    "wikipedias": 32,
+    "wikipedias": 33,
     "lists": [
       "world-games"
     ],
@@ -59923,6 +60555,15 @@
       "cs": "Nine-ball",
       "no": "9-ball",
       "sv": "9-ball"
+    },
+    "redirects": [
+      "fr",
+      "it"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "9号球"
+      ]
     }
   },
   "Q1070325": {
@@ -60219,6 +60860,11 @@
       "fi": "Jääkolkka",
       "no": "Isstock",
       "sv": "Isstock"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "冰上滑盘"
+      ]
     }
   },
   "Q1075998": {
@@ -60686,6 +61332,12 @@
           "pref": true
         }
       ],
+      "zh-hans": [
+        {
+          "name": "轮椅篮球",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "輪椅籃球",
@@ -60834,6 +61486,11 @@
       "no": "Rullestolbasketball",
       "sr": "Кошарка у колицима",
       "sv": "Rullstolsbasket"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "轮椅篮球"
+      ]
     }
   },
   "Q1129021": {
@@ -61132,6 +61789,14 @@
       "ro": "Slalom super uriaș",
       "sr": "Супервелеслалом",
       "sv": "Super-G"
+    },
+    "redirects": [
+      "fr"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "超級大迴轉"
+      ]
     }
   },
   "Q1143202": {
@@ -61629,6 +62294,11 @@
       "zh-Hant": "门球",
       "pt": "Gateball",
       "tr": "Gateball"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "門球"
+      ]
     }
   },
   "Q1150656": {
@@ -61831,6 +62501,11 @@
       "fi": "Pyörätuolicurling",
       "no": "Rullestolcurling",
       "sv": "Rullstolscurling"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "輪椅冰壺"
+      ]
     }
   },
   "Q1153025": {
@@ -62041,6 +62716,11 @@
       "he": "טניס נכים",
       "sr": "Тенис у колицима",
       "sv": "Rullstolstennis"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "轮椅网球"
+      ]
     }
   },
   "Q1154336": {
@@ -62300,7 +62980,11 @@
       "lv": "Klinšu kāpšana",
       "no": "Fjellklatring",
       "sv": "Klippklättring"
-    }
+    },
+    "redirects": [
+      "de",
+      "sv"
+    ]
   },
   "Q1156722": {
     "name": "aerobic gymnastics",
@@ -62536,6 +63220,11 @@
       "he": "התעמלות אירובית",
       "ro": "Gimnastică aerobică",
       "sv": "Aerobisk gymnastik"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "有氧体操"
+      ]
     }
   },
   "Q1210038": {
@@ -62739,7 +63428,10 @@
       "da": "Power tumbling",
       "he": "פס אקרובטיקה",
       "sv": "Tumbling"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1295867": {
     "name": "pesäpallo",
@@ -62992,6 +63684,11 @@
       "no": "Boball",
       "sr": "Песепало",
       "sv": "Boboll"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "芬兰棒球"
+      ]
     }
   },
   "Q1358925": {
@@ -63096,7 +63793,7 @@
       ],
       "ru": [
         {
-          "name": "cоревнования на скорость",
+          "name": "соревнования на скорость",
           "pref": true
         },
         {
@@ -63797,6 +64494,16 @@
       "bg": "Фигурно пързаляне на ролкови кънки",
       "cs": "Kolečkové krasobruslení",
       "da": "Kunstrulleskøjtning"
+    },
+    "redirects": [
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "花式溜冰",
+        "花樣輪滑"
+      ]
     }
   },
   "Q1453712": {
@@ -63947,7 +64654,10 @@
       "ru": "Фристайл-слалом",
       "pl": "Freestyle slalom",
       "fi": "Freestyle slalom"
-    }
+    },
+    "redirects": [
+      "it"
+    ]
   },
   "Q1457676": {
     "name": "rackets",
@@ -64475,6 +65185,11 @@
       "nl": "Soft tennis",
       "da": "Soft tennis",
       "sv": "Soft tennis"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "軟式網球"
+      ]
     }
   },
   "Q1541373": {
@@ -64723,6 +65438,14 @@
       "sr": "Sportsko penjanje",
       "sk": "Lezenie (šport)",
       "sv": "Sportklättring"
+    },
+    "redirects": [
+      "sv"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "运动攀登"
+      ]
     }
   },
   "Q1545308": {
@@ -64920,7 +65643,10 @@
       "no": "Båtsport",
       "sr": "Мотонаутика",
       "sv": "Motorbåtsport"
-    }
+    },
+    "redirects": [
+      "en"
+    ]
   },
   "Q1575010": {
     "name": "Para rowing",
@@ -65341,6 +66067,11 @@
       "no": "Padel",
       "sr": "Падел",
       "sv": "Padel"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "配斗球"
+      ]
     }
   },
   "Q1631168": {
@@ -65611,6 +66342,11 @@
       "fi": "Pariluistelu",
       "sr": "Спортски парови",
       "sv": "Paråkning"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "双人滑"
+      ]
     }
   },
   "Q1707432": {
@@ -65863,6 +66599,15 @@
       "mk": "Ролери",
       "no": "Rulleskeiser",
       "sr": "Ролање"
+    },
+    "redirects": [
+      "tr",
+      "sr"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "輪滑"
+      ]
     }
   },
   "Q1728198": {
@@ -66248,6 +66993,11 @@
       "no": "Rulleskøytehockey",
       "sk": "Hokej na kolieskových korčuliach",
       "sv": "Rullskridskohockey"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "滑輪曲棍球"
+      ]
     }
   },
   "Q1757181": {
@@ -66483,6 +67233,11 @@
       "no": "Parafriidrett",
       "sr": "Пара атлетика",
       "sv": "Parafriidrott"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "帕拉田径"
+      ]
     }
   },
   "Q1899731": {
@@ -66675,6 +67430,12 @@
           "pref": true
         }
       ],
+      "zh-hans": [
+        {
+          "name": "狗拉雪橇比赛",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "狗拉雪橇比賽",
@@ -66812,6 +67573,11 @@
       "nl": "Sledehondensport",
       "fi": "Valjakkourheilu",
       "sv": "Draghundsport"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "狗拉雪橇比赛"
+      ]
     }
   },
   "Q2087929": {
@@ -67189,6 +67955,12 @@
       "he": "שחמט מהיר",
       "no": "Hurtigsjakk",
       "sv": "Snabbschack"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "快棋 (國際象棋)",
+        "快棋 (西洋棋)"
+      ]
     }
   },
   "Q2164355": {
@@ -67286,6 +68058,12 @@
       "et": [
         {
           "name": "Rulluisusport",
+          "pref": true
+        }
+      ],
+      "lv": [
+        {
+          "name": "skrituļošanas sports",
           "pref": true
         }
       ],
@@ -67768,6 +68546,11 @@
       "lv": "Riteņbraukšanas sports",
       "sk": "Športová cyklistika",
       "sv": "Cykelsport"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "自行車運動"
+      ]
     }
   },
   "Q2261949": {
@@ -67942,6 +68725,11 @@
       "nl": "Para-cycling",
       "da": "Para-cykelsport",
       "sv": "Paracykel"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "帕拉自由车"
+      ]
     }
   },
   "Q2413978": {
@@ -68105,6 +68893,11 @@
       "zh-Hant": "残疾人游泳",
       "pt": "Natação paralímpica",
       "ru": "Паралимпийское плавание"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "殘疾人游泳"
+      ]
     }
   },
   "Q2418434": {
@@ -68358,6 +69151,12 @@
           "pref": true
         }
       ],
+      "zh-hans": [
+        {
+          "name": "轮椅击剑",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "輪椅劍擊",
@@ -68458,6 +69257,14 @@
       "ro": "Scrimă în fotoliu rulant",
       "sr": "Мачевање у колицима",
       "sv": "Rullstolsfäktning"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "轮椅击剑"
+      ],
+      "zh-Hant": [
+        "輪椅劍擊"
+      ]
     }
   },
   "Q2506562": {
@@ -68596,6 +69403,11 @@
       "pt": "Paracanoagem",
       "sr": "Паракану",
       "sv": "Parakanot"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "帕拉轻艇"
+      ]
     }
   },
   "Q2533407": {
@@ -68909,6 +69721,11 @@
       "et": "Paralaskesuusatamine",
       "fi": "Para-ampumahiihto",
       "no": "Paraskiskyting"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "帕拉冬季两项"
+      ]
     }
   },
   "Q2735901": {
@@ -69183,6 +70000,11 @@
       "zh-Hans": "賽龍舟",
       "zh-Hant": "賽龍舟",
       "cs": "Dračí lodě"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "赛龙舟"
+      ]
     }
   },
   "Q3003786": {
@@ -69273,6 +70095,15 @@
       "fr": "Crosse au champ",
       "zh-Hans": "長曲棍球",
       "zh-Hant": "長曲棍球"
+    },
+    "redirects": [
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "长曲棍球"
+      ]
     }
   },
   "Q3085248": {
@@ -69441,6 +70272,12 @@
       "ro": "Para tenis de masă",
       "sr": "Парастони тенис",
       "sv": "Parabordtennis"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "殘疾人乒乓球",
+        "殘疾人桌球"
+      ]
     }
   },
   "Q3126275": {
@@ -69662,6 +70499,12 @@
           "alias": true
         }
       ],
+      "zh-hans": [
+        {
+          "name": "保龄球运动",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "保齡球運動",
@@ -69789,6 +70632,11 @@
       "el": "Μπόουλινγκ",
       "mk": "Куглање",
       "sr": "Куглање"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "保龄球运动"
+      ]
     }
   },
   "Q3257896": {
@@ -69933,6 +70781,11 @@
       "pl": "Karambol 3-bandowy",
       "nl": "Driebanden",
       "bg": "Триспонтов карамбол"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "三颗星"
+      ]
     }
   },
   "Q3285658": {
@@ -70142,6 +70995,11 @@
       "sr": "Боћање за особе са инвалидитетом",
       "sk": "Boccia",
       "sv": "Boccia"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "地板滚球"
+      ]
     }
   },
   "Q3341285": {
@@ -70473,6 +71331,14 @@
       "sk": "Biliard",
       "sv": "Biljard",
       "tl": "Bilyar"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "台球"
+      ],
+      "zh-Hant": [
+        "桌球"
+      ]
     }
   },
   "Q3363711": {
@@ -70555,6 +71421,12 @@
           "pref": true
         }
       ],
+      "zh-hans": [
+        {
+          "name": "帕拉铁人三项",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "帕拉鐵人三項",
@@ -70624,6 +71496,11 @@
       "fi": "Paratriathlon",
       "sr": "Паратриатлон",
       "sv": "Paratriathlon"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "帕拉铁人三项"
+      ]
     }
   },
   "Q3374913": {
@@ -70799,6 +71676,15 @@
       "zh-Hant": "滑輪曲棍球",
       "pl": "Hokej na rolkach",
       "nl": "Inlinehockey"
+    },
+    "redirects": [
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "滑轮曲棍球"
+      ]
     }
   },
   "Q3479346": {
@@ -71094,6 +71980,11 @@
       "sr": "Вушу",
       "sk": "Wu-šu",
       "sv": "Wushu"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "武術 (體育運動)"
+      ]
     }
   },
   "Q3590901": {
@@ -71435,6 +72326,11 @@
       "ro": "Slalom (schi)",
       "sr": "Слалом",
       "sv": "Slalom"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "迴轉"
+      ]
     }
   },
   "Q4179462": {
@@ -71607,6 +72503,15 @@
       "zh-Hans": "花式滑冰女子單人滑",
       "zh-Hant": "花式滑冰女子單人滑",
       "ru": "Женское одиночное фигурное катание"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "花式滑冰女子单人滑",
+        "花样滑冰女子单人滑"
+      ],
+      "zh-Hant": [
+        "花樣滑冰女子單人滑"
+      ]
     }
   },
   "Q4305887": {
@@ -72202,6 +73107,11 @@
       "fi": "Rannikkosoutu",
       "no": "Kystroing",
       "sv": "Kustrodd"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "海岸賽艇"
+      ]
     }
   },
   "Q5175704": {
@@ -72508,6 +73418,11 @@
       "zh-Hant": "直排輪",
       "ru": "Роллерблейдинг",
       "nl": "Skaten"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "直排轮"
+      ]
     }
   },
   "Q6566971": {
@@ -72561,6 +73476,12 @@
       "ja": [
         {
           "name": "鳩レース",
+          "pref": true
+        }
+      ],
+      "zh-hans": [
+        {
+          "name": "赛鸽",
           "pref": true
         }
       ],
@@ -72619,6 +73540,11 @@
       "nl": "Duivensport",
       "da": "Brevduesport",
       "he": "מרוץ יונים"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "赛鸽"
+      ]
     }
   },
   "Q7133630": {
@@ -72749,6 +73675,11 @@
       "cs": "Parajezdectví",
       "fi": "Vammaisratsastus",
       "sv": "Ridning (parasport)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "残疾人马术"
+      ]
     }
   },
   "Q7193351": {
@@ -72917,6 +73848,11 @@
       "zh-Hans": "殘疾人射箭",
       "zh-Hant": "殘疾人射箭",
       "ru": "Паралимпийская стрельба из лука"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "残疾人射箭"
+      ]
     }
   },
   "Q10751894": {
@@ -73437,6 +74373,29 @@
       "sr": "Спортско једрење",
       "sk": "Jachting",
       "sv": "Kappsegling"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "帆船运动"
+      ]
+    }
+  },
+  "Q15243549": {
+    "name": "men's 100 metre backstroke S10",
+    "wikipedias": 0,
+    "lists": [
+      "paralympics/summer"
+    ],
+    "editions": [
+      "2012-08-29 paralympics/summer"
+    ],
+    "names": {
+      "en": [
+        {
+          "name": "men's 100 metre backstroke S10",
+          "pref": true
+        }
+      ]
     }
   },
   "Q15621650": {
@@ -73621,6 +74580,12 @@
           "pref": true
         }
       ],
+      "zh-hans": [
+        {
+          "name": "马拉松游泳",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "馬拉松游泳",
@@ -73659,6 +74624,11 @@
       "zh-Hans": "馬拉松游泳",
       "zh-Hant": "馬拉松游泳",
       "he": "שחיית מרתון במים פתוחים"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "马拉松游泳"
+      ]
     }
   },
   "Q17165362": {
@@ -73967,6 +74937,11 @@
       "zh-Hant": "残疾人羽毛球",
       "sr": "Парабадминтон",
       "sv": "Parabadminton"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "殘疾人羽毛球"
+      ]
     }
   },
   "Q19578052": {
@@ -74380,7 +75355,11 @@
       "sr": "Vožnja kanuom",
       "sk": "Kanoistika",
       "sv": "Kanotsport"
-    }
+    },
+    "redirects": [
+      "en",
+      "fr"
+    ]
   },
   "Q22907956": {
     "name": "drone racing",
@@ -74511,6 +75490,11 @@
       "zh-Hant": "无人机竞速",
       "ru": "Гонки дронов",
       "cs": "Závody dronů"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "無人機競速"
+      ]
     }
   },
   "Q25377085": {
@@ -74696,6 +75680,15 @@
       "zh-Hans": "飞盘运动",
       "zh-Hant": "飞盘运动",
       "pt": "Desportos de disco"
+    },
+    "redirects": [
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "飛盤運動"
+      ]
     }
   },
   "Q51830906": {
@@ -74914,7 +75907,10 @@
     "titles": {
       "it": "Aquilonismo",
       "ja": "凧揚げ"
-    }
+    },
+    "redirects": [
+      "ja"
+    ]
   },
   "Q56345303": {
     "name": "Para snowboard",
@@ -75024,6 +76020,11 @@
       "zh-Hant": "残疾人单板滑雪",
       "ru": "Парасноуборд",
       "et": "Paralumelauasõit"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "殘疾人單板滑雪"
+      ]
     }
   },
   "Q76762378": {

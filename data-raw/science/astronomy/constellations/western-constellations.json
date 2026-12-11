@@ -677,6 +677,11 @@
       "sr": "Змај (сазвежђе)",
       "sk": "Drak (súhvezdie)",
       "sv": "Draken (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "天龍座"
+      ]
     }
   },
   "Q8679": {
@@ -967,6 +972,11 @@
       "sr": "Рибе (сазвежђе)",
       "sk": "Ryby (súhvezdie)",
       "sv": "Fiskarna (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "雙魚座"
+      ]
     }
   },
   "Q8832": {
@@ -1572,6 +1582,11 @@
       "sk": "Mečiar (súhvezdie)",
       "sv": "Svärdfisken",
       "tl": "Dorado (talampad)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "剑鱼座"
+      ]
     }
   },
   "Q8839": {
@@ -1890,6 +1905,11 @@
       "sk": "Veľryba (súhvezdie)",
       "sv": "Valfisken (stjärnbild)",
       "tl": "Cetus"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "鯨魚座"
+      ]
     }
   },
   "Q8842": {
@@ -2300,7 +2320,7 @@
       ],
       "zh-hant": [
         {
-          "name": "半人马座",
+          "name": "半人馬座",
           "pref": true
         }
       ],
@@ -2493,6 +2513,11 @@
       "sr": "Кентаур (сазвежђе)",
       "sk": "Centaurus (súhvezdie)",
       "sv": "Kentauren"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "半人馬座"
+      ]
     }
   },
   "Q8849": {
@@ -3020,6 +3045,11 @@
       "sr": "Лав (сазвежђе)",
       "sk": "Lev (súhvezdie)",
       "sv": "Lejonet (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "獅子座"
+      ]
     }
   },
   "Q8860": {
@@ -3322,6 +3352,11 @@
       "sk": "Orión (súhvezdie)",
       "sv": "Orion (stjärnbild)",
       "tl": "Orion (talampad)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "猎户座"
+      ]
     }
   },
   "Q8864": {
@@ -3631,12 +3666,17 @@
       "sr": "Пегаз (сазвежђе)",
       "sk": "Pegas (súhvezdie)",
       "sv": "Pegasus (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "飛馬座"
+      ]
     }
   },
   "Q8865": {
     "name": "Scorpius",
-    "sitelinks": 104,
-    "wikipedias": 102,
+    "sitelinks": 105,
+    "wikipedias": 103,
     "in": [
       "constellation",
       "zodiac"
@@ -3913,6 +3953,11 @@
       "sr": "Шкорпија (сазвежђе)",
       "sk": "Škorpión (súhvezdie)",
       "sv": "Skorpionen (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "天蠍座"
+      ]
     }
   },
   "Q8866": {
@@ -4231,6 +4276,11 @@
       "sr": "Стрелац (сазвежђе)",
       "sk": "Strelec (súhvezdie)",
       "sv": "Skytten (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "人馬座"
+      ]
     }
   },
   "Q8906": {
@@ -5084,6 +5134,11 @@
       "sr": "Пећ (сазвежђе)",
       "sk": "Pec (súhvezdie)",
       "sv": "Ugnen"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "天爐座"
+      ]
     }
   },
   "Q8918": {
@@ -5706,6 +5761,11 @@
       "sk": "Labuť (súhvezdie)",
       "sv": "Svanen (stjärnbild)",
       "tl": "Cygnus (konstelasyon)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "天鵝座"
+      ]
     }
   },
   "Q8923": {
@@ -6072,6 +6132,11 @@
       "sr": "Близанци (сазвежђе)",
       "sk": "Blíženci (súhvezdie)",
       "sv": "Tvillingarna (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "雙子座"
+      ]
     }
   },
   "Q9251": {
@@ -6681,6 +6746,11 @@
       "sr": "Олтар (сазвежђе)",
       "sk": "Oltár (súhvezdie)",
       "sv": "Altaret"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "天壇座"
+      ]
     }
   },
   "Q9256": {
@@ -7786,6 +7856,11 @@
       "sr": "Береникина коса (сазвежђе)",
       "sk": "Vlasy Bereniky",
       "sv": "Berenikes hår"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "后髮座"
+      ]
     }
   },
   "Q9286": {
@@ -9035,6 +9110,12 @@
           "pref": true
         }
       ],
+      "zh-hans": [
+        {
+          "name": "小狮座",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "小獅座",
@@ -9228,6 +9309,11 @@
       "sr": "Мали лав (сазвежђе)",
       "sk": "Malý lev",
       "sv": "Lilla lejonet"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "小獅座"
+      ]
     }
   },
   "Q10406": {
@@ -9872,6 +9958,11 @@
       "sr": "Јужна риба (сазвежђе)",
       "sk": "Južná ryba",
       "sv": "Södra fisken"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "南鱼座"
+      ]
     }
   },
   "Q10413": {
@@ -11011,6 +11102,11 @@
       "sr": "Голуб (сазвежђе)",
       "sk": "Holubica (súhvezdie)",
       "sv": "Duvan (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "天鴿座"
+      ]
     }
   },
   "Q10428": {
@@ -12103,6 +12199,11 @@
       "sr": "Мува (сазвежђе)",
       "sk": "Mucha (súhvezdie)",
       "sv": "Flugan (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "蒼蠅座"
+      ]
     }
   },
   "Q10437": {
@@ -12377,6 +12478,11 @@
       "sr": "Летећа риба (сазвежђе)",
       "sk": "Lietajúca ryba (súhvezdie)",
       "sv": "Flygfisken"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "飛魚座"
+      ]
     }
   },
   "Q10438": {
@@ -12646,6 +12752,11 @@
       "sr": "Ждребе (сазвежђе)",
       "sk": "Koník (súhvezdie)",
       "sv": "Lilla hästen"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "小馬座"
+      ]
     }
   },
   "Q10441": {
@@ -12924,6 +13035,11 @@
       "sr": "Феникс (сазвежђе)",
       "sk": "Fénix (súhvezdie)",
       "sv": "Fenix (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "鳳凰座"
+      ]
     }
   },
   "Q10443": {
@@ -13210,6 +13326,11 @@
       "sr": "Рис (сазвежђе)",
       "sk": "Rys (súhvezdie)",
       "sv": "Lodjuret"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "天貓座"
+      ]
     }
   },
   "Q10446": {
@@ -13923,7 +14044,7 @@
       ],
       "hu": [
         {
-          "name": "Indiai",
+          "name": "Hindu",
           "pref": true
         },
         {
@@ -14312,6 +14433,11 @@
       "sr": "Ловачки пси (сазвежђе)",
       "sk": "Poľovné psy (súhvezdie)",
       "sv": "Jakthundarna"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "獵犬座"
+      ]
     }
   },
   "Q10457": {
@@ -15778,6 +15904,11 @@
       "sr": "Компас (сазвежђе)",
       "sk": "Kompas (súhvezdie)",
       "sv": "Kompassen (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "羅盤座"
+      ]
     }
   },
   "Q10476": {
@@ -17287,6 +17418,11 @@
       "sr": "Сликар (сазвежђе)",
       "sk": "Maliar (súhvezdie)",
       "sv": "Målaren"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "繪架座"
+      ]
     }
   },
   "Q10488": {
@@ -17867,6 +18003,11 @@
       "sr": "Микроскоп (сазвежђе)",
       "sk": "Mikroskop (súhvezdie)",
       "sv": "Mikroskopet"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "顯微鏡座"
+      ]
     }
   },
   "Q10495": {
@@ -18028,6 +18169,11 @@
       "ro": "Cvadrantul (constelație)",
       "sk": "Nástenný kvadrant (súhvezdie)",
       "sv": "Murkvadranten"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "象限仪座"
+      ]
     }
   },
   "Q10498": {
@@ -18298,6 +18444,14 @@
       "sr": "Мрежица (сазвежђе)",
       "sk": "Sieť (súhvezdie)",
       "sv": "Rombiska nätet"
+    },
+    "redirects": [
+      "es"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "網罟座"
+      ]
     }
   },
   "Q10503": {
@@ -18560,6 +18714,11 @@
       "sr": "Октант (сазвежђе)",
       "sk": "Oktant (súhvezdie)",
       "sv": "Oktanten"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "南極座"
+      ]
     }
   },
   "Q10506": {
@@ -19102,6 +19261,11 @@
       "sr": "Шестар (сазвежђе)",
       "sk": "Kružidlo (súhvezdie)",
       "sv": "Cirkelpassaren"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "圓規座"
+      ]
     }
   },
   "Q10511": {
@@ -20212,6 +20376,11 @@
       "sr": "Гавран (сазвежђе)",
       "sk": "Havran (súhvezdie)",
       "sv": "Korpen (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "烏鴉座"
+      ]
     }
   },
   "Q10519": {
@@ -21068,6 +21237,11 @@
       "sr": "Секстант (сазвежђе)",
       "sk": "Sextant (súhvezdie)",
       "sv": "Sextanten"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "六分儀座"
+      ]
     }
   },
   "Q10529": {
@@ -22636,6 +22810,11 @@
       "sr": "Телескоп (сазвежђе)",
       "sk": "Ďalekohľad (súhvezdie)",
       "sv": "Kikaren"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "望遠鏡座"
+      ]
     }
   },
   "Q10563": {
@@ -22906,6 +23085,11 @@
       "sr": "Ждрал (сазвежђе)",
       "sk": "Žeriav (súhvezdie)",
       "sv": "Tranan (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "天鶴座"
+      ]
     }
   },
   "Q10565": {
@@ -23463,6 +23647,11 @@
       "sr": "Тукан (сазвежђе)",
       "sk": "Tukan (súhvezdie)",
       "sv": "Tukanen"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "杜鹃座"
+      ]
     }
   },
   "Q10570": {
@@ -24308,6 +24497,11 @@
       "sr": "Часовник (сазвежђе)",
       "sk": "Hodiny (súhvezdie)",
       "sv": "Pendeluret"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "時鐘座"
+      ]
     }
   },
   "Q10576": {
@@ -24608,6 +24802,11 @@
       "sr": "Водолија",
       "sk": "Vodnár (súhvezdie)",
       "sv": "Vattumannen (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "宝瓶座"
+      ]
     }
   },
   "Q10578": {
@@ -24875,6 +25074,11 @@
       "sr": "Хидра (сазвежђе)",
       "sk": "Hydra (súhvezdie)",
       "sv": "Vattenormen"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "長蛇座"
+      ]
     }
   },
   "Q10580": {
@@ -26016,6 +26220,11 @@
       "sr": "Орао (сазвежђе)",
       "sk": "Orol (súhvezdie)",
       "sv": "Örnen (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "天鹰座"
+      ]
     }
   },
   "Q579051": {
@@ -26160,6 +26369,11 @@
       "cs": "Souhvězdí Antinoa",
       "fi": "Antinous (tähdistö)",
       "sk": "Antinous (súhvezdie)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "安提諾座"
+      ]
     }
   },
   "Q819291": {
@@ -26467,6 +26681,11 @@
       "pl": "Gwiazdozbiór Sowy",
       "sk": "Sova (súhvezdie)",
       "sv": "Ugglan (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "貓頭鷹座"
+      ]
     }
   },
   "Q1614554": {
@@ -26618,6 +26837,11 @@
       "ru": "Большой и Малый Телескопы Гершеля (созвездия)",
       "pl": "Telescopium Herschelii",
       "sk": "Herschelov ďalekohľad"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "反射望遠鏡座"
+      ]
     }
   },
   "Q1636450": {
@@ -26764,6 +26988,11 @@
       "pl": "Rangifer (gwiazdozbiór)",
       "fi": "Poro (tähdistö)",
       "sk": "Sob (súhvezdie)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馴鹿座"
+      ]
     }
   },
   "Q1642433": {
@@ -26907,6 +27136,11 @@
       "fi": "Felis (tähtikuvio)",
       "sk": "Mačka (súhvezdie)",
       "sv": "Katten (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "貓座"
+      ]
     }
   },
   "Q1703606": {
@@ -26993,6 +27227,11 @@
       "zh-Hant": "约旦河座",
       "ru": "Река Иордан (созвездие)",
       "pl": "Jordanis"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "約旦河座"
+      ]
     }
   },
   "Q1733940": {
@@ -27114,6 +27353,11 @@
       "ru": "Дуб Карла (созвездие)",
       "pl": "Robur Carolinum",
       "sk": "Dub Karola II."
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "查爾斯橡樹座"
+      ]
     }
   },
   "Q1755736": {
@@ -27287,6 +27531,11 @@
       "cs": "Souhvězdí Poniatowského býka",
       "sk": "Býk Poniatowského",
       "sv": "Poniatowskis tjur"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "波尼亞托夫斯基的金牛座"
+      ]
     }
   },
   "Q1849014": {
@@ -27556,6 +27805,11 @@
       "pl": "Musca Borealis",
       "sk": "Severná mucha",
       "sv": "Musca Borealis"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "北蠅座"
+      ]
     }
   },
   "Q2313294": {
@@ -27677,6 +27931,11 @@
       "pl": "Machina Electrica",
       "fi": "Machina Electrica",
       "sk": "Elektrický stroj (súhvezdie)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "電氣機械座"
+      ]
     }
   },
   "Q2317731": {
@@ -27813,6 +28072,11 @@
       "fi": "Globus Aerostaticus",
       "sk": "Balón (súhvezdie)",
       "sv": "Luftballongen"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "輕氣球座"
+      ]
     }
   },
   "Q2321626": {
@@ -27947,6 +28211,11 @@
       "pl": "Cerberus (gwiazdozbiór)",
       "sk": "Cerberus (súhvezdie)",
       "sv": "Kerberos (stjärnbild)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "地狱犬座"
+      ]
     }
   },
   "Q2365334": {
@@ -28127,6 +28396,11 @@
       "zh-Hant": "正义王笏座",
       "ru": "Скипетр и Рука Правосудия",
       "sk": "Žezlo a Ruka Spravodlivosti"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "正義王笏座"
+      ]
     }
   },
   "Q2450097": {
@@ -28370,6 +28644,11 @@
       "ru": "Лютня Георга (созвездие)",
       "pl": "Psalterium Georgianum",
       "sk": "Jurajova harfa"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "喬治國王豎琴座"
+      ]
     }
   },
   "Q2450177": {
@@ -28474,6 +28753,11 @@
       "ru": "Петух (созвездие)",
       "pl": "Gallus (gwiazdozbiór)",
       "sk": "Kohút (súhvezdie)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "公雞座"
+      ]
     }
   },
   "Q2450212": {
@@ -28625,6 +28909,11 @@
       "ru": "Слава Фридриха II (созвездие)",
       "pl": "Honores Frederici",
       "sk": "Fridrichova česť"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "腓特烈榮譽座"
+      ]
     }
   },
   "Q2454525": {
@@ -28745,6 +29034,11 @@
       "ru": "Бранденбургский Скипетр",
       "pl": "Sceptrum Brandenburgicum",
       "sk": "Brandenburské žezlo"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "勃蘭登王笏座"
+      ]
     }
   },
   "Q2454539": {
@@ -28864,6 +29158,11 @@
       "ru": "Хранитель Урожая",
       "pl": "Custos Messium",
       "sk": "Strážca úrody"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "彗星獵人座"
+      ]
     }
   },
   "Q2551087": {
@@ -28979,6 +29278,11 @@
       "ru": "Одинокий Дрозд (созвездие)",
       "pl": "Turdus Solitarius",
       "sv": "Turdus Solitarius"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "畫眉座"
+      ]
     }
   },
   "Q2553852": {
@@ -29167,6 +29471,11 @@
       "pt": "Ramus Pomifer",
       "ru": "Ветвь Яблони (созвездие)",
       "sk": "Vetva jablone"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "苹果树座"
+      ]
     }
   },
   "Q2629199": {
@@ -29347,6 +29656,11 @@
       "ru": "Лаг (созвездие)",
       "sk": "Logaritmické pravítko (súhvezdie)",
       "sv": "Lochium Funis"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "測定索座"
+      ]
     }
   }
 }

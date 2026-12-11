@@ -16,7 +16,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { NAME_LANGS, labelFor, qid, sparql, terms } from "../lib/wikidata.mjs";
+import { NAME_LANGS, addTitleExtras, labelFor, qid, sparql, terms } from "../lib/wikidata.mjs";
 import { CLASS_TOPICS } from "./class-topics.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -87,6 +87,7 @@ async function main() {
   const cat = cfg.category?.qid;
   if (cat) out.category = { qid: cat, names: (await terms([cat]))[cat].names };
 
+  await addTitleExtras(out);
   const path = join(ROOT, "data-raw", "science", cfg.folder, `${id}.json`);
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, JSON.stringify(out, null, 2) + "\n", "utf8");

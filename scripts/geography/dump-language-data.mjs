@@ -31,7 +31,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { articleTitles } from "../lib/wikidata.mjs";
+import { addTitleExtras, articleTitles } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const OUT = join(ROOT, "data-raw", "geography", "languages");
@@ -334,6 +334,7 @@ async function main() {
   // cosmetic — a stable key keeps this file's diff to real name changes, not a re-rank reshuffle.
   const qidOrder = [...ids].sort((a, b) => a.localeCompare(b));
   const names = await dumpNames(ids, qidOrder, struct);
+  await addTitleExtras(names);
   await writeFile(join(OUT, "language-names.json"), JSON.stringify(names, null, 2) + "\n", "utf8");
   console.log(`\nnames — ${qidOrder.length}`);
 }

@@ -229,7 +229,10 @@
       "sk": "Asterizmus Veľký voz",
       "sv": "Karlavagnen",
       "tl": "Malaking Pangsawsaw"
-    }
+    },
+    "redirects": [
+      "de"
+    ]
   },
   "Q125696": {
     "name": "Black Tortoise",
@@ -373,7 +376,7 @@
       ],
       "sr": [
         {
-          "name": "Crna kornjača",
+          "name": "Црна корњача",
           "pref": true
         }
       ],
@@ -600,7 +603,7 @@
       ],
       "sr": [
         {
-          "name": "Azurni zmaj",
+          "name": "Азурни змај",
           "pref": true
         }
       ]
@@ -622,6 +625,14 @@
       "fi": "Sinivihreä lohikäärme",
       "no": "Den blå drage",
       "sr": "Azurni zmaj"
+    },
+    "redirects": [
+      "sr"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "青龍"
+      ]
     }
   },
   "Q1059392": {
@@ -870,7 +881,7 @@
       ],
       "sr": [
         {
-          "name": "Vermilionska ptica",
+          "name": "Вермилионска птица",
           "pref": true
         }
       ]
@@ -1063,7 +1074,7 @@
       ],
       "sr": [
         {
-          "name": "Beli tigar",
+          "name": "Бели тигар",
           "pref": true
         }
       ]
@@ -1287,7 +1298,10 @@
       "zh-Hant": "牛宿",
       "pt": "Ox (constelação chinesa)",
       "mk": "Вол (кинеско соѕвездие)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145451": {
     "name": "Encampment",
@@ -1378,7 +1392,10 @@
       "zh-Hans": "室宿",
       "zh-Hant": "室宿",
       "pt": "Acampamento (constelação chinesa)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145465": {
     "name": "Ghost",
@@ -1468,7 +1485,10 @@
       "zh-Hans": "鬼宿",
       "zh-Hant": "鬼宿",
       "pt": "Fantasma (constelação chinesa)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145474": {
     "name": "Wings",
@@ -1554,7 +1574,10 @@
       "zh-Hans": "翼宿",
       "zh-Hant": "翼宿",
       "pt": "Asas (constelação chinesa)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145504": {
     "name": "Bond",
@@ -1655,6 +1678,11 @@
       "zh-Hans": "娄宿",
       "zh-Hant": "娄宿",
       "pt": "Vínculo (constelação chinesa)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "婁宿"
+      ]
     }
   },
   "Q1145781": {
@@ -1744,7 +1772,10 @@
       "zh-Hant": "箕宿",
       "pt": "Cesto de despalhar (constelação chinesa)",
       "mk": "Сито (кинеско соѕвездие)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145795": {
     "name": "Root",
@@ -1831,7 +1862,10 @@
       "zh-Hans": "氐宿",
       "zh-Hant": "氐宿",
       "pt": "Raiz (constelação chinesa)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145803": {
     "name": "Girl",
@@ -1924,7 +1958,10 @@
       "zh-Hant": "女宿",
       "pt": "Garota (constelação chinesa)",
       "mk": "Девојка (кинеско соѕвездие)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145810": {
     "name": "Chariot",
@@ -2010,6 +2047,14 @@
       "zh-Hans": "轸宿",
       "zh-Hant": "轸宿",
       "pt": "Biga (constelação chinesa)"
+    },
+    "redirects": [
+      "pt"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "軫宿"
+      ]
     }
   },
   "Q1145830": {
@@ -2096,7 +2141,10 @@
       "zh-Hans": "柳宿",
       "zh-Hant": "柳宿",
       "pt": "Salgueiro (constelação chinesa)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145842": {
     "name": "Tail",
@@ -2185,7 +2233,10 @@
       "zh-Hant": "尾宿",
       "pt": "Cauda (constelação chinesa)",
       "mk": "Опашка (кинеско соѕвездие)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145852": {
     "name": "Purple Forbidden enclosure",
@@ -2289,7 +2340,10 @@
       "zh-Hant": "紫微垣",
       "pt": "Púrpura Proibida",
       "ru": "Пурпурная Глубина"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145862": {
     "name": "Heavenly Market enclosure",
@@ -2399,7 +2453,10 @@
       "zh-Hant": "天市垣",
       "pt": "Mercado Celestial",
       "ru": "Небесного рынка городище"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145870": {
     "name": "Room",
@@ -2488,7 +2545,10 @@
       "zh-Hant": "房宿",
       "pt": "Quarto (constelação chinesa)",
       "mk": "Одаја (кинеско соѕвездие)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145878": {
     "name": "Well",
@@ -2574,7 +2634,10 @@
       "zh-Hans": "井宿",
       "zh-Hant": "井宿",
       "pt": "Bem (constelação chinesa)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145890": {
     "name": "Turtle Beak",
@@ -2750,7 +2813,10 @@
       "zh-Hans": "危宿",
       "zh-Hant": "危宿",
       "pt": "Telhado (constelação chinesa)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145909": {
     "name": "Heart",
@@ -2843,7 +2909,10 @@
       "zh-Hant": "心宿",
       "pt": "Coração (constelação chinesa)",
       "mk": "Срце (кинеско соѕвездие)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145915": {
     "name": "Extended Net",
@@ -2929,6 +2998,14 @@
       "zh-Hans": "张宿",
       "zh-Hant": "张宿",
       "pt": "Rede estendida (constelação chinesa)"
+    },
+    "redirects": [
+      "pt"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "張宿"
+      ]
     }
   },
   "Q1145921": {
@@ -3015,6 +3092,14 @@
       "zh-Hans": "虚宿",
       "zh-Hant": "虚宿",
       "pt": "Vazio (constelação chinesa)"
+    },
+    "redirects": [
+      "pt"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "虛宿"
+      ]
     }
   },
   "Q1145927": {
@@ -3105,7 +3190,10 @@
       "zh-Hans": "亢宿",
       "zh-Hant": "亢宿",
       "pt": "Pescoço (constelação chinesa)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145933": {
     "name": "Wall",
@@ -3198,7 +3286,10 @@
       "zh-Hans": "壁宿",
       "zh-Hant": "壁宿",
       "pt": "Parede (constelação chinesa)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1145944": {
     "name": "Supreme Palace enclosure",
@@ -3287,7 +3378,10 @@
       "zh-Hant": "太微垣",
       "pt": "Supremo Palácio",
       "ru": "Верховного дворца городище"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1146722": {
     "name": "Dipper",
@@ -3388,7 +3482,10 @@
       "zh-Hant": "斗宿",
       "pt": "Ursa (constelação chinesa)",
       "mk": "Црпка (кинеско соѕвездие)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1192463": {
     "name": "Horn",
@@ -3502,7 +3599,10 @@
       "zh-Hans": "角宿",
       "zh-Hant": "角宿",
       "pt": "Chifre (constelação chinesa)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1192490": {
     "name": "Net",
@@ -3592,6 +3692,11 @@
       "zh-Hans": "毕宿",
       "zh-Hant": "毕宿",
       "pt": "Rede (constelação chinesa)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "畢宿"
+      ]
     }
   },
   "Q1192788": {
@@ -3678,6 +3783,11 @@
       "zh-Hans": "参宿",
       "zh-Hant": "参宿",
       "pt": "Três Estrelas (constelação chinesa)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "參宿"
+      ]
     }
   },
   "Q1193154": {
@@ -3770,7 +3880,10 @@
       "zh-Hans": "星宿",
       "zh-Hant": "星宿",
       "pt": "Estrela (constelação chinesa)"
-    }
+    },
+    "redirects": [
+      "pt"
+    ]
   },
   "Q1193839": {
     "name": "Legs",
@@ -3906,6 +4019,11 @@
       "fr": "Chuanshe",
       "zh-Hans": "傳舍",
       "zh-Hant": "傳舍"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "传舍"
+      ]
     }
   },
   "Q3032665": {
@@ -4006,6 +4124,11 @@
       "fr": "Guansuo",
       "zh-Hans": "貫索",
       "zh-Hant": "貫索"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "贯索"
+      ]
     }
   },
   "Q3141224": {
@@ -4060,8 +4183,8 @@
   },
   "Q3141812": {
     "name": "Canopy of the Emperor",
-    "sitelinks": 3,
-    "wikipedias": 3,
+    "sitelinks": 4,
+    "wikipedias": 4,
     "in": [
       "purpleForbidden"
     ],
@@ -4101,9 +4224,15 @@
       ]
     },
     "titles": {
+      "es": "El dosel del emperador (asterismo)",
       "fr": "Huagai",
       "zh-Hans": "華蓋 (星官)",
       "zh-Hant": "華蓋 (星官)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "华盖 (星官)"
+      ]
     }
   },
   "Q3141861": {
@@ -4328,6 +4457,11 @@
       "fr": "Tianji (CrB)",
       "zh-Hans": "天紀 (星官)",
       "zh-Hant": "天紀 (星官)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "天纪 (星官)"
+      ]
     }
   },
   "Q3528037": {
@@ -4379,6 +4513,11 @@
       "fr": "Tianqiang",
       "zh-Hans": "天枪 (星官)",
       "zh-Hant": "天枪 (星官)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "天槍 (星官)"
+      ]
     }
   },
   "Q3528041": {
@@ -4698,6 +4837,11 @@
       "es": "Los cuatro consejeros (asterismo)",
       "zh-Hans": "四輔",
       "zh-Hant": "四輔"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "四辅"
+      ]
     }
   },
   "Q7058862": {
@@ -4762,6 +4906,11 @@
       "fr": "Beiji",
       "zh-Hans": "北極 (星官)",
       "zh-Hant": "北極 (星官)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "北极 (星官)"
+      ]
     }
   },
   "Q7213904": {
@@ -4856,6 +5005,11 @@
     "titles": {
       "zh-Hans": "天厨",
       "zh-Hant": "天厨"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "天廚"
+      ]
     }
   },
   "Q7254772": {
@@ -4917,6 +5071,11 @@
       "fr": "Gouchen",
       "zh-Hans": "勾陳",
       "zh-Hant": "勾陳"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "勾陈"
+      ]
     }
   },
   "Q7264596": {
@@ -5098,6 +5257,11 @@
       "es": "Tres maestros",
       "zh-Hans": "三师 (星官)",
       "zh-Hant": "三师 (星官)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "三師 (星官)"
+      ]
     }
   },
   "Q10866852": {
@@ -5187,6 +5351,12 @@
           "pref": true
         }
       ],
+      "zh-hans": [
+        {
+          "name": "五帝内座",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "五帝內座",
@@ -5217,6 +5387,11 @@
     "titles": {
       "zh-Hans": "五帝內座",
       "zh-Hant": "五帝內座"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "五帝内座"
+      ]
     }
   },
   "Q10881766": {
@@ -5305,6 +5480,11 @@
     "titles": {
       "zh-Hans": "五诸侯",
       "zh-Hant": "五诸侯"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "五諸侯"
+      ]
     }
   },
   "Q10884043": {
@@ -5352,6 +5532,11 @@
     "titles": {
       "zh-Hans": "从官 (房宿)",
       "zh-Hant": "从官 (房宿)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "從官 (房宿)"
+      ]
     }
   },
   "Q10891267": {
@@ -5370,6 +5555,12 @@
       "en": [
         {
           "name": "Inner Screen",
+          "pref": true
+        }
+      ],
+      "zh-hans": [
+        {
+          "name": "内屏",
           "pref": true
         }
       ],
@@ -5399,6 +5590,11 @@
     "titles": {
       "zh-Hans": "內屏",
       "zh-Hant": "內屏"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "内屏"
+      ]
     }
   },
   "Q10891276": {
@@ -5417,6 +5613,12 @@
       "en": [
         {
           "name": "Inner Kitchen",
+          "pref": true
+        }
+      ],
+      "zh-hans": [
+        {
+          "name": "内厨",
           "pref": true
         }
       ],
@@ -5450,6 +5652,11 @@
     "titles": {
       "zh-Hans": "內廚",
       "zh-Hant": "內廚"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "内厨"
+      ]
     }
   },
   "Q10891377": {
@@ -5474,6 +5681,12 @@
       "es": [
         {
           "name": "Escalera interior",
+          "pref": true
+        }
+      ],
+      "zh-hans": [
+        {
+          "name": "内阶",
           "pref": true
         }
       ],
@@ -5504,6 +5717,11 @@
       "es": "Escalera interior (asterismo)",
       "zh-Hans": "內階",
       "zh-Hant": "內階"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "内阶"
+      ]
     }
   },
   "Q10892329": {
@@ -5549,6 +5767,11 @@
     "titles": {
       "zh-Hans": "八穀",
       "zh-Hant": "八穀"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "八谷"
+      ]
     }
   },
   "Q10893358": {
@@ -5690,6 +5913,11 @@
     "titles": {
       "zh-Hans": "勢 (星官)",
       "zh-Hant": "勢 (星官)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "势 (星官)"
+      ]
     }
   },
   "Q10908873": {
@@ -6398,6 +6626,11 @@
     "titles": {
       "zh-Hans": "太陽守 (星官)",
       "zh-Hant": "太陽守 (星官)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "太阳守 (星官)"
+      ]
     }
   },
   "Q10942083": {
@@ -6433,6 +6666,11 @@
     "titles": {
       "zh-Hans": "夹白",
       "zh-Hant": "夹白"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "夾白"
+      ]
     }
   },
   "Q10942725": {
@@ -6730,6 +6968,11 @@
     "titles": {
       "zh-Hans": "市樓",
       "zh-Hant": "市樓"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "市楼"
+      ]
     }
   },
   "Q11060083": {
@@ -6818,6 +7061,11 @@
     "titles": {
       "zh-Hans": "常陈",
       "zh-Hant": "常陈"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "常陳"
+      ]
     }
   },
   "Q11061556": {
@@ -6884,6 +7132,11 @@
     "titles": {
       "zh-Hans": "异雀",
       "zh-Hant": "异雀"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "異雀"
+      ]
     }
   },
   "Q11071163": {
@@ -7087,6 +7340,11 @@
     "titles": {
       "zh-Hans": "杠",
       "zh-Hant": "杠"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "槓"
+      ]
     }
   },
   "Q11109296": {
@@ -7264,6 +7522,11 @@
     "titles": {
       "zh-Hans": "鸟喙 (星官)",
       "zh-Hant": "鸟喙 (星官)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "鳥喙 (星官)"
+      ]
     }
   },
   "Q11174653": {
@@ -7289,6 +7552,11 @@
     "titles": {
       "zh-Hans": "鹤 (星官)",
       "zh-Hant": "鹤 (星官)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "鶴 (星官)"
+      ]
     }
   },
   "Q15303554": {
@@ -7330,6 +7598,12 @@
         {
           "name": "文昌星",
           "alias": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "文昌",
+          "pref": true
         }
       ],
       "zh-hk": [
@@ -7400,6 +7674,11 @@
       "ja": "輔",
       "zh-Hans": "輔 (星官)",
       "zh-Hant": "輔 (星官)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "辅 (星官)"
+      ]
     }
   },
   "Q15901627": {
@@ -7431,6 +7710,11 @@
     "titles": {
       "zh-Hans": "虎賁 (星官)",
       "zh-Hant": "虎賁 (星官)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "虎贲 (星官)"
+      ]
     }
   },
   "Q15938170": {
@@ -7589,6 +7873,11 @@
     "titles": {
       "zh-Hans": "尚書 (星官)",
       "zh-Hant": "尚書 (星官)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "尚书 (星官)"
+      ]
     }
   },
   "Q17026191": {
@@ -7632,6 +7921,11 @@
     "titles": {
       "zh-Hans": "謁者 (星官)",
       "zh-Hant": "謁者 (星官)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "谒者 (星官)"
+      ]
     }
   },
   "Q17030135": {
@@ -7681,6 +7975,11 @@
     "titles": {
       "zh-Hans": "长垣 (星官)",
       "zh-Hant": "长垣 (星官)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "長垣 (星官)"
+      ]
     }
   },
   "Q17032904": {
@@ -7748,6 +8047,11 @@
       "ja": "馬腹",
       "zh-Hans": "马腹",
       "zh-Hant": "马腹"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬腹"
+      ]
     }
   },
   "Q17034221": {
@@ -7796,6 +8100,11 @@
       "es": "La virtud escondida (asterismo)",
       "zh-Hans": "陰德",
       "zh-Hant": "陰德"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "阴德"
+      ]
     }
   },
   "Q17039457": {
@@ -7833,6 +8142,11 @@
     "titles": {
       "zh-Hans": "灵台 (星官)",
       "zh-Hant": "灵台 (星官)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "靈台 (星官)"
+      ]
     }
   },
   "Q17040510": {
@@ -7864,6 +8178,11 @@
     "titles": {
       "zh-Hans": "金鱼 (星官)",
       "zh-Hant": "金鱼 (星官)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "金魚 (星官)"
+      ]
     }
   },
   "Q17041401": {
@@ -7882,6 +8201,12 @@
       "en": [
         {
           "name": "Commodity Market",
+          "pref": true
+        }
+      ],
+      "zh-hans": [
+        {
+          "name": "车肆",
           "pref": true
         }
       ],
@@ -7907,6 +8232,11 @@
     "titles": {
       "zh-Hans": "車肆",
       "zh-Hant": "車肆"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "车肆"
+      ]
     }
   },
   "Q17060027": {
@@ -8055,6 +8385,11 @@
     "titles": {
       "zh-Hans": "郎將 (星官)",
       "zh-Hant": "郎將 (星官)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "郎将 (星官)"
+      ]
     }
   },
   "Q17061964": {
@@ -8086,6 +8421,11 @@
     "titles": {
       "zh-Hans": "马尾 (星官)",
       "zh-Hant": "马尾 (星官)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬尾 (星官)"
+      ]
     }
   },
   "Q17064995": {
@@ -8111,6 +8451,11 @@
     "titles": {
       "zh-Hans": "飞鱼 (星官)",
       "zh-Hant": "飞鱼 (星官)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "飛魚 (星官)"
+      ]
     }
   },
   "Q17066482": {

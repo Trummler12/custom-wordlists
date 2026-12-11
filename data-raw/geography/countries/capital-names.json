@@ -1930,6 +1930,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "華盛頓哥倫比亞特區"
+      ]
     }
   },
   "Q3630": {
@@ -2391,6 +2396,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "雅加達"
+      ]
     }
   },
   "Q1362": {
@@ -2584,12 +2594,13 @@
       ],
       "pt": [
         {
-          "name": "Islamabad",
-          "pref": true
+          "name": "Islamabade",
+          "pref": true,
+          "title": true
         },
         {
-          "name": "Islamabade",
-          "title": true
+          "name": "Islamabad",
+          "alias": true
         }
       ],
       "pt-br": [
@@ -2709,6 +2720,12 @@
           "name": "伊斯蘭瑪巴德",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "伊斯蘭堡",
+        "伊斯蘭瑪巴德"
       ]
     }
   },
@@ -3026,6 +3043,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "巴西利亞"
+      ]
     }
   },
   "Q3787": {
@@ -3302,6 +3324,11 @@
           "name": "阿布加",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "阿布賈"
       ]
     }
   },
@@ -3633,6 +3660,11 @@
           "name": "達卡",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "達卡"
       ]
     }
   },
@@ -4844,6 +4876,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "亞的斯亞貝巴",
+        "阿迪斯阿貝巴"
+      ]
     }
   },
   "Q1490": {
@@ -5497,6 +5535,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "东京都"
+      ]
     }
   },
   "Q85": {
@@ -5853,6 +5896,11 @@
           "name": "開羅",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "開羅"
       ]
     }
   },
@@ -6219,6 +6267,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬尼拉"
+      ]
     }
   },
   "Q3838": {
@@ -6563,6 +6616,14 @@
           "name": "金夏沙",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "金沙萨"
+      ],
+      "zh-Hant": [
+        "金沙薩"
       ]
     }
   },
@@ -6949,6 +7010,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "河内市"
+      ]
     }
   },
   "Q3616": {
@@ -7293,6 +7359,11 @@
           "name": "德黑蘭",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "德黑蘭"
       ]
     }
   },
@@ -9100,6 +9171,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "倫敦"
+      ]
     }
   },
   "Q1861": {
@@ -9868,6 +9944,14 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "比勒陀利亚"
+      ],
+      "zh-Hant": [
+        "普利托利亞"
+      ]
     }
   },
   "Q5465": {
@@ -10261,6 +10345,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "开普敦"
+      ]
     }
   },
   "Q37701": {
@@ -10591,6 +10680,14 @@
           "name": "布隆方丹",
           "pref": true
         }
+      ]
+    },
+    "redirects": [
+      "tl"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "布隆泉"
       ]
     }
   },
@@ -11019,6 +11116,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "羅馬"
+      ]
     }
   },
   "Q3866": {
@@ -11258,6 +11360,11 @@
           "pref": true,
           "title": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "多多馬"
       ]
     }
   },
@@ -11718,6 +11825,14 @@
           "name": "奈比多",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "内比都"
+      ],
+      "zh-Hant": [
+        "內比都"
       ]
     }
   },
@@ -12430,11 +12545,31 @@
           "title": true
         },
         {
+          "name": "경성",
+          "alias": true
+        },
+        {
+          "name": "남경",
+          "alias": true
+        },
+        {
           "name": "서울",
           "alias": true
         },
         {
           "name": "서울시",
+          "alias": true
+        },
+        {
+          "name": "위례성",
+          "alias": true
+        },
+        {
+          "name": "한성",
+          "alias": true
+        },
+        {
+          "name": "한양",
           "alias": true
         }
       ],
@@ -12616,6 +12751,10 @@
           "pref": true
         },
         {
+          "name": "汉城",
+          "alias": true
+        },
+        {
           "name": "首尔特别市",
           "alias": true
         }
@@ -12624,6 +12763,14 @@
         {
           "name": "首爾",
           "pref": true
+        },
+        {
+          "name": "漢城",
+          "alias": true
+        },
+        {
+          "name": "首爾特別市",
+          "alias": true
         }
       ],
       "zh-hk": [
@@ -12663,6 +12810,11 @@
           "name": "首爾特別市",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "首尔特别市"
       ]
     }
   },
@@ -12990,6 +13142,11 @@
           "name": "馬德里",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬德里"
       ]
     }
   },
@@ -13325,6 +13482,14 @@
           "name": "奈洛比",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "内罗毕"
+      ],
+      "zh-Hant": [
+        "內羅畢"
       ]
     }
   },
@@ -13709,6 +13874,11 @@
           "name": "布宜諾斯艾利斯",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "布宜诺斯艾利斯"
       ]
     }
   },
@@ -14310,6 +14480,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "阿尔及尔"
+      ]
     }
   },
   "Q5838": {
@@ -14668,6 +14843,11 @@
           "name": "喀布爾",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "喀布爾"
       ]
     }
   },
@@ -15169,6 +15349,11 @@
           "name": "基輔",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "基辅"
       ]
     }
   },
@@ -15830,6 +16015,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "巴格達"
+      ]
     }
   },
   "Q270": {
@@ -16208,6 +16398,11 @@
           "name": "華沙",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "華沙"
       ]
     }
   },
@@ -16592,6 +16787,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "渥太华"
+      ]
     }
   },
   "Q3551": {
@@ -16868,7 +17068,6 @@
   "Q3897": {
     "name": "Luanda",
     "population": 2487444,
-    "country": "Angola",
     "code": "AO",
     "names": {
       "bg": [
@@ -17264,6 +17463,11 @@
           "name": "魯安達",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "羅安達"
       ]
     }
   },
@@ -18338,6 +18542,11 @@
           "name": "利馬",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "利马"
       ]
     }
   },
@@ -19751,6 +19960,14 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "加拉加斯"
+      ],
+      "zh-Hant": [
+        "加拉加斯"
+      ]
     }
   },
   "Q3768": {
@@ -20012,6 +20229,11 @@
           "name": "雅穆索戈",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "亞穆蘇克羅"
       ]
     }
   },
@@ -20317,6 +20539,11 @@
           "name": "馬布多",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬普托"
       ]
     }
   },
@@ -20709,6 +20936,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "加德满都"
+      ]
     }
   },
   "Q3808": {
@@ -21027,6 +21259,11 @@
           "name": "雅溫德",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "雅溫得"
       ]
     }
   },
@@ -21398,6 +21635,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "薩那"
+      ]
     }
   },
   "Q131694": {
@@ -21737,6 +21979,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "亚丁"
+      ]
     }
   },
   "Q3114": {
@@ -22069,6 +22316,11 @@
           "name": "坎培拉",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "坎培拉"
       ]
     }
   },
@@ -22824,6 +23076,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "大馬士革"
+      ]
     }
   },
   "Q1867": {
@@ -23337,6 +23594,11 @@
           "name": "臺北, 臺灣",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "台北市"
       ]
     }
   },
@@ -23929,6 +24191,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "巴马科"
+      ]
     }
   },
   "Q3674": {
@@ -24222,6 +24489,11 @@
           "name": "尼阿美",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "尼亚美"
       ]
     }
   },
@@ -24578,6 +24850,11 @@
           "name": "可倫坡",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "可伦坡"
       ]
     }
   },
@@ -25104,6 +25381,11 @@
           "name": "斯里贾亚瓦德纳普拉科特",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "斯里贾亚瓦德纳普拉科特"
       ]
     }
   },
@@ -25830,6 +26112,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "阿斯塔纳"
+      ]
     }
   },
   "Q3881": {
@@ -26512,6 +26799,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖地亞哥 (智利)",
+        "聖地牙哥 (智利)"
+      ]
     }
   },
   "Q3659": {
@@ -26844,6 +27137,14 @@
           "name": "恩將納",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "恩贾梅纳"
+      ],
+      "zh-Hant": [
+        "恩加美納"
       ]
     }
   },
@@ -28036,6 +28337,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "科纳克里"
+      ]
     }
   },
   "Q1850": {
@@ -28349,6 +28655,11 @@
           "name": "金邊",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "金邊"
       ]
     }
   },
@@ -28770,6 +29081,15 @@
           "name": "瓜地馬拉市",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "危地马拉市",
+        "瓜地马拉市"
+      ],
+      "zh-Hant": [
+        "危地馬拉市"
       ]
     }
   },
@@ -29796,6 +30116,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "达喀尔"
+      ]
     }
   },
   "Q3921": {
@@ -30705,6 +31030,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "波多諾伏"
+      ]
     }
   },
   "Q167551": {
@@ -31366,7 +31696,10 @@
           "pref": true
         }
       ]
-    }
+    },
+    "redirects": [
+      "tl"
+    ]
   },
   "Q1491": {
     "name": "La Paz",
@@ -32074,6 +32407,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "蘇克雷"
+      ]
     }
   },
   "Q239": {
@@ -32523,6 +32861,11 @@
           "name": "布魯塞爾",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "布魯塞爾"
       ]
     }
   },
@@ -33198,6 +33541,11 @@
           "name": "摩加迪休",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "摩加迪沙"
       ]
     }
   },
@@ -34973,6 +35321,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "圣多明哥"
+      ]
     }
   },
   "Q1754": {
@@ -35344,6 +35697,11 @@
           "name": "斯德哥爾摩",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "斯德哥爾摩"
       ]
     }
   },
@@ -36653,6 +37011,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "巴庫"
+      ]
     }
   },
   "Q1519": {
@@ -36997,6 +37360,11 @@
           "name": "阿布達比",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "阿布達比"
       ]
     }
   },
@@ -37978,6 +38346,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "布達佩斯"
+      ]
     }
   },
   "Q9365": {
@@ -38334,6 +38707,11 @@
           "name": "杜尚貝",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "杜尚別"
       ]
     }
   },
@@ -38739,6 +39117,11 @@
           "name": "伯爾尼",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "伯爾尼"
       ]
     }
   },
@@ -39436,6 +39819,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "维也纳"
+      ]
     }
   },
   "Q36526": {
@@ -39865,6 +40253,13 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "摩斯比港",
+        "莫士比港",
+        "莫爾斯比港"
+      ]
     }
   },
   "Q3238": {
@@ -40175,6 +40570,11 @@
           "name": "德古斯加巴",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "特古西加爾巴"
       ]
     }
   },
@@ -41342,6 +41742,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "比什凱克"
+      ]
     }
   },
   "Q9326": {
@@ -42127,6 +42532,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "亚松森"
+      ]
     }
   },
   "Q3711": {
@@ -42392,11 +42802,8 @@
       ],
       "sr": [
         {
-          "name": "Beograd",
-          "pref": true
-        },
-        {
           "name": "Београд",
+          "pref": true,
           "title": true
         },
         {
@@ -42526,6 +42933,12 @@
           "name": "貝爾格勒",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "貝爾格勒",
+        "貝爾格萊德"
       ]
     }
   },
@@ -42894,6 +43307,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "索菲亚"
+      ]
     }
   },
   "Q3844": {
@@ -43142,6 +43560,11 @@
           "name": "布拉柴維爾",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "布拉柴維爾"
       ]
     }
   },
@@ -44228,6 +44651,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "貝魯特"
+      ]
     }
   },
   "Q3110": {
@@ -44529,6 +44957,11 @@
           "name": "聖薩爾瓦多",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "圣萨尔瓦多"
       ]
     }
   },
@@ -45943,6 +46376,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "赫爾辛基"
+      ]
     }
   },
   "Q585": {
@@ -46264,6 +46702,11 @@
           "name": "奧斯陸",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "奧斯陸"
       ]
     }
   },
@@ -46654,6 +47097,12 @@
           "name": "布拉提斯拉瓦",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "布拉提斯拉瓦",
+        "布拉迪斯拉發"
       ]
     }
   },
@@ -47265,6 +47714,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "惠靈頓"
+      ]
     }
   },
   "Q3070": {
@@ -47653,6 +48107,15 @@
           "name": "聖荷西",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "圣荷西 (哥斯大黎加)",
+        "圣荷西 (哥斯达黎加)"
+      ],
+      "zh-Hant": [
+        "聖荷西 (哥斯達黎加)"
       ]
     }
   },
@@ -48387,6 +48850,14 @@
           "pref": true
         }
       ]
+    },
+    "redirects": [
+      "ro"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "東耶路撒冷"
+      ]
     }
   },
   "Q3748": {
@@ -48677,6 +49148,11 @@
           "name": "蒙羅維亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "蒙罗维亚"
       ]
     }
   },
@@ -50196,6 +50672,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬斯喀特"
+      ]
     }
   },
   "Q3688": {
@@ -50530,6 +51011,11 @@
           "name": "諾克少",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "諾克少"
       ]
     }
   },
@@ -50979,6 +51465,11 @@
           "name": "巴拿馬城",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "巴拿马城"
       ]
     }
   },
@@ -51571,6 +52062,10 @@
           "alias": true
         },
         {
+          "name": "Tblisi",
+          "alias": true
+        },
+        {
           "name": "Tiflis",
           "alias": true
         },
@@ -51914,6 +52409,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "提比里西"
+      ]
     }
   },
   "Q1435": {
@@ -52255,6 +52755,11 @@
           "name": "札格雷布",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "薩格勒布"
       ]
     }
   },
@@ -52621,6 +53126,14 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "萨拉热窝"
+      ],
+      "zh-Hant": [
+        "薩拉熱窩"
+      ]
     }
   },
   "Q3642": {
@@ -52926,6 +53439,11 @@
           "name": "阿斯馬拉",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "阿斯马拉"
       ]
     }
   },
@@ -53253,6 +53771,11 @@
           "name": "蒙特維多",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "蒙得維的亞"
       ]
     }
   },
@@ -53891,6 +54414,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "烏蘭巴托"
+      ]
     }
   },
   "Q1953": {
@@ -54316,6 +54844,15 @@
           "name": "葉里溫",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "叶里温",
+        "埃里温"
+      ],
+      "zh-Hant": [
+        "埃里溫"
       ]
     }
   },
@@ -54748,6 +55285,11 @@
           "name": "維爾紐斯",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "維爾紐斯"
       ]
     }
   },
@@ -56415,6 +56957,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "溫得和克",
+        "溫荷克"
+      ]
     }
   },
   "Q3919": {
@@ -57802,6 +58350,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "基希訥烏"
+      ]
     }
   },
   "Q437": {
@@ -58188,6 +58741,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "盧布爾雅那"
+      ]
     }
   },
   "Q3825": {
@@ -58448,6 +59006,11 @@
           "name": "自由市",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "利伯維爾"
       ]
     }
   },
@@ -58712,6 +59275,11 @@
           "name": "馬塞盧",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬塞盧"
       ]
     }
   },
@@ -59010,6 +59578,11 @@
           "name": "比索",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "比紹"
       ]
     }
   },
@@ -59454,7 +60027,7 @@
       ],
       "ja": [
         {
-          "name": "リガ",
+          "name": "リーガ",
           "pref": true
         },
         {
@@ -59462,7 +60035,7 @@
           "title": true
         },
         {
-          "name": "リーガ",
+          "name": "リガ",
           "alias": true
         }
       ],
@@ -60014,6 +60587,11 @@
           "name": "史高比耶",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "史高比耶"
       ]
     }
   },
@@ -60576,6 +61154,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "普里什蒂納"
+      ]
     }
   },
   "Q3882": {
@@ -60899,6 +61482,11 @@
           "name": "麥納瑪",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "麥納麥"
       ]
     }
   },
@@ -62464,6 +63052,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "尼科西亞"
+      ]
     }
   },
   "Q3929": {
@@ -63059,6 +63652,11 @@
           "name": "墨巴本",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "姆巴巴内"
       ]
     }
   },
@@ -63721,6 +64319,14 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "吉布提市"
+      ],
+      "zh-Hant": [
+        "吉布堤市"
+      ]
     }
   },
   "Q38807": {
@@ -63992,6 +64598,11 @@
           "name": "蘇瓦",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "苏瓦"
       ]
     }
   },
@@ -64582,6 +65193,12 @@
           "name": "喬治城",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "喬治敦 (圭亞那)",
+        "喬治敦 (蓋亞那)"
       ]
     }
   },
@@ -65380,6 +65997,11 @@
           "name": "盧森堡市",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "卢森堡市"
       ]
     }
   },
@@ -66193,6 +66815,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "荷尼阿拉",
+        "霍尼亞拉"
+      ]
     }
   },
   "Q3001": {
@@ -66492,6 +67120,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "帕拉馬里博"
+      ]
     }
   },
   "Q3751": {
@@ -66781,6 +67414,11 @@
           "name": "培亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "培亚"
       ]
     }
   },
@@ -67380,6 +68018,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "瓦萊塔"
+      ]
     }
   },
   "Q9279": {
@@ -67709,6 +68352,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "斯里巴加灣市"
+      ]
     }
   },
   "Q9347": {
@@ -68008,6 +68656,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "马累"
+      ]
     }
   },
   "Q3043": {
@@ -68291,6 +68944,11 @@
           "name": "贝尔墨邦",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "贝尔墨潘"
       ]
     }
   },
@@ -68635,6 +69293,14 @@
           "name": "拿騷",
           "pref": true
         }
+      ]
+    },
+    "redirects": [
+      "tl"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "拿騷 (巴哈馬)"
       ]
     }
   },
@@ -69086,6 +69752,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "雷克雅维克"
+      ]
     }
   },
   "Q36168": {
@@ -69373,6 +70044,11 @@
           "name": "橋鎮",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "布里奇頓"
       ]
     }
   },
@@ -69666,6 +70342,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "維拉港"
+      ]
     }
   },
   "Q3932": {
@@ -69951,6 +70632,11 @@
           "title": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖多美"
+      ]
     }
   },
   "Q36260": {
@@ -70217,6 +70903,11 @@
           "name": "阿皮亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "阿皮亞"
       ]
     }
   },
@@ -71240,6 +71931,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "維多利亞 (塞席爾)",
+        "維多利亞 (塞舌爾)"
+      ]
     }
   },
   "Q41547": {
@@ -71663,6 +72360,13 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖佐治 (格林納達)",
+        "聖喬治 (格林納達)",
+        "聖喬治 (格瑞那達)"
+      ]
     }
   },
   "Q41474": {
@@ -71912,6 +72616,12 @@
           "name": "金斯敦 (圣文森特和格林纳丁斯)",
           "title": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "金斯敦 (聖文森及格瑞那丁)",
+        "金斯敦 (聖文森特和格林納丁斯)"
       ]
     }
   },
@@ -72318,6 +73028,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "努庫阿洛法"
+      ]
     }
   },
   "Q36262": {
@@ -72675,6 +73390,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖約翰 (安地卡及巴布達)",
+        "聖約翰 (安提瓜和巴布達)"
+      ]
     }
   },
   "Q1863": {
@@ -72975,6 +73696,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "安道爾城"
+      ]
     }
   },
   "Q42751": {
@@ -73223,6 +73949,11 @@
           "name": "帕利基尔",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "帕利基爾"
       ]
     }
   },
@@ -73517,6 +74248,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "罗索"
+      ]
     }
   },
   "Q12919": {
@@ -73780,6 +74516,14 @@
           "name": "馬久羅",
           "pref": true
         }
+      ]
+    },
+    "redirects": [
+      "tl"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "马久罗"
       ]
     }
   },
@@ -74046,6 +74790,13 @@
           "name": "巴斯特爾",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "巴斯特爾 (聖克里斯多福及尼維斯)",
+        "巴斯特爾 (聖吉斯納域斯)",
+        "巴斯特爾 (聖基茨和尼維斯)"
       ]
     }
   },
@@ -74369,6 +75120,10 @@
           "title": true
         },
         {
+          "name": "Principado de Mônaco",
+          "official": true
+        },
+        {
           "name": "🇲🇨",
           "alias": true
         },
@@ -74521,6 +75276,11 @@
           "name": "摩納哥",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "摩納哥"
       ]
     }
   },
@@ -74829,6 +75589,11 @@
           "name": "瓦都茲",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "瓦都兹"
       ]
     }
   },
@@ -75232,6 +75997,14 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "圣马力诺市"
+      ],
+      "zh-Hant": [
+        "聖馬利諾市"
+      ]
     }
   },
   "Q515229": {
@@ -75485,6 +76258,11 @@
           "name": "恩吉魯穆德",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "恩吉魯穆德"
       ]
     }
   },
@@ -75825,6 +76603,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "亚伦区"
+      ]
     }
   },
   "Q34126": {
@@ -76094,6 +76877,11 @@
           "name": "福納佛提",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "富納富提"
       ]
     }
   },
@@ -76742,6 +77530,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "梵蒂岡"
+      ]
     }
   },
   "Q132754": {
@@ -77290,6 +78083,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "阿爾貝拉"
+      ]
     }
   },
   "Q48329": {
@@ -77622,10 +78420,6 @@
         {
           "name": "Марианхамина",
           "alias": true
-        },
-        {
-          "name": "Столица Аландских островов",
-          "alias": true
         }
       ],
       "sk": [
@@ -77697,6 +78491,11 @@
           "pref": true,
           "title": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "瑪麗港"
       ]
     }
   },
@@ -77971,6 +78770,12 @@
           "title": true
         }
       ],
+      "tl": [
+        {
+          "name": "Oranjestad",
+          "title": true
+        }
+      ],
       "tr": [
         {
           "name": "Oranjestad",
@@ -78034,6 +78839,11 @@
           "name": "奧臘涅斯塔德",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "奧拉涅斯塔德 (阿魯巴)"
       ]
     }
   },
@@ -78930,6 +79740,13 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "道格拉斯 (曼島)",
+        "道格拉斯 (萌島)",
+        "道格拉斯 (馬恩島)"
+      ]
     }
   },
   "Q147738": {
@@ -79337,6 +80154,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖赫利爾"
+      ]
     }
   },
   "Q174262": {
@@ -79670,6 +80492,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖彼得港"
+      ]
     }
   },
   "Q170482": {
@@ -79962,6 +80789,14 @@
           "pref": true
         }
       ]
+    },
+    "redirects": [
+      "tl"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "阿瓦魯阿"
+      ]
     }
   },
   "Q30966": {
@@ -80224,7 +81059,7 @@
     }
   },
   "Q40811": {
-    "name": "Sokhumi",
+    "name": "Sukhumi",
     "population": 65146,
     "country": "Republic of Abkhazia",
     "names": {
@@ -80321,11 +81156,8 @@
       ],
       "en": [
         {
-          "name": "Sokhumi",
-          "pref": true
-        },
-        {
           "name": "Sukhumi",
+          "pref": true,
           "title": true,
           "alias": true
         },
@@ -80776,6 +81608,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "蘇呼米"
+      ]
     }
   },
   "Q79863": {
@@ -81183,14 +82020,14 @@
       ],
       "ru": [
         {
-          "name": "Цхинвал",
-          "pref": true,
-          "short": true
-        },
-        {
           "name": "Цхинвали",
+          "pref": true,
           "title": true,
           "alias": true
+        },
+        {
+          "name": "Цхинвал",
+          "short": true
         },
         {
           "name": "Сталинир",
@@ -81313,7 +82150,10 @@
           "alias": true
         }
       ]
-    }
+    },
+    "redirects": [
+      "tl"
+    ]
   },
   "Q2762100": {
     "name": "North Nicosia",
@@ -81521,6 +82361,14 @@
           "pref": true,
           "title": true
         }
+      ]
+    },
+    "redirects": [
+      "nl"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "北尼科西亞"
       ]
     }
   },
@@ -81920,6 +82768,11 @@
           "name": "聖胡安",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖胡安 (波多黎各)"
       ]
     }
   },
@@ -82846,11 +83699,8 @@
       ],
       "sr": [
         {
-          "name": "Hargeisa",
-          "pref": true
-        },
-        {
           "name": "Харгејса",
+          "pref": true,
           "title": true
         }
       ],
@@ -82939,6 +83789,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "哈爾格薩"
+      ]
     }
   },
   "Q132572": {
@@ -83003,10 +83858,6 @@
           "name": "Tiráspol",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Tiraspol",
-          "alias": true
         }
       ],
       "et": [
@@ -83147,10 +83998,6 @@
         },
         {
           "name": "Region Tyraspol",
-          "alias": true
-        },
-        {
-          "name": "Tiraspol",
           "alias": true
         }
       ],
@@ -83294,6 +84141,11 @@
           "name": "提拉斯浦",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "蒂拉斯波爾"
       ]
     }
   },
@@ -84202,6 +85054,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "托尔斯港"
+      ]
     }
   },
   "Q30988": {
@@ -84664,6 +85521,11 @@
           "name": "亞加納",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "阿加尼亞"
       ]
     }
   },
@@ -85250,6 +86112,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "夏洛特阿馬利亞"
+      ]
     }
   },
   "Q30985": {
@@ -85596,6 +86463,12 @@
           "name": "漢密爾頓",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "哈密爾頓 (百慕大)",
+        "哈密爾頓 (百慕達)"
       ]
     }
   },
@@ -85977,6 +86850,11 @@
           "name": "喬治敦",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "乔治敦 (开曼群岛)"
       ]
     }
   },
@@ -86515,6 +87393,11 @@
           "name": "羅德城",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "羅德城"
       ]
     }
   },
@@ -87393,6 +88276,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "居斯塔維亞"
+      ]
     }
   },
   "Q200605": {
@@ -87747,6 +88635,11 @@
           "name": "馬里戈特",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬里戈"
       ]
     }
   },
@@ -88289,6 +89182,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖皮埃爾 (聖皮埃爾和密克隆)"
+      ]
     }
   },
   "Q1410": {
@@ -88672,6 +89570,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "直布羅陀"
+      ]
     }
   },
   "Q30970": {
@@ -88977,6 +89880,12 @@
           "name": "詹姆斯敦 (圣赫勒拿)",
           "title": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "詹姆斯敦 (聖赫倫那)",
+        "詹姆斯敦 (聖赫勒拿)"
       ]
     }
   },
@@ -89420,6 +90329,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "斯坦利 (福克蘭群島)"
+      ]
     }
   },
   "Q48273": {
@@ -89695,6 +90609,11 @@
           "name": "亚当斯敦 (皮特凯恩群岛)",
           "title": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "亞當斯敦 (皮特凱恩群島)"
       ]
     }
   },
@@ -90056,6 +90975,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬塔烏圖"
+      ]
     }
   },
   "Q30963": {
@@ -90353,6 +91277,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "金斯頓 (諾福克島)"
+      ]
     }
   },
   "Q30980": {
@@ -90633,6 +91562,11 @@
           "name": "飛魚灣",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "飛魚灣"
       ]
     }
   },
@@ -90935,6 +91869,11 @@
           "name": "西島",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "西岛 (科科斯群岛)"
       ]
     }
   }

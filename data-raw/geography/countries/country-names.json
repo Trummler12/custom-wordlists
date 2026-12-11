@@ -742,6 +742,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "中華人民共和國"
+      ]
     }
   },
   "Q668": {
@@ -1847,12 +1852,12 @@
       ],
       "it": [
         {
-          "name": "Stati Uniti",
-          "pref": true
+          "name": "Stati Uniti d'America",
+          "pref": true,
+          "title": true
         },
         {
-          "name": "Stati Uniti d'America",
-          "title": true,
+          "name": "Stati Uniti",
           "alias": true
         },
         {
@@ -2189,11 +2194,8 @@
       ],
       "sr": [
         {
-          "name": "Sjedinjene Američke Države",
-          "pref": true
-        },
-        {
           "name": "Сједињене Америчке Државе",
+          "pref": true,
           "title": true
         },
         {
@@ -2415,6 +2417,11 @@
           "name": "阿美理卡",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "美國"
       ]
     }
   },
@@ -2744,6 +2751,7 @@
         },
         {
           "name": "República da Indonésia",
+          "official": true,
           "alias": true
         }
       ],
@@ -2919,6 +2927,11 @@
           "name": "印度尼西亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "印度尼西亞"
       ]
     }
   },
@@ -4205,6 +4218,7 @@
         },
         {
           "name": "República Federal da Nigéria",
+          "official": true,
           "alias": true
         }
       ],
@@ -4349,6 +4363,15 @@
           "name": "奈及利亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "奈及利亚",
+        "尼日利亚"
+      ],
+      "zh-Hant": [
+        "尼日利亞"
       ]
     }
   },
@@ -4875,6 +4898,11 @@
           "name": "孟加拉人民共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "孟加拉國"
       ]
     }
   },
@@ -5455,6 +5483,11 @@
           "name": "俄國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "俄羅斯"
       ]
     }
   },
@@ -6377,6 +6410,10 @@
           "title": true
         },
         {
+          "name": "República Federal Democrática da Etiópia",
+          "official": true
+        },
+        {
           "name": "República Democrática Federal da Etiópia",
           "alias": true
         }
@@ -6536,6 +6573,12 @@
           "name": "衣索比亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "埃塞俄比亞",
+        "衣索比亞"
       ]
     }
   },
@@ -8072,6 +8115,7 @@
         },
         {
           "name": "República das Filipinas",
+          "official": true,
           "alias": true
         }
       ],
@@ -8217,6 +8261,11 @@
           "name": "菲律賓共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "菲律賓"
       ]
     }
   },
@@ -8975,6 +9024,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "剛果民主共和國"
+      ]
     }
   },
   "Q881": {
@@ -9334,8 +9388,13 @@
           "pref": true
         },
         {
+          "name": "República Socialista do Vietnã",
+          "official": true
+        },
+        {
           "name": "Vietnã",
-          "title": true
+          "title": true,
+          "alias": true
         },
         {
           "name": "Republica Socialista do Vietname",
@@ -9862,7 +9921,8 @@
         },
         {
           "name": "Irã",
-          "title": true
+          "title": true,
+          "alias": true
         },
         {
           "name": "República Islâmica do Irão",
@@ -10369,6 +10429,7 @@
         },
         {
           "name": "República da Turquia",
+          "official": true,
           "alias": true
         }
       ],
@@ -11212,6 +11273,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "德國"
+      ]
     }
   },
   "Q142": {
@@ -11909,6 +11975,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "法國"
+      ]
     }
   },
   "Q145": {
@@ -12520,11 +12591,8 @@
       ],
       "sr": [
         {
-          "name": "Ujedinjeno Kraljevstvo",
-          "pref": true
-        },
-        {
           "name": "Уједињено Краљевство",
+          "pref": true,
           "title": true
         },
         {
@@ -12820,6 +12888,11 @@
           "name": "聯合王國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "英國"
       ]
     }
   },
@@ -13344,6 +13417,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "泰國"
+      ]
     }
   },
   "Q258": {
@@ -13695,6 +13773,7 @@
         },
         {
           "name": "República da África do Sul",
+          "official": true,
           "alias": true
         },
         {
@@ -14197,15 +14276,16 @@
           "title": true
         },
         {
+          "name": "República Italiana",
+          "official": true,
+          "alias": true
+        },
+        {
           "name": "Repubblica Italiana",
           "alias": true
         },
         {
           "name": "República da Itália",
-          "alias": true
-        },
-        {
-          "name": "República Italiana",
           "alias": true
         }
       ],
@@ -14418,6 +14498,11 @@
           "name": "義大利共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "義大利"
       ]
     }
   },
@@ -14687,11 +14772,12 @@
           "title": true
         },
         {
-          "name": "Republica Unida da Tanzania",
+          "name": "República Unida da Tanzânia",
+          "official": true,
           "alias": true
         },
         {
-          "name": "República Unida da Tanzânia",
+          "name": "Republica Unida da Tanzania",
           "alias": true
         },
         {
@@ -14830,6 +14916,12 @@
           "name": "坦尚尼亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "坦尚尼亞",
+        "坦桑尼亞"
       ]
     }
   },
@@ -15494,6 +15586,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "緬甸"
+      ]
     }
   },
   "Q739": {
@@ -15778,6 +15875,7 @@
         },
         {
           "name": "República da Colômbia",
+          "official": true,
           "alias": true
         }
       ],
@@ -15910,6 +16008,11 @@
           "name": "哥倫比亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "哥倫比亞"
       ]
     }
   },
@@ -16629,6 +16732,11 @@
           "name": "韓國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "大韓民國"
       ]
     }
   },
@@ -17659,6 +17767,13 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "肯亞",
+        "肯尼亞",
+        "肯雅"
+      ]
     }
   },
   "Q414": {
@@ -18250,6 +18365,12 @@
           "pref": true
         }
       ],
+      "en-us": [
+        {
+          "name": "Uganda",
+          "pref": true
+        }
+      ],
       "es": [
         {
           "name": "Uganda",
@@ -18427,6 +18548,10 @@
           "title": true
         },
         {
+          "name": "República de Uganda",
+          "official": true
+        },
+        {
           "name": "República do Uganda",
           "alias": true
         }
@@ -18576,6 +18701,11 @@
           "name": "烏干達",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "烏干達"
       ]
     }
   },
@@ -19089,6 +19219,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "阿爾及利亞"
+      ]
     }
   },
   "Q889": {
@@ -19359,6 +19494,10 @@
           "name": "Afeganistão",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República Islâmica do Afeganistão",
+          "official": true
         }
       ],
       "ro": [
@@ -19879,6 +20018,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "烏克蘭"
+      ]
     }
   },
   "Q1049": {
@@ -20356,6 +20500,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "蘇丹"
+      ]
     }
   },
   "Q796": {
@@ -20653,6 +20802,10 @@
           "name": "Iraque",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República do Iraque",
+          "official": true
         }
       ],
       "pt-br": [
@@ -21089,6 +21242,10 @@
           "title": true
         },
         {
+          "name": "Polônia",
+          "alias": true
+        },
+        {
           "name": "República da Polónia",
           "alias": true
         }
@@ -21286,6 +21443,11 @@
           "name": "波蘭共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "波蘭"
       ]
     }
   },
@@ -22026,6 +22188,10 @@
           "name": "Marrocos",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Reino do Marrocos",
+          "official": true
         }
       ],
       "pt-br": [
@@ -22191,7 +22357,6 @@
     }
   },
   "Q916": {
-    "name": "Angola",
     "population": 36749906,
     "code": "AO",
     "names": {
@@ -22205,7 +22370,6 @@
       "cs": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         },
         {
@@ -22216,7 +22380,6 @@
       "da": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         },
         {
@@ -22231,7 +22394,6 @@
       "de": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         },
         {
@@ -22245,19 +22407,11 @@
       ],
       "de-at": [
         {
-          "name": "Angola",
-          "pref": true
-        },
-        {
           "name": "Ngola",
           "alias": true
         }
       ],
       "de-ch": [
-        {
-          "name": "Angola",
-          "pref": true
-        },
         {
           "name": "Ngola",
           "alias": true
@@ -22276,11 +22430,6 @@
       ],
       "en": [
         {
-          "name": "Angola",
-          "pref": true,
-          "title": true
-        },
-        {
           "name": "People's Republic of Angola",
           "official": true
         },
@@ -22288,6 +22437,10 @@
           "name": "Republic of Angola",
           "official": true,
           "alias": true
+        },
+        {
+          "name": "Angola",
+          "title": true
         },
         {
           "name": "ao",
@@ -22300,29 +22453,17 @@
       ],
       "en-ca": [
         {
-          "name": "Angola",
-          "pref": true
-        },
-        {
           "name": "Republic of Angola",
           "alias": true
         }
       ],
       "en-gb": [
         {
-          "name": "Angola",
-          "pref": true
-        },
-        {
           "name": "Republic of Angola",
           "alias": true
         }
       ],
       "en-us": [
-        {
-          "name": "Angola",
-          "pref": true
-        },
         {
           "name": "🇦🇴",
           "alias": true
@@ -22343,7 +22484,6 @@
       "es": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         },
         {
@@ -22354,7 +22494,6 @@
       "et": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         },
         {
@@ -22369,7 +22508,6 @@
       "fi": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         },
         {
@@ -22379,17 +22517,16 @@
       ],
       "fr": [
         {
-          "name": "Angola",
-          "pref": true,
-          "title": true
-        },
-        {
           "name": "République d’Angola",
           "official": true
         },
         {
           "name": "République populaire d'Angola",
           "official": true
+        },
+        {
+          "name": "Angola",
+          "title": true
         },
         {
           "name": "république d'Angola",
@@ -22406,7 +22543,6 @@
       "hu": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         },
         {
@@ -22417,7 +22553,6 @@
       "it": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         }
       ],
@@ -22446,7 +22581,6 @@
       "lv": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         }
       ],
@@ -22458,6 +22592,10 @@
         }
       ],
       "mul": [
+        {
+          "name": "Angola",
+          "pref": true
+        },
         {
           "name": "AGO",
           "alias": true
@@ -22477,10 +22615,6 @@
       ],
       "nb": [
         {
-          "name": "Angola",
-          "pref": true
-        },
-        {
           "name": "Republikken Angola",
           "alias": true
         }
@@ -22488,7 +22622,6 @@
       "nl": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         },
         {
@@ -22499,7 +22632,6 @@
       "nn": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         }
       ],
@@ -22512,7 +22644,6 @@
       "pl": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         },
         {
@@ -22522,11 +22653,6 @@
       ],
       "pt": [
         {
-          "name": "Angola",
-          "pref": true,
-          "title": true
-        },
-        {
           "name": "República de Angola",
           "official": true
         },
@@ -22535,20 +22661,17 @@
           "official": true
         },
         {
+          "name": "Angola",
+          "title": true
+        },
+        {
           "name": "Ꜵ",
           "alias": true
-        }
-      ],
-      "pt-br": [
-        {
-          "name": "Angola",
-          "pref": true
         }
       ],
       "ro": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         }
       ],
@@ -22565,14 +22688,13 @@
       ],
       "sk": [
         {
-          "name": "Angola",
-          "pref": true,
-          "title": true
-        },
-        {
           "name": "Angolská republika",
           "official": true,
           "alias": true
+        },
+        {
+          "name": "Angola",
+          "title": true
         }
       ],
       "sr": [
@@ -22597,7 +22719,6 @@
       "sv": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         },
         {
@@ -22622,7 +22743,6 @@
       "tr": [
         {
           "name": "Angola",
-          "pref": true,
           "title": true
         }
       ],
@@ -23142,6 +23262,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "烏茲別克",
+        "烏茲別克斯坦"
+      ]
     }
   },
   "Q833": {
@@ -23555,6 +23681,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬來西亞"
+      ]
     }
   },
   "Q419": {
@@ -23868,6 +23999,10 @@
           "name": "Peru",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República do Peru",
+          "official": true
         }
       ],
       "pt-br": [
@@ -24023,6 +24158,11 @@
           "name": "秘魯",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "秘魯"
       ]
     }
   },
@@ -24604,6 +24744,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "沙烏地阿拉伯"
+      ]
     }
   },
   "Q117": {
@@ -24874,6 +25019,10 @@
           "name": "Gana",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República de Gana",
+          "official": true
         }
       ],
       "pt-br": [
@@ -25043,6 +25192,11 @@
           "name": "迦納共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "加納"
       ]
     }
   },
@@ -25328,7 +25482,15 @@
           "title": true
         },
         {
+          "name": "República de Madagascar",
+          "official": true
+        },
+        {
           "name": "🇲🇬",
+          "alias": true
+        },
+        {
+          "name": "Madagascar",
           "alias": true
         },
         {
@@ -25492,6 +25654,11 @@
           "name": "馬達加斯加",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬達加斯加"
       ]
     }
   },
@@ -25813,6 +25980,7 @@
         },
         {
           "name": "República Bolivariana da Venezuela",
+          "official": true,
           "alias": true
         }
       ],
@@ -25953,6 +26121,11 @@
           "name": "委內瑞拉",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "委内瑞拉"
       ]
     }
   },
@@ -26313,6 +26486,10 @@
           "name": "Costa do Marfim",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República da Costa do Marfim",
+          "official": true
         }
       ],
       "pt-br": [
@@ -26480,6 +26657,11 @@
           "name": "象牙海岸",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "象牙海岸"
       ]
     }
   },
@@ -26929,6 +27111,11 @@
           "name": "莫三比克",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "莫三比克"
       ]
     }
   },
@@ -27460,6 +27647,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "尼泊爾"
+      ]
     }
   },
   "Q1009": {
@@ -27753,6 +27945,10 @@
           "name": "Camarões",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República de Camarões",
+          "official": true
         }
       ],
       "pt-br": [
@@ -27900,6 +28096,11 @@
           "name": "喀麥隆",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "喀麥隆"
       ]
     }
   },
@@ -28161,7 +28362,15 @@
           "title": true
         },
         {
+          "name": "República do Iêmen",
+          "official": true
+        },
+        {
           "name": "Iemen",
+          "alias": true
+        },
+        {
+          "name": "Iêmen",
           "alias": true
         },
         {
@@ -28346,6 +28555,12 @@
           "name": "葉門",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "也門",
+        "葉門"
       ]
     }
   },
@@ -28935,6 +29150,11 @@
           "name": "澳大利亞",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "澳大利亞"
       ]
     }
   },
@@ -29669,6 +29889,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "朝鮮民主主義人民共和國"
+      ]
     }
   },
   "Q858": {
@@ -29959,11 +30184,12 @@
           "title": true
         },
         {
-          "name": "🇸🇾",
+          "name": "República Árabe Síria",
+          "official": true,
           "alias": true
         },
         {
-          "name": "República Árabe Síria",
+          "name": "🇸🇾",
           "alias": true
         }
       ],
@@ -30124,6 +30350,12 @@
           "name": "阿拉伯敘利亞共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "敍利亞",
+        "敘利亞"
       ]
     }
   },
@@ -31070,6 +31302,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "中华民国"
+      ]
     }
   },
   "Q965": {
@@ -31488,6 +31725,15 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "布吉纳法索",
+        "布基纳法索"
+      ],
+      "zh-Hant": [
+        "布基納法索"
+      ]
     }
   },
   "Q912": {
@@ -31772,11 +32018,12 @@
           "title": true
         },
         {
-          "name": "Máli",
+          "name": "República do Mali",
+          "official": true,
           "alias": true
         },
         {
-          "name": "República do Mali",
+          "name": "Máli",
           "alias": true
         }
       ],
@@ -31936,6 +32183,11 @@
           "name": "馬利共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬里"
       ]
     }
   },
@@ -32385,6 +32637,12 @@
           "name": "尼日",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "尼日",
+        "尼日爾"
       ]
     }
   },
@@ -32966,6 +33224,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "斯里兰卡"
+      ]
     }
   },
   "Q232": {
@@ -33303,15 +33566,16 @@
           "title": true
         },
         {
+          "name": "República do Cazaquistão",
+          "official": true,
+          "alias": true
+        },
+        {
           "name": "Cazaquistao",
           "alias": true
         },
         {
           "name": "Republica do Cazaquistao",
-          "alias": true
-        },
-        {
-          "name": "República do Cazaquistão",
           "alias": true
         }
       ],
@@ -33510,6 +33774,12 @@
           "name": "哈薩克共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "哈薩克",
+        "哈薩克斯坦"
       ]
     }
   },
@@ -33789,6 +34059,10 @@
           "name": "Zâmbia",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República da Zâmbia",
+          "official": true
         }
       ],
       "ro": [
@@ -33916,6 +34190,12 @@
           "name": "尚比亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "尚比亞",
+        "贊比亞"
       ]
     }
   },
@@ -34189,6 +34469,10 @@
           "name": "Chile",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República do Chile",
+          "official": true
         }
       ],
       "pt-br": [
@@ -34654,6 +34938,10 @@
           "name": "Chade",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República do Chade",
+          "official": true
         }
       ],
       "pt-br": [
@@ -34824,6 +35112,11 @@
           "name": "查德共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "查德"
       ]
     }
   },
@@ -35195,6 +35488,11 @@
           "name": "羅馬尼亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "罗马尼亚"
       ]
     }
   },
@@ -35650,6 +35948,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬拉威",
+        "馬拉維"
+      ]
     }
   },
   "Q1006": {
@@ -35968,6 +36272,11 @@
           "title": true
         },
         {
+          "name": "República da Guiné",
+          "official": true,
+          "alias": true
+        },
+        {
           "name": "🇬🇳",
           "alias": true
         },
@@ -35981,10 +36290,6 @@
         },
         {
           "name": "Guiné-Conacri",
-          "alias": true
-        },
-        {
-          "name": "República da Guiné",
           "alias": true
         },
         {
@@ -36158,6 +36463,11 @@
           "name": "幾內亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "幾內亞"
       ]
     }
   },
@@ -36491,11 +36801,12 @@
           "title": true
         },
         {
-          "name": "Cambodja",
+          "name": "Reino do Camboja",
+          "official": true,
           "alias": true
         },
         {
-          "name": "Reino do Camboja",
+          "name": "Cambodja",
           "alias": true
         }
       ],
@@ -36971,11 +37282,12 @@
           "title": true
         },
         {
-          "name": "🇬🇹",
+          "name": "República da Guatemala",
+          "official": true,
           "alias": true
         },
         {
-          "name": "República da Guatemala",
+          "name": "🇬🇹",
           "alias": true
         }
       ],
@@ -37135,6 +37447,12 @@
           "name": "瓜地馬拉",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "危地馬拉",
+        "瓜地馬拉"
       ]
     }
   },
@@ -37575,6 +37893,11 @@
           "name": "荷蘭王國",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "荷蘭王國"
       ]
     }
   },
@@ -38185,6 +38508,12 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "厄瓜多",
+        "厄瓜多爾"
+      ]
     }
   },
   "Q1041": {
@@ -38598,6 +38927,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "塞內加爾"
+      ]
     }
   },
   "Q954": {
@@ -38910,6 +39244,10 @@
           "pref": true
         },
         {
+          "name": "República do Zimbábue",
+          "official": true
+        },
+        {
           "name": "Zimbabwe",
           "title": true
         },
@@ -39181,6 +39519,14 @@
           "name": "辛巴威",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "津巴布韦"
+      ],
+      "zh-Hant": [
+        "津巴布韋"
       ]
     }
   },
@@ -39614,6 +39960,12 @@
           "name": "盧安達",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "盧安達",
+        "盧旺達"
       ]
     }
   },
@@ -40086,6 +40438,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "貝寧"
+      ]
     }
   },
   "Q967": {
@@ -40375,6 +40732,10 @@
           "name": "Burundi",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República do Burundi",
+          "official": true
         }
       ],
       "pt-br": [
@@ -40534,6 +40895,14 @@
           "name": "蒲隆地",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "布隆迪"
+      ],
+      "zh-Hant": [
+        "布隆迪"
       ]
     }
   },
@@ -40827,11 +41196,12 @@
           "title": true
         },
         {
-          "name": "🇸🇸",
+          "name": "República do Sudão do Sul",
+          "official": true,
           "alias": true
         },
         {
-          "name": "República do Sudão do Sul",
+          "name": "🇸🇸",
           "alias": true
         },
         {
@@ -40978,6 +41348,11 @@
           "name": "南蘇丹",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "南苏丹"
       ]
     }
   },
@@ -41277,6 +41652,10 @@
           "name": "Bolívia",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Estado Plurinacional da Bolívia",
+          "official": true
         }
       ],
       "pt-br": [
@@ -41403,6 +41782,11 @@
           "name": "玻利維亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "玻利维亚"
       ]
     }
   },
@@ -41933,6 +42317,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "比利時"
+      ]
     }
   },
   "Q948": {
@@ -42248,6 +42637,10 @@
           "title": true
         },
         {
+          "name": "República Tunisina",
+          "official": true
+        },
+        {
           "name": "Republica Tunisina",
           "alias": true
         },
@@ -42394,6 +42787,15 @@
           "name": "突尼西亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "突尼斯",
+        "突尼西亚"
+      ],
+      "zh-Hant": [
+        "突尼斯"
       ]
     }
   },
@@ -42681,6 +43083,7 @@
         },
         {
           "name": "República Federal da Somália",
+          "official": true,
           "alias": true
         }
       ],
@@ -42833,6 +43236,12 @@
           "name": "索馬利亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "索馬利亞",
+        "索馬里"
       ]
     }
   },
@@ -43106,6 +43515,7 @@
         },
         {
           "name": "República de Cuba",
+          "official": true,
           "alias": true
         }
       ],
@@ -43543,11 +43953,12 @@
           "title": true
         },
         {
-          "name": "🇭🇹",
+          "name": "República do Haiti",
+          "official": true,
           "alias": true
         },
         {
-          "name": "República do Haiti",
+          "name": "🇭🇹",
           "alias": true
         }
       ],
@@ -44668,6 +45079,14 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "多米尼加"
+      ],
+      "zh-Hant": [
+        "多米尼加"
+      ]
     }
   },
   "Q34": {
@@ -44969,6 +45388,7 @@
         },
         {
           "name": "Reino da Suécia",
+          "official": true,
           "alias": true
         }
       ],
@@ -45543,6 +45963,10 @@
           "name": "Grécia",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República Helênica",
+          "official": true
         }
       ],
       "pt-br": [
@@ -45771,6 +46195,11 @@
           "name": "希臘共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "希臘"
       ]
     }
   },
@@ -46195,6 +46624,11 @@
           "name": "約旦",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "約旦"
       ]
     }
   },
@@ -47200,6 +47634,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "亞塞拜然"
+      ]
     }
   },
   "Q878": {
@@ -47879,6 +48318,12 @@
           "short": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "阿拉伯聯合大公國",
+        "阿拉伯聯合酋長國"
+      ]
     }
   },
   "Q801": {
@@ -48165,11 +48610,12 @@
           "title": true
         },
         {
-          "name": "🇮🇱",
+          "name": "Estado de Israel",
+          "official": true,
           "alias": true
         },
         {
-          "name": "Estado de Israel",
+          "name": "🇮🇱",
           "alias": true
         },
         {
@@ -49199,6 +49645,11 @@
           "name": "塔吉克",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "塔吉克"
       ]
     }
   },
@@ -50437,6 +50888,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "白俄羅斯"
+      ]
     }
   },
   "Q40": {
@@ -50896,6 +51352,11 @@
           "name": "奧地利共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "奧地利"
       ]
     }
   },
@@ -51413,6 +51874,12 @@
           "short": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "巴布亞新幾內亞",
+        "巴布亞紐幾內亞"
+      ]
     }
   },
   "Q783": {
@@ -51681,15 +52148,16 @@
           "title": true
         },
         {
+          "name": "República de Honduras",
+          "official": true,
+          "alias": true
+        },
+        {
           "name": "🇭🇳",
           "alias": true
         },
         {
           "name": "República das Honduras",
-          "alias": true
-        },
-        {
-          "name": "República de Honduras",
           "alias": true
         }
       ],
@@ -51857,6 +52325,11 @@
           "name": "宏都拉斯共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "宏都拉斯"
       ]
     }
   },
@@ -52122,6 +52595,10 @@
           "name": "Togo",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República Togolesa",
+          "official": true
         }
       ],
       "pt-br": [
@@ -52519,6 +52996,10 @@
           "name": "Serra Leoa",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República de Serra Leoa",
+          "official": true
         }
       ],
       "pt-br": [
@@ -52674,6 +53155,11 @@
           "name": "獅子山",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "獅子山"
       ]
     }
   },
@@ -52925,6 +53411,10 @@
           "title": true
         },
         {
+          "name": "Estado da Líbia",
+          "official": true
+        },
+        {
           "name": "Republica da Líbia",
           "alias": true
         }
@@ -53064,6 +53554,11 @@
           "name": "利比亞國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "利比亞"
       ]
     }
   },
@@ -53395,6 +53890,10 @@
           "title": true
         },
         {
+          "name": "República Quirguiz",
+          "official": true
+        },
+        {
           "name": "Quirguízia",
           "alias": true
         },
@@ -53631,6 +54130,12 @@
           "name": "吉爾吉斯共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "吉爾吉斯",
+        "吉爾吉斯斯坦"
       ]
     }
   },
@@ -53904,6 +54409,10 @@
           "title": true
         },
         {
+          "name": "República Democrática Popular do Laos",
+          "official": true
+        },
+        {
           "name": "Lau",
           "alias": true
         },
@@ -54159,6 +54668,15 @@
           "name": "寮人民民主共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "寮国"
+      ],
+      "zh-Hant": [
+        "寮國",
+        "老撾"
       ]
     }
   },
@@ -54432,6 +54950,10 @@
           "name": "Paraguai",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República do Paraguai",
+          "official": true
         }
       ],
       "pt-br": [
@@ -54839,6 +55361,7 @@
         },
         {
           "name": "República da Sérvia",
+          "official": true,
           "alias": true
         }
       ],
@@ -55012,6 +55535,11 @@
           "name": "塞爾維亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "塞爾維亞"
       ]
     }
   },
@@ -55370,11 +55898,12 @@
           "title": true
         },
         {
-          "name": "Bulgaria",
+          "name": "República da Bulgária",
+          "official": true,
           "alias": true
         },
         {
-          "name": "República da Bulgária",
+          "name": "Bulgaria",
           "alias": true
         }
       ],
@@ -55572,6 +56101,11 @@
           "name": "下巴爾幹山谷",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "保加利亞"
       ]
     }
   },
@@ -56104,6 +56638,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "剛果共和國"
+      ]
     }
   },
   "Q874": {
@@ -56394,17 +56933,18 @@
           "alias": true
         },
         {
+          "name": "Turcomenistão",
+          "alias": true
+        },
+        {
           "name": "Turquemenistao",
           "alias": true
         }
       ],
       "pt-br": [
         {
-          "name": "Turquemenistão",
-          "pref": true
-        },
-        {
           "name": "Turcomenistão",
+          "pref": true,
           "alias": true
         }
       ],
@@ -56531,6 +57071,12 @@
           "name": "土庫曼",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "土庫曼",
+        "土庫曼斯坦"
       ]
     }
   },
@@ -56835,6 +57381,10 @@
           "name": "Líbano",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República Libanesa",
+          "official": true
         },
         {
           "name": "República do Líbano",
@@ -57292,11 +57842,12 @@
           "title": true
         },
         {
-          "name": "🇸🇻",
+          "name": "República de El Salvador",
+          "official": true,
           "alias": true
         },
         {
-          "name": "República de El Salvador",
+          "name": "🇸🇻",
           "alias": true
         }
       ],
@@ -57417,6 +57968,11 @@
           "name": "薩爾瓦多",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "薩爾瓦多"
       ]
     }
   },
@@ -57891,6 +58447,14 @@
           "name": "丹麥王國",
           "pref": true
         }
+      ]
+    },
+    "redirects": [
+      "ro"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "丹麦王国"
       ]
     }
   },
@@ -58930,6 +59494,11 @@
           "name": "芬蘭",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "芬蘭"
       ]
     }
   },
@@ -60395,6 +60964,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "新西蘭",
+        "紐西蘭"
+      ]
     }
   },
   "Q800": {
@@ -60691,15 +61266,16 @@
           "title": true
         },
         {
+          "name": "República da Costa Rica",
+          "official": true,
+          "alias": true
+        },
+        {
           "name": "🇨🇷",
           "alias": true
         },
         {
           "name": "cr",
-          "alias": true
-        },
-        {
-          "name": "República da Costa Rica",
           "alias": true
         }
       ],
@@ -60834,6 +61410,12 @@
           "name": "哥斯大黎加",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "哥斯大黎加",
+        "哥斯達黎加"
       ]
     }
   },
@@ -61422,6 +62004,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "巴勒斯坦国"
+      ]
     }
   },
   "Q1014": {
@@ -61676,6 +62263,10 @@
           "name": "Libéria",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República da Libéria",
+          "official": true
         }
       ],
       "pt-br": [
@@ -61849,6 +62440,12 @@
           "name": "賴比瑞亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "利比里亞",
+        "賴比瑞亞"
       ]
     }
   },
@@ -62348,6 +62945,11 @@
           "name": "中非共和國",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "中非共和国"
       ]
     }
   },
@@ -63012,6 +63614,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "愛爾蘭"
+      ]
     }
   },
   "Q811": {
@@ -63315,6 +63922,10 @@
           "name": "Nicarágua",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República da Nicarágua",
+          "official": true
         },
         {
           "name": "República da Nicaragua",
@@ -63733,6 +64344,10 @@
           "name": "Omã",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Sultanato de Omã",
+          "official": true
         }
       ],
       "pt-br": [
@@ -64187,6 +64802,10 @@
           "name": "Mauritânia",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República Islâmica da Mauritânia",
+          "official": true
         }
       ],
       "pt-br": [
@@ -64337,6 +64956,12 @@
           "name": "茅利塔尼亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "毛里塔尼亞",
+        "茅利塔尼亞"
       ]
     }
   },
@@ -64617,15 +65242,16 @@
           "title": true
         },
         {
+          "name": "República do Panamá",
+          "official": true,
+          "alias": true
+        },
+        {
           "name": "🇵🇦",
           "alias": true
         },
         {
           "name": "pa",
-          "alias": true
-        },
-        {
-          "name": "República do Panamá",
           "alias": true
         }
       ],
@@ -64777,6 +65403,11 @@
           "name": "巴拿馬",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "巴拿馬"
       ]
     }
   },
@@ -65048,6 +65679,10 @@
           "name": "Kuwait",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Estado do Kuwait",
+          "official": true
         },
         {
           "name": "Covaite",
@@ -65360,10 +65995,7 @@
       "fr": [
         {
           "name": "Géorgie",
-          "pref": true
-        },
-        {
-          "name": "Géorgie (la)",
+          "pref": true,
           "official": true
         },
         {
@@ -65743,6 +66375,12 @@
           "name": "喬治亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "喬治亞",
+        "格魯吉亞"
       ]
     }
   },
@@ -66214,6 +66852,12 @@
           "name": "克羅埃西亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "克羅地亞",
+        "克羅埃西亞"
       ]
     }
   },
@@ -66778,6 +67422,12 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "波士尼亞與赫塞哥維納",
+        "波斯尼亞和黑塞哥維那"
+      ]
     }
   },
   "Q986": {
@@ -67044,6 +67694,7 @@
         },
         {
           "name": "Estado da Eritreia",
+          "official": true,
           "alias": true
         }
       ],
@@ -67200,6 +67851,12 @@
           "name": "厄利垂亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "厄利垂亞",
+        "厄立特里亞"
       ]
     }
   },
@@ -67678,6 +68335,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "烏拉圭"
+      ]
     }
   },
   "Q711": {
@@ -68085,6 +68747,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "蒙古國"
+      ]
     }
   },
   "Q399": {
@@ -68385,6 +69052,10 @@
           "title": true
         },
         {
+          "name": "República da Armênia",
+          "official": true
+        },
+        {
           "name": "Armênia",
           "alias": true
         }
@@ -68559,6 +69230,11 @@
           "name": "亞美尼亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "亚美尼亚"
       ]
     }
   },
@@ -68832,6 +69508,7 @@
         },
         {
           "name": "República da Lituânia",
+          "official": true,
           "alias": true
         }
       ],
@@ -69485,6 +70162,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "阿爾巴尼亞"
+      ]
     }
   },
   "Q766": {
@@ -69858,6 +70540,11 @@
           "name": "牙買加",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "牙買加"
       ]
     }
   },
@@ -70339,6 +71026,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "岡比亞",
+        "甘比亞"
+      ]
     }
   },
   "Q846": {
@@ -70649,11 +71342,12 @@
           "title": true
         },
         {
-          "name": "🇶🇦",
+          "name": "Estado do Catar",
+          "official": true,
           "alias": true
         },
         {
-          "name": "Estado do Catar",
+          "name": "🇶🇦",
           "alias": true
         },
         {
@@ -70825,6 +71519,12 @@
           "name": "卡達",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "卡塔爾",
+        "卡達"
       ]
     }
   },
@@ -71106,15 +71806,16 @@
           "title": true
         },
         {
+          "name": "República da Namíbia",
+          "official": true,
+          "alias": true
+        },
+        {
           "name": "🇳🇦",
           "alias": true
         },
         {
           "name": "na",
-          "alias": true
-        },
-        {
-          "name": "República da Namíbia",
           "alias": true
         }
       ],
@@ -71267,6 +71968,11 @@
           "name": "納米比亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "納米比亞"
       ]
     }
   },
@@ -71541,6 +72247,10 @@
           "pref": true
         },
         {
+          "name": "República de Botsuana",
+          "official": true
+        },
+        {
           "name": "Botswana",
           "title": true,
           "alias": true
@@ -71745,6 +72455,14 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "博茨瓦纳"
+      ],
+      "zh-Hant": [
+        "博茨瓦納"
+      ]
     }
   },
   "Q217": {
@@ -71850,15 +72568,7 @@
           "title": true
         },
         {
-          "name": "Moldavia",
-          "alias": true
-        },
-        {
           "name": "Republic of Moldova",
-          "alias": true
-        },
-        {
-          "name": "Republica Moldova",
           "alias": true
         }
       ],
@@ -72106,16 +72816,16 @@
       ],
       "ro": [
         {
-          "name": "Moldova",
-          "pref": true
-        },
-        {
           "name": "Republica Moldova",
-          "title": true,
-          "alias": true
+          "pref": true,
+          "title": true
         },
         {
           "name": "Moldavia",
+          "alias": true
+        },
+        {
+          "name": "Moldova",
           "alias": true
         },
         {
@@ -72242,6 +72952,11 @@
           "name": "摩爾多瓦",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "摩爾多瓦"
       ]
     }
   },
@@ -72565,6 +73280,11 @@
           "title": true
         },
         {
+          "name": "República da Eslovênia",
+          "official": true,
+          "alias": true
+        },
+        {
           "name": "🇸🇮",
           "alias": true
         },
@@ -72574,10 +73294,6 @@
         },
         {
           "name": "Eslovênia",
-          "alias": true
-        },
-        {
-          "name": "República da Eslovênia",
           "alias": true
         },
         {
@@ -72747,6 +73463,12 @@
           "name": "斯洛維尼亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "斯洛文尼亞",
+        "斯洛維尼亞"
       ]
     }
   },
@@ -73069,15 +73791,16 @@
           "title": true
         },
         {
+          "name": "República Gabonesa",
+          "official": true,
+          "alias": true
+        },
+        {
           "name": "Gabao",
           "alias": true
         },
         {
           "name": "Republica Gabonesa",
-          "alias": true
-        },
-        {
-          "name": "República Gabonesa",
           "alias": true
         }
       ],
@@ -73238,6 +73961,11 @@
           "name": "加蓬",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "加彭"
       ]
     }
   },
@@ -73532,6 +74260,10 @@
           "name": "Lesoto",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Reino do Lesoto",
+          "official": true
         }
       ],
       "pt-br": [
@@ -73686,6 +74418,12 @@
           "name": "賴索托",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "萊索托",
+        "賴索托"
       ]
     }
   },
@@ -74006,6 +74744,7 @@
         },
         {
           "name": "República da Guiné-Bissau",
+          "official": true,
           "alias": true
         }
       ],
@@ -74143,6 +74882,15 @@
           "name": "幾內亞比索",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "几内亚比索",
+        "几内亚比绍"
+      ],
+      "zh-Hant": [
+        "幾內亞比紹"
       ]
     }
   },
@@ -74409,6 +75157,7 @@
         },
         {
           "name": "República da Guiné Equatorial",
+          "official": true,
           "alias": true
         }
       ],
@@ -74561,6 +75310,11 @@
           "name": "赤道幾內亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "赤道幾內亞"
       ]
     }
   },
@@ -74878,7 +75632,15 @@
           "title": true
         },
         {
+          "name": "República da Letônia",
+          "official": true
+        },
+        {
           "name": "Letonia",
+          "alias": true
+        },
+        {
+          "name": "Letônia",
           "alias": true
         },
         {
@@ -75037,6 +75799,11 @@
           "name": "拉脫維亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "拉脱维亚"
       ]
     }
   },
@@ -75712,11 +76479,8 @@
       ],
       "sr": [
         {
-          "name": "Severna Makedonija",
-          "pref": true
-        },
-        {
           "name": "Северна Македонија",
+          "pref": true,
           "title": true
         },
         {
@@ -75920,6 +76684,11 @@
           "name": "馬其頓共和國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "北马其顿"
       ]
     }
   },
@@ -77178,6 +77947,7 @@
         },
         {
           "name": "República Democrática de Timor-Leste",
+          "official": true,
           "alias": true
         }
       ],
@@ -77334,6 +78104,11 @@
           "name": "東帝汶",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "東帝汶"
       ]
     }
   },
@@ -77648,11 +78423,19 @@
           "title": true
         },
         {
+          "name": "República da Estônia",
+          "official": true
+        },
+        {
           "name": "Eesti Vabariik",
           "alias": true
         },
         {
           "name": "Estonia",
+          "alias": true
+        },
+        {
+          "name": "Estônia",
           "alias": true
         },
         {
@@ -77838,6 +78621,11 @@
           "name": "愛沙尼亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "愛沙尼亞"
       ]
     }
   },
@@ -78265,6 +79053,15 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "千里达及托巴哥",
+        "特立尼达和多巴哥"
+      ],
+      "zh-Hant": [
+        "特立尼達和多巴哥"
+      ]
     }
   },
   "Q229": {
@@ -78595,6 +79392,10 @@
           "title": true
         },
         {
+          "name": "República de Chipre",
+          "official": true
+        },
+        {
           "name": "República do Chipre",
           "alias": true
         }
@@ -78783,6 +79584,11 @@
           "name": "賽普勒斯",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "賽普勒斯"
       ]
     }
   },
@@ -79109,11 +79915,19 @@
           "title": true
         },
         {
+          "name": "República de Maurício",
+          "official": true
+        },
+        {
           "name": "Mauricias",
           "alias": true
         },
         {
           "name": "Maurícias",
+          "alias": true
+        },
+        {
+          "name": "Maurício",
           "alias": true
         },
         {
@@ -79290,6 +80104,12 @@
           "name": "模里西斯",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "模里西斯",
+        "毛里裘斯"
       ]
     }
   },
@@ -79921,6 +80741,14 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "斯威士兰"
+      ],
+      "zh-Hant": [
+        "斯威士蘭"
+      ]
     }
   },
   "Q977": {
@@ -80365,6 +81193,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "吉布地"
+      ]
     }
   },
   "Q712": {
@@ -80689,6 +81522,10 @@
           "name": "Fiji",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República de Fiji",
+          "official": true
         }
       ],
       "pt-br": [
@@ -80834,6 +81671,11 @@
           "name": "斐濟",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "斐济"
       ]
     }
   },
@@ -81130,6 +81972,10 @@
           "name": "Comores",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "União das Comores",
+          "official": true
         }
       ],
       "pt-br": [
@@ -81294,6 +82140,14 @@
           "name": "葛摩",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "科摩罗"
+      ],
+      "zh-Hant": [
+        "科摩羅"
       ]
     }
   },
@@ -81594,15 +82448,16 @@
           "title": true
         },
         {
+          "name": "República Cooperativa da Guiana",
+          "official": true,
+          "alias": true
+        },
+        {
           "name": "🇬🇾",
           "alias": true
         },
         {
           "name": "gy",
-          "alias": true
-        },
-        {
-          "name": "República Cooperativa da Guiana",
           "alias": true
         },
         {
@@ -81758,6 +82613,12 @@
           "name": "蓋亞那",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "圭亞那",
+        "蓋亞那"
       ]
     }
   },
@@ -82590,6 +83451,7 @@
         },
         {
           "name": "Grão-Ducado de Luxemburgo",
+          "official": true,
           "alias": true
         }
       ],
@@ -82883,6 +83745,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "盧森堡"
+      ]
     }
   },
   "Q236": {
@@ -82954,6 +83821,10 @@
           "name": "Montenegro",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Cernogoria",
+          "alias": true
         },
         {
           "name": "Republic of Montenegro",
@@ -83310,6 +84181,15 @@
           "name": "蒙特內哥羅",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "蒙特内哥罗",
+        "黑山"
+      ],
+      "zh-Hant": [
+        "黑山"
       ]
     }
   },
@@ -83721,6 +84601,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "所羅門群島",
+        "索羅門群島"
+      ]
     }
   },
   "Q730": {
@@ -84036,6 +84922,10 @@
           "title": true
         },
         {
+          "name": "República do Suriname",
+          "official": true
+        },
+        {
           "name": "Guiana Holandesa",
           "alias": true
         }
@@ -84196,6 +85086,15 @@
           "name": "蘇利南",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "苏利南",
+        "苏里南"
+      ],
+      "zh-Hant": [
+        "蘇里南"
       ]
     }
   },
@@ -84721,6 +85620,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "維德角"
+      ]
     }
   },
   "Q233": {
@@ -85152,6 +86056,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬爾他",
+        "馬耳他"
+      ]
     }
   },
   "Q921": {
@@ -85421,6 +86331,10 @@
           "alias": true
         },
         {
+          "name": "Brunei",
+          "alias": true
+        },
+        {
           "name": "Brunei Darussalam",
           "alias": true
         }
@@ -85467,6 +86381,10 @@
           "name": "Brunei",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Estado do Brunei Darussalã",
+          "official": true
         }
       ],
       "pt-br": [
@@ -85686,6 +86604,14 @@
           "name": "汶萊和平之國",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "文莱"
+      ],
+      "zh-Hant": [
+        "汶萊"
       ]
     }
   },
@@ -86022,6 +86948,10 @@
           "name": "Maldivas",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República das Maldivas",
+          "official": true
         }
       ],
       "pt-br": [
@@ -86174,6 +87104,12 @@
           "name": "馬爾地夫",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬爾代夫",
+        "馬爾地夫"
       ]
     }
   },
@@ -86570,6 +87506,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "伯利茲",
+        "貝里斯"
+      ]
     }
   },
   "Q778": {
@@ -86854,6 +87796,10 @@
           "title": true
         },
         {
+          "name": "Comunidades das Bahamas",
+          "official": true
+        },
+        {
           "name": "🇧🇸",
           "alias": true
         },
@@ -86999,6 +87945,11 @@
           "name": "巴哈馬",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "巴哈馬"
       ]
     }
   },
@@ -87409,6 +88360,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "冰島"
+      ]
     }
   },
   "Q244": {
@@ -87778,6 +88734,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "巴貝多"
+      ]
     }
   },
   "Q686": {
@@ -88038,6 +88999,10 @@
           "name": "Vanuatu",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República de Vanuatu",
+          "official": true
         }
       ],
       "pt-br": [
@@ -88171,6 +89136,12 @@
           "name": "萬那杜",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "瓦努阿圖",
+        "萬那杜"
       ]
     }
   },
@@ -88674,6 +89645,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖多美和普林西比",
+        "聖多美普林西比"
+      ]
     }
   },
   "Q683": {
@@ -88991,6 +89968,10 @@
           "name": "Samoa",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Estado Independente de Samoa",
+          "official": true
         }
       ],
       "pt-br": [
@@ -89159,6 +90140,11 @@
           "name": "薩摩亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "薩摩亞"
       ]
     }
   },
@@ -89530,6 +90516,12 @@
           "name": "聖露西亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖盧西亞",
+        "聖露西亞"
       ]
     }
   },
@@ -89953,6 +90945,11 @@
           "name": "吉里巴斯",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "吉里巴斯"
       ]
     }
   },
@@ -90450,6 +91447,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "塞席爾",
+        "塞舌爾"
+      ]
     }
   },
   "Q769": {
@@ -90831,6 +91834,12 @@
           "name": "格瑞那達",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "格林納達",
+        "格瑞那達"
       ]
     }
   },
@@ -91267,6 +92276,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖文森及格瑞那丁",
+        "聖文森特和格林納丁斯"
+      ]
     }
   },
   "Q678": {
@@ -91511,6 +92526,10 @@
           "name": "Tonga",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Reino de Tonga",
+          "official": true
         }
       ],
       "ro": [
@@ -91634,6 +92653,11 @@
           "name": "東加",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "东加"
       ]
     }
   },
@@ -92017,6 +93041,12 @@
           "name": "安地卡及巴布達",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "安地卡及巴布達",
+        "安提瓜和巴布達"
       ]
     }
   },
@@ -92482,6 +93512,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "安道爾"
+      ]
     }
   },
   "Q702": {
@@ -92789,6 +93824,7 @@
         },
         {
           "name": "Estados Federados da Micronésia",
+          "official": true,
           "title": true
         }
       ],
@@ -92960,6 +93996,11 @@
           "name": "密克羅尼西亞聯邦",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "密克羅尼西亞聯邦"
       ]
     }
   },
@@ -93258,11 +94299,12 @@
           "title": true
         },
         {
-          "name": "🇩🇲",
+          "name": "Comunidade da Dominica",
+          "official": true,
           "alias": true
         },
         {
-          "name": "Comunidade da Dominica",
+          "name": "🇩🇲",
           "alias": true
         }
       ],
@@ -93833,6 +94875,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "马绍尔群岛"
+      ]
     }
   },
   "Q763": {
@@ -94356,6 +95403,15 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "圣克里斯多福及尼维斯",
+        "圣基茨和尼维斯"
+      ],
+      "zh-Hant": [
+        "聖吉斯納域斯"
+      ]
     }
   },
   "Q235": {
@@ -94677,6 +95733,10 @@
           "title": true
         },
         {
+          "name": "Principado de Mônaco",
+          "official": true
+        },
+        {
           "name": "🇲🇨",
           "alias": true
         },
@@ -94829,6 +95889,11 @@
           "name": "摩納哥",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "摩納哥"
       ]
     }
   },
@@ -95329,6 +96394,14 @@
           "name": "列支敦斯登",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "列支敦士登"
+      ],
+      "zh-Hant": [
+        "列支敦士登"
       ]
     }
   },
@@ -95875,6 +96948,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖馬利諾",
+        "聖馬力諾"
+      ]
     }
   },
   "Q695": {
@@ -96168,6 +97247,10 @@
           "name": "Palau",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República de Palau",
+          "official": true
         }
       ],
       "pt-br": [
@@ -96325,6 +97408,14 @@
           "official": true,
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "帕劳"
+      ],
+      "zh-Hant": [
+        "帕勞"
       ]
     }
   },
@@ -96820,6 +97911,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "诺埃罗"
+      ]
     }
   },
   "Q672": {
@@ -97183,6 +98279,14 @@
           "name": "吐瓦魯",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "图瓦卢"
+      ],
+      "zh-Hant": [
+        "吐瓦魯"
       ]
     }
   },
@@ -97830,6 +98934,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "梵蒂岡"
+      ]
     }
   },
   "Q205047": {
@@ -98424,6 +99533,12 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "伊拉克庫德斯坦",
+        "伊拉克庫爾德斯坦"
+      ]
     }
   },
   "Q5689": {
@@ -98887,6 +100002,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "奥兰"
+      ]
     }
   },
   "Q21203": {
@@ -99286,6 +100406,11 @@
           "name": "阿魯巴",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "阿鲁巴"
       ]
     }
   },
@@ -99699,6 +100824,11 @@
           "name": "古拉索",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "庫拉索"
       ]
     }
   },
@@ -100148,6 +101278,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "荷属圣马丁"
+      ]
     }
   },
   "Q9676": {
@@ -100584,6 +101719,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "曼岛"
+      ]
     }
   },
   "Q785": {
@@ -100975,6 +102115,11 @@
           "name": "澤西",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "泽西"
       ]
     }
   },
@@ -101596,6 +102741,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "根西行政区"
+      ]
     }
   },
   "Q26988": {
@@ -102084,6 +103234,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "庫克群島"
+      ]
     }
   },
   "Q34020": {
@@ -102465,6 +103620,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "纽埃"
+      ]
     }
   },
   "Q31354462": {
@@ -102818,6 +103978,11 @@
           "name": "阿布哈茲共和國",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "阿布哈兹"
       ]
     }
   },
@@ -103406,6 +104571,12 @@
           "name": "南奧塞提亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "南奧塞提亞",
+        "南奧塞梯"
       ]
     }
   },
@@ -104268,6 +105439,15 @@
           "name": "北賽普勒斯",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "北塞浦路斯",
+        "北赛普勒斯"
+      ],
+      "zh-Hant": [
+        "北塞浦路斯"
       ]
     }
   },
@@ -105818,6 +106998,11 @@
           "alias": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "澳门"
+      ]
     }
   },
   "Q1183": {
@@ -106791,6 +107976,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "新喀里多尼亚"
+      ]
     }
   },
   "Q30971": {
@@ -107199,6 +108389,15 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "法属波利尼西亚",
+        "法属玻里尼西亚"
+      ],
+      "zh-Hant": [
+        "法屬波利尼西亞"
+      ]
     }
   },
   "Q16644": {
@@ -107605,6 +108804,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "北馬里亞納群島"
+      ]
     }
   },
   "Q34754": {
@@ -107872,11 +109076,8 @@
       ],
       "sr": [
         {
-          "name": "Somalilend",
-          "pref": true
-        },
-        {
           "name": "Сомалиланд",
+          "pref": true,
           "title": true
         },
         {
@@ -108005,6 +109206,12 @@
           "name": "索馬利蘭",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "索馬利蘭",
+        "索馬里蘭"
       ]
     }
   },
@@ -108764,14 +109971,15 @@
       ],
       "ro": [
         {
-          "name": "Transnistria",
-          "pref": true,
-          "short": true
-        },
-        {
           "name": "Republica Moldovenească Nistreană",
+          "pref": true,
           "official": true,
           "title": true,
+          "alias": true
+        },
+        {
+          "name": "Transnistria",
+          "short": true,
           "alias": true
         },
         {
@@ -109406,6 +110614,11 @@
           "name": "格陵蘭",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "格陵蘭"
       ]
     }
   },
@@ -110585,6 +111798,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "法羅群島"
+      ]
     }
   },
   "Q16635": {
@@ -110950,6 +112168,11 @@
           "name": "關島",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "关岛"
       ]
     }
   },
@@ -111336,6 +112559,11 @@
           "name": "美屬薩摩亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "美属萨摩亚"
       ]
     }
   },
@@ -111782,6 +113010,14 @@
           "name": "美屬維京群島",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "美属维尔京群岛"
+      ],
+      "zh-Hant": [
+        "美屬維京群島"
       ]
     }
   },
@@ -112514,6 +113750,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "百慕達"
+      ]
     }
   },
   "Q5785": {
@@ -112946,6 +114187,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "开曼群岛"
+      ]
     }
   },
   "Q18221": {
@@ -113376,6 +114622,11 @@
           "name": "土克凱可群島",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "特克斯和凱科斯群島"
       ]
     }
   },
@@ -113944,6 +115195,14 @@
           "name": "英屬處女群島",
           "alias": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "英属维尔京群岛"
+      ],
+      "zh-Hant": [
+        "英屬維京群島"
       ]
     }
   },
@@ -115410,6 +116669,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "圣巴泰勒米"
+      ]
     }
   },
   "Q126125": {
@@ -115871,6 +117135,11 @@
           "name": "法屬聖馬丁",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "法属圣马丁"
       ]
     }
   },
@@ -116542,6 +117811,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖皮埃爾和密克隆"
+      ]
     }
   },
   "Q1410": {
@@ -116923,6 +118197,11 @@
           "name": "直布羅陀",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "直布羅陀"
       ]
     }
   },
@@ -117345,6 +118624,12 @@
           "name": "聖赫勒拿、亞森欣與崔斯坦達庫尼亞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖赫倫那、阿森松和特里斯坦-達庫尼亞",
+        "聖赫勒拿、阿森松和特里斯坦-達庫尼亞"
       ]
     }
   },
@@ -117816,6 +119101,11 @@
           "name": "福克蘭群島",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "福克蘭群島"
       ]
     }
   },
@@ -118338,6 +119628,11 @@
           "name": "皮特肯群島",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "皮特凱恩群島"
       ]
     }
   },
@@ -118954,6 +120249,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "瓦利斯和富图纳"
+      ]
     }
   },
   "Q31057": {
@@ -119476,6 +120776,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "諾福克島"
+      ]
     }
   },
   "Q31063": {
@@ -119935,6 +121240,17 @@
           "name": "耶誕島",
           "alias": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "圣诞岛",
+          "pref": true
+        }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "聖誕島"
       ]
     }
   },
@@ -120593,6 +121909,11 @@
           "pref": true
         }
       ]
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "科科斯（基林）群岛"
+      ]
     }
   },
   "Q36823": {
@@ -121015,6 +122336,11 @@
           "name": "托克勞",
           "pref": true
         }
+      ]
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "托克勞"
       ]
     }
   }

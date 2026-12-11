@@ -10,8 +10,8 @@
   "languages": ["en","de","es","fr","it","ja","ja-Latn","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],
   "generatedRomaji": true,
   "sources": ["Names & variants: Wikidata labels, official and short names of the capitals (P36) — https://www.wikidata.org/wiki/Property:P36 (see scripts/geography/dump-country-data.mjs)"],
-  "lastUpdated": "2026-12-01",
-  "lastChecked": "2026-12-01",
+  "lastUpdated": "2026-12-08",
+  "lastChecked": "2026-12-08",
   "defaultNames": "pref",
   "omittable": [
     {
@@ -42,7 +42,7 @@
       {"en":"Beijing","de":"Peking","es":"Pekín","fr":"Pékin","it":"Pechino","ja":"北京市","ko":"베이징시","zh-Hans":"北京市","zh-Hant":"北京市","pt":"Pequim","ru":"Пекин","tr":"Pekin","pl":"Pekin","nl":"Peking","bg":"Пекин","cs":"Peking","et":"Peking","fi":"Peking","el":"Πεκίνο","he":"בייג'ינג","hu":"Peking","lv":"Pekina","mk":"Пекинг","sr":"Пекинг","sk":"Peking","sv":"Peking"},
       {"en":"New Delhi","de":"Neu-Delhi","es":"Nueva Delhi","it":"Nuova Delhi","ja":"ニューデリー","ko":"뉴델리","zh-Hans":"新德里","zh-Hant":"新德里","pt":"Nova Deli","ru":"Нью-Дели","tr":"Yeni Delhi","pl":"Nowe Delhi","bg":"Ню Делхи","cs":"Nové Dillí","el":"Νέο Δελχί","he":"ניו דלהי","hu":"Újdelhi","lv":"Ņūdeli","mk":"Њу Делхи","sr":"Њу Делхи","sk":"Naí Dillí"},
       {"en":"Jakarta","es":"Yakarta","it":"Giacarta","ja":"ジャカルタ","ko":"자카르타","zh-Hans":"雅加达","zh-Hant":"雅加達","pt":"Jacarta","ru":"Джакарта","tr":"Cakarta","pl":"Dżakarta","nl":{"pref":"Jakarta","others":["Batavia"]},"bg":"Джакарта","el":"Τζακάρτα","he":"ג'קרטה","lv":"Džakarta","mk":"Џакарта","sr":"Џакарта"},
-      {"en":"Islamabad","ja":"イスラマバード","ko":"이슬라마바드","zh-Hans":"伊斯兰堡","zh-Hant":"伊斯蘭瑪巴德","pt":{"pref":"Islamabad","others":["Islamabade"]},"ru":"Исламабад","tr":"İslamabad","bg":"Исламабад","cs":"Islámábád","et":{"pref":"Islāmābād","others":["Islamabad"]},"el":"Ισλαμαμπάντ","he":"אסלאמאבאד","hu":"Iszlámábád","lv":"Islāmābāda","mk":"Исламабад","sr":"Исламабад"},
+      {"en":"Islamabad","ja":"イスラマバード","ko":"이슬라마바드","zh-Hans":"伊斯兰堡","zh-Hant":"伊斯蘭瑪巴德","pt":"Islamabade","ru":"Исламабад","tr":"İslamabad","bg":"Исламабад","cs":"Islámábád","et":{"pref":"Islāmābād","others":["Islamabad"]},"el":"Ισλαμαμπάντ","he":"אסלאמאבאד","hu":"Iszlámábád","lv":"Islāmābāda","mk":"Исламабад","sr":"Исламабад"},
       {"en":"Dhaka","es":"Daca","fr":"Dacca","it":"Dacca","ja":"ダッカ","ko":"다카","zh-Hans":"达卡市","zh-Hant":"達卡","pt":"Daca","ru":"Дакка","tr":"Dakka","bg":"Дака","cs":"Dháka","el":"Ντάκα","he":"דאקה","hu":"Dakka","lv":"Daka","mk":"Дака","ro":"Dacca","sr":"Дака","sk":"Dháka"},
       {"en":"Moscow","de":"Moskau","es":"Moscú","fr":"Moscou","it":"Mosca","ja":"モスクワ","ko":"모스크바","zh-Hans":"莫斯科","zh-Hant":"莫斯科","pt":"Moscovo","ru":"Москва","tr":"Moskova","pl":"Moskwa","nl":"Moskou","bg":"Москва","cs":"Moskva","da":"Moskva","et":"Moskva","fi":"Moskova","el":"Μόσχα","he":"מוסקבה","hu":"Moszkva","lv":"Maskava","mk":"Москва","no":"Moskva","ro":"Moscova","sr":"Москва","sk":"Moskva","sv":"Moskva","tl":"Mosku"},
       {"en":"Tokyo","de":{"pref":"Tokio","others":["Präfektur Tokio"]},"es":"Tokio","ja":"東京都","ko":"도쿄도","zh-Hans":"东京都","zh-Hant":"東京都","pt":"Tóquio","ru":"Токио","pl":"Tokio","nl":"Tokio","bg":"Токио","cs":"Tokio","et":{"pref":"Tōkyō prefektuur","others":["Tokyo prefektuur"]},"fi":"Tokio","el":"Τόκιο","he":"טוקיו","hu":"Tokió","lv":"Tokija","mk":"Токио","ro":{"pref":"Tokyo","others":["Tōkyō"]},"sr":"Токио","sk":"Tokio"},

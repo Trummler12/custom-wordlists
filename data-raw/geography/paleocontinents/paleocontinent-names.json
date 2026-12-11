@@ -281,6 +281,11 @@
       "sk": "Pangea",
       "sv": "Pangaea",
       "tl": "Pangaea"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "盘古大陆"
+      ]
     }
   },
   "Q80583": {
@@ -615,6 +620,11 @@
       "sk": "Gondwana",
       "sv": "Gondwana",
       "tl": "Gondwana"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "岡瓦納大陸"
+      ]
     }
   },
   "Q132033": {
@@ -917,6 +927,11 @@
       "sk": "Laurázia",
       "sv": "Laurasien",
       "tl": "Laurasya"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "勞亞大陸"
+      ]
     }
   },
   "Q185161": {
@@ -1203,6 +1218,11 @@
       "sr": "Родинија",
       "sk": "Rodinia",
       "sv": "Rodinia"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "罗迪尼亚大陆"
+      ]
     }
   },
   "Q208078": {
@@ -1500,6 +1520,11 @@
       "sk": "Pannotia",
       "sv": "Pannotia",
       "tl": "Pannotia"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "潘诺西亚大陆"
+      ]
     }
   },
   "Q858071": {
@@ -1744,6 +1769,11 @@
       "ro": "Laurenția",
       "sk": "Laurentia (kontinent)",
       "sv": "Laurentia (kontinent)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "劳伦大陆"
+      ]
     }
   },
   "Q926051": {
@@ -1988,6 +2018,11 @@
       "no": "Siberia",
       "ro": "Placa Siberiană",
       "sv": "Siberia"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "西伯利亚大陆"
+      ]
     }
   },
   "Q805735": {
@@ -2240,6 +2275,14 @@
       "ro": "Baltica (paleocontinent)",
       "sk": "Baltika",
       "sv": "Baltika"
+    },
+    "redirects": [
+      "nl"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "波罗的大陆"
+      ]
     }
   },
   "Q1342109": {
@@ -2395,6 +2438,11 @@
       "no": "Vaalbara",
       "ro": "Vaalbara",
       "sv": "Vaalbara"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "瓦巴拉大陆"
+      ]
     }
   },
   "Q510087": {
@@ -2573,6 +2621,11 @@
       "no": "Avalonia",
       "ro": "Avalonia",
       "sv": "Avalonia"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "阿瓦隆尼亚大陆"
+      ]
     }
   },
   "Q56276943": {
@@ -3074,6 +3127,14 @@
       "no": "Euramerika",
       "ro": "Euramerica",
       "sk": "Euramerika"
+    },
+    "redirects": [
+      "en"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "欧美大陆"
+      ]
     }
   },
   "Q870505": {
@@ -3316,6 +3377,11 @@
       "hu": "Columbia (szuperkontinens)",
       "no": "Columbia",
       "sv": "Columbia (superkontinent)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "哥伦比亚大陆"
+      ]
     }
   },
   "Q634216": {
@@ -3429,6 +3495,12 @@
           "name": "Kenorland",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "凯诺兰大陆",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -3450,6 +3522,11 @@
       "ro": "Kenorland",
       "sv": "Kenorland",
       "tl": "Kenorland"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "凯诺兰大陆"
+      ]
     }
   },
   "Q747022": {
@@ -3563,6 +3640,12 @@
           "name": "Ur",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "乌尔大陆",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -3583,6 +3666,11 @@
       "no": "Kontinentet Ur",
       "sk": "Ur (kontinent)",
       "sv": "Ur (superkontinent)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "乌尔大陆"
+      ]
     }
   },
   "Q775183": {
@@ -3682,6 +3770,12 @@
           "name": "拉臘米迪亞",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "拉腊米迪亚",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -3699,6 +3793,11 @@
       "pl": "Laramidia",
       "nl": "Laramidia",
       "cs": "Laramidie"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "拉腊米迪亚"
+      ]
     }
   },
   "Q262025": {
@@ -3838,6 +3937,11 @@
       "nl": "Cimmeria",
       "hu": "Kimméria",
       "no": "Kimmeria"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "辛梅利亚大陆"
+      ]
     }
   },
   "Q554196": {
@@ -3990,6 +4094,11 @@
       "cs": "Nena (kontinent)",
       "no": "Superkontinentet Nena",
       "sv": "Nena (superkontinent)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "妮娜大陆"
+      ]
     }
   },
   "Q756479": {
@@ -4101,6 +4210,11 @@
       "ru": "Атлантика (континент)",
       "no": "Atlantika",
       "sv": "Atlantika"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "大西洋大陸"
+      ]
     }
   },
   "Q638206": {
@@ -4204,6 +4318,12 @@
           "name": "북극대륙",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "北极大陆",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -4219,6 +4339,11 @@
       "nl": "Arctica (geologie)",
       "no": "Arktika",
       "sv": "Arktika"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "北极大陆"
+      ]
     }
   },
   "Q2858595": {
@@ -4441,6 +4566,11 @@
       "zh-Hant": "扬子克拉通",
       "ru": "Южно-Китайская платформа",
       "cs": "Jižní Čína (kontinent)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "揚子克拉通"
+      ]
     }
   },
   "Q5345037": {
@@ -4603,6 +4733,14 @@
       "zh-Hant": "亚美大陆",
       "pt": "Asiamérica",
       "no": "Asiamerika"
+    },
+    "redirects": [
+      "en"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "亞美大陸"
+      ]
     }
   },
   "Q110996688": {
@@ -4888,6 +5026,11 @@
       "nl": "Protolaurazië",
       "cs": "Protolaurasie",
       "sk": "Protolaurázia"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "原劳亚大陆"
+      ]
     }
   }
 }

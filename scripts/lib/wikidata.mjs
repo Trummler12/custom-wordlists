@@ -151,6 +151,76 @@ export async function terms(ids) {
   return out;
 }
 
+// Wikidata's badges for a sitelink that leads to a redirect: *sitelink to redirect* and
+// *intentional sitelink to redirect*. The title then names the item, the page behind it is
+// about something wider.
+const REDIRECT_BADGES = new Set(["Q70893996", "Q70894304"]);
+
+// zhwiki stores a title in one script and converts it on display; the converted forms per
+// Chinese content tag, by the variants that tag's label chain reads.
+const ZH_FORMS = { "zh-Hans": ["zh-hans", "zh-cn", "zh-sg", "zh-my"], "zh-Hant": ["zh-hant", "zh-tw", "zh-hk", "zh-mo"] };
+
+async function postJson(url, params, tries = 5) {
+  for (let attempt = 1; ; attempt++) {
+    let res;
+    try {
+      res = await fetch(url, { method: "POST", headers: UA, body: new URLSearchParams(params) });
+      if (res.ok) return await res.json();
+    } catch (err) {
+      if (attempt >= tries) throw err;
+      await sleep(attempt * 2000);
+      continue;
+    }
+    if (attempt >= tries || ![429, 500, 502, 503, 504].includes(res.status)) {
+      throw new Error(`HTTP ${res.status} ${res.statusText} — ${url.slice(0, 120)}`);
+    }
+    await sleep(attempt * 2000);
+  }
+}
+
+/** What the coverage check reads beside the article titles, added in place to the items of
+ *  a dump `{ Q…: item }` (other keys are left alone): `redirects`, the content tags whose
+ *  article is a sitelink to a redirect, and `titleForms`, zhwiki's converted forms of the
+ *  title per Chinese content tag where they differ from the stored title. Sorted, so a
+ *  re-dump only diffs on real change. */
+export async function addTitleExtras(byQid) {
+  const ids = Object.keys(byQid).filter((k) => /^Q\d+$/.test(k));
+  for (let i = 0; i < ids.length; i += 45) {
+    const r = await getJson(
+      `${API}?${new URLSearchParams({ format: "json", action: "wbgetentities", props: "sitelinks", ids: ids.slice(i, i + 45).join("|") })}`,
+    );
+    for (const [q, e] of Object.entries(r.entities)) {
+      const redirects = NAME_LANGS.filter((tag) => {
+        const site = WIKI_SRC[tag].find((w) => e.sitelinks?.[w]);
+        return site && (e.sitelinks[site].badges ?? []).some((b) => REDIRECT_BADGES.has(b));
+      });
+      if (redirects.length && byQid[q]) byQid[q].redirects = redirects;
+    }
+    await sleep(300);
+  }
+  const zhTitles = [...new Set(ids.map((q) => titleOf(byQid[q], "zh-Hans")).filter(Boolean))].sort();
+  const variants = {};
+  for (let i = 0; i < zhTitles.length; i += 50) {
+    const r = await postJson("https://zh.wikipedia.org/w/api.php", {
+      format: "json", action: "query", prop: "info", inprop: "varianttitles", titles: zhTitles.slice(i, i + 50).join("|"),
+    });
+    const asAsked = Object.fromEntries((r.query?.normalized ?? []).map((n) => [n.to, n.from]));
+    for (const p of Object.values(r.query?.pages ?? {})) if (p.varianttitles) variants[asAsked[p.title] ?? p.title] = p.varianttitles;
+    await sleep(1000);
+  }
+  for (const q of ids) {
+    const title = titleOf(byQid[q], "zh-Hans");
+    const v = title && variants[title];
+    if (!v) continue;
+    const forms = {};
+    for (const [tag, keys] of Object.entries(ZH_FORMS)) {
+      const list = [...new Set(keys.map((k) => v[k]).filter((x) => x && x !== title))].sort();
+      if (list.length) forms[tag] = list;
+    }
+    if (Object.keys(forms).length) byQid[q].titleForms = forms;
+  }
+}
+
 /** An item's article title in a content tag: from `titles` (`terms()`, `articleTitles()`), or
  *  where the country dump keeps it, as a `title` flag among the names. */
 export function titleOf(item, tag) {

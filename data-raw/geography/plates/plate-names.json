@@ -364,6 +364,11 @@
       "sr": "Евроазијска плоча",
       "sk": "Eurázijská platňa",
       "sv": "Eurasiska kontinentalplattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "欧亚板块"
+      ]
     }
   },
   "Q220305": {
@@ -648,6 +653,11 @@
       "sr": "Северноамеричка плоча",
       "sk": "Severoamerická platňa",
       "sv": "Nordamerikanska kontinentalplattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "北美洲板块"
+      ]
     }
   },
   "Q119490": {
@@ -852,6 +862,11 @@
       "sr": "Јужноамеричка плоча",
       "sk": "Juhoamerická platňa",
       "sv": "Sydamerikanska kontinentalplattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "南美洲板塊"
+      ]
     }
   },
   "Q538867": {
@@ -1047,6 +1062,11 @@
       "no": "Nazcaplaten",
       "sk": "Platňa Nazca",
       "sv": "Nazcaplattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "納斯卡板塊"
+      ]
     }
   },
   "Q501705": {
@@ -1286,6 +1306,11 @@
       "sr": "Антарктичка плоча",
       "sk": "Antarktická platňa",
       "sv": "Antarktiska kontinentalplattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "南极洲板块"
+      ]
     }
   },
   "Q205411": {
@@ -1580,6 +1605,11 @@
       "sr": "Тихоокеанска плоча",
       "sk": "Pacifická platňa",
       "sv": "Stillahavsplattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "太平洋板块"
+      ]
     }
   },
   "Q386615": {
@@ -1755,6 +1785,11 @@
       "no": "Cocosplaten",
       "sk": "Kokosová platňa",
       "sv": "Cocosplattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "科科斯板塊"
+      ]
     }
   },
   "Q339748": {
@@ -1933,6 +1968,11 @@
       "no": "Den filippinske plata",
       "ro": "Placa Filipinelor",
       "sv": "Filippinska plattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "菲律賓海板塊"
+      ]
     }
   },
   "Q203548": {
@@ -2229,6 +2269,11 @@
       "sr": "Афричка плоча",
       "sk": "Africká platňa",
       "sv": "Afrikanska kontinentalplattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "非洲板塊"
+      ]
     }
   },
   "Q331093": {
@@ -2482,6 +2527,11 @@
       "sr": "Арабијска плоча",
       "sk": "Arabská platňa",
       "sv": "Arabiska plattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "阿拉伯板塊"
+      ]
     }
   },
   "Q844163": {
@@ -2678,6 +2728,12 @@
           "name": "הלוח ההודי-אוסטרלי",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "印度-澳洲板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -2704,6 +2760,11 @@
       "no": "Den indoaustralske kontinentalplaten",
       "sr": "Индоаустралијска плоча",
       "sv": "Indoaustraliska kontinentalplattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "印度-澳洲板块"
+      ]
     }
   },
   "Q783056": {
@@ -2917,6 +2978,11 @@
       "sr": "Аустралијска плоча",
       "sk": "Austrálska platňa",
       "sv": "Australiska plattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "澳洲板块"
+      ]
     }
   },
   "Q969490": {
@@ -3034,6 +3100,12 @@
           "name": "בורמה",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "缅甸板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -3053,6 +3125,11 @@
       "lv": "Birmas plātne",
       "mk": "Бурманска Плоча",
       "sv": "Burmaplattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "缅甸板块"
+      ]
     }
   },
   "Q499481": {
@@ -3298,6 +3375,11 @@
       "no": "Den indiske platen",
       "sk": "Indická platňa",
       "sv": "Indiska plattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "印度板塊"
+      ]
     }
   },
   "Q1046074": {
@@ -3493,6 +3575,11 @@
       "mk": "Скошанска Плоча",
       "no": "Scotiaplata",
       "sv": "Scotiaplattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "斯科舍板塊"
+      ]
     }
   },
   "Q673071": {
@@ -3643,7 +3730,7 @@
       ],
       "sr": [
         {
-          "name": "Karipska ploča",
+          "name": "Карипска плоча",
           "pref": true
         }
       ],
@@ -3693,6 +3780,11 @@
       "sr": "Karipska ploča",
       "sk": "Karibská platňa",
       "sv": "Karibiska plattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "加勒比板塊"
+      ]
     }
   },
   "Q1139220": {
@@ -3857,6 +3949,11 @@
       "he": "לוח אוחוצק",
       "mk": "Охотска Плоча",
       "sv": "Ochotska plattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "鄂霍次克板塊"
+      ]
     }
   },
   "Q481751": {
@@ -4021,6 +4118,11 @@
       "mk": "Амурска Плоча",
       "sk": "Amurská platňa",
       "sv": "Amurplattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "阿穆爾板塊"
+      ]
     }
   },
   "Q1415528": {
@@ -4205,6 +4307,12 @@
       "hu": "Szomáliai-lemez",
       "mk": "Сомалиска Плоча",
       "no": "Den somaliske plata"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "索馬利亞板塊",
+        "索馬里板塊"
+      ]
     }
   },
   "Q1144881": {
@@ -4381,6 +4489,11 @@
       "mk": "Сундска Плоча",
       "sk": "Sundská platňa",
       "sv": "Sundaplattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "巽他板块"
+      ]
     }
   },
   "Q1200519": {
@@ -4526,6 +4639,11 @@
       "ru": "Плита Тонга",
       "pl": "Płyta Tonga",
       "nl": "Tongaplaat"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "湯加板塊"
+      ]
     }
   },
   "Q1200508": {
@@ -4658,6 +4776,11 @@
       "ru": "Плита Ривера",
       "pl": "Płyta Rivera",
       "fi": "Riveran laatta"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "里維拉板塊"
+      ]
     }
   },
   "Q1340601": {
@@ -4781,6 +4904,11 @@
       "ru": "Новогебридская плита",
       "pl": "Płyta nowohebrydzka",
       "mk": "Новохебридска Плоча"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "新赫布里底板塊"
+      ]
     }
   },
   "Q1361799": {
@@ -4926,6 +5054,11 @@
       "he": "לוח קרוליין",
       "mk": "Каролинска Плоча",
       "sv": "Karolinerplattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "加洛林板块"
+      ]
     }
   },
   "Q1135772": {
@@ -5031,6 +5164,14 @@
       "zh-Hant": "富圖納板塊",
       "ru": "Плита Футуна",
       "pl": "Płyta Futuna"
+    },
+    "redirects": [
+      "ru"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "富图纳板块"
+      ]
     }
   },
   "Q1345056": {
@@ -5150,6 +5291,11 @@
       "tr": "Kermadec levhası",
       "pl": "Płyta Kermadec",
       "mk": "Кермадечка Плоча"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "克马德克板块"
+      ]
     }
   },
   "Q643183": {
@@ -5233,6 +5379,12 @@
           "name": "Маочка Плоча",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "毛克板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -5246,6 +5398,11 @@
       "zh-Hant": "毛克板塊",
       "ru": "Плита Маоке",
       "pl": "Płyta Maoke"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "毛克板块"
+      ]
     }
   },
   "Q1200973": {
@@ -5357,6 +5514,11 @@
       "zh-Hant": "紐阿福歐板塊",
       "ru": "Ниуафооу (плита)",
       "pl": "Płyta Niuafoʻou"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "纽阿福欧板块"
+      ]
     }
   },
   "Q951362": {
@@ -5450,6 +5612,12 @@
           "name": "Панамска Плоча",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "巴拿马板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -5463,6 +5631,11 @@
       "zh-Hant": "巴拿馬板塊",
       "ru": "Панамская плита",
       "pl": "Płyta panamska"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "巴拿马板块"
+      ]
     }
   },
   "Q1200982": {
@@ -5600,6 +5773,11 @@
       "zh-Hant": "設得蘭板塊",
       "ru": "Шетландская плита",
       "pl": "Płyta szetlandzka"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "设得兰板块"
+      ]
     }
   },
   "Q1050177": {
@@ -5719,6 +5897,11 @@
       "ru": "Плита Вудларк",
       "pl": "Płyta Woodlark",
       "mk": "Вудларкова Плоча"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "木百灵板块"
+      ]
     }
   },
   "Q2323550": {
@@ -5877,6 +6060,11 @@
       "he": "לוח יאנגצה",
       "mk": "Јангцекјаншка Плоча",
       "sv": "Yangtzeplattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "華南板塊"
+      ]
     }
   },
   "Q2073887": {
@@ -6094,12 +6282,23 @@
           "name": "魯伍馬板塊",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "鲁伍马板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
       "en": "Rovuma plate",
       "zh-Hans": "魯伍馬板塊",
       "zh-Hant": "魯伍馬板塊"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "鲁伍马板块"
+      ]
     }
   },
   "Q104863725": {
@@ -6667,6 +6866,11 @@
       "bg": "Плоча Хуан де Фука",
       "he": "לוח חואן דה פוקה",
       "sv": "Juan de Fuca-plattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "胡安·德富卡板塊"
+      ]
     }
   },
   "Q1947556": {
@@ -6764,6 +6968,11 @@
       "pl": "Płyta Gorda",
       "nl": "Gordaplaat",
       "he": "לוח גורדה"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "戈爾達板塊"
+      ]
     }
   },
   "Q1384554": {
@@ -6858,6 +7067,11 @@
       "zh-Hant": "探险家板块",
       "ru": "Плита Исследователя",
       "pl": "Płyta Explorer"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "探險家板塊"
+      ]
     }
   },
   "Q259207": {
@@ -7013,6 +7227,12 @@
           "name": "Анадолска Плоча",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "安那托利亚板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -7034,6 +7254,11 @@
       "he": "הלוח האנטולי",
       "mk": "Анадолска Плоча",
       "sv": "Anatoliska plattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "安那托利亚板块"
+      ]
     }
   },
   "Q376417": {
@@ -7236,6 +7461,12 @@
           "name": "Апулиска Плоча",
           "alias": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "亚得里亚板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -7257,6 +7488,11 @@
       "mk": "Јадранска Плоча",
       "sk": "Apulská platňa",
       "sv": "Adriatiska plattan"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "亞得里亞板塊"
+      ]
     }
   },
   "Q1200979": {
@@ -7417,6 +7653,14 @@
       "pt": "Placa das Galápagos",
       "ru": "Галапагосская микроплита",
       "pl": "Mikropłyta Galapagos"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "加拉帕戈斯板块"
+      ],
+      "zh-Hant": [
+        "加拉巴哥板塊"
+      ]
     }
   },
   "Q1361645": {
@@ -7548,6 +7792,11 @@
       "pl": "Płyta Sandwich",
       "nl": "Sandwichplaat",
       "mk": "Јужносендвичка Плоча"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "南桑威奇板塊"
+      ]
     }
   },
   "Q1344950": {
@@ -7670,6 +7919,11 @@
       "zh-Hant": "复活节岛板块",
       "ru": "Плита острова Пасхи",
       "pl": "Płyta Wyspy Wielkanocnej"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "復活節島板塊"
+      ]
     }
   },
   "Q1340339": {
@@ -7763,6 +8017,11 @@
       "zh-Hant": "所羅門海板塊",
       "ru": "Плита Соломонова моря",
       "pl": "Płyta Morza Salomona"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "所罗门海板块"
+      ]
     }
   },
   "Q1200497": {
@@ -7892,6 +8151,11 @@
       "pt": "Placa da Cabeça de Pássaro",
       "ru": "Плита Птичья голова",
       "pl": "Płyta Ptasiej Głowy"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "鸟首板块"
+      ]
     }
   },
   "Q944310": {
@@ -7975,6 +8239,12 @@
           "name": "Бандска Плоча",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "班达海板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -7989,6 +8259,11 @@
       "pt": "Placa do Mar de Banda",
       "ru": "Плита моря Банда",
       "pl": "Płyta Morza Banda"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "班达海板块"
+      ]
     }
   },
   "Q1200968": {
@@ -8109,6 +8384,11 @@
       "ru": "Тиморская плита",
       "pl": "Płyta timorska",
       "mk": "Тиморска Плоча"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "帝汶板块"
+      ]
     }
   },
   "Q945014": {
@@ -8244,6 +8524,12 @@
           "name": "Егејска Плоча",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "爱琴海板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -8265,6 +8551,11 @@
       "el": "Πλάκα του Αιγαίου",
       "mk": "Егејска Плоча",
       "sv": "Egeiska plattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "爱琴海板块"
+      ]
     }
   },
   "Q2363051": {
@@ -8394,6 +8685,11 @@
       "zh-Hant": "巴爾莫勒爾礁板塊",
       "ru": "Плита рифа Балморал",
       "pl": "Płyta Rafy Balmoral"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "巴尔莫勒尔礁板块"
+      ]
     }
   },
   "Q1344980": {
@@ -8516,6 +8812,11 @@
       "zh-Hant": "康威礁板塊",
       "ru": "Плита рифа Конвей",
       "pl": "Płyta Rafy Conway"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "康威礁板块"
+      ]
     }
   },
   "Q588314": {
@@ -8601,6 +8902,12 @@
           "name": "Juan-Fernández-Platte",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "胡安·斐南迪兹板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -8614,6 +8921,11 @@
       "zh-Hans": "胡安·斐南迪茲板塊",
       "zh-Hant": "胡安·斐南迪茲板塊",
       "pl": "Płyta Juan Fernandez"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "胡安·斐南迪兹板块"
+      ]
     }
   },
   "Q1345043": {
@@ -8721,6 +9033,11 @@
       "zh-Hant": "馬努斯板塊",
       "ru": "Плита Манус",
       "pl": "Płyta Manus"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "马努斯板块"
+      ]
     }
   },
   "Q1200990": {
@@ -8847,6 +9164,11 @@
       "pl": "Płyta mariańska",
       "he": "לוח מריאנה",
       "mk": "Маријанска Плоча"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "马里亚纳板块"
+      ]
     }
   },
   "Q2657846": {
@@ -8910,6 +9232,12 @@
           "name": "摩鹿加海板塊",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "摩鹿加海板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -8922,6 +9250,11 @@
       "zh-Hant": "摩鹿加海板塊",
       "ru": "Плита Молуккского моря",
       "pl": "Płyta Morza Moluckiego"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "摩鹿加海板块"
+      ]
     }
   },
   "Q1340352": {
@@ -9041,6 +9374,11 @@
       "pt": "Placa do Norte dos Andes",
       "ru": "Северноандская плита",
       "pl": "Płyta północnoandyjska"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "北安地斯板块"
+      ]
     }
   },
   "Q1371610": {
@@ -9164,6 +9502,11 @@
       "zh-Hant": "北俾斯麥板塊",
       "ru": "Северная плита Бисмарка",
       "pl": "Płyta Bismarcka północna"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "北俾斯麦板块"
+      ]
     }
   },
   "Q1201001": {
@@ -9292,6 +9635,11 @@
       "pl": "Płyta okinawska",
       "he": "לוח אוקינאווה",
       "sv": "Okinawaplattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "冲绳板块"
+      ]
     }
   },
   "Q1344938": {
@@ -9391,6 +9739,11 @@
       "zh-Hant": "南俾斯麥板塊",
       "ru": "Южная плита Бисмарка",
       "pl": "Płyta Bismarcka południowa"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "南俾斯麦板块"
+      ]
     }
   },
   "Q4671480": {
@@ -9446,6 +9799,11 @@
       "zh-Hans": "菲律宾移动板块",
       "zh-Hant": "菲律宾移动板块",
       "pl": "Mobilna strefa Filipin"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "菲律賓移動板塊"
+      ]
     }
   },
   "Q5643256": {
@@ -9474,12 +9832,23 @@
           "name": "哈馬黑拉板塊",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "哈马黑拉板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
       "en": "Halmahera plate",
       "zh-Hans": "哈馬黑拉板塊",
       "zh-Hant": "哈馬黑拉板塊"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "哈马黑拉板块"
+      ]
     }
   },
   "Q6726144": {
@@ -9514,6 +9883,12 @@
           "name": "マダガスカル・プレート",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "马达加斯加板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -9521,6 +9896,11 @@
       "it": "Placca del Madagascar",
       "zh-Hans": "马达加斯加板块",
       "zh-Hant": "马达加斯加板块"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "馬達加斯加板塊"
+      ]
     }
   },
   "Q5604222": {
@@ -9585,6 +9965,12 @@
           "name": "tarcza grenlandzka",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "格陵兰板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -9597,6 +9983,11 @@
       "pt": "Placa da Gronelândia",
       "pl": "Tarcza grenlandzka",
       "sv": "Grönländska plattan"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "格陵兰板块"
+      ]
     }
   },
   "Q2105037": {
@@ -9653,6 +10044,12 @@
           "name": "이베리아판",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "伊比利亚板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -9663,6 +10060,11 @@
       "zh-Hans": "伊比利亞板塊",
       "zh-Hant": "伊比利亞板塊",
       "nl": "Iberische Plaat"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "伊比利亚板块"
+      ]
     }
   },
   "Q941323": {
@@ -9697,6 +10099,12 @@
           "name": "Пелсовска Плоча",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "佩索板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -9705,6 +10113,11 @@
       "zh-Hant": "佩索板塊",
       "hu": "Pelso-blokk",
       "mk": "Пелсовска Плоча"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "佩索板块"
+      ]
     }
   },
   "Q1321456": {
@@ -9757,6 +10170,12 @@
           "name": "蒂薩板塊",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "蒂萨板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -9767,6 +10186,11 @@
       "hu": "Tisza (mikrokontinens)",
       "lv": "Tisas plātne",
       "mk": "Тиска Плоча"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "蒂萨板块"
+      ]
     }
   },
   "Q7418004": {
@@ -10020,6 +10444,11 @@
       "ko": "이자나기판",
       "zh-Hans": "伊邪那岐板块",
       "zh-Hant": "伊邪那岐板块"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "伊邪那岐板塊"
+      ]
     }
   },
   "Q1187892": {
@@ -10101,6 +10530,14 @@
       "zh-Hant": "伊朗板塊",
       "pl": "Płyta irańska",
       "mk": "Иранска Плоча"
+    },
+    "redirects": [
+      "en"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "伊朗板块"
+      ]
     }
   },
   "Q1200986": {
@@ -10213,6 +10650,11 @@
       "ru": "Плита Альтиплано",
       "pl": "Płyta altiplano",
       "no": "Altiplano Plate"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "阿尔蒂普拉诺板块"
+      ]
     }
   },
   "Q1203170": {
@@ -10372,6 +10814,11 @@
       "he": "לוח פרלון",
       "mk": "Фараљонска Плоча",
       "sr": "Фаралонска плоча"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "法拉龍板塊"
+      ]
     }
   },
   "Q2043096": {
@@ -10466,6 +10913,12 @@
           "name": "別林斯高晉板塊",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "别林斯高晋板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -10475,6 +10928,11 @@
       "zh-Hans": "別林斯高晉板塊",
       "zh-Hant": "別林斯高晉板塊",
       "ru": "Плита Беллинсгаузена"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "别林斯高晋板块"
+      ]
     }
   },
   "Q3906097": {
@@ -10614,6 +11072,12 @@
           "name": "北加拉帕戈斯板塊",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "北加拉帕戈斯板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -10622,6 +11086,17 @@
       "ko": "북갈라파고스 미판",
       "zh-Hans": "北加拉帕戈斯板塊",
       "zh-Hant": "北加拉帕戈斯板塊"
+    },
+    "redirects": [
+      "en"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "北加拉帕戈斯板块"
+      ],
+      "zh-Hant": [
+        "北加拉巴哥板塊"
+      ]
     }
   },
   "Q7853562": {
@@ -10767,6 +11242,12 @@
           "name": "庫拉板塊",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "库拉板块",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -10779,6 +11260,11 @@
       "zh-Hans": "庫拉板塊",
       "zh-Hant": "庫拉板塊",
       "ru": "Плита Кула"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "库拉板块"
+      ]
     }
   },
   "Q13542800": {
@@ -10900,7 +11386,10 @@
       "ru": "Киммерийская плита",
       "fi": "Kimmerian laatta",
       "hu": "Kimmériai lemez"
-    }
+    },
+    "redirects": [
+      "en"
+    ]
   },
   "Q6886313": {
     "name": "Moa Plate",

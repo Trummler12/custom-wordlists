@@ -723,6 +723,11 @@
       "sk": "Antarktída",
       "sv": "Antarktis",
       "tl": "Antartika"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "南極洲"
+      ]
     }
   },
   "Q48": {
@@ -1113,6 +1118,11 @@
       "sk": "Ázia",
       "sv": "Asien",
       "tl": "Asya"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "亞洲"
+      ]
     }
   },
   "Q408": {
@@ -1619,6 +1629,11 @@
       "sk": "Austrália (štát)",
       "sv": "Australien",
       "tl": "Australya"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "澳大利亞"
+      ]
     }
   },
   "Q5401": {
@@ -1937,6 +1952,11 @@
       "sk": "Eurázia",
       "sv": "Eurasien",
       "tl": "Eurasya"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "欧亚大陆"
+      ]
     }
   },
   "Q46": {
@@ -2397,6 +2417,11 @@
       "sk": "Európa",
       "sv": "Europa",
       "tl": "Europa"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "歐洲"
+      ]
     }
   },
   "Q668": {

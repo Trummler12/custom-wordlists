@@ -15,8 +15,8 @@
     "Sports & names: Wikidata, the sport (P641) of every event that is part of an edition of the Asian Winter Games — https://www.wikidata.org/wiki/Q818463 (see scripts/sports/dump-games-sports.mjs)",
     "Tiers: how many language editions of Wikipedia have an article on the sport, from its Wikidata sitelinks — https://www.wikidata.org/wiki/Help:Sitelinks"
   ],
-  "lastUpdated": "2026-12-01",
-  "lastChecked": "2026-12-01",
+  "lastUpdated": "2026-12-08",
+  "lastChecked": "2026-12-08",
   "omitted": [
     {
       "id": "discontinued",
@@ -50,7 +50,7 @@
       {"en":"Snowboarding","de":"Snowboarden","fr":"Snowboard","it":"Snowboard","ja":"スノーボード","ko":"스노보드","zh-Hans":"单板滑雪","zh-Hant":"單板滑雪","pt":"Snowboard","ru":"Сноуборд","nl":"Snowboarden","bg":"Сноубординг","et":"Lumelauasõit","fi":"Lumilautailu","el":"Χιονοσανίδα","he":"גלישת שלג","hu":"Hódeszka","lv":"Snovbords","mk":"Скијање на даска","no":"Snøbrettkjøring","ro":"Snow-boarding","sr":"Сноубординг","sk":"Snoubording","sv":"Snowboard","?":["tl"]},
       {"en":"Alpine skiing","de":"Ski Alpin","es":"Esquí alpino","fr":"Ski alpin","it":"Sci alpino","ja":"アルペンスキー","ko":"알파인 스키","zh-Hans":"高山滑雪","zh-Hant":"高山滑雪","pt":"Esqui alpino","ru":"Горнолыжный спорт","tr":"Alp disiplini","pl":"Narciarstwo alpejskie","nl":"Alpineskiën","bg":"Ски алпийски дисциплини","cs":"Alpské lyžování","da":"Alpine discipliner","et":"Mäesuusatamine","fi":"Alppihiihto","el":"Αλπικό σκι","he":"סקי אלפיני","hu":"Alpesisí","lv":"Kalnu slēpošana","mk":"Алпско скијање","no":"Alpint","ro":"Schi alpin","sr":"Алпско скијање","sv":"Alpin skidsport","?":["sk","tl"]},
       {"en":"Ski jumping","de":"Skispringen","es":"Salto de esquí","fr":"Saut à ski","it":"Salto con gli sci","ja":"スキージャンプ","ko":"스키점프","zh-Hans":"跳台滑雪","zh-Hant":"跳台滑雪","pt":"Salto de esqui","ru":"Прыжки на лыжах с трамплина","tr":"Kayakla atlama","pl":"Skoki narciarskie","nl":"Schansspringen","bg":"Ски скокове","cs":"Skoky na lyžích","da":"Skihop","et":"Suusahüpped","fi":"Mäkihyppy","el":"Άλμα με σκι","he":"קפיצות סקי","hu":"Síugrás","lv":"Tramplīnlēkšana","mk":"Скијачки скокови","no":"Skihopping","ro":"Sărituri cu schiurile","sr":"Скијашки скокови","sk":"Skoky na lyžiach","sv":"Backhoppning","?":["tl"]},
-      {"en":"Bandy","ja":"バンディ","ko":"밴디","zh-Hans":"班迪球","zh-Hant":"班迪球","ru":"Хоккей с мячом","bg":"Хокей с топка","et":"Jääpall","fi":"Jääpallo","el":"Μπάντι","he":"בנדי","hu":"Jéglabda","lv":"Bendijs","mk":"Бенди","sr":"Bendi","sk":"Bandyhokej","?":["tl"]},
+      {"en":"Bandy","ja":"バンディ","ko":"밴디","zh-Hans":"班迪球","zh-Hant":"班迪球","ru":"Хоккей с мячом","bg":"Хокей с топка","et":"Jääpall","fi":"Jääpallo","el":"Μπάντι","he":"בנדי","hu":"Jéglabda","lv":"Bendijs","mk":"Бенди","sr":"Бенди","sk":"Bandyhokej","?":["tl"]},
       {"en":"Cross-country skiing","de":"Skilanglauf","es":"Esquí de fondo","fr":"Ski de fond","it":"Sci di fondo","ja":"クロスカントリースキー","ko":"크로스컨트리 스키","zh-Hans":"越野滑雪","zh-Hant":"越野滑雪","pt":"Esqui de fundo","ru":"Лыжные гонки","tr":"Kayaklı koşu","pl":"Biegi narciarskie","nl":"Langlaufen","bg":"Ски бягане","cs":"Běh na lyžích","da":"Langrend","et":"Murdmaasuusatamine","fi":"Maastohiihto","el":"Χιονοδρομία αντοχής","he":"סקי למרחקים","hu":"Sífutás","lv":"Distanču slēpošana","mk":"Скијачко трчање","no":"Langrenn","ro":"Schi fond","sr":"Скијашко трчање","sk":"Bežecké lyžovanie","sv":"Längdåkning","?":["tl"]}
     ],
 

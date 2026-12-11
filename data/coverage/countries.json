@@ -41,7 +41,7 @@
     {"qid":"Q36","name":"Poland","num":37563071},
     {"qid":"Q16","name":"Canada","num":36991981},
     {"qid":"Q1028","name":"Morocco","num":36828330},
-    {"qid":"Q916","name":"Angola","num":36749906},
+    {"qid":"Q916","name":"Angola","num":36749906,"o":["it","tr","lv","ro"],"a":{"en":["Republic of Angola","ao","Ngola"],"de":["Ngola","Republik Angola"],"es":["República de Angola"],"fr":["république d'Angola"],"pt":["Ꜵ"],"pl":["Ꜵ"],"nl":["Republiek Angola"],"cs":["Angolská republika"],"da":["República de Angola","Republikken Angola"],"et":["Angola Vabariik","Angoola"],"fi":["Angolan tasavalta"],"hu":["Angolai Köztársaság"],"no":["Republikken Angola"],"sk":["Angolská republika"],"sv":["Ngola","Republiken Angola"]}},
     {"qid":"Q265","name":"Uzbekistan","num":34915100},
     {"qid":"Q833","name":"MYS","num":34231700},
     {"qid":"Q419","name":"Peru","num":34157732},
