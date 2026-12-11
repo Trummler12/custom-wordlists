@@ -25,6 +25,7 @@
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { addTitleExtras } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const OUT = join(ROOT, "data-raw", "geography", "countries");
@@ -69,7 +70,7 @@ const NAMES = (values) => `SELECT ?item ?lang ?term ?type WHERE {
   UNION { ?item wdt:P1448 ?term. BIND("official" AS ?type) }
   UNION { ?item wdt:P1813 ?term. BIND("short" AS ?type) }
   BIND(LANG(?term) AS ?lang)
-  FILTER(REGEX(?lang, "^(${SKRIBBL.join("|")})(-|$)"))
+  FILTER(REGEX(?lang, "^(${SKRIBBL.join("|")})(-|$)") || ?lang = "mul")
 }`;
 
 /** SPARQL GET with retry on the transient statuses query.wikidata.org throws under load. */
@@ -268,6 +269,7 @@ async function main() {
   for (const t of terr) countryMeta[t.qid] = { code: t.iso || undefined, population: t.pop ?? undefined };
   const countryOrder = [...new Set([...ranked.map((c) => c.country), ...terr.map((t) => t.qid)])];
   const countryNames = await dumpNames(countryOrder, countryOrder, countryMeta);
+  await addTitleExtras(countryNames);
   await writeFile(join(OUT, "country-names.json"), JSON.stringify(countryNames, null, 2) + "\n", "utf8");
 
   // Capitals in the same order, each country's capitals adjacent; a country with two
@@ -287,6 +289,7 @@ async function main() {
     }),
   );
   const capitalNames = await dumpNames(capitalOrder, capitalOrder, capitalMeta);
+  await addTitleExtras(capitalNames);
   await writeFile(join(OUT, "capital-names.json"), JSON.stringify(capitalNames, null, 2) + "\n", "utf8");
 }
 

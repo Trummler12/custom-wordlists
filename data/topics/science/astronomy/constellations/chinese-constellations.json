@@ -15,14 +15,14 @@
   },
   "languages": ["en","de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],
   "sources": "Entries & names: Wikidata, the parts (P527) of https://www.wikidata.org/wiki/Q1073260, https://www.wikidata.org/wiki/Q1378760, https://www.wikidata.org/wiki/Q1131585, https://www.wikidata.org/wiki/Q1145852, https://www.wikidata.org/wiki/Q1145862, https://www.wikidata.org/wiki/Q1145944, https://www.wikidata.org/wiki/Q11638415 (see scripts/science/class-topics.mjs)",
-  "lastUpdated": "2026-12-01",
-  "lastChecked": "2026-12-01",
+  "lastUpdated": "2026-12-08",
+  "lastChecked": "2026-12-08",
   "tiers": [
     [
-      {"en":"Zhuque","de":"Roter Vogel","es":"Suzaku","fr":"Oiseau vermillon","it":"Uccello Vermiglio","ja":"朱雀","ko":"주작","zh-Hans":"朱雀","zh-Hant":"朱雀","pt":"Pássaro Vermelho","ru":"Красная птица","tr":"Vermilyon Kuşu","pl":"Zhu Que","fi":"Punainen lintu","mk":"Циноберна Птица","no":"Den røde fugl","ro":"Pasărea Roșie","sr":"Vermilionska ptica","?":["nl","bg","cs","da","et","el","he","hu","lv","sk","sv","tl"]},
-      {"en":"Black Tortoise","de":"Schwarze Schildkröte","es":"Genbu","fr":"Tortue noire","it":"Tartaruga Nera","ja":"玄武","ko":"현무","zh-Hans":"玄武","pt":"Tartaruga Negra","ru":"Чёрная черепаха","tr":"Siyah Kaplumbağa","pl":"Czarny Żółw","nl":"De zwarte schildpad chinese cultuur","fi":"Musta kilpikonna","he":"הצב-נחש השחור","sr":"Crna kornjača","sv":"Zhenwu","?":["zh-Hant","bg","cs","da","et","el","hu","lv","mk","no","ro","sk","tl"]},
-      {"en":"Azure Dragon","de":"Blauer Drache","es":"Seiryū","fr":"Dragon azur","it":"Drago Azzurro","ja":"青竜","ko":"청룡","zh-Hans":"青龙","zh-Hant":"青龍","pt":"Dragão Azul","ru":"Лазурный дракон","tr":"Mavi Ejder","pl":"Qing Long","fi":"Sinivihreä lohikäärme","no":"Den blå drage","sr":"Azurni zmaj","?":["nl","bg","cs","da","et","el","he","hu","lv","mk","ro","sk","sv","tl"]},
-      {"en":"White Tiger","de":"Weißer Tiger","es":"Byakko","fr":"Tigre blanc de l'ouest","it":"Tigre Bianca","ja":"白虎","ko":"백호","zh-Hans":"白虎","zh-Hant":"白虎","pt":"Tigre Branco","ru":"Белый тигр","tr":"Beyaz Kaplan","pl":"Bai Hu","fi":"Valkoinen tiikeri","no":"Den hvite tiger","sr":"Beli tigar","?":["bg","cs","da","et","el","he","hu","lv","mk","ro","sk","sv","tl"]}
+      {"en":"Zhuque","de":"Roter Vogel","es":"Suzaku","fr":"Oiseau vermillon","it":"Uccello Vermiglio","ja":"朱雀","ko":"주작","zh-Hans":"朱雀","zh-Hant":"朱雀","pt":"Pássaro Vermelho","ru":"Красная птица","tr":"Vermilyon Kuşu","pl":"Zhu Que","fi":"Punainen lintu","mk":"Циноберна Птица","no":"Den røde fugl","ro":"Pasărea Roșie","sr":"Вермилионска птица","?":["nl","bg","cs","da","et","el","he","hu","lv","sk","sv","tl"]},
+      {"en":"Black Tortoise","de":"Schwarze Schildkröte","es":"Genbu","fr":"Tortue noire","it":"Tartaruga Nera","ja":"玄武","ko":"현무","zh-Hans":"玄武","pt":"Tartaruga Negra","ru":"Чёрная черепаха","tr":"Siyah Kaplumbağa","pl":"Czarny Żółw","nl":"De zwarte schildpad chinese cultuur","fi":"Musta kilpikonna","he":"הצב-נחש השחור","sr":"Црна корњача","sv":"Zhenwu","?":["zh-Hant","bg","cs","da","et","el","hu","lv","mk","no","ro","sk","tl"]},
+      {"en":"Azure Dragon","de":"Blauer Drache","es":"Seiryū","fr":"Dragon azur","it":"Drago Azzurro","ja":"青竜","ko":"청룡","zh-Hans":"青龙","zh-Hant":"青龍","pt":"Dragão Azul","ru":"Лазурный дракон","tr":"Mavi Ejder","pl":"Qing Long","fi":"Sinivihreä lohikäärme","no":"Den blå drage","sr":"Азурни змај","?":["nl","bg","cs","da","et","el","he","hu","lv","mk","ro","sk","sv","tl"]},
+      {"en":"White Tiger","de":"Weißer Tiger","es":"Byakko","fr":"Tigre blanc de l'ouest","it":"Tigre Bianca","ja":"白虎","ko":"백호","zh-Hans":"白虎","zh-Hant":"白虎","pt":"Tigre Branco","ru":"Белый тигр","tr":"Beyaz Kaplan","pl":"Bai Hu","fi":"Valkoinen tiikeri","no":"Den hvite tiger","sr":"Бели тигар","?":["bg","cs","da","et","el","he","hu","lv","mk","ro","sk","sv","tl"]}
     ],
 
     [
@@ -69,18 +69,18 @@
       {"en":"Curved Array","es":"La hilera curva","fr":"Gouchen","zh-Hans":"勾陳","zh-Hant":"勾陳","?":["de","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Four Advisors","zh-Hans":"四輔","zh-Hant":"四輔","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Northern Pole","es":"Polo norte","fr":"Beiji","ja":"北極","zh-Hans":"北極","zh-Hant":"北極","?":["de","it","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Canopy of the Emperor","fr":"Huagai","zh-Hans":"華蓋","?":["de","es","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Celestial Spear","es":"Lanza celeste","fr":"Tianqiang","zh-Hans":"天枪","?":["de","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Three Excellencies","es":"Los tres honorables","zh-Hans":"三公","?":["de","fr","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Three Top Instructors","es":"Tres maestros","zh-Hans":"三师","zh-Hant":"三師","?":["de","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Assistant","es":"Ministro de estado","ja":"輔","zh-Hans":"輔","?":["de","fr","it","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Hidden Virtue","zh-Hans":"陰德","zh-Hant":"陰德","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Guest House","fr":"Chuanshe","zh-Hans":"傳舍","zh-Hant":"傳舍","?":["de","es","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
-      {"en":"Canopy of the Emperor","fr":"Huagai","zh-Hans":"華蓋","?":["de","es","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Celestial Flail","fr":"Tianpei","zh-Hans":"天棓","zh-Hant":"天棓","?":["de","es","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Sombre Lance","fr":"Xuange","zh-Hans":"玄戈","zh-Hant":"玄戈","?":["de","es","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Left Wall of the Purple Forbidden Enclosure","zh-Hans":"紫微左垣","zh-Hant":"紫微左垣","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Celestial Kitchen","zh-Hans":"天厨","zh-Hant":"天廚","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
-      {"en":"Inner Steps","es":"Escalera interior","zh-Hans":"內階","zh-Hant":"內階","?":["de","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Inner Steps","es":"Escalera interior","zh-Hans":"内阶","zh-Hant":"內階","?":["de","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Eight Kinds of Crops","zh-Hans":"八穀","?":["de","es","fr","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Chief Judge","zh-Hans":"大理","zh-Hant":"大理","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Celestial Prison","es":"Prisión celeste","zh-Hans":"天牢","zh-Hant":"天牢","?":["de","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
@@ -89,10 +89,10 @@
       {"en":"Female Protocol","zh-Hans":"女史","zh-Hant":"女史","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Right Wall of the Purple Forbidden Enclosure","zh-Hans":"紫微右垣","zh-Hant":"紫微右垣","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Maids-in-waiting","zh-Hans":"御女","?":["de","es","fr","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
-      {"en":"Wenchang","ja":"文昌星","zh-Hans":"文昌","?":["de","fr","it","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Wenchang","ja":"文昌星","zh-Hans":"文昌","zh-Hant":"文昌","?":["de","fr","it","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Tianhuang Emperor","zh-Hans":"天皇大帝","zh-Hant":"天皇大帝","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
-      {"en":"Interior Seats of the Five Emperors","zh-Hans":"五帝內座","zh-Hant":"五帝內座","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
-      {"en":"Inner Kitchen","zh-Hans":"內廚","zh-Hant":"內廚","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Interior Seats of the Five Emperors","zh-Hans":"五帝内座","zh-Hant":"五帝內座","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Inner Kitchen","zh-Hans":"内厨","zh-Hant":"內廚","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Six Jia","zh-Hans":"六甲","zh-Hant":"六甲","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Eunuch","zh-Hans":"勢","zh-Hant":"勢","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Celestial Great One","zh-Hans":"天乙","zh-Hant":"天乙","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
@@ -125,7 +125,7 @@
       {"en":"Municipal Office","zh-Hans":"市樓","zh-Hant":"市樓","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Textile Ruler","zh-Hans":"帛度","zh-Hant":"帛度","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Dipper for Solids","zh-Hans":"斛","zh-Hant":"斛","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
-      {"en":"Commodity Market","zh-Hans":"車肆","zh-Hant":"車肆","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]}
+      {"en":"Commodity Market","zh-Hans":"车肆","zh-Hant":"車肆","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]}
     ],
 
     [
@@ -138,7 +138,7 @@
       {"en":"Seats of the Five Emperors","zh-Hans":"五帝座","zh-Hant":"五帝座","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Five Lords","zh-Hans":"五诸侯","?":["de","es","fr","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Retinue","zh-Hans":"从官","zh-Hant":"從官","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
-      {"en":"Inner Screen","zh-Hans":"內屏","zh-Hant":"內屏","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
+      {"en":"Inner Screen","zh-Hans":"内屏","zh-Hant":"內屏","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Crown Prince","zh-Hans":"太子 (星官)","?":["de","es","fr","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Junior Officers","zh-Hans":"少微","zh-Hant":"少微","?":["de","es","fr","it","ja","ko","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},
       {"en":"Imperial Guards","zh-Hans":"常陈","?":["de","es","fr","it","ja","ko","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"]},

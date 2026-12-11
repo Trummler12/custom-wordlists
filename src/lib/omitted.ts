@@ -6,6 +6,7 @@
 import type { Group, Omission, WordEntry } from "./types";
 import { displayName, isUnknownIn, UNKNOWN } from "./words";
 import { OMISSION_SAMPLE_CAP } from "./_tunables";
+import { FORM_KEYS, isNamedForms } from "./nameForms";
 
 
 /** The reserved rule id for the entries no name is known for in a language. Not a
@@ -82,11 +83,9 @@ export function entryForms(e: WordEntry): string[] {
   // A name pair localizes per field; anything else is a language map whose values
   // are themselves entries. Both bottom out in strings. `?` is not one of them: it
   // holds language codes, and a glob is here to match names, not tags.
-  const others = Array.isArray(obj.others) ? obj.others : obj.others !== undefined ? [obj.others] : [];
-  const parts =
-    "pref" in obj || "short" in obj || "long" in obj
-      ? [obj.pref, obj.short, obj.long, ...others]
-      : Object.entries(obj).filter(([k]) => k !== UNKNOWN).map(([, v]) => v);
+  const parts = isNamedForms(obj)
+    ? FORM_KEYS.flatMap((k) => (Array.isArray(obj[k]) ? (obj[k] as unknown[]) : [obj[k]]))
+    : Object.entries(obj).filter(([k]) => k !== UNKNOWN).map(([, v]) => v);
   const res = parts.filter((p) => p !== undefined).flatMap((p) => entryForms(p as WordEntry));
   formsCache.set(e as object, res);
   return res;

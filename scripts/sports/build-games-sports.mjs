@@ -34,7 +34,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { writeCoverage } from "../geography/coverage.mjs";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
-import { LANG_SRC, NAME_LANGS, labelFor } from "../lib/wikidata.mjs";
+import { LANG_SRC, NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const RAW = join(ROOT, "data-raw", "sports", "games");
@@ -66,11 +66,12 @@ function capitalize(name) {
 
 /** A sport's names as a list entry: English, plus every language that differs from it. */
 function entryOf(sport) {
-  const en = capitalize(labelFor(sport.names, "en"));
+  const names = withMul(sport);
+  const en = capitalize(labelFor(names, "en"));
   const out = { en };
   const unknown = [];
   for (const tag of NAME_LANGS.slice(1)) {
-    const value = labelFor(sport.names, tag)?.replace(/\p{Cf}/gu, "").trim();
+    const value = labelFor(names, tag)?.replace(/\p{Cf}/gu, "").trim();
     if (!value) unknown.push(tag);
     else if (!sameWord(value, en)) out[tag] = capitalize(value);
   }
@@ -241,6 +242,7 @@ async function main() {
     }
   }
 
+  logMul(Object.values(coverage).map((s) => [s.name, withMul(s)]));
   await writeCoverage(ROOT, "sports", coverage, NAME_LANGS, LANG_SRC, "wikipedias", write);
   console.log(write ? `  written => ${OUT}` : "  dry run - pass --write to save");
 }

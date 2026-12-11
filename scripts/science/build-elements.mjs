@@ -52,7 +52,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { writeCoverage } from "../geography/coverage.mjs";
 import { serializeTopic } from "../lib/serialize.mjs";
-import { LANG_SRC, NAME_LANGS, labelFor } from "../lib/wikidata.mjs";
+import { LANG_SRC, NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const DUMP = join(ROOT, "data-raw", "science", "elements", "element-names.json");
@@ -155,7 +155,7 @@ async function main() {
   const dump = JSON.parse(await readFile(DUMP, "utf8"));
   // The English label is the bridge from a name in the file to an element in the dump.
   const byName = new Map(
-    Object.values(dump).map((el) => [(labelFor(el.names, "en") ?? "").toLowerCase(), el]),
+    Object.values(dump).map((el) => [(labelFor(withMul(el), "en") ?? "").toLowerCase(), el]),
   );
 
   const topic = JSON.parse(await readFile(TOPIC, "utf8"));
@@ -165,6 +165,7 @@ async function main() {
   const missing = [];
   const gaps = [];
   const fallbacks = [];
+  const fromMul = [];
 
   const enrich = (entry) => {
     const name = englishOf(entry);
@@ -173,14 +174,16 @@ async function main() {
       missing.push(name);
       return entry;
     }
+    const names = withMul(el);
+    fromMul.push([name, names]);
     const out = { en: name };
     const unknown = [];
     for (const tag of NAME_LANGS.slice(1)) {
       // Labels can carry invisible format characters (a stray left-to-right mark before
       // helium in Simplified Chinese), which no one types and the game would not match.
-      const value = labelFor(el.names, tag)?.replace(/\p{Cf}/gu, "").trim() || undefined;
-      if (tag === "zh-Hans" && value && !LANG_SRC[tag].slice(0, -1).some((s) => el.names[s])) {
-        fallbacks.push(`${name}: zh-Hans <= zh "${value}" (zh-Hant "${labelFor(el.names, "zh-Hant")}")`);
+      const value = labelFor(names, tag)?.replace(/\p{Cf}/gu, "").trim() || undefined;
+      if (tag === "zh-Hans" && value && !LANG_SRC[tag].slice(0, -1).some((s) => names[s])) {
+        fallbacks.push(`${name}: zh-Hans <= zh "${value}" (zh-Hant "${labelFor(names, "zh-Hant")}")`);
       }
       if (!value) unknown.push(tag);
       // An absent key already says "same as en" — see the schema's langMapEntry.
@@ -196,6 +199,7 @@ async function main() {
   };
 
   group.tiers = group.tiers.map((tier) => tier.map(enrich));
+  logMul(fromMul);
   topic.languages = NAME_LANGS;
 
   const categories = JSON.parse(await readFile(CATEGORIES, "utf8")).byAtomicNumber;
