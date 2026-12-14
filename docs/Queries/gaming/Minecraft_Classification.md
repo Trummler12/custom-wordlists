@@ -1,6 +1,6 @@
 # Minecraft: the game's own classification of blocks and items
 
-The finest subclass tree that Minecraft defines itself, read from release 26.3 (2026-11-28). It covers every block and item without larger gaps. Trummler asked for it on 2026-12-01: "the finest and deepest subclass division that Minecraft officially supports, as wide and deep as the game's own modelling allows". It backs the Wikidata question in `_data/Wikidata/Minecraft_Blocks_Model.md` and the topic `gaming/Minecraft.md`.
+The finest subclass tree that Minecraft defines itself, read from release 26.3 (2026-11-28). It covers every block and item without larger gaps. Trummler asked for it on 2026-12-01: "the finest and deepest subclass division that Minecraft officially supports, as wide and deep as the game's own modelling allows". It backs the Wikidata question in `_data/Wikidata/video_games/Minecraft_Blocks_Model.md` and the topic `gaming/Minecraft.md`.
 
 **Data:** `_data/minecraft/classification.json`, one record per block and item: name (en, de), kind tags, code class chain, block family and role, colour or copper collection, creative tabs, item components, equipment slot.
 **Scripts:**

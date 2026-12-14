@@ -36,6 +36,23 @@ const CFG = {
   // the box labels "appearance" as "First" under "Appearances" (Template:South Park character)
   sp: { name: "South Park", host: "southpark.fandom.com", prefix: "southpark", field: "appearance", tie: "South Park" },
   digimon: { name: "Digimon", host: "digimon.fandom.com", prefix: "digimon", field: "debut", tie: "Digimon|Digital Monster" },
+  // television and novels (2026-12-07): the stories, episodes and novels have items
+  doctorwho: { name: "Doctor Who", host: "tardis.fandom.com", prefix: "tardis", field: "first", tie: "Doctor Who|Whoniverse|Torchwood|Sarah Jane|Class", series: ["Q34316", "Q39243484"],
+    // a "TV story" is the serial, not its first episode of the same name
+    // only "(TV story)" comes off: "Tooth and Claw (comic story)" is no TV episode "Tooth and Claw" (other media match by wiki ID)
+    map: { "An Unearthly Child": "Q1768718" }, fix: [[/ \(TV story\)$/, ""]] },
+  // films, novels, games and the ride (1967); the field links the film
+  // Sao Feng: the field names the At World's End video game, which the bracket strip would turn into the film
+  pirates: { name: "Pirates of the Caribbean", host: "pirates.fandom.com", prefix: "pirates", field: "first", tie: "Pirates of the Caribbean|Jack Sparrow|Disney", drop: ["Sao Feng"] },
+  // the box field is "appearance" (the first one: "appearance = \"[[I, Roommate]]\""); Deep Research 2026-12-08 found no other franchise-wide source
+  futurama: { name: "Futurama", host: "futurama.fandom.com", prefix: "futurama", field: "appearance", tie: "Futurama" },
+  csi: { name: "CSI", host: "csi.fandom.com", prefix: "csi", field: "firstappearance", tie: "CSI" },
+  // the 2003 miniseries' two nights are one item (Q746240)
+  bsg: { name: "Battlestar Galactica", host: "galactica.fandom.com", prefix: "galactica", field: "first", tie: "Battlestar|Galactica|Caprica",
+    date: { Q746240: "2003-12-08T00:00:00Z" },
+    map: { "Miniseries, Night I": "Q746240", "Miniseries, Night 1": "Q746240", "Miniseries, Night II": "Q746240", "Miniseries, Night 2": "Q746240" } },
+  // Tio Holtzman: the page itself says Frank Herbert's novels mention him before the prequel the field names
+  dune: { name: "Dune", host: "dune.fandom.com", prefix: "dune", field: "debut", tie: "Dune|Herbert", drop: ["Tio Holtzman"] },
   // comics, tried 2026-12-02 and left: few first issues have items, many pages are a film incarnation's (Earth-199999), and the
   // universes are named "Earth-616", not "Marvel" (the guest rule misfires)
   // the field names the issue as "Amazing Fantasy Vol 1 15"; Wikidata's issues read "Amazing Fantasy #15"
@@ -71,7 +88,8 @@ const workOf = v => { const l = v.match(/\[\[([^\]|#]+)(?:\|[^\]]*)?\]\]/); if (
 // the series from the data (no QID by hand): the P179 / P8345 values that the works of the wiki's characters share most, those
 // that hold at least a third of them (a crossover series shared by a few is no tie)
 const sc = await sparql(`SELECT ?s (COUNT(DISTINCT ?g) AS ?n) WHERE { ?i wdt:${IDP} ?fw FILTER(STRSTARTS(?fw, "${PFX}")) ?i wdt:P1441 ?g . ?g wdt:P179|wdt:P8345 ?s } GROUP BY ?s ORDER BY DESC(?n)`, { fresh: true });
-const top = +(sc[0]?.n || 0), SER = sc.filter(b => +b.n * 3 >= top).map(b => b.s.split("/").pop());
+// `series`: by hand where a crossover outweighs the franchise (the TARDIS Wiki has pages for Star Trek's Kirk and Picard)
+const top = +(sc[0]?.n || 0), SER = CFG.series || sc.filter(b => +b.n * 3 >= top).map(b => b.s.split("/").pop());
 const ser = SER.map(s => "wd:" + s).join(" ") || "wd:Q0"; console.log("series:", SER.join(" "), sc.slice(0, 4).map(b => b.s.split("/").pop() + ":" + b.n).join(" "));
 // in steps (one query over all series timed out for DC's nine): the candidates by the wiki's ID and per series, then the
 // characters among them without P4584, with their label and every ID they hold on this wiki
@@ -137,17 +155,19 @@ for (let k = 0; k < works.length; k += 25) {
     (WI[b.v.slice(PFX.length).replace(/_/g, " ")] ||= new Set()).add(b.w.split("/").pop());
   const ls = [...new Set(works.slice(k, k + 25).flatMap(t => [t, bare(t), fix(t)]))];
   for (const b of await sparql(`SELECT ?l ?w WHERE { VALUES ?l { ${ls.flatMap(t => [JSON.stringify(t) + "@en", JSON.stringify(t) + "@mul"]).join(" ")} } ?w rdfs:label|skos:altLabel ?l .
-      ?w wdt:P31 ?c . ?c rdfs:label ?cl FILTER(LANG(?cl) = "en" && REGEX(?cl, "video game|game|episode|anime|manga|comic|film|novel|television series|visual novel|paired versions", "i") && !REGEX(?cl, "(video game series|game series|film series|book series|franchise|character)$", "i"))
+      ?w wdt:P31 ?c . ?c rdfs:label ?cl FILTER(LANG(?cl) = "en" && REGEX(?cl, "video game|game|episode|anime|manga|comic|film|novel|television series|visual novel|paired versions|serial|miniseries", "i") && !REGEX(?cl, "(video game series|game series|film series|book series|franchise|character)$", "i"))
       FILTER(EXISTS { ?w rdfs:label|schema:description ?tie FILTER(LANG(?tie) = "en" && REGEX(?tie, "${CFG.tie}", "i")) } || EXISTS { VALUES ?s { ${ser} } ?w wdt:P179|wdt:P8345 ?s }) }`, { fresh: true }))
     (WL[b.l] ||= new Set()).add(b.w.split("/").pop()); }
 // spellings apart ("NieR:Automata" / "Nier: Automata"): the series' works, compared without case, spaces and punctuation
+// (classes ending in series/franchise/character are left out; "television series episode" stays in)
 const norm = s => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, ""), WN = {};
 for (const b of await sparql(`SELECT DISTINCT ?w ?l WHERE { VALUES ?s { ${ser} } ?w wdt:P179|wdt:P8345 ?s . ?w rdfs:label ?l FILTER(LANG(?l) IN ("en", "mul"))
-    FILTER NOT EXISTS { ?w wdt:P31 ?c . ?c rdfs:label ?cl FILTER(LANG(?cl) = "en" && REGEX(?cl, "series|franchise|character", "i")) } }`, { fresh: true }))
+    FILTER NOT EXISTS { ?w wdt:P31 ?c . ?c rdfs:label ?cl FILTER(LANG(?cl) = "en" && REGEX(?cl, "(series|franchise|character)$", "i")) } }`, { fresh: true }))
   (WN[norm(b.l)] ||= new Set()).add(b.w.split("/").pop());
 const W = {}; for (const t of works) { if (!(WI[t] || WL[t]) && WL[fix(t)]) WL[t] = WL[fix(t)]; const yr = t.match(/\((\d{4})(?: [^)]*)?\)$/)?.[1];
   // a year in the bracket ("Sonic the Hedgehog (2006)"): the bare title only for the work of that year (checked below)
-  const s = WI[t] || WL[t] || WN[norm(t)] || WL[bare(t)] || WN[norm(bare(t))]; W[t] = s && new Set(s);   // a copy: titles share sets
+  // `map`: a wiki title for a part that has no item of its own ("Miniseries, Night I" => the miniseries)
+  const s = (CFG.map?.[t] && [CFG.map[t]]) || WI[t] || WL[t] || WN[norm(t)] || WL[bare(t)] || WN[norm(bare(t))]; W[t] = s && new Set(s);   // a copy: titles share sets
   if (W[t] && yr && !WI[t] && !WL[t]) { W[t].year = yr; W[t].game = /game/i.test(t); } }
 // "(2002 game)": of the works of that year, the video games (not the film of the same title and year)
 const yq = [...new Set(works.filter(t => W[t]?.game).flatMap(t => [...W[t]]))], isGame = new Set();
@@ -157,6 +177,8 @@ for (const t of works) if (W[t]?.game) { const y = W[t].year, g = [...W[t]].filt
 // Spyro the Dragon 1998, "first appears" in Crash Purple 2004)
 const qs = found.map(f => f.q), wq = [...new Set(Object.values(W).flatMap(s => s ? [...s] : []))], when = {}, earliest = {};
 for (let k = 0; k < wq.length; k += 150) for (const b of await sparql(`SELECT ?w (MIN(?t) AS ?d) WHERE { VALUES ?w { ${wq.slice(k, k + 150).map(q => "wd:" + q).join(" ")} } ?w wdt:P577 ?t FILTER(isLiteral(?t)) } GROUP BY ?w`, { fresh: true })) when[b.w.split("/").pop()] = b.d;
+// `date`: a work's date that a PRE batch is adding (the BSG miniseries), so the POST can be written before it is in
+for (const [w, d] of Object.entries(CFG.date || {})) when[w] ||= d;
 // (works only: a series item carries its first game's date)
 for (let k = 0; k < qs.length; k += 150) for (const b of await sparql(`SELECT ?i (MIN(?t) AS ?d) WHERE { VALUES ?i { ${qs.slice(k, k + 150).map(q => "wd:" + q).join(" ")} } ?i wdt:P1441 ?g . ?g wdt:P577 ?t
     FILTER NOT EXISTS { ?g wdt:P31 ?c . ?c rdfs:label ?cl FILTER(LANG(?cl) = "en" && REGEX(?cl, "(series|franchise|universe)$", "i")) } } GROUP BY ?i`, { fresh: true })) earliest[b.i.split("/").pop()] = b.d;
@@ -192,7 +214,8 @@ for (const f of found) { if (pc[f.page] > 1) { note("one page, several items", f
   if (!when[ws[0]]) { note("work without a publication date", `${f.l}: ${f.w}`); continue; }
   if (earliest[f.q] && when[ws[0]] && earliest[f.q].slice(0, 10) < when[ws[0]].slice(0, 10)) { note("an earlier work on the item", `${f.l}: ${f.w} ${when[ws[0]].slice(0, 4)}, item has ${earliest[f.q].slice(0, 4)}`); continue; }
   const url = `"${PAGE}${encodeURI(f.page.replace(/ /g, "_"))}"`;
-  L.push(`${f.q}|P4584|${ws[0]}|S854|${url}|S813|+${T}T00:00:00Z/11`); if (f.byLabel) L.push(`${f.q}|${IDP}|"${PFX}${f.page.replace(/ /g, "_")}"`);
+  // the work itself as "stated in" beside the wiki page (primary-source rule, the notability note on the Naruto items)
+  L.push(`${f.q}|P4584|${ws[0]}|S248|${ws[0]}|S854|${url}|S813|+${T}T00:00:00Z/11`); if (f.byLabel) L.push(`${f.q}|${IDP}|"${PFX}${f.page.replace(/ /g, "_")}"`);
   out.push(`${f.l} => ${f.w} (${ws[0]})${f.byLabel ? " [by label]" : ""}`); }
 // the works a debut needs that have no item: candidates for a CREATE (memory "exhaust-each-source")
 fs.mkdirSync(new URL("../_data/sweeps/", import.meta.url), { recursive: true });

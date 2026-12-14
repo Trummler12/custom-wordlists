@@ -4,7 +4,8 @@
 //   node discussion-replies.mjs
 import "./ua.mjs"; import fs from "node:fs";
 const dir = new URL("../_data/Wikidata/", import.meta.url), sleep = ms => new Promise(r => setTimeout(r, ms));
-const files = [...fs.readdirSync(dir).filter(f => f.endsWith(".md")).map(f => [f, new URL(f, dir)]), ...fs.readdirSync(new URL("new/", dir)).filter(f => f.endsWith(".md")).map(f => ["new/" + f, new URL("new/" + f, dir)])];
+// every draft in the venue folders (root, per-WikiProject, _user/, _page/ …); _done/ holds settled threads
+const files = fs.readdirSync(dir, { recursive: true }).map(f => f.replace(/\\/g, "/")).filter(f => f.endsWith(".md") && !f.startsWith("_done/")).map(f => [f, new URL(f, dir)]);
 const api = async q => { for (let a = 0; a < 4; a++) { const r = await fetch(`https://www.wikidata.org/w/api.php?format=json&${q}`); const t = await r.text(); if (t.startsWith("{")) return JSON.parse(t); await sleep(15000 * (a + 1)); } throw new Error("throttled: " + q); };
 for (const [name, url] of files) for (const [, u] of fs.readFileSync(url, "utf8").matchAll(/^Article URL: (\S+)/gm)) {
   const m = u.match(/wiki\/([^#]+)#(.+)$/); if (!m) continue; const page = decodeURIComponent(m[1]), sec = decodeURIComponent(m[2]).replace(/_/g, " ");

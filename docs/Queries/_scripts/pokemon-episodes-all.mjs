@@ -1,7 +1,7 @@
 // Every Pokémon anime episode on Wikidata (anime/Pokemon.md, Episodes: the build plan), from Bulbapedia (episodes.json,
 // seasons.json). An episode exists when an item carries its Bulbapedia code (P4845), or its English title with the same first
 // Japanese airing (the 25 created on 2026-12-03 from the Pokémon Wiki, five of them with a wrong code until the fix is in).
-//   PRE  (<date>_pokemon-episodes-create-<k>_PRE<n>.txt, split below 9,500 lines): the missing episodes, on the model of EP001
+//   PRE  (<date>_pokemon-episodes-create_PRE<n>.txt, one file): the missing episodes, on the model of EP001
 //        (Q7208759): P31 anime television series episode, P179 the anime with P1545 the overall number (EP codes: the code's,
 //        later ones: Bulbapedia's altepcode, EP1332 => 1332), P4908 the season with P1545 the place in it (where the season's
 //        item exists), P577 the first Japanese airing (P291 Japan), P495, P364, P8345, P4845; labels en / ja.
@@ -36,9 +36,8 @@ for (const e of Object.values(E)) { const q = byTitleDate[norm(e.en) + "|" + e.j
   if (e.season && seasonQ[e.season]) b.push(`LAST|P4908|${seasonQ[e.season]}` + (e.inSeason ? `|P1545|"${e.inSeason}"` : "") + r);
   b.push(`LAST|P577|+${e.jp}T00:00:00Z/11|P291|${JAPAN}${r}`, `LAST|P495|${JAPAN}`, `LAST|P364|${JA}`, `LAST|P8345|${FR}`, `LAST|P4845|"${e.code}"`);
   blocks.push(b); made.push(e.code); }
-// PRE files below 9,500 lines
-const head = k => `Pokémon: every anime episode, from Bulbapedia (part ${k})`; const files = [[]]; for (const b of blocks) { if (files.at(-1).length + b.length > 9400) files.push([]); files.at(-1).push(...b); }
-files.forEach((f, i) => fs.writeFileSync(new URL(`../_data/QuickStatements/backlog/${T}_pokemon-episodes-create-${i + 1}_PRE${N}.txt`, import.meta.url), [head(i + 1), ...f].join("\n") + "\n"));
+// one PRE file however long (Trummler, 2026-12-08: CREATE batches never run side by side; split only by theme)
+fs.writeFileSync(new URL(`../_data/QuickStatements/backlog/${T}_pokemon-episodes-create_PRE${N}.txt`, import.meta.url), ["Pokémon: every anime episode, from Bulbapedia", ...blocks.flat()].join("\n") + "\n");
 // POST: the chain, the new seasons, and the overall numbers that differ
 const P = ["Pokémon: the anime episodes in order and in their seasons"], ref2 = id => (item[id] || `ID:P4845:${id}`);
 for (const e of Object.values(E)) { const me = ref2(e.code), r = ref(e.code); if (!item[e.code] && !made.includes(e.code)) continue;

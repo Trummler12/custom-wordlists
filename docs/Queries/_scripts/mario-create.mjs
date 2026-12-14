@@ -5,18 +5,22 @@
 // Conker, Rayman, guests from other series) is listed for review, not created. Model: P31 *Mario franchise character* (Q33093124)
 // or *fictional species* (Q21192438), P1080 the Super Mario universe, P8345 the Mario franchise, P1441 and P4584 the debut work
 // (sourced to the work itself, P248, and the character's page), P8256 the page.
-//   node mario-create.mjs <playable|…>
+// all: the main list (first.json), every character left (complete coverage, 2026-12-11); a page an item already carries as
+// its Super Mario Wiki ID is skipped; every label gets a description in its language.
+//   node mario-create.mjs <playable|all|…>
 import "./ua.mjs"; import fs from "node:fs"; import { sparql } from "./wd.mjs";
 const UA = { headers: { "User-Agent": "wordlists-analysis/1.0 (research script)" } }, sleep = ms => new Promise(r => setTimeout(r, ms));
 const api = async q => { for (let a = 0; ; a++) { try { return await fetch(`https://www.mariowiki.com/api.php?format=json&${q}`, { ...UA, signal: AbortSignal.timeout(60000) }).then(r => r.json()); } catch (e) { if (a >= 5) throw e; await sleep(5000 * (a + 1)); } } };
-const TAG = process.argv[2], T = new Date().toLocaleDateString("sv-SE"), rows = JSON.parse(fs.readFileSync(new URL(`../_data/mario/first-${TAG}.json`, import.meta.url), "utf8"));
-const todo = [...new Map(rows.filter(r => !r.char).map(r => [r.page, r])).values()];
+const TAG = process.argv[2], T = new Date().toLocaleDateString("sv-SE"), rows = JSON.parse(fs.readFileSync(new URL(`../_data/mario/${TAG === "all" ? "first" : "first-" + TAG}.json`, import.meta.url), "utf8"));
+const wid = new Set((await sparql(`SELECT ?v WHERE { ?i wdt:P8256 ?v }`, { fresh: true })).map(b => b.v.replace(/_/g, " ")));
+const todo = [...new Map(rows.filter(r => !r.char && !wid.has(r.page)).map(r => [r.page, r])).values()];
 // the debut work as the list gives it, resolved like mario-first.mjs did (its items are in the rows)
 const workQ = Object.fromEntries(rows.filter(r => r.workQ).map(r => [r.work, r.workQ]));
 // works Wikidata titles otherwise (no colon): found by hand
 Object.assign(workQ, { "Donkey Kong: Barrel Blast": "Q1241668" });
 const clean = s => (s || "").replace(/<ref[\s\S]*?(<\/ref>|\/>)/g, "").replace(/\{\{ruby\|([^|}]*)\|[^}]*\}\}/gi, "$1").replace(/\{\{[^{}]*\}\}/g, "").replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, "$1").replace(/''+/g, "").replace(/<[^>]+>/g, "").trim();
 const LANG = { Jpn: "ja", Ger: "de", Fre: "fr", FreE: "fr", Ita: "it", Spa: "es", SpaE: "es", Kor: "ko", ChiS: "zh-hans", ChiT: "zh-hant" };
+console.error(`pages to read: ${todo.length}`);
 const info = {};
 for (let k = 0; k < todo.length; k += 40) { const j = await api(`action=query&prop=revisions|categories&cllimit=max&rvprop=content&rvslots=main&redirects=1&titles=${encodeURIComponent(todo.slice(k, k + 40).map(r => r.page).join("|"))}`);
   const back = {}; for (const r of j.query.redirects || []) back[r.to] = r.from; for (const n of j.query.normalized || []) back[n.to] = n.from;
@@ -29,6 +33,7 @@ for (let k = 0; k < todo.length; k += 40) { const j = await api(`action=query&pr
     const cats = (p.categories || []).map(c => c.title.replace(/^Category:/, ""));
     info[back[p.title] || p.title] = { title: p.title, kind, names, first: fw, guest: cats.includes("Third-party characters") }; }
   await sleep(400); }
+console.error(`read ${Object.keys(info).length}`);
 // review: an item of any character class (or species) already named like the page
 const strip = t => t.replace(/\s*\([^)]*\)$/, "");
 const V = [...new Set(todo.map(r => strip(r.page)))], have = {};
@@ -36,6 +41,7 @@ for (let k = 0; k < V.length; k += 40) for (const b of await sparql(`SELECT ?l ?
   ?i rdfs:label|skos:altLabel ?l . FILTER NOT EXISTS { ?i wdt:P31 wd:Q4167410 } OPTIONAL { ?i schema:description ?d FILTER(LANG(?d)="en") } }`, { fresh: true }))
   (have[b.l] ||= new Map()).set(b.i.split("/").pop(), b.d || "");
 
+console.error("labels matched");
 // keep the candidates that are characters (any class under character or video game character) or sit in the universe or franchise
 { const qs = [...new Set(Object.values(have).flatMap(m => [...m.keys()]))], keep = new Set();
   for (let k = 0; k < qs.length; k += 100) for (const b of await sparql(`SELECT DISTINCT ?i WHERE { VALUES ?i { ${qs.slice(k, k + 100).map(q => "wd:" + q).join(" ")} } { VALUES ?c { wd:Q95074 wd:Q21192438 wd:Q15632617 wd:Q1569167 } ?i wdt:P31/wdt:P279* ?c } UNION { VALUES ?u { wd:Q1399781 wd:Q20203549 } ?i wdt:P1080 ?u } UNION { VALUES ?fr { wd:Q126726085 wd:Q4803535 } ?i wdt:P8345 ?fr } }`, { fresh: true })) keep.add(b.i.split("/").pop());
@@ -50,6 +56,7 @@ for (let k = 0; k < cq.length; k += 200) for (const b of await sparql(`SELECT ?i
 const inMario = new Set(); for (let k = 0; k < cq.length; k += 200) for (const b of await sparql(`SELECT DISTINCT ?i WHERE { VALUES ?i { ${cq.slice(k, k + 200).map(q => "wd:" + q).join(" ")} } { ?i wdt:P1080 wd:Q20203549 } UNION { ?i wdt:P8345 wd:Q4803535 } }`, { fresh: true })) inMario.add(b.i.split("/").pop());
 // the debut: the page's own first_appearance (the list gives the first *playable* one: Baby Yoshi appears in Super Mario World,
 // is playable in Tetris Attack); its work by Super Mario Wiki ID, else by title among works
+console.error("candidates kept");
 const firsts = [...new Set(Object.values(info).map(o => o.first).filter(f => f && !workQ[f]))];
 for (let k = 0; k < firsts.length; k += 40) for (const b of await sparql(`SELECT ?i ?t WHERE { VALUES ?t { ${firsts.slice(k, k + 40).map(t => JSON.stringify(t.replace(/ /g, "_"))).join(" ")} } ?i wdt:P8256 ?t }`, { fresh: true })) workQ[b.t.replace(/_/g, " ")] ||= b.i.split("/").pop();
 const L = [`Super Mario: items for its ${TAG} characters that had none, with their names from the Super Mario Wiki's foreign-names tables, the debut work and the wiki page`], review = [], noWork = [], ids = [];
@@ -68,7 +75,11 @@ for (const r of todo) { const i = info[r.page] || { kind: "?", names: {}, title:
   const sp = i.kind === "species", br = (r.page.match(/\(([^)]*)\)$/) || [])[1], bx = br ? ` (${br})` : "", page = `https://www.mariowiki.com/${encodeURI(i.title.replace(/ /g, "_"))}`, R = `|S248|${w}|S854|"${page}"|S813|+${T}T00:00:00Z/11`;
   L.push("CREATE", `LAST|Len|${JSON.stringify(label)}`, `LAST|Den|${JSON.stringify((sp ? "species in the Super Mario franchise" : "character in the Super Mario franchise") + bx)}`,
     `LAST|Dde|${JSON.stringify((sp ? "Spezies aus dem Super-Mario-Franchise" : "Figur aus dem Super-Mario-Franchise") + bx)}`);
-  for (const [lg, v] of Object.entries(i.names)) L.push(`LAST|L${lg}|${JSON.stringify(v)}`);
+  const DS = sp ? { ja: "スーパーマリオシリーズに登場する種族", fr: "espèce de la franchise Super Mario", it: "specie del franchise Super Mario", es: "especie de la franquicia Super Mario",
+    ko: "슈퍼 마리오 시리즈의 종족", "zh-hans": "超级马力欧系列中的种族", "zh-hant": "超級瑪利歐系列中的種族" }
+    : { ja: "スーパーマリオシリーズの登場キャラクター", fr: "personnage de la franchise Super Mario", it: "personaggio del franchise Super Mario", es: "personaje de la franquicia Super Mario",
+    ko: "슈퍼 마리오 시리즈의 등장인물", "zh-hans": "超级马力欧系列中的角色", "zh-hant": "超級瑪利歐系列中的角色" };
+  for (const [lg, v] of Object.entries(i.names)) { L.push(`LAST|L${lg}|${JSON.stringify(v)}`); if (DS[lg]) L.push(`LAST|D${lg}|${JSON.stringify(DS[lg] + bx)}`); }
   for (const s of [`P31|${sp ? "Q21192438" : i.kind === "group" ? "Q14514600" : "Q33093124"}`, "P1080|Q20203549", "P8345|Q4803535", `P1441|${w}`, `P4584|${w}`]) L.push(`LAST|${s}${R}`);
   L.push(`LAST|P8256|${JSON.stringify(i.title.replace(/ /g, "_"))}`); }
 fs.writeFileSync(new URL(`../_data/mario/info-${TAG}.json`, import.meta.url), JSON.stringify(info, null, 1));

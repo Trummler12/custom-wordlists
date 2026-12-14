@@ -31,21 +31,22 @@ One section per topic released by #38: what the build reads from Wikidata, how i
 
 ## Chemical Elements: inclusion groups
 
-**Final:** 2026-11-27. **Decided:** Trummler, 2026-11-26 (plan change the same day: the groups' names became a topic of their own, [Periodic Groups](#periodic-groups)). **Analysis:** `science/Chemistry.md#selection-options-2026-11-25-trummlers-list`. The topic itself is built (#35); this adds groups.
+**Final:** 2026-11-27, amended 2026-11-30 (below). **Decided:** Trummler, 2026-11-26 (plan change the same day: the groups' names became a topic of their own, [Periodic Groups](#periodic-groups)). **Analysis:** `science/Chemistry.md#selection-options-2026-11-25-trummlers-list`. The topic itself is built (#35); this adds groups.
 
 | Group | Default | Panel | Read from |
 | --- | --- | --- | --- |
-| `chemical-elements` (the 118; implicit base) | `omittable` | inclusion | as built |
 | `alkali-metals` | `omittable` | inclusion | group 1 without hydrogen (atomic number P1086) |
 | `alkaline-earth-metals` | `omittable` | inclusion | group 2 |
-| `transition-metals`, **expandable** into `lanthanides`, `actinides` | `omittable` | inclusion | groups 3–12; 57–71; 89–103 |
-| `metals` | `omittable` | inclusion | `_data/science/element-categories.json` |
+| `transition-metals` (groups 3–12 without the two series: 38), with `lanthanides` and `actinides` **indented under it** | `omittable` | inclusion | groups 3–12; 57–71; 89–103 |
+| `post-transition-metals` (Q19591; de *Metalle des p-Blocks*; was `metals`) | `omittable` | inclusion | the metals of `_data/science/element-categories.json` outside the groups above (Al … Lv, Ts, Og: 14) |
 | `metalloids` | `omittable` | inclusion | the same file |
-| `nonmetals` | `omittable` | inclusion | the same file |
+| `other-nonmetals` (H, C, N, O, P, S, Se: 7; was `nonmetals`) | `omittable` | inclusion | the file's nonmetals without halogens and noble gases |
 | `halogens` | `omittable` | inclusion | group 17 (tennessine included: IUPAC gave it the halogen ending) |
 | `noble-gases` | `omittable` | inclusion | group 18 (oganesson included) |
+| `unclassified` (what no other group takes) | `omittable` | inclusion | empty with today's file: the build leaves it out until an element needs it |
 | `synthetic-elements` (only made artificially) | `omitted` | **omission** (Trummler) | atomic number 95–118 |
 
+- **Changed 2026-11-30 (Trummler, built by #39):** the groups split the table like a periodic table's colours, no group inside another: the panel is a union with every group ticked by default, so a superset (halogens inside nonmetals) could never be unticked. Hence *post-transition metals* for *metals* and *other nonmetals* for *nonmetals*. **No base box**: a tri-state *Select all groups* box at the foot. The lanthanides and actinides follow the transition metals' box but can be flipped alone. Double membership stays for the file's borderline cases (Po, At, Se; Ts and Og are metals by the RSC and sit in their columns).
 - **Group, period and block** follow from the atomic number: no statement needed (the build computes them already). Wikidata agrees for alkali, alkaline earth, transition metals, lanthanides, actinides, halogens and noble gases (all members linked, checked 2026-11-26, `_data/science/element-categories.mjs`).
 - **Metals / metalloids / nonmetals** (`_data/science/element-categories.json`, sourced 2026-11-26): Wikidata is thin (metal 6 elements, nonmetal 10, metalloid 8), so the build reads the file. Metalloids from Vernon's survey of 194 lists (*J. Chem. Educ.* 2013): from 20 % of the lists (B, Si, Ge, As, Sb, Te at 86–100 %; Po 49, At 40, Se 23 %); below 50 % the element keeps its other class too (Po metal + metalloid; At, Se nonmetal + metalloid); C and Al (9 %) not. Elements 104–118 metal, as the RSC periodic table describes each (tennessine and oganesson too). Hydrogen and the noble gases nonmetals. Counts: metal 94, nonmetal 18, metalloid 9.
 - **Synthetic:** "only artificially" = not found in nature: 95–118. Technetium, promethium, neptunium and plutonium occur in traces, so they are not. Wikidata's *synthetic element* class (Q755992) disagrees (it has astatine, misses americium): not read.
@@ -105,7 +106,7 @@ One section per topic released by #38: what the build reads from Wikidata, how i
 
 - Counts check: 12 + 21 + 14 (+ Argo Navis) + 17 + 24 = 88 + Argo Navis. Ptolemy's 48 are the file's three groups (the zodiacal group equals tier 1).
 - Early vs later modern: Plancius / Keyser–de Houtman 1597–1612, Hevelius 1683–1687, Lacaille 1750–1763; Musca has 1598 (tier 4). Checked on Wikidata 2026-11-26: all 41 carry P575, 17 before 1650 and 24 after.
-- **Tiers 2 and 3 read a file, final as such (Trummler, 2026-11-27):** Wikidata doesn't mark Ptolemy's groups. `ptolemaic-groups.json` holds the 48 by Q-id in the Almagest's order (Toomer's translation, pp. 341–399). It is the same list the class chain *Ptolemaic constellation* => northern / zodiacal / southern will carry once WikiProject Astronomy has answered (`_data/Wikidata/Constellation_Classes.md`). Should those classes ever exist, the build can switch to them; nothing waits on it. The file is exact, not an approximation: declination can't reproduce the Almagest's groups (it counts Orion, Cetus, Eridanus as southern though they straddle the equator).
+- **Tiers 2 and 3 read a file, final as such (Trummler, 2026-11-27):** Wikidata doesn't mark Ptolemy's groups. `ptolemaic-groups.json` holds the 48 by Q-id in the Almagest's order (Toomer's translation, pp. 341–399). It is the same list the class chain *Ptolemaic constellation* => northern / zodiacal / southern will carry once WikiProject Astronomy has answered (`_data/Wikidata/astronomy/Constellation_Classes.md`). Should those classes ever exist, the build can switch to them; nothing waits on it. The file is exact, not an approximation: declination can't reproduce the Almagest's groups (it counts Orion, Cetus, Eridanus as southern though they straddle the equator).
 
 ### Two topics (Trummler, 2026-11-26, with #39)
 

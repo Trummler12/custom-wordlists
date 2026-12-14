@@ -55,7 +55,7 @@ Same pattern as Naruto, adjusted to the manga-first wiki:
 
 ## Batches
 
-- `2026-11-20_aot-historia-label-fix.txt` (root): the doubled space.
+- `2026-11-20_aot-historia-label-fix.txt`: the doubled space.
 - `backlog/2026-11-20_aot-characters-create_PRE6.txt` (`aot-batch.mjs`; **held until the scope is decided**): the 160 character pages without item (34 have one; the two horses wait for a class), after the existing items' pattern: P31 *manga character*, *anime character* where the anime icon is there, *fictional human* for the humans, *film character* for the live-action ones; P21, P1441 manga / anime, ja label Kanji, romaji and *Other spellings* as aliases (not *Alternate names*, which holds descriptions such as "Mikasa's father"), labels in de / fr / es / it from the language links (a name two characters share in one language as alias), Fandom ID, P1080 the universe. **Sources (2026-11-23, after the notability note on the Naruto items):** the debut chapter as *stated in* the manga with *volume* and *chapter* (148 of 160, from each chapter page's infobox). The wiki cites official guidebooks by code (`{{ref|g = N|p = …}}`: *Character Encyclopedia* 190, *Guidebook INSIDE & OUTSIDE* 123, *Character Encyclopedia FINAL* 69, *ANSWERS* 62): these become items next, and their pages the source for the characters and for the 160 minor ones. 18 of the 160 have no name of their own and go by their page title (*Reiner's father*, *Kenny's grandfather*).
 
 - `2026-11-23_aot-guidebooks-create_PRE8.txt`: the six official guidebooks the wiki cites by code (*INSIDE Kou*, *OUTSIDE Kou*, the English *Guidebook*, *ANSWERS*, *Character Encyclopedia*, *Character Encyclopedia FINAL*; Kodansha, Hajime Isayama), with ISBN, dates, pages.

@@ -45,6 +45,13 @@ const CFG = {
       f: { en: "title", ja: "japanese", romaji: "romaji", overall: "ep", air: "airdate" } }])),
   // the TV anime (2012–): pages "The Sun (Episode)" with {{Episode box}}; "episode = 18 (44)"; prev / next link to redirects
   // ("SC Episode 17"), so the order by number. The box's title drops articles ("Sun"): the page title
+  // JoJo's Bizarre Encyclopedia (jojowiki.com, not Fandom: no Wikidata ID property, so no P6262 and no ID-resolved POST; the
+  // chain follows by the series ordinals once the CREATE is in). Its numbers are clean where jojo.fandom.com's have gaps
+  jojowiki: { name: "JoJo's Bizarre Adventure", host: "jojowiki.com", urlBase: "https://jojowiki.com/", noId: true, embed: "Template:Episode Infobox", series: "Q28930028",
+    box: /\{\{Episode Infobox/i, epPair: true, epPlain: true,
+    // the TV episodes only: no language subpages ("…/it"), recaps ("GW Episode 13.5"), OVA or drama pages
+    // Steel Ball Run (season 6) held: Netflix first, then cinemas, no Japanese TV airing to date it by
+    only: /^(?:(?:SC|DU|GW|SO) )?Episode \d+$/, chainByNumber: true, f: { season: "season", overall: "episode", ja: "ja_kanji", romaji: "ja_romaji", air: "airdate", en: "title" } },
   jojo: { name: "JoJo's Bizarre Adventure", host: "jojo.fandom.com", prefix: "jojo", embed: "Template:Episode box", series: "Q28930028", box: /\{\{Episode box/i,
     labelFromTitle: true, epPair: true, chainByNumber: true, f: { season: "season", overall: "episode", ja: "ja_kanji", romaji: "ja_romaji", air: "airdate" } },
   // {{Episode |number = 27 |orig title = 誘拐 |en title = Abduction |ja = April 17, 2007}}; one season, no season items; an empty
@@ -64,9 +71,45 @@ const CFG = {
   inuyasha: { name: "Inuyasha", host: "inuyasha.fandom.com", prefix: "inuyasha", cat: "Category:Episodes", series: "Q21587460", box: /\{\{Episode infobox/i, title: /^Episode (\d+)$/,
     // seasonStart: the first episode of each season (the boxes that have the field; 12 lack it)
     maxOverall: 167, seasonStart: [1, 28, 55, 83, 111, 139], chainByNumber: true, f: { season: "Season", inSeason: "Piece", en: "title", ja: "Nihongo", romaji: "Romaji", air: "Airdate" } },
+  // The Final Act (Q3728811): the same wiki numbers it on from the 2000 anime (168 to 193); its own count starts at 1, no seasons
+  inuyashafa: { name: "Inuyasha: The Final Act", host: "inuyasha.fandom.com", prefix: "inuyasha", cat: "Category:Episodes", series: "Q3728811", box: /\{\{Episode infobox/i, title: /^Episode (\d+)$/,
+    minOverall: 168, noSeason: true, chainByNumber: true, f: { en: "title", ja: ["Nihongo", "nihongo"], romaji: ["Romaji", "romaji"], air: ["Airdate", "airdate"] } },
   // pages "Episode 12" ({{Episode Infobox |season number= |ep number= (overall) |ep title= |kanji= |jp air date=2020-12-05}})
   jjk: { name: "Jujutsu Kaisen", host: "jujutsu-kaisen.fandom.com", prefix: "jujutsu-kaisen", cat: "Category:Episodes", series: "Q98836216", box: /\{\{Episode Infobox/, title: /^Episode (\d+)$/,
     chainByNumber: true, f: { season: "season number", en: "ep title", ja: "kanji", romaji: "romaji", air: "jp air date" } },
+  // (2026-12-07, step 3 of the franchise order) titled pages, no season field: the season from Wikidata's seasons (Reborn's have neither counts nor dates). Bleach's
+  // category also holds the Thousand-Year Blood War series: the first series' 366 only
+  bleach: { name: "Bleach", host: "bleach.fandom.com", prefix: "bleach", cat: "Category:Episodes", series: "Q5362638", box: /\{\{Template:Bleach Wiki:Episode Template/,
+    noSeason: true, seasonsFromWikidata: true, labelFromTitle: true, chainByNumber: true, maxOverall: 366, f: { ja: "kanji", romaji: "romaji", overall: "episodenumber", air: "japair" } },
+  reborn: { name: "Reborn!", host: "reborn.fandom.com", prefix: "reborn", cat: "Category:Episodes", series: "Q120411944", box: /\{\{Infobox episode/,
+    // the seasons by the English Wikipedia's season pages (EpisodeNumber rows 1–203, no gaps); Wikidata's 9 seasons have no
+    // ranges, so the place in the season comes with them, sourced to the season page
+    seasonStart: [1, 34, 66, 74, 102, 141, 154, 178, 190], seasonSrc: n => `|S4656|"https://en.wikipedia.org/wiki/Reborn!_season_${n}"`,
+    noSeason: true, labelFromTitle: true, chainByNumber: true, f: { ja: "kanji", romaji: "romaji", overall: "episode", air: "release date" } },
+  yyh: { name: "YuYu Hakusho", host: "yuyuhakusho.fandom.com", prefix: "yuyuhakusho", cat: "Category:Episodes", series: "Q286950", box: /\{\{(Template:)?Episode Infobox/,
+    noSeason: true, seasonsFromWikidata: true, maxOverall: 112, chainByNumber: true, f: { en: "Episode Title", ja: "Kanji", romaji: "Romaji", overall: "Episode", air: "Japanese Air Date" } },
+  kuroko: { name: "Kuroko's Basketball", host: "kurokonobasuke.fandom.com", prefix: "kurokonobasuke", cat: "Category:Episodes", series: "Q120118751", box: /\{\{Template:Infobox episode/,
+    noSeason: true, seasonsFromWikidata: true, labelFromTitle: true, chainByNumber: true, f: { en: "title", ja: "kanji", romaji: "romaji", overall: "number", air: "airdate" } },
+  // (2026-12-08) pages "Episode 12" ({{Episode |season number=[[Season 2|2]] |ep number= (overall) |ep title= |kanji= |air date=June 4, 2012}});
+  // Wikidata's six seasons (P179 the series, P1545)
+  kingdom: { name: "Kingdom", host: "kingdom.fandom.com", prefix: "kingdom", cat: "Category:Episodes", series: "Q103970675", box: /\{\{Episode\s*\n/, title: /^Episode (\d+)$/,
+    chainByNumber: true, f: { season: ["season number", "season"], en: ["ep title", "name"], ja: "kanji", romaji: ["romaji", "romanji"], air: ["air date", "airdate"] } },
+  // (2026-12-08) Wikidata has 35 of the 94 (the first season and a half, by title): the rest; the box as Jujutsu Kaisen's,
+  // the wiki's four seasons are Wikidata's (P527 of the series, 1 to 4)
+  drstone: { name: "Dr. Stone", host: "dr-stone.fandom.com", prefix: "dr-stone", cat: "Category:Episodes", series: "Q61041618", box: /\{\{Episode Infobox/, title: /^Episode (\d+)$/,
+    chainByNumber: true, f: { season: "season number", en: "ep title", ja: "kanji", romaji: "romaji", air: "jp air date" } },
+  // (2026-12-08) Wikidata has the first season's 24: the second's ({{Episode_box |title= |kanji= |airdate=}}, no season field;
+  // the page's lead: "the thirtieth overall episode … and the sixth episode of Season 2")
+  vinland: { name: "Vinland Saga", host: "vinlandsaga.fandom.com", prefix: "vinlandsaga", cat: "Category:Episodes", series: "Q64063188", box: /\{\{Episode_box/, title: /^Episode (\d+)$/,
+    seasonStart: [1, 25], chainByNumber: true, f: { en: "title", ja: "kanji", romaji: "romaji", air: "airdate" } },
+  // (2026-12-08) the 1999 series: pages "Episode 10 (1999)" ({{Hunterpedia:Episode (1999) |Episode Title= |Story Kanji Title=
+  // |Air Date=December 18<sup>th</sup>, 1999 |Episode=10}}); no seasons. Wikidata has 61 of the 62 (without P1545: filled here);
+  // the wiki numbers the OVAs on (63 to 92), works of their own
+  hxh1999: { name: "Hunter × Hunter (1999)", host: "hunterxhunter.fandom.com", prefix: "hunterxhunter", cat: "Category:Episodes", series: "Q21232458", box: /\{\{Hunterpedia:Episode \(1999\)/,
+    title: /^Episode (\d+) \(1999\)$/, maxOverall: 62, noSeason: true, chainByNumber: true, f: { en: "Episode Title", ja: "Story Kanji Title", romaji: "Story Romaji Title", air: "Air Date" } },
+  // pages "Episode 12" ({{Template:Infobox episode |name= |kanji= |airdate=October 16, 1993}}); Wikidata has no seasons for it
+  slamdunk: { name: "Slam Dunk", host: "slamdunk.fandom.com", prefix: "slamdunk", cat: "Category:Episodes", series: "Q100910749", box: /\{\{(Template:Infobox episode|Episode\s*\n)/, title: /^Episode (\d+)$/,
+    noSeason: true, chainByNumber: true, range: [1, 101], f: { en: ["name", "title"], ja: "kanji", romaji: "romaji", air: ["airdate", "air date"] } },
 }[process.argv[2]];
 const N = process.argv[3]; if (!CFG || !/^\d$/.test(N || "")) throw new Error("key and PRE/POST index?");
 const EPC = "Q102364578", JAPAN = "Q17", JA = "Q5287";   // as the Pokémon episodes (Q7208759), 2026-12-03
@@ -75,6 +118,8 @@ const api = async q => { for (let a = 0; ; a++) { try { return await (await fetc
 const titles = []; let cont = "";
 do { const j = await api(CFG.embed ? `action=query&list=embeddedin&eititle=${encodeURIComponent(CFG.embed)}&eilimit=500&einamespace=0${cont}` : `action=query&list=categorymembers&cmtitle=${encodeURIComponent(CFG.cat)}&cmlimit=500&cmnamespace=0${cont}`);
   titles.push(...(j.query.embeddedin || j.query.categorymembers).map(m => m.title)); cont = j.continue ? "&" + new URLSearchParams(j.continue).toString() : ""; } while (cont);
+// pages the category misses (Slam Dunk's 1 to 15): "Episode n" over a range; a page that does not exist has no box
+if (CFG.range) for (let i = CFG.range[0]; i <= CFG.range[1]; i++) if (!titles.includes(`Episode ${i}`)) titles.push(`Episode ${i}`);
 const P = {}, CAT = {};
 for (let k = 0; k < titles.length; k += 20) { let cc = "";
   do { const j = await api(`action=query&prop=revisions|categories&cllimit=max&rvprop=content&rvslots=main&titles=${encodeURIComponent(titles.slice(k, k + 20).join("|"))}${cc}`);
@@ -82,10 +127,12 @@ for (let k = 0; k < titles.length; k += 20) { let cc = "";
     // big pages: the API sends part of the texts and rvcontinue for the rest (Naruto: 31 episodes lost without it)
     cc = j.continue ? "&" + new URLSearchParams(j.continue).toString() : ""; } while (cc);
   await sleep(400); }
-const field = (w, k) => { if (!k) return ""; const m = w.match(new RegExp(`^\\s*\\|\\s*${k.replace(/[()]/g, "\\$&")}\\s*=(.*)$`, "m")); return m ? m[1].replace(/\s+\|\s*[^|=[\]{}]+=.*$/, "").trim() : ""; };   // two fields on one line: "… |Rōmaji title = …"
+// k: a name, or names of two box versions on one wiki (Kingdom: "season number" / "season"), the first one with a value
+const field = (w, k) => { if (Array.isArray(k)) return k.map(x => field(w, x)).find(Boolean) || ""; if (!k) return ""; const m = w.match(new RegExp(`^\\s*\\|\\s*${k.replace(/[()]/g, "\\$&")}\\s*=(.*)$`, "m")); return m ? m[1].replace(/\s+\|\s*[^|=[\]{}]+=.*$/, "").replace(/\}\}\s*$/, s => m[1].split("{{").length < m[1].split("}}").length ? "" : s).trim() : ""; };   // two fields on one line: "… |Rōmaji title = …"; the box closed on the field's line ("Spider Hunting}}")
 const link = s => (s.match(/\[\[([^\]|#]+)/) || [])[1]?.trim() || (s && !/[[{<]/.test(s) ? s.trim() : null);
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-const date = s => { const y = (s || "").match(/(\d{4})[/-](\d{2})[/-](\d{2})/); if (y) return `${y[1]}-${y[2]}-${y[3]}`;   // 2002/10/03
+const date = s0 => { const s = (s0 || "").replace(/(\d)(st|nd|rd|th)\b/g, "$1");   // "December 18th, 1999" (Hunter × Hunter)
+  const y = (s || "").match(/(\d{4})[/-](\d{2})[/-](\d{2})/); if (y) return `${y[1]}-${y[2]}-${y[3]}`;   // 2002/10/03
   const m =(s || "").match(/([A-Z][a-z]+) (\d{1,2}), (\d{4})/); const mo = m && MON.indexOf(m[1]) + 1; if (mo) return `${m[3]}-${String(mo).padStart(2, "0")}-${m[2].padStart(2, "0")}`;
   const r = (s || "").match(/^\s*(\d{4}) ([A-Z][a-z]+) (\d{1,2})\b/); const ro = r && MON.indexOf(r[2]) + 1;   // "2009 April 5" (FMA)
   if (ro) return `${r[1]}-${String(ro).padStart(2, "0")}-${r[3].padStart(2, "0")}`;
@@ -105,11 +152,11 @@ const version = s => { const parts = s.split(/<br\s*\/?>|;\s*/i).map(x => x.trim
 const enOf = (w, k) => Array.isArray(k) ? k.map(x => clean(version(field(w, x)))).find(Boolean) || "" : clean(version(field(w, k)));
 const eps = [];
 for (const [t, w] of Object.entries(P)) { if (!(CFG.box || /\{\{Infobox episode/i).test(w)) continue; const f = CFG.f;
-  const season = CFG.noSeason ? 0 : CFG.seasonCat ? +((CAT[t] || []).map(c => c.match(CFG.seasonCat)?.[1]).find(Boolean) || 0) : +field(w, f.season)
+  const season = CFG.noSeason ? 0 : CFG.seasonCat ? +((CAT[t] || []).map(c => c.match(CFG.seasonCat)?.[1]).find(Boolean) || 0) : +(clean(field(w, f.season)).match(/\d+/) || [])[0]   // "2", "[[Season 2|2]]", "Season 2"
     || (CFG.seasonStart && CFG.title ? CFG.seasonStart.findLastIndex(n => n <= +t.match(CFG.title)?.[1]) + 1 : 0);   // a box without the field
-  if ((!season && !CFG.noSeason) || (CFG.title && !CFG.title.test(t))) continue;
+  if ((!season && !CFG.noSeason) || (CFG.title && !CFG.title.test(t)) || (CFG.only && !CFG.only.test(t))) continue;
   if (CFG.where && Object.entries(CFG.where).some(([k, v]) => (field(w, k) || "No") !== v)) continue;   // the older pages lack "boruto anime"
-  if (!date(clean(field(w, f.air))) && !(CFG.title || +field(w, f.overall || "-"))) continue;   // neither date nor number
+  if (!date(clean(field(w, f.air))) && !(CFG.title || +field(w, f.overall || "-") || (CFG.epPair && /\d+\s*\(\d+\)/.test(field(w, f.overall || "-"))))) continue;   // neither date nor number
   if (CFG.needAir && !date(clean(field(w, f.air)))) continue;
   if (f.overall && /^\d+\.\d+$/.test(field(w, f.overall))) continue;   // 16.5: FUNimation's English-only recap "A Grand Problem", no Japanese episode
   // labelFromTitle: the box's name field has typos and gaps ("A Devasting Wish", empty), the page title not; its bracket off
@@ -117,13 +164,25 @@ for (const [t, w] of Object.entries(P)) { if (!(CFG.box || /\{\{Infobox episode/
   if (jp && jp > TODAY) continue;   // not aired yet
   eps.push({ page: t, en: CFG.labelFromTitle ? t.replace(/\s*\([^)]*\)$/, "") : f.en && (enOf(w, f.en) || !CFG.titleIfEmpty) ? enOf(w, f.en) : CFG.titleIfEmpty ? t.replace(/\s*\([^)]*\)$/, "") : t.replace(/\s*\(Episode\)$/, ""),
     ja: clean(field(w, f.ja)).replace(/\{\{Ruby\|([^|}]*)\|[^}]*\}\}/gi, "$1").replace(/<[^>]+>/g, "").trim(), season,
-    // epPair: "18 (44)", the place in the season and the overall number in one field
-    ...(CFG.epPair ? (([, a, b]) => ({ inSeason: +a || null, overall: +b || null }))(field(w, f.overall).match(/(\d+)\s*\((\d+)\)/) || []) :
+    // epPair: "18 (44)", the place in the season and the overall number in one field; epPlain: a lone number is both (jojowiki's season 1)
+    ...(CFG.epPair ? (([, a, b]) => ({ inSeason: +a || null, overall: +b || null }))(field(w, f.overall).match(/(\d+)\s*\((\d+)\)/) || (CFG.epPlain && /^\s*\d+\s*$/.test(field(w, f.overall)) ? [, field(w, f.overall), field(w, f.overall)] : [])) :
     { inSeason: f.inSeason ? +field(w, f.inSeason) || null : null, overall: CFG.title ? +t.match(CFG.title)[1] : +field(w, f.overall) || null }),
     romaji: field(w, f.romaji), jp, director: f.director ? people(field(w, f.director)) : [], writer: f.writer ? people(field(w, f.writer)) : [],
     prev: link(field(w, f.prev)), next: link(field(w, f.next)) }); }
 if (CFG.maxOverall) eps.splice(0, eps.length, ...eps.filter(e => !e.overall || e.overall <= CFG.maxOverall));
-if (CFG.seasonStart) for (const e of eps) if (!e.inSeason && e.overall) e.inSeason = e.overall - CFG.seasonStart[e.season - 1] + 1;
+// minOverall: a sequel the wiki counts on from the first series; renumbered from 1
+if (CFG.minOverall) eps.splice(0, eps.length, ...eps.filter(e => e.overall >= CFG.minOverall).map(e => ({ ...e, overall: e.overall - CFG.minOverall + 1 })));
+// seasonsFromWikidata: a box without a season, but Wikidata's seasons say where they run: by their episode counts (P1113, all
+// of them, summing to the episodes: Bleach 20 + 21 + … = 366), else by their dates (P580 / P582, all of them: Kuroko)
+if (CFG.seasonsFromWikidata) { const S = (await sparql(`SELECT ?n ?c ?st ?en WHERE { ?s wdt:P31 wd:Q100269041 ; p:P179 [ ps:P179 wd:${CFG.series} ; pq:P1545 ?n ] .
+    OPTIONAL { ?s wdt:P1113 ?c } OPTIONAL { ?s wdt:P580 ?st } OPTIONAL { ?s wdt:P582 ?en } }`, { fresh: true })).map(b => ({ n: +b.n, c: +b.c || 0, st: b.st?.slice(0, 10), en: b.en?.slice(0, 10) })).sort((a, b) => a.n - b.n);
+  const max = Math.max(...eps.map(e => e.overall || 0));
+  if (S.length && S.every(s => s.c) && S.reduce((a, s) => a + s.c, 0) === max) { let k = 1; CFG.seasonStart = S.map(s => { const f = k; k += s.c; return f; });
+    for (const e of eps) if (e.overall) e.season = CFG.seasonStart.findLastIndex(n => n <= e.overall) + 1; }
+  else if (S.length && S.every(s => s.st && s.en)) for (const e of eps) e.season = S.find(s => e.jp && s.st <= e.jp && e.jp <= s.en)?.n || 0;
+  else console.log("seasonsFromWikidata: neither counts summing to", max, "nor dates on every season"); }
+if (CFG.seasonStart) for (const e of eps) if (e.overall) { if (!e.season) e.season = CFG.seasonStart.findLastIndex(n => n <= e.overall) + 1;
+  if (!e.inSeason) e.inSeason = e.overall - CFG.seasonStart[e.season - 1] + 1; }
 if (CFG.chainByNumber) { const byN = Object.fromEntries(eps.filter(e => e.overall).map(e => [e.overall, e.page]));
   for (const e of eps) if (e.overall) { e.prev = byN[e.overall - 1] || null; e.next = byN[e.overall + 1] || null; } }
 // no place in the season in the box: by the overall order
@@ -147,34 +206,36 @@ const match = e => { if (CFG.known?.[e.page]) { const q = CFG.known[e.page]; ret
 const names = [...new Set(eps.flatMap(e => [...e.director, ...e.writer]))], person = {};
 for (let k = 0; k < names.length; k += 50) for (const b of await sparql(`SELECT ?t ?i WHERE { VALUES ?t { ${names.slice(k, k + 50).map(n => JSON.stringify(n) + "@en").join(" ")} } ?a schema:about ?i ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?t }`, { fresh: true })) person[b.t] = b.i.split("/").pop();
 const T = new Date().toLocaleDateString("sv-SE"), id = p => `${CFG.prefix}:${p.replace(/ /g, "_")}`;
-const url = p => `"https://${CFG.host}/wiki/${encodeURI(p.replace(/ /g, "_"))}"`, ref = p => `|S854|${url(p)}|S813|+${T}T00:00:00Z/11`;
+const url = p => `"${CFG.urlBase ?? `https://${CFG.host}/wiki/`}${encodeURI(p.replace(/ /g, "_"))}"`, ref = p => `|S854|${url(p)}|S813|+${T}T00:00:00Z/11`;
 const C = [`${CFG.name}: the anime's episodes, from the episode boxes of the franchise's fan wiki`], L = [`${CFG.name}: the anime's episodes in order`];
 let made = 0, skipped = [], gaps = 0; const G = [];
 for (const e of eps.sort((a, b) => (a.overall || 0) - (b.overall || 0))) { const r = ref(e.page), m = match(e);
-  if (e.prev && P[e.prev] !== undefined) L.push(`ID:P6262:${id(e.page)}|P155|ID:P6262:${id(e.prev)}${r}`);
-  if (e.next && P[e.next] !== undefined) L.push(`ID:P6262:${id(e.page)}|P156|ID:P6262:${id(e.next)}${r}`);
+  if (!CFG.noId && e.prev && P[e.prev] !== undefined) L.push(`ID:P6262:${id(e.page)}|P155|ID:P6262:${id(e.prev)}${r}`);
+  if (!CFG.noId && e.next && P[e.next] !== undefined) L.push(`ID:P6262:${id(e.page)}|P156|ID:P6262:${id(e.next)}${r}`);
   if (m === "several") { skipped.push(e.en + " (several items)"); continue; }
   if (m) { const q = m[0].q; skipped.push(e.en); const g0 = G.length;
-    if (!m.some(x => x.v)) G.push(`${q}|P6262|"${id(e.page)}"`);
+    if (!CFG.noId && !m.some(x => x.v)) G.push(`${q}|P6262|"${id(e.page)}"`);
     if (e.overall && !m.some(x => x.n)) G.push(`${q}|P179|${CFG.series}|P1545|"${e.overall}"${r}`);
     if (e.jp && !m.some(x => x.d)) G.push(`${q}|P577|+${e.jp}T00:00:00Z/11|P291|${JAPAN}${r}`);
     if (G.length > g0) gaps++; continue; }
   made++;
   // a title two episodes share ("Preliminary Peril"): label + description must differ, so the number goes into the description
   const twin = eps.filter(x => x.en === e.en).length > 1 && e.overall;
-  C.push("CREATE", `LAST|Len|"${e.en}"`, `LAST|Den|"episode ${twin ? e.overall + " " : ""}of the ${CFG.name} anime"`, `LAST|Dde|"Folge ${twin ? e.overall + " " : ""}von ${CFG.name}"`);
+  // descriptions in more languages (patterned, they need no source; Trummler, 2026-12-08: a CREATE carries what it can)
+  const nn = twin ? e.overall + " " : "";
+  C.push("CREATE", `LAST|Len|"${e.en}"`, `LAST|Den|"episode ${nn}of the ${CFG.name} anime"`, `LAST|Dde|"Folge ${nn}von ${CFG.name}"`,
+    `LAST|Dfr|"épisode ${nn}de la série d'animation ${CFG.name}"`, `LAST|Des|"episodio ${nn}de la serie de anime ${CFG.name}"`, `LAST|Dit|"episodio ${nn}della serie anime ${CFG.name}"`,
+    `LAST|Dpt|"episódio ${nn}da série de anime ${CFG.name}"`, `LAST|Dnl|"aflevering ${nn}van de animeserie ${CFG.name}"`);
   if (e.ja) C.push(`LAST|Lja|"${e.ja}"`, `LAST|Dja|"${jaEpisode(SJ, e.overall)}"`);
   C.push(`LAST|P31|${EPC}${r}`, `LAST|P179|${CFG.series}` + (e.overall ? `|P1545|"${e.overall}"` : "") + r);
-  if (seasonQ[e.season]) C.push(`LAST|P4908|${seasonQ[e.season]}` + (e.inSeason ? `|P1545|"${e.inSeason}"` : "") + r);
+  if (seasonQ[e.season]) C.push(`LAST|P4908|${seasonQ[e.season]}` + (e.inSeason ? `|P1545|"${e.inSeason}"` : "") + (CFG.seasonSrc ? CFG.seasonSrc(e.season) : r));
   if (e.jp) C.push(`LAST|P577|+${e.jp}T00:00:00Z/11|P291|${JAPAN}${r}`);
   C.push(`LAST|P495|${JAPAN}`, `LAST|P364|${JA}`, ...(fr ? [`LAST|P8345|${fr}`] : []));
   for (const d of e.director) if (person[d]) C.push(`LAST|P57|${person[d]}${r}`);
   for (const w of e.writer) if (person[w]) C.push(`LAST|P58|${person[w]}${r}`);
-  C.push(`LAST|P6262|"${id(e.page)}"`); }
+  if (!CFG.noId) C.push(`LAST|P6262|"${id(e.page)}"`); }
 C.splice(1, 0, ...G);
-// below 9,500 lines a file (QuickStatements times out on more), cut between items
-const parts = [[]]; for (const l of C.slice(1)) { if (l === "CREATE" && parts.at(-1).length > 9300) parts.push([]); parts.at(-1).push(l); }
-parts.forEach((p, i) => fs.writeFileSync(new URL(`../_data/QuickStatements/backlog/${T}_${process.argv[2]}-episodes-create${parts.length > 1 ? "-" + (i + 1) : ""}_PRE${N}.txt`, import.meta.url),
-  [C[0] + (parts.length > 1 ? ` (part ${i + 1})` : ""), ...p].join("\n") + "\n"));
+// one file however long (Trummler, 2026-12-08: CREATE batches never run side by side; split only by theme)
+fs.writeFileSync(new URL(`../_data/QuickStatements/backlog/${T}_${process.argv[2]}-episodes-create_PRE${N}.txt`, import.meta.url), C.join("\n") + "\n");
 fs.writeFileSync(new URL(`../_data/QuickStatements/backlog/${T}_POST${N}_${process.argv[2]}-episodes-order.txt`, import.meta.url), L.join("\n") + "\n");
 console.log("pages", titles.length, "| episodes of a season", eps.length, "| CREATE", made, "| existing", skipped.length, "(gaps filled on", gaps + ")", skipped.filter(x => /several/.test(x)).join("; "), "| seasons", Object.keys(seasonQ).join(","), "| franchise", fr, "| people", Object.keys(person).length, "of", names.length);

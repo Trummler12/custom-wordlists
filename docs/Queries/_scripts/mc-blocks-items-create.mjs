@@ -67,11 +67,8 @@ for (const r of recs) {
   if (r.col) L.push(`LAST|P462|${COLOUR[r.col]}${REF}`);
   for (const s of [`P1441|${GAME}`, `P1441|${JAVA}`, ...(bedrock.has(r.id) ? [`P1441|${BEDROCK}`] : []), `P8345|${FRANCHISE}`, `P1080|${UNIV}`, `P170|${MOJANG}`]) L.push(`LAST|${s}${REF}`);
   out.push({ block: r.block, lines: L }); }
-// split below 10,000 commands per file, blocks first
-const parts = []; let cur = [];
-for (const o of out.sort((a, b) => b.block - a.block)) { if (cur.length + o.lines.length > 9500) { parts.push(cur); cur = []; } cur.push(...o.lines); }
-if (cur.length) parts.push(cur);
-parts.forEach((p, i) => fs.writeFileSync(new URL(`../_data/QuickStatements/backlog/${T}_POST7_minecraft-blocks-items-create-${i + 1}.txt`, import.meta.url),
-  [`Minecraft: its blocks and items, named in the game's languages and placed under their kinds (part ${i + 1} of ${parts.length})`, ...p].join("\n") + "\n"));
+// one file however long, blocks first (Trummler, 2026-12-08: CREATE batches never run side by side; split only by theme)
+fs.writeFileSync(new URL(`../_data/QuickStatements/backlog/${T}_POST7_minecraft-blocks-items-create.txt`, import.meta.url),
+  ["Minecraft: its blocks and items, named in the game's languages and placed under their kinds", ...out.sort((a, b) => b.block - a.block).flatMap(o => o.lines)].join("\n") + "\n");
 fs.writeFileSync(new URL("../_data/minecraft/existing-blocks-items.txt", import.meta.url), skipped.join("\n") + "\n");
 console.log("records", recs.length, "| created", out.length, `(blocks ${out.filter(o => o.block).length}, items ${out.filter(o => !o.block).length})`, "| existing, not created", skipped.length, "| no unique label", noLabel.length, noLabel.join(" "), "| files", parts.length);

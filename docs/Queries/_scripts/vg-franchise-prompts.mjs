@@ -20,7 +20,7 @@ const rows = await sparql(`SELECT DISTINCT ?i ?l WHERE { ?i wdt:P31/wdt:P279* wd
 // the earliest work: SAMPLE gives any; take the work of the earliest date in a second pass
 const early = {};
 for (let k = 0; k < rows.length; k += 100) for (const b of await sparql(`SELECT ?i ?wl ?t WHERE { VALUES ?i { ${rows.slice(k, k + 100).map(r => "wd:" + r.i.split("/").pop()).join(" ")} } ?i wdt:P1441 ?g . ?g wdt:P577 ?t FILTER(isLiteral(?t)) . ?g rdfs:label ?wl FILTER(LANG(?wl) IN ("en", "mul"))
-    FILTER NOT EXISTS { ?g wdt:P31 ?c . ?c rdfs:label ?cl FILTER(LANG(?cl) = "en" && REGEX(?cl, "series|franchise|universe", "i")) } }`, { fresh: true })) {
+    FILTER NOT EXISTS { ?g wdt:P31 ?c . ?c rdfs:label ?cl FILTER(LANG(?cl) = "en" && REGEX(?cl, "(series|franchise|universe)$", "i")) } }`, { fresh: true })) {
   const q = b.i; if (!early[q] || b.t < early[q].t) early[q] = { w: b.wl, t: b.t }; }
 // not those a batch not yet imported already gives a P4584 (root, checking/, importing/)
 const QS = new URL("../_data/QuickStatements/", import.meta.url), pending = new Set();

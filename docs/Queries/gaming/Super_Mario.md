@@ -36,7 +36,13 @@ First pass 2026-11-29 (a candidate under Gaming: the Super Mario Wiki lists ever
 - **Existing items:** a namesake doesn't count (Charlie, Kate, Alex of other works); an item counts if its description points to the Mario or DK world or it sits in the Mario universe or franchise (Banzai Bill carries *Bomber Bill*). Guests of other series (the wiki's *Third-party characters*: Bomberman, Rayman) only by their Japanese name, never created; Conker's item has no Japanese label and stays for later.
 - Left: 6 whose debut has no item (*Green House*, *Stroke & Match Golf*, *Donkey Kong: Barrel Blast*'s Kass and Kalypso …).
 
-**Next:** the remaining CREATEs: about 2,680 characters have no item; whether the topic wants them all (complete coverage) or the playable and named ones first is open, and the debut work (an item for 173 of 203) would be each one's primary source.
+**All the rest (2026-12-11; `mario-create.mjs all`, filtered by `_scripts` review scripts):** `2026-12-11_mario-all-create.txt` (2,154 CREATEs) and `2026-12-11_mario-all-wiki-ids.txt` (5: Blanka, Chun-Li, Dhalsim, Zangief, Shroob, each checked on the wiki).
+- **Left out of 2,219 drafts:** 24 forms of another character, the minigames, real people (Lou Albano, Helmut Kohl), list and disambiguation pages, 21 pages without content, redirects (King and Queen Croacus), *Kong* (an item already), *Player*, *Star Ship*, *Black chest*, *Magikoopa Mob*, 3 drafts twice in the batch, and *MC Ballyhoo & Big Top* (Q138028611 exists; found by `create-dupsearch.mjs`, the only real one of its 43 hits).
+- **Same label and description:** 112 pairs told apart by the bracket of the page title, one de pair (*Mini-Yoshi*, held by Yoshi Kid Q142336740) by the en name.
+- **Wiki IDs:** the name-matched draft had 47 lines; 42 matched a namesake (another work's character of the same name) and went. Those 42 characters get a CREATE in a later round.
+- Checks: lint 0, dupsearch reviewed, create-preflight 1 hit (fixed).
+
+**Next:** the 42 namesake characters of the ID round; the forms (a P31 or "form of" model first).
 **Rating:** ✖️.
 
 ## [to Navigation](#navigation)

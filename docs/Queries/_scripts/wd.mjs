@@ -35,6 +35,8 @@ export async function sparql(query, { fresh = process.env.WD_FRESH === "1" } = {
       // fresh: a comment makes the URL new, or the endpoint's HTTP cache answers from before the edit (2026-12-04)
       res = await fetch(`${ENDPOINT}?format=json&query=${encodeURIComponent(fresh ? `${query}\n#${Date.now()}` : query)}`, {
         headers: { "User-Agent": UA, Accept: "application/sparql-results+json" },
+        // WDQS ends a query at 60 s; a connection that never answers would otherwise hang the script (2026-12-11)
+        signal: AbortSignal.timeout(120000),
       });
       if (res.ok) body = await res.json();
     } catch (err) {
