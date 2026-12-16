@@ -15,8 +15,8 @@
     "Sports & names: Wikidata, the sport (P641) of every event that is part of an edition of the Summer Paralympic Games — https://www.wikidata.org/wiki/Q3327913 (see scripts/sports/dump-games-sports.mjs)",
     "Tiers: how many language editions of Wikipedia have an article on the sport, from its Wikidata sitelinks — https://www.wikidata.org/wiki/Help:Sitelinks"
   ],
-  "lastUpdated": "2026-12-08",
-  "lastChecked": "2026-12-08",
+  "lastUpdated": "2026-12-16",
+  "lastChecked": "2026-12-16",
   "omitted": [
     {
       "id": "discontinued",
@@ -29,7 +29,7 @@
   "omittable": [
     {
       "id": "child-discipline",
-      "match": ["Blind soccer","Para archery","Para association football","Para athletics","Para badminton","Para cycling","Para equestrian","Para judo","Para powerlifting","Para swimming","Para table tennis","Para taekwondo","Para triathlon","Shooting Para sport","Sitting volleyball","Wheelchair basketball","Wheelchair fencing","Wheelchair rugby"],
+      "match": ["Blind soccer","Para archery","Para association football","Para athletics","Para badminton","Para cycling","Para equestrian","Para judo","Para powerlifting","Para rowing","Para swimming","Para table tennis","Para taekwondo","Para triathlon","Shooting Para sport","Sitting volleyball","Wheelchair basketball","Wheelchair fencing","Wheelchair rugby"],
       "count": true,
       "icon": "sport-type",
       "reason": "games.childDiscipline"
@@ -56,6 +56,7 @@
     ],
 
     [
+      {"en":"Rowing","de":"Rudersport","es":"Remo","fr":"Aviron","it":"Canottaggio","ja":"ローイング競技","ko":"조정","zh-Hans":"赛艇","zh-Hant":"划船","pt":"Remo","ru":"Академическая гребля","tr":"Kürek","pl":"Wioślarstwo","nl":"Roeien","bg":"Академично гребане","cs":"Veslování","da":"Roning","et":"Sõudmine","fi":"Olympialuokkien soutu","el":"Κωπηλασία","he":"חתירה","hu":"Evezés","lv":"Akadēmiskā airēšana","mk":"Веслање","no":"Roing","ro":"Canotaj","sr":"Веслање","sk":"Veslovanie","sv":"Rodd","?":["tl"]},
       {"en":"Futsal","es":"Fútbol sala","it":"Calcio a 5","ja":"フットサル","ko":"풋살","zh-Hans":"室内五人制足球","zh-Hant":"室內五人制足球","ru":"Футзал","nl":"Zaalvoetbal","bg":"Футзал","el":"Ποδόσφαιρο σάλας","he":"קטרגל","lv":"Telpu futbols","mk":"Футсал","sr":"Футсал","?":["et","tl"]},
       {"en":"Triathlon","es":"Triatlón","ja":"トライアスロン","ko":"트라이애슬론","zh-Hans":"三项全能","zh-Hant":"三項全能","pt":"Triatlo","ru":"Триатлон","tr":"Triatlon","nl":"Triatlon","bg":"Триатлон","cs":"Triatlon","da":"Triatlon","et":"Triatlon","el":"Τρίαθλο","he":"טריאתלון","hu":"Triatlon","lv":"Triatlons","mk":"Триатлон","no":"Triatlon","ro":"Triatlon","sr":"Триатлон","sk":"Triatlon","?":["tl"]},
       {"en":"Shooting sports","de":"Sportschießen","es":"Tiro deportivo","fr":"Tir sportif","it":"Tiro","ja":"射撃競技","ko":"사격","zh-Hans":"射击运动","zh-Hant":"射擊運動","pt":"Desportos de tiro","ru":"Стрелковый спорт","tr":"Atıcılık sporları","pl":"Strzelectwo","nl":"Schietsport","bg":"Спортна стрелба","cs":"Sportovní střelba","da":"Skydesport","et":"Laskesport","fi":"Ampumaurheilu","el":"Σκοποβολή","he":"ירי ספורטיבי","hu":"Sportlövészet","lv":"Šaušana","mk":"Стрелаштво","no":"Skytesport","ro":"Tir sportiv","sr":"Стрељаштво","sk":"Športová streľba","sv":"Sportskytte","?":["tl"]},

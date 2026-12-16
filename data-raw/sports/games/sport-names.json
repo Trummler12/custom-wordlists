@@ -5909,7 +5909,8 @@
       "2006-12-01 asian-games/summer",
       "2009-07-16 world-games",
       "2013-07-25 world-games",
-      "2018-08-18 asian-games/summer"
+      "2018-08-18 asian-games/summer",
+      "2022-07-28 commonwealth-games"
     ],
     "parents": [
       "Q5378"
@@ -9612,7 +9613,7 @@
       ],
       "lv": [
         {
-          "name": "Go",
+          "name": "go",
           "pref": true
         }
       ],
@@ -18076,7 +18077,7 @@
   },
   "Q53121": {
     "name": "cycling",
-    "wikipedias": 81,
+    "wikipedias": 82,
     "lists": [
       "commonwealth-games",
       "olympia/summer"
@@ -23876,8 +23877,16 @@
       ],
       "el": [
         {
-          "name": "Frisbee",
+          "name": "φρίσμπι",
           "pref": true
+        },
+        {
+          "name": "frisbee",
+          "alias": true
+        },
+        {
+          "name": "ιπτάμενος δίσκος",
+          "alias": true
         }
       ],
       "he": [
@@ -23984,7 +23993,7 @@
   },
   "Q133201": {
     "name": "squash",
-    "wikipedias": 71,
+    "wikipedias": 72,
     "lists": [
       "asian-games/summer",
       "commonwealth-games",
@@ -25253,7 +25262,8 @@
     "lists": [
       "asian-games/summer",
       "commonwealth-games",
-      "olympia/summer"
+      "olympia/summer",
+      "paralympics/summer"
     ],
     "editions": [
       "1900-05-14 olympia/summer",
@@ -25280,6 +25290,7 @@
       "1972-08-26 olympia/summer",
       "1976-07-17 olympia/summer",
       "1980-07-19 olympia/summer",
+      "1982-11-19 asian-games/summer",
       "1984-07-28 olympia/summer",
       "1986-07-24 commonwealth-games",
       "1986-09-20 asian-games/summer",
@@ -25300,6 +25311,7 @@
       "2016-08-05 olympia/summer",
       "2018-08-18 asian-games/summer",
       "2021-07-24 olympia/summer",
+      "2021-08-24 paralympics/summer",
       "2023-09-23 asian-games/summer",
       "2024-07-26 olympia/summer",
       "2026-09-19 asian-games/summer",
@@ -29556,7 +29568,7 @@
       ],
       "pl": [
         {
-          "name": "Kręgle",
+          "name": "bowling",
           "pref": true
         }
       ],
@@ -30513,6 +30525,10 @@
         },
         {
           "name": "snøbrett",
+          "alias": true
+        },
+        {
+          "name": "snebrett",
           "alias": true
         }
       ],
@@ -34880,7 +34896,7 @@
   },
   "Q188818": {
     "name": "sepak takraw",
-    "wikipedias": 51,
+    "wikipedias": 52,
     "lists": [
       "asian-games/summer"
     ],
@@ -39146,9 +39162,21 @@
     "name": "winter sport",
     "wikipedias": 53,
     "lists": [
+      "olympia/winter",
       "paralympics/winter"
     ],
     "editions": [
+      "1924-01-25 olympia/winter",
+      "1936-02-06 olympia/winter",
+      "1952-02-14 olympia/winter",
+      "1956-01-26 olympia/winter",
+      "1968-02-06 olympia/winter",
+      "1980-02-14 olympia/winter",
+      "1984-02-08 olympia/winter",
+      "1988-02-13 olympia/winter",
+      "1992-02-08 olympia/winter",
+      "1994-02-12 olympia/winter",
+      "2010-02-12 olympia/winter",
       "2026-03-06 paralympics/winter"
     ],
     "names": {
@@ -39962,6 +39990,7 @@
       "1976-07-17 olympia/summer",
       "1976-08-04 paralympics/summer",
       "1978-08-03 commonwealth-games",
+      "1978-12-09 asian-games/summer",
       "1980-06-21 paralympics/summer",
       "1980-07-19 olympia/summer",
       "1982-09-30 commonwealth-games",
@@ -39981,9 +40010,11 @@
       "1998-09-11 commonwealth-games",
       "1998-12-06 asian-games/summer",
       "2000-09-15 olympia/summer",
+      "2000-10-18 paralympics/summer",
       "2002-07-25 commonwealth-games",
       "2002-09-29 asian-games/summer",
       "2004-08-13 olympia/summer",
+      "2004-09-17 paralympics/summer",
       "2006-03-15 commonwealth-games",
       "2006-12-01 asian-games/summer",
       "2008-08-08 olympia/summer",
@@ -40704,7 +40735,22 @@
       "olympia/winter"
     ],
     "editions": [
+      "1896-04-06 olympia/summer",
+      "1912-05-05 olympia/summer",
+      "1920-04-20 olympia/summer",
       "1924-05-04 olympia/summer",
+      "1928-07-28 olympia/summer",
+      "1932-07-30 olympia/summer",
+      "1936-08-01 olympia/summer",
+      "1948-07-29 olympia/summer",
+      "1952-07-19 olympia/summer",
+      "1960-08-25 olympia/summer",
+      "1964-10-10 olympia/summer",
+      "1968-10-12 olympia/summer",
+      "1972-08-26 olympia/summer",
+      "1976-07-17 olympia/summer",
+      "1980-07-19 olympia/summer",
+      "1984-07-28 olympia/summer",
       "2016-08-05 olympia/summer",
       "2021-07-24 olympia/summer",
       "2024-07-26 olympia/summer",
@@ -43814,8 +43860,12 @@
       ],
       "el": [
         {
-          "name": "Φρίσμπι",
+          "name": "Ultimate",
           "pref": true
+        },
+        {
+          "name": "Ultimate frisbee",
+          "alias": true
         }
       ],
       "he": [
@@ -45810,7 +45860,7 @@
       ],
       "bg": [
         {
-          "name": "Киберспорт",
+          "name": "киберспорт",
           "pref": true
         }
       ],
@@ -46368,8 +46418,16 @@
       ],
       "lv": [
         {
-          "name": "mākslas vingrošana",
+          "name": "sporta vingrošana",
           "pref": true
+        },
+        {
+          "name": "mākslas vingrošana",
+          "alias": true
+        },
+        {
+          "name": "vingrošana",
+          "alias": true
         }
       ],
       "mk": [
@@ -49576,7 +49634,7 @@
       ],
       "cs": [
         {
-          "name": "Parkour",
+          "name": "parkour",
           "pref": true
         },
         {
@@ -49658,7 +49716,7 @@
       ],
       "lv": [
         {
-          "name": "Parkūrs",
+          "name": "parkūrs",
           "pref": true
         }
       ],
@@ -53041,6 +53099,7 @@
     ],
     "editions": [
       "1997-08-07 world-games",
+      "1998-12-06 asian-games/summer",
       "2001-08-16 world-games",
       "2005-07-14 world-games",
       "2009-07-16 world-games",
@@ -54667,10 +54726,20 @@
     "name": "Para sport",
     "wikipedias": 32,
     "lists": [
-      "olympia/summer"
+      "olympia/summer",
+      "paralympics/summer"
     ],
     "editions": [
-      "1904-07-01 olympia/summer"
+      "1904-07-01 olympia/summer",
+      "1980-06-21 paralympics/summer",
+      "1996-08-16 paralympics/summer",
+      "2004-09-17 paralympics/summer",
+      "2008-09-06 paralympics/summer",
+      "2012-08-29 paralympics/summer",
+      "2016-09-07 paralympics/summer",
+      "2021-08-24 paralympics/summer",
+      "2024-08-28 paralympics/summer",
+      "2028-01-01 paralympics/summer"
     ],
     "names": {
       "en": [
@@ -56992,11 +57061,27 @@
       ],
       "lv": [
         {
-          "name": "spēle ar bumbu",
+          "name": "bumbu spēle",
           "pref": true
         },
         {
-          "name": "bumbu spēle",
+          "name": "bumbu spēles",
+          "alias": true
+        },
+        {
+          "name": "bumbas spēle",
+          "alias": true
+        },
+        {
+          "name": "spēle ar bumbu",
+          "alias": true
+        },
+        {
+          "name": "sporta spēle ar bumbu",
+          "alias": true
+        },
+        {
+          "name": "sporta veids ar bumbu",
           "alias": true
         }
       ],
@@ -57252,6 +57337,7 @@
     ],
     "editions": [
       "1900-05-14 olympia/summer",
+      "1998-09-11 commonwealth-games",
       "2001-08-16 world-games",
       "2002-07-25 commonwealth-games",
       "2009-07-16 world-games",
@@ -57591,6 +57677,8 @@
     "editions": [
       "1930-08-16 commonwealth-games",
       "1934-08-04 commonwealth-games",
+      "1958-07-18 commonwealth-games",
+      "1962-11-22 commonwealth-games",
       "1968-11-04 paralympics/summer",
       "1970-07-16 commonwealth-games",
       "1972-08-02 paralympics/summer",
@@ -57598,12 +57686,15 @@
       "1976-08-04 paralympics/summer",
       "1978-08-03 commonwealth-games",
       "1980-06-21 paralympics/summer",
+      "1982-09-30 commonwealth-games",
       "1984-01-01 paralympics/summer",
       "1986-07-24 commonwealth-games",
       "1988-10-15 paralympics/summer",
+      "1990-01-24 commonwealth-games",
       "1992-09-01 paralympics/summer",
       "1994-08-18 commonwealth-games",
       "1996-08-16 paralympics/summer",
+      "1998-09-11 commonwealth-games",
       "2000-10-18 paralympics/summer",
       "2002-07-25 commonwealth-games",
       "2004-09-17 paralympics/summer",
@@ -58967,7 +59058,7 @@
   },
   "Q936515": {
     "name": "Kurash",
-    "wikipedias": 32,
+    "wikipedias": 33,
     "lists": [
       "asian-games/summer"
     ],
@@ -59441,7 +59532,7 @@
   },
   "Q963312": {
     "name": "Para ice hockey",
-    "wikipedias": 30,
+    "wikipedias": 31,
     "lists": [
       "paralympics/winter"
     ],
@@ -64506,6 +64597,142 @@
       ]
     }
   },
+  "Q1451845": {
+    "name": "women's cycle sport",
+    "wikipedias": 2,
+    "lists": [
+      "commonwealth-games"
+    ],
+    "editions": [
+      "2022-07-28 commonwealth-games"
+    ],
+    "parents": [
+      "Q2215841"
+    ],
+    "names": {
+      "en": [
+        {
+          "name": "women's cycle sport",
+          "pref": true
+        }
+      ],
+      "de": [
+        {
+          "name": "Frauenradsport",
+          "pref": true
+        }
+      ],
+      "es": [
+        {
+          "name": "ciclismo femenino",
+          "pref": true
+        }
+      ],
+      "fr": [
+        {
+          "name": "cyclisme féminin",
+          "pref": true
+        }
+      ],
+      "it": [
+        {
+          "name": "ciclismo femminile",
+          "pref": true
+        }
+      ],
+      "ja": [
+        {
+          "name": "女子自転車競技",
+          "pref": true
+        }
+      ],
+      "zh-hans": [
+        {
+          "name": "女子自行车比赛",
+          "pref": true
+        }
+      ],
+      "zh-cn": [
+        {
+          "name": "女子自行车比赛",
+          "pref": true
+        }
+      ],
+      "zh": [
+        {
+          "name": "女子自行车比赛",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "女子自行車比賽",
+          "pref": true
+        }
+      ],
+      "ru": [
+        {
+          "name": "женский велоспорт",
+          "pref": true
+        }
+      ],
+      "pl": [
+        {
+          "name": "kobiety w sportach rowerowych",
+          "pref": true
+        }
+      ],
+      "nl": [
+        {
+          "name": "wielrennen voor vrouwen",
+          "pref": true
+        },
+        {
+          "name": "vrouwenwielrennen",
+          "alias": true
+        },
+        {
+          "name": "dameswielrennen",
+          "alias": true
+        }
+      ],
+      "cs": [
+        {
+          "name": "ženská cyklistika",
+          "pref": true
+        }
+      ],
+      "da": [
+        {
+          "name": "cykelløb for kvinder",
+          "pref": true
+        }
+      ],
+      "fi": [
+        {
+          "name": "naisten pyöräily",
+          "pref": true
+        },
+        {
+          "name": "naispyöräily",
+          "alias": true
+        }
+      ],
+      "sv": [
+        {
+          "name": "damcykelsport",
+          "pref": true
+        }
+      ]
+    },
+    "titles": {
+      "de": "Frauenradrennsport",
+      "fr": "Cyclisme féminin"
+    },
+    "redirects": [
+      "fr"
+    ]
+  },
   "Q1453712": {
     "name": "Freestyle slalom skating",
     "wikipedias": 10,
@@ -65361,6 +65588,12 @@
           "pref": true
         }
       ],
+      "lv": [
+        {
+          "name": "sporta kāpšana",
+          "pref": true
+        }
+      ],
       "mk": [
         {
           "name": "спортско качување",
@@ -65763,7 +65996,7 @@
   },
   "Q1582389": {
     "name": "padel",
-    "wikipedias": 40,
+    "wikipedias": 41,
     "lists": [
       "asian-games/summer"
     ],
@@ -68120,12 +68353,14 @@
       "1952-07-19 olympia/summer",
       "1954-07-30 commonwealth-games",
       "1956-11-22 olympia/summer",
+      "1958-05-24 asian-games/summer",
       "1958-07-18 commonwealth-games",
       "1960-08-25 olympia/summer",
       "1962-08-24 asian-games/summer",
       "1962-11-22 commonwealth-games",
       "1964-10-10 olympia/summer",
       "1966-08-04 commonwealth-games",
+      "1966-12-09 asian-games/summer",
       "1968-10-12 olympia/summer",
       "1970-07-16 commonwealth-games",
       "1970-08-24 asian-games/summer",
@@ -70539,7 +70774,7 @@
       ],
       "pl": [
         {
-          "name": "Bowling",
+          "name": "kręgle",
           "pref": true
         }
       ],
@@ -70795,6 +71030,7 @@
       "paralympics/summer"
     ],
     "editions": [
+      "1984-01-01 paralympics/summer",
       "2016-09-07 paralympics/summer",
       "2021-08-24 paralympics/summer",
       "2024-08-28 paralympics/summer"
@@ -74477,6 +74713,16 @@
           "pref": true
         }
       ],
+      "lv": [
+        {
+          "name": "slēpošana",
+          "pref": true
+        },
+        {
+          "name": "slēpošanas sports",
+          "alias": true
+        }
+      ],
       "sv": [
         {
           "name": "skidåkning",
@@ -74633,7 +74879,7 @@
   },
   "Q17165362": {
     "name": "long track speed skating",
-    "wikipedias": 14,
+    "wikipedias": 15,
     "lists": [
       "asian-games/winter",
       "olympia/winter"
@@ -74946,7 +75192,7 @@
   },
   "Q19578052": {
     "name": "teqball",
-    "wikipedias": 32,
+    "wikipedias": 33,
     "lists": [
       "asian-games/summer"
     ],

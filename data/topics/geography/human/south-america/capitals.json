@@ -10,8 +10,8 @@
   "languages": ["en","de","es","fr","it","ja","ja-Latn","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],
   "generatedRomaji": true,
   "sources": ["Names & variants: Wikidata labels, official and short names of the capitals (P36) — https://www.wikidata.org/wiki/Property:P36 (see scripts/geography/dump-country-data.mjs)"],
-  "lastUpdated": "2026-12-01",
-  "lastChecked": "2026-12-01",
+  "lastUpdated": "2026-12-16",
+  "lastChecked": "2026-12-16",
   "defaultNames": "pref",
   "omittable": [
     {
@@ -31,7 +31,7 @@
       {"en":"Bogotá","fr":"Bogota","it":"Bogotà","ja":"ボゴタ","ko":"보고타","zh-Hans":"波哥大","zh-Hant":"波哥大","ru":"Богота","pl":"Bogota","nl":"Bogota","bg":"Богота","cs":"Bogota","el":"Μπογκοτά","he":"בוגוטה","lv":"Bogota","mk":"Богота","sr":"Богота","sk":"Bogota","tl":{"pref":"Bogota","others":["Bogotá"]}},
       {"en":"Buenos Aires","es":{"pref":"Buenos Aires","long":"Ciudad Autónoma de Buenos Aires"},"ja":"ブエノスアイレス","ko":"부에노스아이레스","zh-Hans":"布宜诺斯艾利斯","zh-Hant":"布宜諾斯艾利斯","ru":"Буэнос-Айрес","bg":"Буенос Айрес","el":"Μπουένος Άιρες","he":"בואנוס איירס","lv":"Buenosairesa","mk":"Буенос Аирес","sr":"Буенос Ајрес","tl":"Lungsod ng Buenos Aires"},
       {"en":"Lima","ja":"リマ","ko":"리마","zh-Hans":"利马","zh-Hant":"利馬","ru":"Лима","bg":"Лима","el":"Λίμα","he":"לימה","mk":"Лима","sr":"Лима","tl":"Lungsod ng Lima"},
-      {"en":"Caracas","ja":"カラカス","ko":"카라카스","zh-Hans":"加拉加斯","zh-Hant":"卡拉卡斯","ru":"Каракас","bg":"Каракас","el":"Καράκας","he":"קראקס","lv":"Karakasa","mk":"Каракас","sr":"Каракас"}
+      {"en":"Caracas","ja":"カラカス","ko":"카라카스","zh-Hans":"卡拉卡斯","zh-Hant":"卡拉卡斯","ru":"Каракас","tr":{"pref":"Karakas","others":["Caracas"]},"bg":"Каракас","el":"Καράκας","he":"קראקס","lv":"Karakasa","mk":"Каракас","sr":"Каракас"}
     ],
 
     [

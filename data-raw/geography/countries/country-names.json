@@ -110,7 +110,8 @@
         },
         {
           "name": "China",
-          "title": true
+          "title": true,
+          "alias": true
         },
         {
           "name": "China PR",
@@ -349,6 +350,10 @@
         }
       ],
       "mul": [
+        {
+          "name": "China",
+          "alias": true
+        },
         {
           "name": "PRC",
           "alias": true
@@ -2937,7 +2942,7 @@
   },
   "Q843": {
     "name": "Pakistan",
-    "population": 223773700,
+    "population": 255219554,
     "code": "PK",
     "names": {
       "bg": [
@@ -11430,15 +11435,7 @@
           "official": true
         },
         {
-          "name": "Afrance",
-          "alias": true
-        },
-        {
           "name": "Fr.",
-          "alias": true
-        },
-        {
-          "name": "Franquistan",
           "alias": true
         },
         {
@@ -11455,10 +11452,6 @@
         },
         {
           "name": "RF",
-          "alias": true
-        },
-        {
-          "name": "Whallaland",
           "alias": true
         }
       ],
@@ -22357,6 +22350,7 @@
     }
   },
   "Q916": {
+    "name": "Angola",
     "population": 36749906,
     "code": "AO",
     "names": {
@@ -22370,6 +22364,7 @@
       "cs": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         },
         {
@@ -22380,6 +22375,7 @@
       "da": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         },
         {
@@ -22394,6 +22390,7 @@
       "de": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         },
         {
@@ -22407,11 +22404,19 @@
       ],
       "de-at": [
         {
+          "name": "Angola",
+          "pref": true
+        },
+        {
           "name": "Ngola",
           "alias": true
         }
       ],
       "de-ch": [
+        {
+          "name": "Angola",
+          "pref": true
+        },
         {
           "name": "Ngola",
           "alias": true
@@ -22430,6 +22435,11 @@
       ],
       "en": [
         {
+          "name": "Angola",
+          "pref": true,
+          "title": true
+        },
+        {
           "name": "People's Republic of Angola",
           "official": true
         },
@@ -22437,10 +22447,6 @@
           "name": "Republic of Angola",
           "official": true,
           "alias": true
-        },
-        {
-          "name": "Angola",
-          "title": true
         },
         {
           "name": "ao",
@@ -22453,11 +22459,19 @@
       ],
       "en-ca": [
         {
+          "name": "Angola",
+          "pref": true
+        },
+        {
           "name": "Republic of Angola",
           "alias": true
         }
       ],
       "en-gb": [
+        {
+          "name": "Angola",
+          "pref": true
+        },
         {
           "name": "Republic of Angola",
           "alias": true
@@ -22465,8 +22479,8 @@
       ],
       "en-us": [
         {
-          "name": "🇦🇴",
-          "alias": true
+          "name": "Angola",
+          "pref": true
         },
         {
           "name": "ao",
@@ -22484,6 +22498,7 @@
       "es": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         },
         {
@@ -22494,6 +22509,7 @@
       "et": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         },
         {
@@ -22508,6 +22524,7 @@
       "fi": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         },
         {
@@ -22517,16 +22534,17 @@
       ],
       "fr": [
         {
+          "name": "Angola",
+          "pref": true,
+          "title": true
+        },
+        {
           "name": "République d’Angola",
           "official": true
         },
         {
           "name": "République populaire d'Angola",
           "official": true
-        },
-        {
-          "name": "Angola",
-          "title": true
         },
         {
           "name": "république d'Angola",
@@ -22543,6 +22561,7 @@
       "hu": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         },
         {
@@ -22553,6 +22572,7 @@
       "it": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         }
       ],
@@ -22581,6 +22601,7 @@
       "lv": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         }
       ],
@@ -22593,10 +22614,6 @@
       ],
       "mul": [
         {
-          "name": "Angola",
-          "pref": true
-        },
-        {
           "name": "AGO",
           "alias": true
         },
@@ -22607,13 +22624,13 @@
         {
           "name": "AO",
           "alias": true
-        },
-        {
-          "name": "Ꜵ",
-          "alias": true
         }
       ],
       "nb": [
+        {
+          "name": "Angola",
+          "pref": true
+        },
         {
           "name": "Republikken Angola",
           "alias": true
@@ -22622,6 +22639,7 @@
       "nl": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         },
         {
@@ -22632,6 +22650,7 @@
       "nn": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         }
       ],
@@ -22644,14 +22663,16 @@
       "pl": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
-        },
-        {
-          "name": "Ꜵ",
-          "alias": true
         }
       ],
       "pt": [
+        {
+          "name": "Angola",
+          "pref": true,
+          "title": true
+        },
         {
           "name": "República de Angola",
           "official": true
@@ -22659,19 +22680,18 @@
         {
           "name": "República Popular de Angola",
           "official": true
-        },
+        }
+      ],
+      "pt-br": [
         {
           "name": "Angola",
-          "title": true
-        },
-        {
-          "name": "Ꜵ",
-          "alias": true
+          "pref": true
         }
       ],
       "ro": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         }
       ],
@@ -22688,13 +22708,14 @@
       ],
       "sk": [
         {
+          "name": "Angola",
+          "pref": true,
+          "title": true
+        },
+        {
           "name": "Angolská republika",
           "official": true,
           "alias": true
-        },
-        {
-          "name": "Angola",
-          "title": true
         }
       ],
       "sr": [
@@ -22719,6 +22740,7 @@
       "sv": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         },
         {
@@ -22743,6 +22765,7 @@
       "tr": [
         {
           "name": "Angola",
+          "pref": true,
           "title": true
         }
       ],
@@ -29422,11 +29445,12 @@
           "title": true
         },
         {
-          "name": "Csoszon Mindzsudzsui Inmin Konghvaguk",
+          "name": "KNDK",
+          "short": true,
           "alias": true
         },
         {
-          "name": "KNDK",
+          "name": "Csoszon Mindzsudzsui Inmin Konghvaguk",
           "alias": true
         },
         {
@@ -35564,10 +35588,6 @@
           "title": true
         },
         {
-          "name": "MAW",
-          "alias": true
-        },
-        {
           "name": "mw",
           "alias": true
         },
@@ -35640,10 +35660,6 @@
         {
           "name": "la République du Malawi",
           "official": true,
-          "alias": true
-        },
-        {
-          "name": "MW",
           "alias": true
         },
         {
@@ -35738,14 +35754,6 @@
           "name": "Malawi",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "MW",
-          "alias": true
-        },
-        {
-          "name": "MWI",
-          "alias": true
         },
         {
           "name": "Republiek Malawi",
@@ -39765,14 +39773,6 @@
         },
         {
           "name": "Republiek Rwanda",
-          "alias": true
-        },
-        {
-          "name": "RW",
-          "alias": true
-        },
-        {
-          "name": "RWA",
           "alias": true
         }
       ],
@@ -76251,13 +76251,12 @@
           "title": true
         },
         {
-          "name": "Република Македонија",
+          "name": "Република Северна Македонија",
           "official": true,
           "alias": true
         },
         {
-          "name": "Република Северна Македонија",
-          "official": true,
+          "name": "Република Македонија",
           "alias": true
         },
         {
@@ -83875,10 +83874,6 @@
           "alias": true
         },
         {
-          "name": "ME",
-          "alias": true
-        },
-        {
           "name": "Montén.",
           "alias": true
         }
@@ -83967,10 +83962,6 @@
           "name": "Montenegro",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "ME",
-          "alias": true
         }
       ],
       "nn": [

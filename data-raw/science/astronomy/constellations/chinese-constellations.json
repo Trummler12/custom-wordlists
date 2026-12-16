@@ -294,8 +294,12 @@
       ],
       "es": [
         {
-          "name": "Genbu",
+          "name": "Tortuga negra",
           "pref": true
+        },
+        {
+          "name": "Genbu",
+          "alias": true
         }
       ],
       "fr": [
@@ -515,8 +519,12 @@
       ],
       "es": [
         {
-          "name": "Seiryū",
+          "name": "Dragón turquesa",
           "pref": true
+        },
+        {
+          "name": "Seiryū",
+          "alias": true
         }
       ],
       "fr": [
@@ -636,7 +644,7 @@
     }
   },
   "Q1059392": {
-    "name": "Zhuque",
+    "name": "Vermilion Bird",
     "sitelinks": 36,
     "wikipedias": 35,
     "in": [
@@ -651,7 +659,7 @@
     "names": {
       "en": [
         {
-          "name": "Zhuque",
+          "name": "Vermilion Bird",
           "pref": true
         },
         {
@@ -681,6 +689,10 @@
         {
           "name": "Ciŏ-chiók",
           "alias": true
+        },
+        {
+          "name": "Zhuque",
+          "alias": true
         }
       ],
       "de": [
@@ -691,7 +703,7 @@
       ],
       "es": [
         {
-          "name": "Suzaku",
+          "name": "Ave bermellón",
           "pref": true
         },
         {
@@ -716,6 +728,10 @@
         },
         {
           "name": "Ave bermellón",
+          "alias": true
+        },
+        {
+          "name": "Suzaku",
           "alias": true
         }
       ],
@@ -942,11 +958,15 @@
       ],
       "es": [
         {
-          "name": "Byakko",
+          "name": "Tigre blanco",
           "pref": true
         },
         {
           "name": "Baihu",
+          "alias": true
+        },
+        {
+          "name": "Byakko",
           "alias": true
         }
       ],
@@ -1127,8 +1147,12 @@
       ],
       "es": [
         {
-          "name": "Pléyades (astronomía china)",
+          "name": "Pléyades",
           "pref": true
+        },
+        {
+          "name": "Pléyades (astronomía china)",
+          "alias": true
         }
       ],
       "fr": [
@@ -1600,8 +1624,12 @@
       ],
       "es": [
         {
-          "name": "Recolectora (astronomía china)",
+          "name": "Recolectora",
           "pref": true
+        },
+        {
+          "name": "Recolectora (astronomía china)",
+          "alias": true
         }
       ],
       "fr": [
@@ -4200,6 +4228,12 @@
           "pref": true
         }
       ],
+      "es": [
+        {
+          "name": "El dosel del emperador (asterismo)",
+          "pref": true
+        }
+      ],
       "fr": [
         {
           "name": "Huagai",
@@ -4216,10 +4250,6 @@
         {
           "name": "Canopy of the Emperor",
           "pref": true
-        },
-        {
-          "name": "Canopy of the Emperor",
-          "alias": true
         }
       ]
     },
@@ -4349,8 +4379,8 @@
   },
   "Q3412473": {
     "name": "Qigong",
-    "sitelinks": 4,
-    "wikipedias": 4,
+    "sitelinks": 5,
+    "wikipedias": 5,
     "in": [
       "heavenlyMarket"
     ],
@@ -4368,6 +4398,12 @@
         {
           "name": "Seven Excellencies",
           "alias": true
+        }
+      ],
+      "es": [
+        {
+          "name": "Los siete duques",
+          "pref": true
         }
       ],
       "fr": [
@@ -4404,6 +4440,7 @@
       ]
     },
     "titles": {
+      "es": "Los siete duques (asterismo)",
       "fr": "Qigong (astronomie chinoise)",
       "zh-Hans": "七公",
       "zh-Hant": "七公"
@@ -5265,7 +5302,7 @@
     }
   },
   "Q10866852": {
-    "name": "Q10866852",
+    "name": "Triangle",
     "sitelinks": 3,
     "wikipedias": 3,
     "in": [
@@ -5277,6 +5314,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Triangle",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "三角形",
@@ -5921,7 +5964,7 @@
     }
   },
   "Q10908873": {
-    "name": "Q10908873",
+    "name": "Southern Boat",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -5933,6 +5976,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Southern Boat",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "南船",
@@ -6209,8 +6258,8 @@
   },
   "Q10939746": {
     "name": "Celestial Pillar",
-    "sitelinks": 2,
-    "wikipedias": 2,
+    "sitelinks": 3,
+    "wikipedias": 3,
     "in": [
       "purpleForbidden"
     ],
@@ -6223,6 +6272,12 @@
       "en": [
         {
           "name": "Celestial Pillar",
+          "pref": true
+        }
+      ],
+      "es": [
+        {
+          "name": "El pilar del cielo",
           "pref": true
         }
       ],
@@ -6250,6 +6305,7 @@
       ]
     },
     "titles": {
+      "es": "El pilar del cielo (asterismo)",
       "zh-Hans": "天柱 (星官)",
       "zh-Hant": "天柱 (星官)"
     }
@@ -6634,7 +6690,7 @@
     }
   },
   "Q10942083": {
-    "name": "Q10942083",
+    "name": "White Patch Attached",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -6646,6 +6702,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "White Patch Attached",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "夹白",
@@ -6721,7 +6783,7 @@
     }
   },
   "Q10944494": {
-    "name": "Q10944494",
+    "name": "Peacock",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -6733,6 +6795,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Peacock",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "孔雀",
@@ -6752,7 +6820,7 @@
     }
   },
   "Q10959023": {
-    "name": "Q10959023",
+    "name": "Little Dipper",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -6764,6 +6832,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Little Dipper",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "小斗",
@@ -7106,7 +7180,7 @@
     }
   },
   "Q11066178": {
-    "name": "Q11066178",
+    "name": "Exotic Bird",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -7118,6 +7192,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Exotic Bird",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "异雀",
@@ -7399,7 +7479,7 @@
     }
   },
   "Q11129773": {
-    "name": "Q11129773",
+    "name": "Crooked Running Water",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -7411,6 +7491,18 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Crooked Running Water",
+          "pref": true
+        }
+      ],
+      "de": [
+        {
+          "name": "Gewundener Wasserlauf",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "水委",
@@ -7434,7 +7526,7 @@
     }
   },
   "Q11150603": {
-    "name": "Q11150603",
+    "name": "Sea and Mountain",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -7446,6 +7538,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Sea and Mountain",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "海山",
@@ -7465,7 +7563,7 @@
     }
   },
   "Q11151165": {
-    "name": "Q11151165",
+    "name": "Sea Rock",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -7477,6 +7575,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Sea Rock",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "海石",
@@ -7500,7 +7604,7 @@
     }
   },
   "Q11174110": {
-    "name": "Q11174110",
+    "name": "Bird's Beak",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -7512,6 +7616,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Bird's Beak",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "鸟喙",
@@ -7530,7 +7640,7 @@
     }
   },
   "Q11174653": {
-    "name": "Q11174653",
+    "name": "Crane",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -7542,6 +7652,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Crane",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "鹤",
@@ -7830,8 +7946,8 @@
   },
   "Q17024875": {
     "name": "Royal Secretary",
-    "sitelinks": 2,
-    "wikipedias": 2,
+    "sitelinks": 3,
+    "wikipedias": 3,
     "in": [
       "purpleForbidden"
     ],
@@ -7871,6 +7987,7 @@
       ]
     },
     "titles": {
+      "es": "Secretario (asterismo)",
       "zh-Hans": "尚書 (星官)",
       "zh-Hant": "尚書 (星官)"
     },
@@ -7983,7 +8100,7 @@
     }
   },
   "Q17032904": {
-    "name": "Q17032904",
+    "name": "White Patches Nearby",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -7995,6 +8112,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "White Patches Nearby",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "附白",
@@ -8014,7 +8137,7 @@
     }
   },
   "Q17033910": {
-    "name": "Q17033910",
+    "name": "Horse's Abdomen",
     "sitelinks": 3,
     "wikipedias": 3,
     "in": [
@@ -8026,6 +8149,18 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Horse's Abdomen",
+          "pref": true
+        }
+      ],
+      "de": [
+        {
+          "name": "Pferdebauch",
+          "pref": true
+        }
+      ],
       "ja": [
         {
           "name": "馬腹",
@@ -8150,7 +8285,7 @@
     }
   },
   "Q17040510": {
-    "name": "Q17040510",
+    "name": "Goldfish",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -8162,6 +8297,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Goldfish",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "金鱼",
@@ -8240,7 +8381,7 @@
     }
   },
   "Q17060027": {
-    "name": "Q17060027",
+    "name": "Snake's Tail",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -8252,6 +8393,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Snake's Tail",
+          "pref": true
+        }
+      ],
       "zh-cn": [
         {
           "name": "蛇尾",
@@ -8277,7 +8424,7 @@
     }
   },
   "Q17060098": {
-    "name": "Q17060098",
+    "name": "Snake's Head",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -8289,6 +8436,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Snake's Head",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "蛇首",
@@ -8308,7 +8461,7 @@
     }
   },
   "Q17060396": {
-    "name": "Q17060396",
+    "name": "Bee",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -8320,6 +8473,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Bee",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "蜜蜂",
@@ -8393,7 +8552,7 @@
     }
   },
   "Q17061964": {
-    "name": "Q17061964",
+    "name": "Horse's Tail",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -8405,6 +8564,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Horse's Tail",
+          "pref": true
+        }
+      ],
       "ja": [
         {
           "name": "馬尾",
@@ -8429,7 +8594,7 @@
     }
   },
   "Q17064995": {
-    "name": "Q17064995",
+    "name": "Flying Fish",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -8441,6 +8606,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Flying Fish",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "飞鱼",
@@ -8506,7 +8677,7 @@
     }
   },
   "Q24841222": {
-    "name": "Q24841222",
+    "name": "Snake's Abdomen",
     "sitelinks": 2,
     "wikipedias": 2,
     "in": [
@@ -8518,6 +8689,12 @@
       ]
     },
     "names": {
+      "en": [
+        {
+          "name": "Snake's Abdomen",
+          "pref": true
+        }
+      ],
       "zh": [
         {
           "name": "蛇腹",

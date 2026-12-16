@@ -8870,14 +8870,6 @@
           "title": true
         },
         {
-          "name": "Greater London",
-          "alias": true
-        },
-        {
-          "name": "London, UK",
-          "alias": true
-        },
-        {
           "name": "Londres (Inglaterra)",
           "alias": true
         },
@@ -17068,6 +17060,7 @@
   "Q3897": {
     "name": "Luanda",
     "population": 2487444,
+    "country": "Angola",
     "code": "AO",
     "names": {
       "bg": [
@@ -19708,6 +19701,12 @@
           "alias": true
         }
       ],
+      "es-419": [
+        {
+          "name": "Caracas",
+          "pref": true
+        }
+      ],
       "et": [
         {
           "name": "Caracas",
@@ -19815,6 +19814,7 @@
       "no": [
         {
           "name": "Caracas",
+          "pref": true,
           "title": true
         }
       ],
@@ -19892,6 +19892,12 @@
           "alias": true
         }
       ],
+      "sr-el": [
+        {
+          "name": "Karakas",
+          "pref": true
+        }
+      ],
       "sv": [
         {
           "name": "Caracas",
@@ -19908,33 +19914,33 @@
       ],
       "tr": [
         {
-          "name": "Caracas",
+          "name": "Karakas",
           "pref": true,
-          "title": true
+          "alias": true
         },
         {
-          "name": "Karakas",
-          "alias": true
+          "name": "Caracas",
+          "title": true
         }
       ],
       "zh": [
         {
-          "name": "加拉加斯",
-          "pref": true
-        },
-        {
           "name": "卡拉卡斯",
+          "pref": true,
           "title": true,
           "alias": true
         }
       ],
-      "zh-hans": [
-        {
-          "name": "加拉加斯",
-          "pref": true
-        },
+      "zh-cn": [
         {
           "name": "卡拉卡斯",
+          "pref": true
+        }
+      ],
+      "zh-hans": [
+        {
+          "name": "卡拉卡斯",
+          "pref": true,
           "alias": true
         }
       ],
@@ -19952,11 +19958,8 @@
       ],
       "zh-tw": [
         {
-          "name": "加拉加斯",
-          "pref": true
-        },
-        {
           "name": "卡拉卡斯",
+          "pref": true,
           "alias": true
         }
       ]
@@ -43055,6 +43058,10 @@
           "title": true
         },
         {
+          "name": "Sárdica",
+          "alias": true
+        },
+        {
           "name": "Sofia",
           "alias": true
         }
@@ -46017,12 +46024,7 @@
         {
           "name": "Helsinki",
           "pref": true,
-          "title": true,
-          "alias": true
-        },
-        {
-          "name": "Helsingfors",
-          "alias": true
+          "title": true
         }
       ],
       "de": [
@@ -46384,6 +46386,7 @@
     }
   },
   "Q585": {
+    "name": "Oslo",
     "population": 717710,
     "country": "Norway",
     "code": "NO",
@@ -46432,6 +46435,7 @@
       "en": [
         {
           "name": "Oslo",
+          "pref": true,
           "title": true
         },
         {
@@ -81059,7 +81063,7 @@
     }
   },
   "Q40811": {
-    "name": "Sukhumi",
+    "name": "Sokhumi",
     "population": 65146,
     "country": "Republic of Abkhazia",
     "names": {
@@ -81156,8 +81160,11 @@
       ],
       "en": [
         {
+          "name": "Sokhumi",
+          "pref": true
+        },
+        {
           "name": "Sukhumi",
-          "pref": true,
           "title": true,
           "alias": true
         },
@@ -89579,7 +89586,7 @@
   },
   "Q30970": {
     "name": "Jamestown",
-    "population": 1516,
+    "population": 625,
     "country": "Saint Helena, Ascension and Tristan da Cunha",
     "code": "SH",
     "names": {

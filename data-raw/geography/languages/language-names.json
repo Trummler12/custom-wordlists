@@ -1627,7 +1627,7 @@
     }
   },
   "Q10199": {
-    "name": "Zazaki",
+    "name": "Zaza language",
     "users": 1640000,
     "code": "zza",
     "names": {
@@ -1671,8 +1671,9 @@
       ],
       "en": [
         {
-          "name": "Zazaki",
-          "pref": true
+          "name": "Zaza language",
+          "pref": true,
+          "alias": true
         },
         {
           "name": "Dimili",
@@ -1703,11 +1704,7 @@
           "alias": true
         },
         {
-          "name": "Zaza language",
-          "alias": true
-        },
-        {
-          "name": "Zazaki language",
+          "name": "Zazaki",
           "alias": true
         }
       ],
@@ -1753,15 +1750,11 @@
       ],
       "he": [
         {
-          "name": "זאזאקי",
+          "name": "זאזאית",
           "pref": true
         },
         {
           "name": "דימלי",
-          "alias": true
-        },
-        {
-          "name": "זאזאית",
           "alias": true
         },
         {
@@ -1773,15 +1766,7 @@
           "alias": true
         },
         {
-          "name": "זזאקי",
-          "alias": true
-        },
-        {
-          "name": "זזאקית",
-          "alias": true
-        },
-        {
-          "name": "קירדקי",
+          "name": "כירדקי",
           "alias": true
         },
         {
@@ -2039,6 +2024,7 @@
       "et": "Zaza keel",
       "fi": "Zazan kieli",
       "el": "Ζαζαϊκή γλώσσα",
+      "he": "זאזאית",
       "hu": "Zazaki nyelv",
       "lv": "Zazu valoda",
       "mk": "Зазански јазик",
@@ -11522,7 +11508,7 @@
       ],
       "fi": [
         {
-          "name": "Rongga",
+          "name": "rongga",
           "pref": true
         }
       ],
@@ -19069,7 +19055,12 @@
       "zh-hans": [
         {
           "name": "西班牙语",
-          "pref": true
+          "pref": true,
+          "alias": true
+        },
+        {
+          "name": "西语",
+          "alias": true
         }
       ],
       "zh-hant": [
@@ -24922,6 +24913,14 @@
         {
           "name": "saurashtra",
           "pref": true
+        },
+        {
+          "name": "sourashtra",
+          "alias": true
+        },
+        {
+          "name": "sourastra",
+          "alias": true
         }
       ],
       "it": [
@@ -24992,6 +24991,7 @@
     "titles": {
       "en": "Saurashtra language",
       "de": "Saurashtri",
+      "fr": "Saurashtra",
       "ja": "サウラーシュトラ語",
       "pt": "Língua saurashtra",
       "ru": "Саураштра (язык)",
@@ -29716,6 +29716,12 @@
         {
           "name": "mnw",
           "alias": true
+        }
+      ],
+      "he": [
+        {
+          "name": "Mon",
+          "pref": true
         }
       ],
       "it": [
@@ -38064,6 +38070,12 @@
           "pref": true
         }
       ],
+      "he": [
+        {
+          "name": "סמננית",
+          "pref": true
+        }
+      ],
       "ja": [
         {
           "name": "セムナーン語",
@@ -41046,7 +41058,7 @@
       ],
       "fi": [
         {
-          "name": "Serua",
+          "name": "serua",
           "pref": true
         }
       ],
@@ -55301,7 +55313,7 @@
     }
   },
   "Q19814": {
-    "name": "Romance",
+    "name": "Romance langages",
     "code": "roa",
     "names": {
       "bg": [
@@ -55381,9 +55393,13 @@
       ],
       "en": [
         {
+          "name": "Romance langages",
+          "pref": true
+        },
+        {
           "name": "Romance",
-          "pref": true,
-          "short": true
+          "short": true,
+          "alias": true
         },
         {
           "name": "Latin",
@@ -55407,10 +55423,6 @@
         },
         {
           "name": "Neo-Latin languages",
-          "alias": true
-        },
-        {
-          "name": "Romance languages",
           "alias": true
         }
       ],
@@ -67467,12 +67479,6 @@
         {
           "name": "Вьетмыонгские языки",
           "alias": true
-        }
-      ],
-      "sr": [
-        {
-          "name": "Категорија:Vietic languages",
-          "pref": true
         }
       ],
       "zh": [
@@ -133598,7 +133604,7 @@
       ],
       "fi": [
         {
-          "name": "guyanan kreoli",
+          "name": "Guyanan kreoli",
           "pref": true
         }
       ],
@@ -135899,6 +135905,7 @@
       "no": "Korsikansk",
       "ro": "Limba corsicană",
       "sr": "Корзички језик",
+      "sk": "Korzičtina",
       "sv": "Korsikanska"
     },
     "titleForms": {
@@ -144900,6 +144907,12 @@
       "sk": [
         {
           "name": "bhódžpurčina",
+          "pref": true
+        }
+      ],
+      "sr": [
+        {
+          "name": "Боџпури језик",
           "pref": true
         }
       ],
@@ -169826,6 +169839,10 @@
         }
       ],
       "mul": [
+        {
+          "name": "Kinyarwanda",
+          "pref": true
+        },
         {
           "name": "kin",
           "alias": true
@@ -203551,7 +203568,7 @@
       ],
       "fi": [
         {
-          "name": "Turoyo",
+          "name": "turoyo",
           "pref": true
         }
       ],
@@ -213385,6 +213402,12 @@
       "fr": [
         {
           "name": "dialectes tats",
+          "pref": true
+        }
+      ],
+      "he": [
+        {
+          "name": "טאטית",
           "pref": true
         }
       ],
@@ -232890,6 +232913,7 @@
       "de": "Baule (Sprache)",
       "fr": "Baoulé (langue)",
       "ja": "バウレ語",
+      "ko": "바울레어",
       "pt": "Língua baúle",
       "cs": "Baoulština",
       "fi": "Baoulén kieli",
@@ -249323,7 +249347,7 @@
       ]
     },
     "titles": {
-      "en": "Huastec language",
+      "en": "Tének language",
       "de": "Huastekisch",
       "es": "Idioma huasteco",
       "fr": "Huastèque (langue)",
@@ -254722,7 +254746,7 @@
       ],
       "fi": [
         {
-          "name": "macaon kreoli",
+          "name": "Macaon kreoli",
           "pref": true
         }
       ],
@@ -256260,6 +256284,10 @@
         },
         {
           "name": "カビリア語",
+          "alias": true
+        },
+        {
+          "name": "カビル語",
           "alias": true
         }
       ],
@@ -267063,7 +267091,7 @@
       ],
       "cs": [
         {
-          "name": "Lakština",
+          "name": "lakština",
           "pref": true
         }
       ],
@@ -285979,6 +286007,7 @@
       "lv": "Taivāniešu dialekts",
       "no": "Taiwansk",
       "ro": "Taiwaneză",
+      "sk": "Taiwanský hokkien",
       "sv": "Taiwanesiska"
     },
     "titleForms": {
@@ -293319,7 +293348,14 @@
     "titles": {
       "en": "Zou language",
       "de": "Zou (Sprache)",
+      "zh-Hans": "佐语",
+      "zh-Hant": "佐语",
       "pt": "Língua zou"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "佐語"
+      ]
     }
   },
   "Q37053": {
@@ -300190,8 +300226,15 @@
     }
   },
   "Q4198970": {
+    "name": "Ican-Karabulak dialect",
     "users": 100000,
     "names": {
+      "en": [
+        {
+          "name": "Ican-Karabulak dialect",
+          "pref": true
+        }
+      ],
       "ru": [
         {
           "name": "Иканско-карабулакский диалект",
@@ -300378,10 +300421,6 @@
           "pref": true
         },
         {
-          "name": "ang",
-          "alias": true
-        },
-        {
           "name": "angelsächsische Sprache",
           "alias": true
         }
@@ -300413,10 +300452,6 @@
           "alias": true
         },
         {
-          "name": "ang",
-          "alias": true
-        },
-        {
           "name": "Anglisc",
           "alias": true
         },
@@ -300441,36 +300476,10 @@
           "alias": true
         }
       ],
-      "en-us": [
-        {
-          "name": "Old English",
-          "pref": true
-        },
-        {
-          "name": "ang",
-          "alias": true
-        },
-        {
-          "name": "Anglo-Saxon",
-          "alias": true
-        },
-        {
-          "name": "Anglo-Saxon language",
-          "alias": true
-        },
-        {
-          "name": "Old English language",
-          "alias": true
-        }
-      ],
       "es": [
         {
           "name": "inglés antiguo",
           "pref": true
-        },
-        {
-          "name": "ang",
-          "alias": true
         },
         {
           "name": "anglosajón",
@@ -300516,10 +300525,6 @@
         },
         {
           "name": "ancien anglais",
-          "alias": true
-        },
-        {
-          "name": "ang",
           "alias": true
         },
         {
@@ -300663,11 +300668,15 @@
       ],
       "mul": [
         {
-          "name": "Old English",
+          "name": "Ænglisc",
           "pref": true
         },
         {
-          "name": "inglés antiguo",
+          "name": "ang",
+          "alias": true
+        },
+        {
+          "name": "ango",
           "alias": true
         }
       ],
@@ -312222,7 +312231,7 @@
       ],
       "fi": [
         {
-          "name": "Dobel",
+          "name": "dobel",
           "pref": true
         }
       ],
@@ -319203,7 +319212,7 @@
       ]
     },
     "titles": {
-      "en": "Maricopa language",
+      "en": "Piipaash language",
       "fr": "Maricopa (langue)",
       "it": "Lingua maricopa",
       "zh-Hans": "馬里科帕語",
@@ -342904,7 +342913,14 @@
       ]
     },
     "titles": {
-      "en": "Kalaktang Monpa language"
+      "en": "Kalaktang Monpa language",
+      "zh-Hans": "卡拉克塘門巴語",
+      "zh-Hant": "卡拉克塘門巴語"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "卡拉克塘门巴语"
+      ]
     }
   },
   "Q63259736": {
@@ -343565,7 +343581,7 @@
       ],
       "fi": [
         {
-          "name": "Karey",
+          "name": "karey",
           "pref": true
         }
       ],
@@ -344305,7 +344321,7 @@
       ],
       "fi": [
         {
-          "name": "Kola",
+          "name": "kola",
           "pref": true
         }
       ],
@@ -345512,7 +345528,7 @@
       ],
       "fi": [
         {
-          "name": "Latvialainen viittomakieli",
+          "name": "latvialainen viittomakieli",
           "pref": true
         }
       ],
@@ -348333,7 +348349,7 @@
       ]
     },
     "titles": {
-      "en": "Maung language",
+      "en": "Mawng language",
       "ko": "마웅어",
       "pt": "Língua maung",
       "ru": "Маунг (язык)",
@@ -349347,7 +349363,7 @@
       ],
       "fi": [
         {
-          "name": "Muna",
+          "name": "muna",
           "pref": true
         }
       ],
@@ -365521,7 +365537,7 @@
       ],
       "fi": [
         {
-          "name": "Wae Rana",
+          "name": "wae rana",
           "pref": true
         }
       ],
@@ -365872,7 +365888,7 @@
       ]
     },
     "titles": {
-      "en": "Wangkangurru dialect",
+      "en": "Wangkangurru language",
       "es": "Idioma wangganguru",
       "sv": "Wangganguru"
     }
@@ -367432,7 +367448,7 @@
       ],
       "fi": [
         {
-          "name": "Yamdena",
+          "name": "yamdena",
           "pref": true
         }
       ],
