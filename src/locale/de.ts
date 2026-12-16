@@ -343,7 +343,7 @@ export const de: UIStrings = {
         foreign: "die „mul“-Bezeichnung steht in einer Schrift, die diese Sprache nicht nutzt; die Zeile ist lila umrahmt",
         bracket: "eine Bezeichnung, aber mit einem Klammerzusatz zur Begriffsklärung, den Wikidata-Bezeichnungen nicht tragen sollen (zu bereinigen)",
       },
-      action: "„✓“ und „O“ brauchen nichts, „~“, „?“, „✗“ und die Sonderfälle schon.",
+      action: "„✓“ und „M“ brauchen nichts, „~“, „?“, „✗“ und die Sonderfälle schon.",
       special: "Sonderfälle:",
       table: {
         toggle: "Tabelle",
@@ -352,7 +352,7 @@ export const de: UIStrings = {
         alias: "Alias",
         hovers: {
           any: "Spielt hier keine Rolle",
-          notO: "Alles ausser dem Fall „O“ (eine Wikipedia-Seite mit dem Titel der „mul“-Bezeichnung)",
+          notO: "Alles ausser dem Fall „M“ (eine Wikipedia-Seite mit dem Titel der „mul“-Bezeichnung)",
           labelYes: "Es gibt eine Bezeichnung in dieser Sprache",
           labelNo: "Es gibt keine Bezeichnung in dieser Sprache",
           labelBracket: "Es gibt eine Bezeichnung, aber sie endet auf einen Klammerzusatz zur Begriffsklärung",

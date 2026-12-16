@@ -222,9 +222,11 @@ export async function addTitleExtras(byQid) {
 }
 
 /** An item's article title in a content tag: from `titles` (`terms()`, `articleTitles()`), or
- *  where the country dump keeps it, as a `title` flag among the names. */
+ *  where the country dump keeps it, as a `title` flag among the names. zhwiki serves both
+ *  Chinese columns and its flag sits on `zh`, which only the zh-Hans chain reads. */
 export function titleOf(item, tag) {
-  return item?.titles?.[tag] ?? LANG_SRC[tag].map((s) => item?.names?.[s]?.find((t) => t.title)?.name).find(Boolean);
+  const chain = tag === "zh-Hant" ? [...LANG_SRC[tag], "zh"] : LANG_SRC[tag];
+  return item?.titles?.[tag] ?? chain.map((s) => item?.names?.[s]?.find((t) => t.title)?.name).find(Boolean);
 }
 
 /** The item's `mul` label, if it has one. */

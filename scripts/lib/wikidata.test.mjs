@@ -26,6 +26,11 @@ describe("titleOf", () => {
     expect(titleOf({ names: { nb: [{ name: "Oslo", title: true }] } }, "no")).toBe("Oslo");
     expect(titleOf({ names: {} }, "de")).toBeUndefined();
   });
+  it("gives both Chinese columns zhwiki's title, flagged on `zh`", () => {
+    const de = { names: { zh: [{ name: "德国", title: true, alias: true }] } };
+    expect(titleOf(de, "zh-Hans")).toBe("德国");
+    expect(titleOf(de, "zh-Hant")).toBe("德国");
+  });
 });
 
 describe("withMul", () => {

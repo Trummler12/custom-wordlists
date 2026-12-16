@@ -34,7 +34,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serializeTopic } from "../lib/serialize.mjs";
 import { bucketLangWiki, pickLang } from "./bucket-names.mjs";
-import { NAME_LANGS, LANG_SRC, logMul, withMul } from "../lib/wikidata.mjs";
+import { NAME_LANGS, logMul, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const RAW = join(ROOT, "data-raw", "geography", "languages");
@@ -333,7 +333,7 @@ async function main() {
   for (const t of TYPES) console.log(`  ${t.id.padEnd(16)} ${match[t.id].length}`);
 
   logMul(Object.values(nameData).map((it) => [it.name, withMul(it)]));
-  await writeCoverage(ROOT, "languages", nameData, NAME_LANGS, LANG_SRC, "users", process.argv.includes("--write"));
+  await writeCoverage(ROOT, "languages", nameData, NAME_LANGS, "users", process.argv.includes("--write"));
 
   if (process.argv.includes("--write")) {
     await writeFile(TOPIC, serializeTopic(topic), "utf8");

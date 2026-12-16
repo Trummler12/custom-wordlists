@@ -31,7 +31,7 @@ import { fileURLToPath } from "node:url";
 import { writeCoverage } from "../geography/coverage.mjs";
 import { capitalize, entryOf, formsOf } from "../lib/entries.mjs";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
-import { LANG_SRC, NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
+import { NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
 import { CLASS_TOPICS } from "./class-topics.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -196,7 +196,7 @@ async function main() {
       if (serializeCategory(next) !== (cat && serializeCategory(cat))) await writeFile(catPath, serializeCategory(next), "utf8");
     }
   }
-  await writeCoverage(ROOT, id, coverage, NAME_LANGS, LANG_SRC, "wikipedias", write);
+  await writeCoverage(ROOT, id, coverage, NAME_LANGS, "wikipedias", write);
   console.log(write ? `  written => ${path}` : "  dry run - pass --write to save");
 }
 

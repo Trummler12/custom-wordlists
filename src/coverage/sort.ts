@@ -2,7 +2,7 @@
 // the URL language's missing labels first — and clicking a column header re-sorts by it.
 // Pure and tested; the page just holds the SortState and renders sortItems' output.
 
-import { type CoverageItem, cellState, gapCount, needsWork, rankOf } from "./states";
+import { type CoverageItem, needsWork, rankOf, severity } from "./states";
 
 /** A row as the sort reads it; a missing `name` sorts as "". */
 export type SortableItem = CoverageItem;
@@ -16,10 +16,11 @@ export interface SortState {
   dir: SortDir;
 }
 
-// "Missing" now means any cell that asks for work (states.ts), and a language column ranks
-// its cells by how much: ✗ and ¿ first, a clean label last.
-const missingCount = gapCount;
-const isMissing = (it: SortableItem, lang: string) => needsWork(cellState(it, lang));
+// "Missing" means any cell that asks for work (states.ts); a row weighs by its most serious
+// cells first, and a language column ranks its cells by how much: ✗ and ¿ first, a clean
+// label last.
+const missingCount = severity;
+const isMissing = (it: SortableItem, lang: string) => needsWork(it, lang);
 
 /** The direction a column takes on its first click: names A→Z, everything else "most
  *  first" — the largest number, or the missing labels on top. */

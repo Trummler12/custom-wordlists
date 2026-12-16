@@ -51,7 +51,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
 import { bucketLangWiki, pickLang } from "./bucket-names.mjs";
-import { NAME_LANGS, LANG_SRC, labelFor, logMul, mulOf, withMul } from "../lib/wikidata.mjs";
+import { NAME_LANGS, labelFor, logMul, mulOf, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const RAW = join(ROOT, "data-raw", "geography");
@@ -617,8 +617,8 @@ async function main() {
   for (const s of summary) console.log(s);
 
   const WRITE = process.argv.includes("--write");
-  await writeCoverage(ROOT, "countries", countryNames, NAME_LANGS, LANG_SRC, "population", WRITE);
-  await writeCoverage(ROOT, "capitals", capitalNames, NAME_LANGS, LANG_SRC, "population", WRITE);
+  await writeCoverage(ROOT, "countries", countryNames, NAME_LANGS, "population", WRITE);
+  await writeCoverage(ROOT, "capitals", capitalNames, NAME_LANGS, "population", WRITE);
 }
 
 const sumPop = (list) => list.reduce((n, c) => n + c.pop, 0);

@@ -34,7 +34,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { writeCoverage } from "../geography/coverage.mjs";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
-import { LANG_SRC, NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
+import { NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const RAW = join(ROOT, "data-raw", "sports", "games");
@@ -243,7 +243,7 @@ async function main() {
   }
 
   logMul(Object.values(coverage).map((s) => [s.name, withMul(s)]));
-  await writeCoverage(ROOT, "sports", coverage, NAME_LANGS, LANG_SRC, "wikipedias", write);
+  await writeCoverage(ROOT, "sports", coverage, NAME_LANGS, "wikipedias", write);
   console.log(write ? `  written => ${OUT}` : "  dry run - pass --write to save");
 }
 

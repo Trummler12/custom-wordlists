@@ -231,7 +231,7 @@ async function main() {
   // The coverage page lists every element the dump holds, by atomic number.
   // Its first column capitalized like the list, not in the source's lower case.
   const listed = Object.fromEntries(Object.entries(dump).map(([q, el]) => [q, { ...el, name: capitalize(el.name) }]));
-  await writeCoverage(ROOT, "elements", listed, NAME_LANGS, LANG_SRC, "atomicNumber", process.argv.includes("--write"));
+  await writeCoverage(ROOT, "elements", listed, NAME_LANGS, "atomicNumber", process.argv.includes("--write"));
 
   if (process.argv.includes("--write")) {
     await writeFile(TOPIC, serializeTopic(topic), "utf8");

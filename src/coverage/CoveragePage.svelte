@@ -18,7 +18,7 @@
   import { plainText } from "../locale/html/markup";
   import SiteFooter from "../components/layout/SiteFooter.svelte";
 
-  import { type CellState, type CoverageItem, cellState, foreignMul, hoverValue, SIGN } from "./states";
+  import { type CellState, type CoverageItem, cellState, foreignMul, hoverValue, SIGN, signOf } from "./states";
   interface Coverage {
     meta: { topic: string; numeric: string | null; langs: string[] };
     items: CoverageItem[];
@@ -524,7 +524,7 @@
               {#each displayLangs as lang (lang)}
                 {@const state = cellState(item, lang)}
                 <td class="cell {state}" title={cellHover(item, lang)} class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && !isOfficial(lang)}>
-                  {SIGN[state]}
+                  {signOf(item, lang)}
                 </td>
               {/each}
             </tr>

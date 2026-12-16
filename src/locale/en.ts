@@ -325,7 +325,7 @@ export const en: UIStrings = {
         foreign: "the \"mul\" label is in a script this language doesn't use; the row is framed in purple",
         bracket: "a label, but with a disambiguator in brackets, which Wikidata's labels should not carry (needs cleaning)",
       },
-      action: "\"✓\" and \"O\" don't need any action, \"~\", \"?\", \"✗\" and the Special Cases do.",
+      action: "\"✓\" and \"M\" don't need any action, \"~\", \"?\", \"✗\" and the Special Cases do.",
       special: "Special Cases:",
       table: {
         toggle: "Table",
@@ -334,7 +334,7 @@ export const en: UIStrings = {
         alias: "Alias",
         hovers: {
           any: "Doesn't matter here",
-          notO: "Anything but the \"O\" case (a Wikipedia page titled like the \"mul\" label)",
+          notO: "Anything but the \"M\" case (a Wikipedia page titled like the \"mul\" label)",
           labelYes: "There is a label in this language",
           labelNo: "There is no label in this language",
           labelBracket: "There is a label, but it ends in a disambiguator in brackets",

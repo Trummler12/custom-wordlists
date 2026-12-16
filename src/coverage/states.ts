@@ -1,9 +1,21 @@
 // The state of one coverage cell, read back from the exceptions the build stores
-// (scripts/geography/coverage.mjs decides them; this side only reads). Pure, so the page
-// and the sort share it and the tests run in node.
+// (scripts/lib/coverage-check.mjs decides them, #40 step 4b; this side only reads). Pure, so
+// the page and the sort share it and the tests run in node.
 
-/** An item as data/coverage/<topic>.json carries it. A field lists the languages in that
- *  state, or maps them to what the cell's hover shows; a language in none has a label. */
+/** A cell that isn't a plain label. `s` is the state where there is no label; `k` the marks
+ *  (short codes, see coverage-check.mjs); `t` the article title, `l` the label where a
+ *  mark concerns its writing, `a` aliases, `o` the other item of a crossed label. */
+export interface Cell {
+  s?: "M" | "~" | "↪" | "?" | "¿" | "A";
+  k?: string[];
+  t?: string;
+  l?: string;
+  a?: string[];
+  o?: string;
+}
+
+/** An item as data/coverage/<topic>.json carries it; a language in neither `miss` nor `c`
+ *  has a plain label. */
 export interface CoverageItem {
   qid: string;
   /** Absent when Wikidata has no label in any covered language. */
@@ -11,18 +23,7 @@ export interface CoverageItem {
   num?: number;
   /** ✗: no label, no article, no `mul` that could apply. */
   miss?: string[];
-  /** O: no label, but the article's title confirms `mul` (the builds use it). */
-  o?: string[];
-  /** ~: no label, an article whose title is a candidate. */
-  t?: Record<string, string>;
-  /** A: no label, but aliases in that language. */
-  a?: Record<string, string[]>;
-  /** ?: no label, no article, `mul` as an unconfirmed suggestion. */
-  m?: string[];
-  /** ¿: as "?", but the `mul` label is in a non-Latin script. */
-  q?: string[];
-  /** )(: a label ending in a disambiguator in brackets. */
-  d?: Record<string, string>;
+  c?: Record<string, Cell>;
   /** The `mul` label, where a hover or the row mark needs it. */
   mul?: string;
 }
@@ -32,7 +33,7 @@ export type CellState = "label" | "bracket" | "mul" | "title" | "alias" | "sugge
 export const SIGN: Record<CellState, string> = {
   label: "✓",
   bracket: ")(",
-  mul: "O",
+  mul: "M",
   title: "~",
   alias: "A",
   suggest: "?",
@@ -40,38 +41,75 @@ export const SIGN: Record<CellState, string> = {
   none: "✗",
 };
 
-/** How much work a cell takes, most first: the order a language column sorts by. */
-const RANK: Record<CellState, number> = {
-  none: 6,
-  foreign: 6,
-  alias: 5,
-  suggest: 4,
-  title: 3,
-  bracket: 2,
-  mul: 1,
-  label: 0,
-};
+const BY_S: Record<NonNullable<Cell["s"]>, CellState> = { M: "mul", "~": "title", "↪": "title", "?": "suggest", "¿": "foreign", A: "alias" };
+
+export const cellOf = (item: CoverageItem, lang: string): Cell | undefined => item.c?.[lang];
+
+// A label's sign names its most serious mark, in this order; "✓" when none of them applies.
+const LABEL_SIGNS: [string, string[]][] = [
+  ["¿", ["scr", "look"]],
+  [")(", ["br", "brs", "bra"]],
+  ["/", ["two"]],
+  ["e", ["e"]],
+  ["⇄", ["x"]],
+  ["2", ["l2"]],
+  ["1", ["l1"]],
+  ["w", ["w"]],
+];
+
+/** What the cell shows: the state's sign, or for a label its most serious mark's. */
+export function signOf(item: CoverageItem, lang: string): string {
+  if (item.miss?.includes(lang)) return SIGN.none;
+  const cell = cellOf(item, lang);
+  if (cell?.s) return cell.s;
+  return LABEL_SIGNS.find(([, codes]) => codes.some((m) => cell?.k?.includes(m)))?.[0] ?? SIGN.label;
+}
 
 export function cellState(item: CoverageItem, lang: string): CellState {
   if (item.miss?.includes(lang)) return "none";
-  if (item.q?.includes(lang)) return "foreign";
-  if (item.a?.[lang]) return "alias";
-  if (item.m?.includes(lang)) return "suggest";
-  if (item.t?.[lang] !== undefined) return "title";
-  if (item.d?.[lang] !== undefined) return "bracket";
-  if (item.o?.includes(lang)) return "mul";
-  return "label";
+  const s = cellOf(item, lang)?.s;
+  if (s) return BY_S[s];
+  return signOf(item, lang) === SIGN.bracket ? "bracket" : "label";
 }
 
-export const rankOf = (item: CoverageItem, lang: string): number => RANK[cellState(item, lang)];
+/** Whether a cell asks for work: every sign but "✓" and "M". */
+export function needsWork(item: CoverageItem, lang: string): boolean {
+  const sign = signOf(item, lang);
+  return sign !== SIGN.label && sign !== SIGN.mul;
+}
 
-/** Whether a state asks for work: everything but a clean label and a confirmed `mul`. */
-export const needsWork = (s: CellState): boolean => RANK[s] >= RANK.bracket;
+/** How much work a cell takes, most first: ✗ and ¿, A, ?, ~ and ↪, a label needing work,
+ *  M, ✓. */
+function stateRank(item: CoverageItem, lang: string): number {
+  const s = cellState(item, lang);
+  if (s === "none" || s === "foreign") return 6;
+  if (s === "alias") return 5;
+  if (s === "suggest") return 4;
+  if (s === "title") return 3;
+  if (s === "mul") return 1;
+  return needsWork(item, lang) ? 2 : 0;
+}
+
+const markCount = (item: CoverageItem, lang: string): number => cellOf(item, lang)?.k?.length ?? 0;
+
+/** A language column's order: the state, ties by the number of marks (fewer than 100). */
+export const rankOf = (item: CoverageItem, lang: string): number => stateRank(item, lang) * 100 + markCount(item, lang);
+
+const langsOf = (item: CoverageItem): string[] => [...(item.miss ?? []), ...Object.keys(item.c ?? {})];
 
 /** The cells of an item that ask for work, across all its languages. */
-export function gapCount(item: CoverageItem): number {
-  const n = (x?: object) => (x ? Object.keys(x).length : 0);
-  return n(item.miss) + n(item.q) + n(item.a) + n(item.m) + n(item.t) + n(item.d);
+export const gapCount = (item: CoverageItem): number => langsOf(item).filter((l) => needsWork(item, l)).length;
+
+/** A row's weight: its count of the most serious state, ties by the next one and so on, no
+ *  weights between them. One number, base 100 (a topic has fewer than 100 columns), so it
+ *  compares in one step. */
+export function severity(item: CoverageItem): number {
+  const counts = [0, 0, 0, 0, 0];
+  for (const l of langsOf(item)) {
+    const r = stateRank(item, l);
+    if (r >= 2) counts[6 - r]++;
+  }
+  return counts.reduce((acc, n) => acc * 100 + n, 0);
 }
 
 /** A `mul` label in a non-Latin script concerns every Latin-script language of the item,
@@ -80,17 +118,17 @@ export const foreignMul = (item: CoverageItem): boolean => !!item.mul && !/\p{Sc
 
 /** What a cell's hover shows beyond its state: the candidate to check. */
 export function hoverValue(item: CoverageItem, lang: string): { kind: "title" | "mul" | "aliases" | "label"; value: string } | null {
+  const cell = cellOf(item, lang);
   switch (cellState(item, lang)) {
     case "title":
-      return { kind: "title", value: item.t![lang] };
+      return { kind: "title", value: cell!.t! };
     case "suggest":
     case "foreign":
       return item.mul ? { kind: "mul", value: item.mul } : null;
     case "alias":
-      return { kind: "aliases", value: item.a![lang].join(", ") };
-    case "bracket":
-      return { kind: "label", value: item.d![lang] };
+      return { kind: "aliases", value: cell!.a!.join(", ") };
     default:
-      return null;
+      if (cell?.l) return { kind: "label", value: cell.l };
+      return cell?.t ? { kind: "title", value: cell.t } : null;
   }
 }
