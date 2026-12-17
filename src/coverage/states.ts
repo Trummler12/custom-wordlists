@@ -2,6 +2,9 @@
 // (scripts/lib/coverage-check.mjs decides them, #40 step 4b; this side only reads). Pure, so
 // the page and the sort share it and the tests run in node.
 
+import { MARK_CASE, STATE_CASE } from "./legend";
+import { enTitleOnly, isCosmetic } from "./marks";
+
 /** A cell that isn't a plain label. `s` is the state where there is no label; `k` the marks
  *  (short codes, see coverage-check.mjs); `t` the article title, `l` the label where a
  *  mark concerns its writing, `a` aliases, `o` the other item of a crossed label. */
@@ -62,7 +65,8 @@ export function signOf(item: CoverageItem, lang: string): string {
   if (item.miss?.includes(lang)) return SIGN.none;
   const cell = cellOf(item, lang);
   if (cell?.s) return cell.s;
-  return LABEL_SIGNS.find(([, codes]) => codes.some((m) => cell?.k?.includes(m)))?.[0] ?? SIGN.label;
+  const k = enTitleOnly(cell) ? cell!.k!.filter((m) => m !== "w") : cell?.k;
+  return LABEL_SIGNS.find(([, codes]) => codes.some((m) => k?.includes(m)))?.[0] ?? SIGN.label;
 }
 
 export function cellState(item: CoverageItem, lang: string): CellState {
@@ -116,19 +120,33 @@ export function severity(item: CoverageItem): number {
  *  so its whole row is marked. */
 export const foreignMul = (item: CoverageItem): boolean => !!item.mul && !/\p{Script=Latin}/u.test(item.mul);
 
-/** What a cell's hover shows beyond its state: the candidate to check. */
-export function hoverValue(item: CoverageItem, lang: string): { kind: "title" | "mul" | "aliases" | "label"; value: string } | null {
+/** What a cell's hover shows: the case its state is explained by, every field its case
+ *  and marks involve, and the case each mark is explained by (src/coverage/legend.ts).
+ *  `crossed` is the other item's id; the page names it. */
+export interface Hover {
+  state: string;
+  fields: { kind: "label" | "title" | "mul" | "aliases" | "crossed"; value: string }[];
+  marks: { id: string; cosmetic: boolean }[];
+}
+
+export function hoverOf(item: CoverageItem, lang: string): Hover {
+  if (item.miss?.includes(lang)) return { state: "x", fields: [], marks: [] };
   const cell = cellOf(item, lang);
-  switch (cellState(item, lang)) {
-    case "title":
-      return { kind: "title", value: cell!.t! };
-    case "suggest":
-    case "foreign":
-      return item.mul ? { kind: "mul", value: item.mul } : null;
-    case "alias":
-      return { kind: "aliases", value: cell!.a!.join(", ") };
-    default:
-      if (cell?.l) return { kind: "label", value: cell.l };
-      return cell?.t ? { kind: "title", value: cell.t } : null;
+  const fields: Hover["fields"] = [];
+  if (cell?.l) fields.push({ kind: "label", value: cell.l });
+  if (cell?.t) fields.push({ kind: "title", value: cell.t });
+  const readsMul = cell?.s === "M" || cell?.s === "?" || cell?.s === "¿" || (cell?.s === "~" && !!cell.k) || !!cell?.k?.some((m) => m === "mull" || m === "muln");
+  if (readsMul && item.mul) fields.push({ kind: "mul", value: item.mul });
+  if (cell?.a) fields.push({ kind: "aliases", value: cell.a.join(", ") });
+  if (cell?.o) fields.push({ kind: "crossed", value: cell.o });
+  const enOnly = enTitleOnly(cell);
+  const ids = new Map<string, boolean>();
+  for (const m of cell?.k ?? []) {
+    if (enOnly && m === "w") continue;
+    let id = MARK_CASE[m];
+    if (m === "muln" && cell?.s) id = cell.s === "?" ? "qNowhere" : "tildeNowhere";
+    if (["sc", "sd", "sp"].includes(m) && cell?.s === "~") id = "Mspell";
+    if (id && !ids.has(id)) ids.set(id, isCosmetic(m, cell) || (enOnly && m === "en"));
   }
+  return { state: cell?.s ? STATE_CASE[cell.s] : "check", fields, marks: [...ids].map(([id, cosmetic]) => ({ id, cosmetic })) };
 }

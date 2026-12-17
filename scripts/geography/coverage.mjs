@@ -17,8 +17,9 @@ import { mulOf } from "../lib/wikidata.mjs";
 const displayName = (entry) =>
   entry.names?.en?.find((t) => t.short)?.name ?? entry.name ?? entry.names?.mul?.find((t) => t.pref)?.name;
 
-// Cells whose hover shows the `mul` label: "?" and the `mul` corner.
-const showsMul = (cell) => cell.s === "?" || cell.k?.some((m) => m === "mull" || m === "muln");
+// Cells whose hover shows the `mul` label: those whose state or marks read it ("M", "?", "~"
+// against `mul`, the `mul` corner).
+const showsMul = (cell) => cell.s === "M" || cell.s === "?" || (cell.s === "~" && !!cell.k) || !!cell.k?.some((m) => m === "mull" || m === "muln");
 
 /**
  * The coverage structure for one topic: per item and content language the cell the case

@@ -251,8 +251,8 @@ function wMarks(qid, item, tag, label, title, ctx) {
 }
 
 /** One cell: null for a plain label, "miss" for "✗", else `{ s?, k?, t?, l?, a?, o? }`
- *  (step 4b's data format). `a` holds every alias on "A", those in another script with
- *  the alias mark. */
+ *  (step 4b's data format). A label's cell carries the label; `a` holds every alias on "A",
+ *  those in another script with the alias mark. */
 export function checkCell(qid, item, tag, ctx) {
   const label = labelIn(item, tag);
   const title = titleOf(item, tag);
@@ -303,8 +303,8 @@ export function checkCell(qid, item, tag, ctx) {
     const off = aliasesIn(item, tag).filter((a) => aliasOffScript(a, tag, item));
     if (off.length) { k.push("als"); cell.a = off; }
     if (!k.length) return null;
-    if (k.some((m) => ["two", "br", "brs", "brm", "scr", "look", "inv", "case"].includes(m))) cell.l = label;
-    return { ...cell, k };
+    // Every mark concerns the label one way or another, so the hover shows it (Trummler, 2026-12-16).
+    return { ...cell, l: label, k };
   }
   const aliases = aliasesIn(item, tag);
   if (aliases.length) {

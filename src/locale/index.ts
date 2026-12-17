@@ -15,6 +15,7 @@
 
 import type { FlagType } from "./flags";
 import type { VariantId } from "./variants";
+import type { Cond } from "../coverage/legend";
 
 /** The banner. */
 export interface HeaderStrings {
@@ -373,38 +374,44 @@ export interface CoveragePageStrings {
    *  Carries a [Wikidata](url) link, so it renders through html/Msg. */
   lead: string;
   /** The legend behind its own button: a panel that stays open until its ✕, one line per
-   *  cell sign (shown beside it in its colour), the core states first, then the special
-   *  cases. Keyed by the states of src/coverage/states.ts. */
+   *  case (src/coverage/legend.ts, keyed by its ids) with its chip drawn beside it, the core
+   *  states first, then the special cases; Details shows the subcases under their parents. */
   legend: {
     button: string;
     heading: string;
     close: string;
-    states: Record<"label" | "mul" | "title" | "suggest" | "none" | "alias" | "foreign" | "bracket", string>;
+    /** The Details toggle, and the hint on "✓" while Details is off. */
+    details: string;
+    detailsHint: string;
+    /** One text per case; the cell hovers reuse them for the state and the marks. */
+    cases: Record<string, string>;
+    /** Appended to a cosmetic case. */
+    cosmetic: string;
     /** The line under the core states: which of them ask for work. */
     action: string;
     special: string;
-    /** The table view behind its toggle: one row per sign, what each condition must be. */
+    /** The table view behind its toggle: one row per case, what each condition must be. */
     table: {
       toggle: string;
       columns: Record<"cell" | "label" | "mul" | "wiki" | "special", string>;
-      /** Cell values that are words rather than signs. */
-      latin: string;
-      alias: string;
-      /** A cell's hover, by what the cell says. */
-      hovers: Record<
-        | "any" | "notO" | "labelYes" | "labelNo" | "labelBracket" | "mulYes" | "mulLatin" | "mulNone"
-        | "mulForeign" | "wikiEqual" | "wikiOther" | "wikiNone" | "alias",
-        string
-      >;
+      /** Each condition's short entry and its hover (src/coverage/legend.ts, Cond). */
+      conds: Record<Cond, { text: string; hover: string }>;
+      /** The special column's entry for a cosmetic case, alone and before another entry. */
+      cosmetic: string;
+      cosmeticShort: string;
     };
   };
-  /** A cell's hover beyond its sign: the candidate to check (an article title, the `mul`
-   *  label, the aliases, or a label carrying a disambiguator). */
+  /** The box above the table that shows the cosmetic marks, and its hover. */
+  cosmetic: string;
+  cosmeticHint: string;
+  /** A cell's hover: the fields its case involves, each on a line. */
   cellHover: {
     title: (title: string) => string;
     mul: (mul: string) => string;
     aliases: (aliases: string) => string;
     label: (label: string) => string;
+    /** The other item of a crossed label, by its name. */
+    crossed: (name: string) => string;
   };
   /** The hover on the name of a row framed for its non-Latin `mul` label. */
   foreignMulRow: (mul: string) => string;

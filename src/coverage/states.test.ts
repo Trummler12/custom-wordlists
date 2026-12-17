@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { sortItems } from "./sort";
-import { type CoverageItem, cellState, foreignMul, gapCount, hoverValue, needsWork, severity, signOf } from "./states";
+import { type CoverageItem, cellState, foreignMul, gapCount, hoverOf, needsWork, severity, signOf } from "./states";
 
 const oslo: CoverageItem = {
   qid: "Q585",
@@ -50,13 +50,23 @@ describe("work and hover", () => {
     const many: CoverageItem = { qid: "Q2", c: Object.fromEntries(["de", "fr", "it", "es"].map((l) => [l, { s: "~" as const, t: "X" }])) };
     expect(severity(one)).toBeGreaterThan(severity(many));
   });
-  it("show the candidate a cell offers", () => {
-    expect(hoverValue(oslo, "es")).toEqual({ kind: "title", value: "Oslo kommune" });
-    expect(hoverValue(oslo, "fr")).toEqual({ kind: "aliases", value: "Christiania" });
-    expect(hoverValue({ ...oslo, mul: "Oslo" }, "tl")).toEqual({ kind: "mul", value: "Oslo" });
-    expect(hoverValue(oslo, "bg")).toEqual({ kind: "label", value: "Осло (град)" });
-    expect(hoverValue(oslo, "pl")).toEqual({ kind: "title", value: "Oslo" });
-    expect(hoverValue(oslo, "de")).toBeNull();
+  it("show every field the case involves, and a line per mark", () => {
+    expect(hoverOf(oslo, "es")).toEqual({ state: "tilde", fields: [{ kind: "title", value: "Oslo kommune" }], marks: [] });
+    expect(hoverOf(oslo, "fr").fields).toEqual([{ kind: "aliases", value: "Christiania" }]);
+    expect(hoverOf({ ...oslo, mul: "Oslo" }, "tl").fields).toEqual([{ kind: "mul", value: "Oslo" }]);
+    expect(hoverOf(oslo, "pl")).toEqual({
+      state: "check",
+      fields: [{ kind: "title", value: "Oslo" }],
+      marks: [{ id: "w", cosmetic: false }, { id: "wL1", cosmetic: false }],
+    });
+    expect(hoverOf(oslo, "de")).toEqual({ state: "check", fields: [], marks: [] });
+    expect(hoverOf(oslo, "ja").state).toBe("x");
+  });
+  it("name a crossed label's other item, and keep the en title a cosmetic case of its own", () => {
+    const at = (cell: NonNullable<CoverageItem["c"]>[string]): CoverageItem => ({ qid: "Q1", c: { tr: cell } });
+    expect(hoverOf(at({ l: "Kręgle", t: "Bowling", k: ["w", "x"], o: "Q2" }), "tr").fields).toContainEqual({ kind: "crossed", value: "Q2" });
+    expect(hoverOf(at({ l: "Kap Şehri", t: "Cape Town", k: ["w", "en"] }), "tr").marks).toEqual([{ id: "wEn", cosmetic: true }]);
+    expect(signOf(at({ l: "Kap Şehri", t: "Cape Town", k: ["w", "en"] }), "tr")).toBe("✓");
   });
 });
 

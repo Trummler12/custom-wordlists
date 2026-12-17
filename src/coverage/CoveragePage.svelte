@@ -18,7 +18,10 @@
   import { plainText } from "../locale/html/markup";
   import SiteFooter from "../components/layout/SiteFooter.svelte";
 
-  import { type CellState, type CoverageItem, cellState, foreignMul, hoverValue, SIGN, signOf } from "./states";
+  import { type CoverageItem, foreignMul, hoverOf, signOf } from "./states";
+  import { CASES, type Case } from "./legend";
+  import { drawingOf, enTitleOnly, hasMarks, isCosmetic } from "./marks";
+  import CellMarks from "./CellMarks.svelte";
   interface Coverage {
     meta: { topic: string; numeric: string | null; langs: string[] };
     items: CoverageItem[];
@@ -151,32 +154,46 @@
   let legendHeadH = $state(0);
   let mainEl = $state<HTMLElement>();
   const rem = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
-  const CORE: CellState[] = ["label", "mul", "title", "suggest", "none"];
-  const SPECIAL: CellState[] = ["alias", "foreign", "bracket"];
+  // The legend's cases (legend.ts): the core states, then the special cases, each with its
+  // subcases under it while Details is on. A case is cosmetic when all its marks are.
+  const caseCosmetic = (c: Case): boolean => !!c.cell?.k?.length && (enTitleOnly(c.cell) || c.cell.k.every((m) => isCosmetic(m, c.cell)));
+  const legendCases = (special: boolean) => CASES.filter((c) => !!c.special === special && (details || !c.parent));
+  // A sample cell to draw a case's chip from, and its sign.
+  const sample = (c: Case): CoverageItem => ({ qid: c.id, ...(c.miss ? { miss: ["x"] } : c.cell ? { c: { x: c.cell } } : {}) });
 
-  // The legend's table view: per sign, what label, `mul`, article and special case must be,
-  // each named by its hover (see the locale's legend.table.hovers). Mirrors the order the
-  // build checks a cell in (scripts/geography/coverage.mjs).
-  type Condition = keyof ReturnType<typeof strings>["coveragePage"]["legend"]["table"]["hovers"];
+  // The legend's table view: per case, what label, `mul`, Wikipedia and the special column
+  // say; the special column also says "Cosmetic".
   const COLUMNS = ["cell", "label", "mul", "wiki", "special"] as const;
-  const CONDITIONS: Record<CellState, [Condition, Condition, Condition, Condition]> = {
-    label: ["labelYes", "any", "any", "any"],
-    mul: ["labelNo", "mulYes", "wikiEqual", "any"],
-    title: ["labelNo", "any", "wikiOther", "any"],
-    suggest: ["labelNo", "mulLatin", "wikiNone", "any"],
-    none: ["labelNo", "mulNone", "wikiNone", "any"],
-    alias: ["labelNo", "any", "any", "alias"],
-    foreign: ["labelNo", "mulForeign", "wikiNone", "any"],
-    bracket: ["labelBracket", "any", "any", "any"],
-  };
-  const conditionText = (c: Condition): string => {
+  function specialText(c: Case): { text: string; hover: string } | null {
     const t = ui.legend.table;
-    const signs: Partial<Record<Condition, string>> = {
-      any: "-", notO: "!O", labelYes: "✓", labelNo: "✗", labelBracket: "(✓)", mulYes: "✓", mulNone: "✗",
-      mulForeign: "なに？", wikiEqual: "= mul", wikiOther: "≠ mul", wikiNone: "✗",
-    };
-    return signs[c] ?? (c === "mulLatin" ? plain(t.latin) : plain(t.alias));
+    const own = c.cond[3] ? t.conds[c.cond[3]] : null;
+    if (!caseCosmetic(c)) return own;
+    if (!own) return { text: t.cosmetic, hover: plain(ui.cosmeticHint) };
+    return { text: `${t.cosmeticShort}, ${own.text}`, hover: `${t.cosmetic}; ${own.hover}` };
+  }
+
+  // Which marks the table shows: the cosmetic ones only while the box is on. Remembered per
+  // viewer, as the legend's view and Details are.
+  const COSMETIC_KEY = "wordlists:coverageCosmetic";
+  const DETAILS_KEY = "wordlists:coverageLegendDetails";
+  const readFlag = (key: string): boolean => {
+    try {
+      return localStorage.getItem(key) === "1";
+    } catch {
+      return false;
+    }
   };
+  const writeFlag = (key: string, on: boolean) => {
+    try {
+      localStorage.setItem(key, on ? "1" : "0");
+    } catch {
+      /* storage blocked: the choice lasts for this visit */
+    }
+  };
+  let cosmetic = $state(readFlag(COSMETIC_KEY));
+  let details = $state(readFlag(DETAILS_KEY));
+  $effect(() => writeFlag(COSMETIC_KEY, cosmetic));
+  $effect(() => writeFlag(DETAILS_KEY, details));
 
   // Which view the legend opens in, remembered per viewer; the text stays the default.
   const LEGEND_VIEW_KEY = "wordlists:coverageLegendTable";
@@ -205,12 +222,14 @@
     return foreignMul(item) ? `${name}\n${plain(ui.foreignMulRow(item.mul ?? ""))}` : name;
   };
 
-  // A cell's hover: the language, then the candidate it offers to check, if any.
-  // On a row framed for its non-Latin `mul`, every cell also says why.
+  // A cell's hover: the language, what its state means, every field its case involves, and
+  // a line per mark; on a row framed for its non-Latin `mul`, why.
+  const nameOf = $derived(new Map((data?.items ?? []).map((it) => [it.qid, it.name ?? it.qid])));
   function cellHover(item: CoverageItem, lang: string): string {
-    const h = hoverValue(item, lang);
-    const lines = [langTitle(lang)];
-    if (h) lines.push(ui.cellHover[h.kind](h.value));
+    const h = hoverOf(item, lang);
+    const lines = [langTitle(lang), plain(ui.legend.cases[h.state])];
+    for (const f of h.fields) lines.push(f.kind === "crossed" ? ui.cellHover.crossed(nameOf.get(f.value) ?? f.value) : ui.cellHover[f.kind](f.value));
+    for (const m of h.marks) lines.push(`• ${plain(ui.legend.cases[m.id])}${m.cosmetic ? ` ${plain(ui.legend.cosmetic)}` : ""}`);
     if (foreignMul(item)) lines.push(plain(ui.foreignMulRow(item.mul ?? "")));
     return lines.join("\n");
   }
@@ -415,44 +434,64 @@
           >
             <div class="legend-head" bind:clientHeight={legendHeadH}>
               <strong><Msg text={ui.legend.heading} /></strong>
-              <label class="legend-toggle"><input type="checkbox" checked={legendTable} onchange={(e) => setLegendTable(e.currentTarget.checked)} />{plain(ui.legend.table.toggle)}</label>
+              <span class="legend-toggles">
+                <label class="legend-toggle"><input type="checkbox" checked={legendTable} onchange={(e) => setLegendTable(e.currentTarget.checked)} />{plain(ui.legend.table.toggle)}</label>
+                <label class="legend-toggle"><input type="checkbox" bind:checked={details} />{plain(ui.legend.details)}</label>
+              </span>
               <button type="button" class="legend-close" aria-label={plain(ui.legend.close)} title={plain(ui.legend.close)} onclick={() => (legendOpen = false)}>✕</button>
             </div>
+            {#snippet chip(c: Case)}
+              {@const it = sample(c)}
+              {@const cell = it.c?.x}
+              {@const d = drawingOf(cell, !!c.miss, true)}
+              <span class="cell chip fill-{d.fill}">{#if hasMarks(cell, true)}<CellMarks {d} />{/if}<span class="sign">{signOf(it, "x")}</span></span>
+            {/snippet}
             {#if legendTable}
               {@const t = ui.legend.table}
               <table class="legend-table">
                 <thead>
                   <tr>
-                    {#each COLUMNS as c (c)}<th>{plain(t.columns[c])}</th>{/each}
+                    {#each COLUMNS as col (col)}<th>{plain(t.columns[col])}</th>{/each}
                   </tr>
                 </thead>
-                {#each [CORE, SPECIAL] as group, gi (gi)}
-                  <tbody class:special={gi === 1}>
-                    {#each group as s (s)}
-                      <tr>
-                        <td><span class="cell chip {s}" title={plain(ui.legend.states[s])}>{SIGN[s]}</span></td>
-                        {#each CONDITIONS[s] as hover, ci (ci)}
-                          <td class:any={hover === "any"} title={plain(t.hovers[hover])}>{conditionText(hover)}</td>
+                {#each [false, true] as special (special)}
+                  <tbody class:special>
+                    {#each legendCases(special) as c (c.id)}
+                      {@const sp = specialText(c)}
+                      <tr class:sub={!!c.parent} class:muted={caseCosmetic(c) && !cosmetic}>
+                        <td class="chip-cell" title={plain(ui.legend.cases[c.id])}>{@render chip(c)}</td>
+                        {#each c.cond.slice(0, 3) as k, ci (ci)}
+                          <td class:any={k === "any"} title={plain(t.conds[k!].hover)}>{t.conds[k!].text}</td>
                         {/each}
+                        <td class="special-col" title={sp?.hover ?? ""}>{sp?.text ?? ""}</td>
                       </tr>
                     {/each}
                   </tbody>
                 {/each}
               </table>
             {:else}
-              <ul>
-                {#each CORE as s (s)}<li><span class="cell chip {s}">{SIGN[s]}</span><Msg text={ui.legend.states[s]} /></li>{/each}
-              </ul>
-              <p><Msg text={ui.legend.action} /></p>
-              <strong><Msg text={ui.legend.special} /></strong>
-              <ul>
-                {#each SPECIAL as s (s)}<li><span class="cell chip {s}">{SIGN[s]}</span><Msg text={ui.legend.states[s]} /></li>{/each}
-              </ul>
+              {#each [false, true] as special (special)}
+                {#if special}<strong><Msg text={ui.legend.special} /></strong>{/if}
+                <ul>
+                  {#each legendCases(special) as c (c.id)}
+                    <li class:sub={!!c.parent} class:muted={caseCosmetic(c) && !cosmetic}>
+                      {@render chip(c)}<span
+                        ><Msg text={ui.legend.cases[c.id]} />{#if caseCosmetic(c)}{" "}{plain(ui.legend.cosmetic)}{/if}{#if c.id === "check" && !details}{" "}{plain(ui.legend.detailsHint)}{/if}</span
+                      >
+                    </li>
+                  {/each}
+                </ul>
+                {#if !special}<p><Msg text={ui.legend.action} /></p>{/if}
+              {/each}
             {/if}
           </div>
         {/if}
       </div>
       <div class="bar-right">
+        <label class="uionly" title={plain(ui.cosmeticHint)}>
+          <input type="checkbox" bind:checked={cosmetic} />
+          <div class="uionly-text"><Msg text={ui.cosmetic} /></div>
+        </label>
         <label class="uionly" title={plainText(ui.uiOnlyHint, "\n")}>
           <input type="checkbox" bind:checked={uiOnly} />
           <div class="uionly-text"><Msg text={ui.uiOnly} /></div>
@@ -522,9 +561,10 @@
               </th>
               {#if data.meta.numeric}<td class="num">{item.num?.toLocaleString() ?? "—"}</td>{/if}
               {#each displayLangs as lang (lang)}
-                {@const state = cellState(item, lang)}
-                <td class="cell {state}" title={cellHover(item, lang)} class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && !isOfficial(lang)}>
-                  {signOf(item, lang)}
+                {@const cell = item.c?.[lang]}
+                {@const d = drawingOf(cell, !cell && !!item.miss?.includes(lang), cosmetic)}
+                <td class="cell fill-{d.fill}" title={cellHover(item, lang)} class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && !isOfficial(lang)}>
+                  {#if hasMarks(cell, cosmetic)}<CellMarks {d} />{/if}<span class="sign">{signOf(item, lang)}</span>
                 </td>
               {/each}
             </tr>
@@ -802,41 +842,49 @@
     text-underline-offset: 2px;
   }
   .cell {
+    position: relative; /* the marks' layer (CellMarks) stretches over it */
     text-align: center;
     color: #fff;
     font-weight: 600;
     /* Keep the marks as plain text, never colour-font emoji, so they stay white. */
     font-variant-emoji: text;
   }
+  /* The sign sits over the marks, at least as wide as "M", the widest sign, so every
+     language column is too. */
+  .sign {
+    position: relative;
+    display: inline-block;
+    min-width: 0.85em;
+  }
   /* One fill per state, from how much work the cell takes (green: none, through yellow and
-     orange, to red), plus the special cases off that scale. The sign carries the meaning,
+     orange, to red), plus the kinds off that scale (marks.ts). The sign carries the meaning,
      so the table reads without the colours. Every sign is white, the fills dark enough for it. */
-  .cell.label {
+  .fill-in {
     background: var(--fill-in);
   }
-  .cell.mul {
+  .fill-mul {
     background: var(--fill-mul);
   }
-  .cell.title {
+  .fill-title {
     background: var(--fill-title);
   }
-  .cell.suggest {
+  .fill-suggest {
     background: var(--fill-suggest);
   }
-  .cell.none {
+  .fill-out {
     background: var(--fill-out);
+  }
+  td.fill-out .sign {
     font-size: smaller;
   }
-  .cell.alias {
+  .fill-alias {
     background: var(--fill-alias);
   }
-  .cell.foreign {
+  .fill-foreign {
     background: var(--fill-foreign);
   }
-  /* A label that is there (green) but carries a disambiguator (yellow, Wikipedia's mark for
-     a link to a disambiguation page), split along the diagonal. */
-  .cell.bracket {
-    background: linear-gradient(to bottom right, var(--fill-in) 50%, var(--fill-title) 50%);
+  .fill-redirect {
+    background: var(--fill-redirect);
   }
   /* A non-Latin `mul` concerns the whole item: the row is framed in purple, drawn as inset
      shadows on its cells so nothing shifts (a border would add width). */
@@ -915,6 +963,17 @@
   .legend-panel p {
     margin: 0 0 0.6rem;
   }
+  /* Subcases (Details) step in under their case; cosmetic ones grey while the box is off. */
+  .legend-panel li.sub {
+    margin-left: 1.6rem;
+  }
+  .legend-panel .muted {
+    opacity: 0.5;
+  }
+  .legend-toggles {
+    display: inline-flex;
+    gap: 0.8rem;
+  }
   /* The heading and its ✕ stay at the top while the panel scrolls inside. */
   .legend-head {
     position: sticky;
@@ -959,6 +1018,16 @@
   .legend-table tbody.special {
     border-top: 3px solid rgba(128, 128, 128, 0.6);
   }
+  /* Cases left in the first column, their subcases right (Trummler, 2026-12-04). */
+  .legend-table td.chip-cell {
+    text-align: left;
+  }
+  .legend-table tr.sub td.chip-cell {
+    text-align: right;
+  }
+  .legend-table td.special-col {
+    text-align: left;
+  }
   .legend-table td.any {
     opacity: 0.45;
   }
@@ -976,6 +1045,7 @@
   /* Square and of one size whatever the sign (in rem, so the smaller ✗ doesn't shrink its
      box), the sign centred in it: a table cell in miniature. */
   .chip {
+    position: relative;
     flex: none;
     display: inline-flex;
     align-items: center;

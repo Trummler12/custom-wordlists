@@ -40,6 +40,11 @@
   --fill-suggest: var(--color-orange-600);
   --fill-alias: var(--color-pink-700);
   --fill-foreign: var(--color-purple-700);
+  /* Beside that scale: where a title points (a redirect), name forms (an abbreviation), and
+     a gap in a cell that shows the page itself (invisible characters). */
+  --fill-redirect: var(--color-blue-600);
+  --fill-form: var(--color-teal-600);
+  --fill-hole: Canvas;
 }
 
 @media (prefers-color-scheme: dark) {
