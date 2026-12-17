@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { labelFor, mulFilled, titleConfirms, titleOf, withMul } from "./wikidata.mjs";
+import { cleanName, labelFor, mulFilled, titleConfirms, titleOf, withMul } from "./wikidata.mjs";
 
 describe("titleConfirms", () => {
   it("takes the title as it is, without a trailing bracket, or before its first comma", () => {
@@ -63,5 +63,19 @@ describe("withMul", () => {
   it("hands back the dump's names when there is no mul label", () => {
     const item = { names: { de: [{ name: "Oslo", pref: true }] }, titles: { en: "Oslo" } };
     expect(withMul(item)).toBe(item.names);
+  });
+});
+
+describe("cleanName", () => {
+  it("drops invisible characters and makes every run of spaces one plain space", () => {
+    expect(cleanName("\u200E氦")).toBe("氦");
+    expect(cleanName("Neu\u00A0Delhi")).toBe("Neu Delhi");
+    expect(cleanName("Port  Moresby ")).toBe("Port Moresby");
+    expect(cleanName("Oslo")).toBe("Oslo");
+  });
+  it("cleans every name the builds read through withMul, and leaves clean names as they are", () => {
+    const item = { names: { "zh-hans": [{ name: "\u200E氦", pref: true }], de: [{ name: "Helium", pref: true }] } };
+    expect(labelFor(withMul(item), "zh-Hans")).toBe("氦");
+    expect(withMul({ names: item.names.de && { de: item.names.de } }).de).toBe(item.names.de);
   });
 });

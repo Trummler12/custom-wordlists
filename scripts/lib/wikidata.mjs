@@ -243,19 +243,40 @@ export function titleConfirms(title, mul) {
   return [title, title.replace(/\s*\([^()]*\)$/, ""), title.split(",")[0].trim()].some((t) => fold(t) === m);
 }
 
-/** An item's names with the checked `mul` fallback in: for every Latin-script content
+// Characters no one types in a name and the game would not match: format characters
+// (direction marks, zero-width ones, the soft hyphen, a byte-order mark) and the
+// combining-grapheme joiner and Hangul / Khmer / Mongolian fillers that render as nothing.
+const INVISIBLE = /[\p{Cf}\u034F\u115F\u1160\u17B4\u17B5\u180E\u3164]/gu;
+
+/** A name as one would type it: invisible characters out, every run of spaces (no-break,
+ *  thin, ideographic …) one plain space, none at the ends. */
+export const cleanName = (s) => s.replace(INVISIBLE, "").replace(/\s+/g, " ").trim();
+
+/** `names` with every term cleaned (`cleanName`); the same object when nothing changes. */
+function cleanTerms(names) {
+  let out = names;
+  for (const [tag, terms] of Object.entries(names ?? {})) {
+    if (!terms.some((t) => cleanName(t.name) !== t.name)) continue;
+    if (out === names) out = { ...names };
+    out[tag] = terms.map((t) => (cleanName(t.name) === t.name ? t : { ...t, name: cleanName(t.name) }));
+  }
+  return out;
+}
+
+/** An item's names as the builds read them: cleaned (`cleanName`, the coverage page marks
+ *  what this removes), with the checked `mul` fallback in: for every Latin-script content
  *  language with no label whose article title confirms `mul`, a `{ name, pref, mul }` term at
  *  the head of its first LANG_SRC tag, so `labelFor` and the bucketer read it as a label.
- *  The dump's own `names` when nothing is added. */
+ *  The dump's own `names` when nothing changes. */
 export function withMul(item) {
   const mul = mulOf(item);
-  let names = item?.names;
+  let names = cleanTerms(item?.names);
   if (!mul) return names;
   for (const tag of NAME_LANGS) {
     if (!LATIN_LANGS.has(tag) || labelFor(names, tag) || !titleConfirms(titleOf(item, tag), mul)) continue;
     if (names === item.names) names = { ...names };
     const src = LANG_SRC[tag][0];
-    names[src] = [{ name: mul, pref: true, mul: true }, ...(names[src] ?? [])];
+    names[src] = [{ name: cleanName(mul), pref: true, mul: true }, ...(names[src] ?? [])];
   }
   return names;
 }

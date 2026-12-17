@@ -71,7 +71,7 @@ function entryOf(sport) {
   const out = { en };
   const unknown = [];
   for (const tag of NAME_LANGS.slice(1)) {
-    const value = labelFor(names, tag)?.replace(/\p{Cf}/gu, "").trim();
+    const value = labelFor(names, tag);
     if (!value) unknown.push(tag);
     else if (!sameWord(value, en)) out[tag] = capitalize(value);
   }

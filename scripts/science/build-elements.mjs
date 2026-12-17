@@ -179,9 +179,7 @@ async function main() {
     const out = { en: name };
     const unknown = [];
     for (const tag of NAME_LANGS.slice(1)) {
-      // Labels can carry invisible format characters (a stray left-to-right mark before
-      // helium in Simplified Chinese), which no one types and the game would not match.
-      const value = labelFor(names, tag)?.replace(/\p{Cf}/gu, "").trim() || undefined;
+      const value = labelFor(names, tag) || undefined;
       if (tag === "zh-Hans" && value && !LANG_SRC[tag].slice(0, -1).some((s) => names[s])) {
         fallbacks.push(`${name}: zh-Hans <= zh "${value}" (zh-Hant "${labelFor(names, "zh-Hant")}")`);
       }
