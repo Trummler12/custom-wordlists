@@ -50,22 +50,47 @@ describe("work and hover", () => {
     const many: CoverageItem = { qid: "Q2", c: Object.fromEntries(["de", "fr", "it", "es"].map((l) => [l, { s: "~" as const, t: "X" }])) };
     expect(severity(one)).toBeGreaterThan(severity(many));
   });
-  it("show every field the case involves, and a line per mark", () => {
-    expect(hoverOf(oslo, "es")).toEqual({ state: "tilde", fields: [{ kind: "title", value: "Oslo kommune" }], marks: [] });
-    expect(hoverOf(oslo, "fr").fields).toEqual([{ kind: "aliases", value: "Christiania" }]);
-    expect(hoverOf({ ...oslo, mul: "Oslo" }, "tl").fields).toEqual([{ kind: "mul", value: "Oslo" }]);
-    expect(hoverOf(oslo, "pl")).toEqual({
-      state: "check",
-      fields: [{ kind: "title", value: "Oslo" }],
-      marks: [{ id: "w", cosmetic: false }, { id: "wL1", cosmetic: false }],
-    });
-    expect(hoverOf(oslo, "de")).toEqual({ state: "check", fields: [], marks: [] });
-    expect(hoverOf(oslo, "ja").state).toBe("x");
+  it("show the label, then mul, aliases and Wikipedia where the case involves them, each with its notes", () => {
+    const withMul = { ...oslo, mul: "Oslo" };
+    expect(hoverOf(oslo, "de")).toEqual([{ kind: "label", value: "Oslo", notes: [] }]);
+    expect(hoverOf({ ...oslo, p: { de: "Osло" } }, "de")[0].value).toBe("Osло");
+    expect(hoverOf(withMul, "es")).toEqual([
+      { kind: "label", value: undefined, notes: [] },
+      { kind: "mul", value: "Oslo", notes: [] },
+      { kind: "wiki", value: "Oslo kommune", notes: [{ id: "tilde", own: true }] },
+    ]);
+    expect(hoverOf(oslo, "es")[2].notes).toEqual([{ id: "tildeNoMul", own: true }]);
+    expect(hoverOf(oslo, "fr")).toEqual([
+      { kind: "label", value: undefined, notes: [] },
+      { kind: "aliases", value: "Christiania", notes: [{ id: "A", own: true }] },
+    ]);
+    expect(hoverOf(withMul, "tl").map((f) => [f.kind, f.value, f.notes.map((n) => n.id)])).toEqual([
+      ["label", undefined, []],
+      ["mul", "Oslo", ["q"]],
+      ["wiki", undefined, []],
+    ]);
+    expect(hoverOf(oslo, "pl")).toEqual([
+      { kind: "label", value: undefined, notes: [] },
+      { kind: "wiki", value: "Oslo", notes: [{ id: "w", cosmetic: false }, { id: "wL1", cosmetic: false }] },
+    ]);
   });
-  it("name a crossed label's other item, and keep the en title a cosmetic case of its own", () => {
+  it("say \"no label\", \"no mul\" and \"no Wikipedia\" on ✗, and why a mul there can't stand in", () => {
+    expect(hoverOf(oslo, "ja")).toEqual([
+      { kind: "label", value: undefined, notes: [] },
+      { kind: "mul", value: undefined, notes: [] },
+      { kind: "wiki", value: undefined, notes: [] },
+    ]);
+    expect(hoverOf({ ...oslo, mul: "Oslo" }, "ja")[1].notes).toEqual([{ id: "mulUnfit", own: true }]);
+  });
+  it("name a crossed label's or an alias's other item, and keep the en title a cosmetic case of its own", () => {
     const at = (cell: NonNullable<CoverageItem["c"]>[string]): CoverageItem => ({ qid: "Q1", c: { tr: cell } });
-    expect(hoverOf(at({ l: "Kręgle", t: "Bowling", k: ["w", "x"], o: "Q2" }), "tr").fields).toContainEqual({ kind: "crossed", value: "Q2" });
-    expect(hoverOf(at({ l: "Kap Şehri", t: "Cape Town", k: ["w", "en"] }), "tr").marks).toEqual([{ id: "wEn", cosmetic: true }]);
+    expect(hoverOf(at({ l: "Kręgle", t: "Bowling", k: ["w", "x"], o: "Q2" }), "tr")[1].notes).toContainEqual({ id: "crossed", own: true, other: "Q2" });
+    expect(hoverOf(at({ l: "Tunen", a: ["Banen"], k: ["alx"], oa: "Q3" }), "tr")[1]).toEqual({
+      kind: "aliases",
+      value: "Banen",
+      notes: [{ id: "aliasOther", own: true, cosmetic: true, other: "Q3" }],
+    });
+    expect(hoverOf(at({ l: "Kap Şehri", t: "Cape Town", k: ["w", "en"] }), "tr")[1].notes).toEqual([{ id: "wEn", cosmetic: true }]);
     expect(signOf(at({ l: "Kap Şehri", t: "Cape Town", k: ["w", "en"] }), "tr")).toBe("✓");
   });
 });

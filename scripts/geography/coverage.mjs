@@ -8,7 +8,7 @@
 
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
-import { checkCell, topicContext } from "../lib/coverage-check.mjs";
+import { checkCell, labelIn, topicContext } from "../lib/coverage-check.mjs";
 import { mulOf } from "../lib/wikidata.mjs";
 
 // Column-1 display name: an English short form (P1813) where the dump carries one, else
@@ -19,8 +19,6 @@ const displayName = (entry) =>
 
 // Cells whose hover shows the `mul` label: those whose state or marks read it ("M", "?", "~"
 // against `mul`, the `mul` corner).
-const showsMul = (cell) => cell.s === "M" || cell.s === "?" || (cell.s === "~" && !!cell.k) || !!cell.k?.some((m) => m === "mull" || m === "muln");
-
 /**
  * The coverage structure for one topic: per item and content language the cell the case
  * system of #40 step 4b gives it (scripts/lib/coverage-check.mjs). `dump` is a
@@ -40,16 +38,21 @@ export function coverageData(topic, dump, nameLangs, numericKey) {
     // The exceptions only, never the (mostly) plain labels.
     const miss = [];
     const c = {};
+    // A plain label's hover shows it too: kept where it isn't the row's name.
+    const p = {};
     for (const l of nameLangs) {
       const cell = checkCell(qid, entry, l, ctx);
       if (cell === "miss") miss.push(l);
       else if (cell) c[l] = cell;
+      else if (labelIn(entry, l) !== item.name) p[l] = labelIn(entry, l);
     }
     if (miss.length) item.miss = miss;
     if (Object.keys(c).length) item.c = c;
+    if (Object.keys(p).length) item.p = p;
     // A non-Latin `mul` frames the row (a data error), so the page needs it there too.
     const mul = mulOf(entry);
-    if (mul && (!/\p{Script=Latin}/u.test(mul) || Object.values(c).some(showsMul))) item.mul = mul;
+    // Every hover that concerns `mul` shows it, a "✗" one too (a `mul` that can't stand in).
+    if (mul) item.mul = mul;
     return item;
   });
   return { meta: { topic, numeric: numericKey ?? null, langs: nameLangs }, items };

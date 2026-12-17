@@ -405,13 +405,17 @@ export interface CoveragePageStrings {
   cosmetic: string;
   cosmeticHint: string;
   /** A cell's hover: the fields its case involves, each on a line. */
+  /** A cell's hover: per field its name ("Label: …") or its absence ("no label"), and the
+   *  hover's own notes beside the legend's case texts. */
   cellHover: {
-    title: (title: string) => string;
-    mul: (mul: string) => string;
-    aliases: (aliases: string) => string;
-    label: (label: string) => string;
+    fields: Record<"label" | "mul" | "aliases" | "wiki", string>;
+    none: Record<"label" | "mul" | "aliases" | "wiki", string>;
+    notes: Record<"M" | "tilde" | "tildeNoMul" | "redirect" | "q" | "foreign" | "A" | "mulUnfit", string>;
     /** The other item of a crossed label, by its name. */
     crossed: (name: string) => string;
+    /** The other item an alias names, by its name: by its label, by its Wikipedia title. */
+    aliasOther: (name: string) => string;
+    aliasOtherTitle: (name: string) => string;
   };
   /** The hover on the name of a row framed for its non-Latin `mul` label. */
   foreignMulRow: (mul: string) => string;

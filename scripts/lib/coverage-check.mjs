@@ -3,7 +3,7 @@
 // this returns into data/coverage/; src/coverage/states.ts reads it back. Pure, so the
 // tests run without a dump.
 
-import { LANG_SRC, LATIN_LANGS, mulOf, titleConfirms, titleOf } from "./wikidata.mjs";
+import { LANG_SRC, LATIN_LANGS, cleanName, mulOf, titleConfirms, titleOf } from "./wikidata.mjs";
 
 const BR_END = /\s*[(（][^()（）]*[)）]\s*$/u;
 const BR_START = /^\s*[(（][^()（）]*[)）]\s*/u;
@@ -14,8 +14,6 @@ const CODE = /^[a-z]{2,3}$/;
 // abbreviations, language tags.
 const SYMBOL = /^(?:[A-Za-z]{1,3}\.?|[a-z]{2,3}(?:-[a-z0-9]+)+)$/i;
 const PINYIN_TONE = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;
-// No-break, zero-width and other invisible spaces, the soft hyphen, direction marks.
-const INVIS = /[\u00A0\u00AD\u034F\u061C\u115F\u1160\u17B4\u17B5\u180E\u2000-\u200F\u2028-\u202F\u205F-\u206F\u3164\uFEFF]|\s{2}/u;
 // Scripts written without spaces between words: a match inside them needs no word boundary.
 const NOSPACE = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Thai}]/u;
 
@@ -38,6 +36,9 @@ const low = (s) => s.toLocaleLowerCase();
 const fold1 = (s) => { const [f = "", ...r] = s; return f.toLocaleLowerCase() + r.join(""); };
 const plain = (s) => low(s).normalize("NFD").replace(/\p{M}/gu, "");
 const bare = (s) => plain(s).replace(/[^\p{L}\p{N}]/gu, "");
+// A sign standing in for a click letter it looks like (hu *!Kung* for *ǃKung*): a look-alike.
+const CLICK_SIGNS = { "ǀ": "|", "ǁ": "‖", "ǃ": "!" };
+const clickSigns = (s) => s.replace(/[ǀǁǃ]/gu, (c) => CLICK_SIGNS[c]);
 const squash = (s) => s.replace(/\s+/g, " ").trim();
 
 /** The title's cuts the label may equal: as it is, without its bracket, before its comma. */
@@ -147,18 +148,21 @@ function aliasOffScript(alias, tag, item) {
 }
 
 /** The first letter's case: "U", "l", or null where it has none. */
-const caseOf = (s) => { const c = [...s].find((x) => /\p{L}/u.test(x)); return !c ? null : c !== low(c) ? "U" : c !== c.toLocaleUpperCase() ? "l" : null; };
+// Only a name that starts with a letter has a case to judge: the capital of *!Kung* is no choice.
+const caseOf = (s) => { const c = [...s][0]; return !c || !/\p{L}/u.test(c) ? null : c !== low(c) ? "U" : c !== c.toLocaleUpperCase() ? "l" : null; };
 
 // --- the topic ----------------------------------------------------------------------------
 const termsIn = (item, tag) => LANG_SRC[tag].flatMap((src) => item?.names?.[src] ?? []);
-const labelIn = (item, tag) => termsIn(item, tag).find((t) => t.pref)?.name;
+export const labelIn = (item, tag) => termsIn(item, tag).find((t) => t.pref)?.name;
 const aliasesIn = (item, tag) => termsIn(item, tag).filter((t) => t.alias).map((t) => t.name);
 
 /** What a cell's check needs to know about the rest of the topic: per language the labels
- *  (duplicates, "⇄"), the case most labels start with, and the Chinese characters each
- *  Chinese column uses (the other Chinese script). */
+ *  (duplicates, "⇄", an alias naming another item) and the titles without their bracket, the
+ *  case most labels start with, and the Chinese characters each Chinese column uses (the
+ *  other Chinese script). */
 export function topicContext(dump, langs) {
   const byLabel = {};
+  const byTitle = {};
   const caseMajority = {};
   for (const tag of langs) {
     let U = 0, l = 0;
@@ -172,13 +176,20 @@ export function topicContext(dump, langs) {
       index.set(k, [...(index.get(k) ?? []), qid]);
     }
     caseMajority[tag] = U + l >= 8 && Math.max(U, l) / (U + l) >= 0.75 ? (U > l ? "U" : "l") : null;
+    const titles = (byTitle[tag] = new Map());
+    for (const [qid, item] of Object.entries(dump)) {
+      const title = titleOf(item, tag);
+      if (!title) continue;
+      const k = low(title.replace(BR_END, ""));
+      titles.set(k, [...(titles.get(k) ?? []), qid]);
+    }
   }
   const corpus = (tags) => {
     const m = new Map();
     for (const item of Object.values(dump)) for (const t of tags) for (const x of item.names?.[t] ?? []) if (x.pref) for (const c of x.name) m.set(c, (m.get(c) ?? 0) + 1);
     return m;
   };
-  return { dump, byLabel, caseMajority, hans: corpus(["zh-hans", "zh-cn"]), hant: corpus(["zh-hant", "zh-tw", "zh-hk"]) };
+  return { dump, byLabel, byTitle, caseMajority, hans: corpus(["zh-hans", "zh-cn"]), hant: corpus(["zh-hant", "zh-tw", "zh-hk"]) };
 }
 
 /** A character this column's script would not use: frequent in the other Chinese column, rare in its own. */
@@ -213,6 +224,7 @@ function compareTitle(item, tag, label, title, ctx) {
     cuts.push(...forms);
   }
   if (cuts.some((t) => fold1(t) === fold1(label))) return [];
+  if (cuts.some((t) => t !== clickSigns(t) && fold1(clickSigns(t)) === fold1(label))) return ["look"];
   if (cuts.some((t) => low(t) === low(label))) return ["sc"];
   if (cuts.some((t) => plain(t) === plain(label))) return ["sd"];
   if (cuts.some((t) => bare(t) === bare(label))) return ["sp"];
@@ -250,6 +262,31 @@ function wMarks(qid, item, tag, label, title, ctx) {
   return { marks, crossed: otherTitle && low(otherTitle.replace(BR_END, "")) !== low(T) ? other : null };
 }
 
+/** The alias marks any cell takes: invisible characters or stray space, a disambiguator in
+ *  brackets, another item's label (`alx`, the item in `cell.oa`) or else its title (`alt`,
+ *  in `cell.ot`); the aliases concerned go to `named`. */
+function aliasMarks(qid, item, tag, ctx, cell, named) {
+  const k = [];
+  const aliases = aliasesIn(item, tag);
+  const bad = aliases.filter((a) => cleanName(a) !== a);
+  if (bad.length) { k.push("inva"); named.push(...bad); }
+  const br = aliases.filter((a) => BR_ANY.test(a));
+  if (br.length) { k.push("alb"); named.push(...br); }
+  const own = low(labelIn(item, tag) ?? "");
+  for (const a of aliases) {
+    if (low(a) === own) continue;
+    const byLabel = (ctx.byLabel[tag].get(low(a)) ?? []).find((q) => q !== qid);
+    const byTitle = !byLabel && (ctx.byTitle[tag].get(low(a.replace(BR_END, ""))) ?? []).find((q) => q !== qid);
+    if (byLabel && !k.includes("alx")) { k.push("alx"); cell.oa = byLabel; }
+    if (byTitle && !k.includes("alt")) { k.push("alt"); cell.ot = byTitle; }
+    if (byLabel || byTitle) named.push(a);
+  }
+  return k;
+}
+
+/** The title's own mark: invisible characters or stray space. */
+const titleMarks = (title) => (title && cleanName(title) !== title ? ["invt"] : []);
+
 /** One cell: null for a plain label, "miss" for "✗", else `{ s?, k?, t?, l?, a?, o? }`
  *  (step 4b's data format). A label's cell carries the label; `a` holds every alias on "A",
  *  those in another script with the alias mark. */
@@ -275,7 +312,7 @@ export function checkCell(qid, item, tag, ctx) {
     } else if (BR_ANY.test(label)) k.push("brm");
     const sf = scriptFinding(core, tag);
     if (sf) k.push(sf === "foreign" ? "scr" : "look");
-    if (INVIS.test(label)) k.push("inv");
+    if (cleanName(label) !== label) k.push("inv");
     const c = caseOf(label), maj = ctx.caseMajority[tag];
     if (!sf && maj === "l" && c === "U") {
       const first = label.split(/[\s-]/)[0];
@@ -298,30 +335,46 @@ export function checkCell(qid, item, tag, ctx) {
       }
       const otherName = ["w", "less", "al", "ab", "ss"].some((m) => titleMarks.includes(m));
       if (otherName && tag !== "en" && label === labelIn(item, "en")) k.push("e");
-      if (titleMarks.length) cell.t = title;
+      // A page reached through a redirect, the label there regardless: worth a look, rarely wrong.
+      if (item.redirects?.includes(tag)) k.push("rd");
+      // The title shows in the hover wherever it is the evidence, a look-alike it reveals too.
+      if (t.length || k.includes("rd")) cell.t = title;
     }
+    // The alias the title matches, with or without its bracket, is named in the hover.
+    const cuts = title ? cutsOf(title) : [];
+    const matched = k.includes("al") ? aliasesIn(item, tag).filter((a) => cuts.some((c) => low(c) === low(a))) : [];
     const off = aliasesIn(item, tag).filter((a) => aliasOffScript(a, tag, item));
-    if (off.length) { k.push("als"); cell.a = off; }
+    if (off.length) k.push("als");
+    const named = [...matched, ...off];
+    const repeats = aliasesIn(item, tag).filter((a) => a !== label && low(a) === low(label));
+    if (repeats.length) { k.push("alc"); named.push(...repeats); }
+    k.push(...aliasMarks(qid, item, tag, ctx, cell, named));
+    k.push(...titleMarks(title));
+    if (k.includes("invt")) cell.t = title;
+    if (named.length) cell.a = [...new Set(named)];
     if (!k.length) return null;
     // Every mark concerns the label one way or another, so the hover shows it (Trummler, 2026-12-16).
     return { ...cell, l: label, k };
   }
   const aliases = aliasesIn(item, tag);
   if (aliases.length) {
-    const k = [...(aliases.every((a) => CODE.test(a)) ? ["codes"] : []), ...(aliases.some((a) => aliasOffScript(a, tag, item)) ? ["als"] : [])];
-    return { s: "A", a: aliases, ...(k.length ? { k } : {}) };
+    const named = [];
+    const k = [...(aliases.every((a) => CODE.test(a)) ? ["codes"] : []), ...(aliases.some((a) => aliasOffScript(a, tag, item)) ? ["als"] : []), ...aliasMarks(qid, item, tag, ctx, cell, named)];
+    return { s: "A", a: aliases, ...cell, ...(k.length ? { k } : {}) };
   }
   const unconfirmed = fits && !mulConfirmed(item, mul) ? ["muln"] : [];
   if (title) {
     const cuts = cutsOf(title);
+    const tk = titleMarks(title);
+    const withMarks = (s, k) => ({ s, t: title, ...(k.length ? { k } : {}) });
     // The builds' fallback takes `mul` exactly where this holds, so "M" uses its test.
-    if (fits && titleConfirms(title, mul)) return { s: "M" };
+    if (fits && titleConfirms(title, mul)) return withMarks("M", tk);
     if (fits) {
       const spell = [["sc", low], ["sd", plain], ["sp", bare]].find(([, f]) => cuts.some((x) => f(x) === f(mul)))?.[0];
-      if (spell) return { s: "~", k: [spell], t: title };
+      if (spell) return withMarks("~", [spell, ...tk]);
     }
-    if (item.redirects?.includes(tag)) return { s: "↪", t: title };
-    return { s: "~", t: title, ...(unconfirmed.length ? { k: unconfirmed } : {}) };
+    if (item.redirects?.includes(tag)) return withMarks("↪", tk);
+    return withMarks("~", [...unconfirmed, ...tk]);
   }
   if (fits) return { s: "?", ...(unconfirmed.length ? { k: unconfirmed } : {}) };
   if (mul && !/\p{Script=Latin}/u.test(mul) && !scriptsOf(mul).some((x) => columnScripts(tag).includes(x))) return { s: "¿" };

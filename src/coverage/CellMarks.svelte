@@ -2,7 +2,7 @@
   // Paints a coverage cell's marks (marks.ts) over its fill: bands, corners, tiles, the
   // alias notch and the duplicate's dashed frame, stretched to the cell. The fill itself and
   // the sign stay on the host element, so a cell with no marks needs none of this.
-  import { BAND, type Corner, type Drawing, type Fill, LEG, type Tile } from "./marks";
+  import { BAND, type Corner, type Drawing, type Fill, LEG, SQUARE, type Tile } from "./marks";
 
   let { d }: { d: Drawing } = $props();
 
@@ -29,6 +29,7 @@
 <svg class="marks" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
   {#if d.top}<rect x={d.top.from * 100} width={(d.top.to - d.top.from) * 100} height={b} style={fill(d.top.fill)} />{/if}
   {#if d.bottom}{@const h = d.bottom.half ? b / 2 : b}<rect y={100 - h} width="100" height={h} style={fill(d.bottom.fill)} />{/if}
+  {#if d.square}<rect class="edged" x={100 - SQUARE * 100} width={SQUARE * 100} height={SQUARE * 100} style={fill("alias")} />{/if}
   {#each d.corners as c, i (i)}<polygon points={corner(c)} style={fill(c.fill)} />{/each}
   {#each d.tiles as t (t)}
     {#if t === "more"}<rect x="66.67" y="66.67" width="33.33" height="33.33" style={fill("title")} />{:else}<polygon points={TILE[t]} style={fill("title")} />{/if}
@@ -56,7 +57,7 @@
     stroke-width: 0.6px;
     vector-effect: non-scaling-stroke;
   }
-  .marks > rect:not(.dashed) {
+  .marks > rect:not(.dashed, .edged) {
     stroke: none;
   }
   .dashed {

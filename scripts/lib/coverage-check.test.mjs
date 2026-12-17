@@ -44,6 +44,13 @@ describe("checkCell, a label", () => {
     expect(cell(a, "pl", { Q2: b })).toMatchObject({ o: "Q2" });
     expect(cell(a, "pl", { Q2: b }).k).toContain("x");
   });
+  it("names the alias the title matches, its bracket cut or not", () => {
+    const item = { names: { de: [{ name: "Republik Tschad", pref: true }, { name: "Tschad", alias: true }] }, titles: { de: "Tschad (Staat)" } };
+    expect(cell(item, "de")).toMatchObject({ k: ["less", "al"], a: ["Tschad"] });
+  });
+  it("marks a label whose page is reached through a redirect", () => {
+    expect(cell({ names: { de: lab("Ozeanien") }, titles: { de: "Ozeanien" }, redirects: ["de"] }, "de")).toEqual({ l: "Ozeanien", k: ["rd"], t: "Ozeanien" });
+  });
   it("leaves a homonym the other item's own page carries too", () => {
     const a = { names: { tr: lab("İskoç Gaelcesi") }, titles: { tr: "İskoçça (Kelt dili)" } };
     const b = { names: { tr: lab("İskoçça") }, titles: { tr: "İskoçça (Cermen dili)" } };
@@ -55,7 +62,7 @@ describe("checkCell, no label", () => {
   const mul = (name) => [{ name, pref: true }];
   it("reads A, M, ↪, ~, ?, ¿ and ✗ in that order", () => {
     expect(cell({ names: { de: [{ name: "Tschad", alias: true }] } }, "de")).toEqual({ s: "A", a: ["Tschad"] });
-    expect(cell({ names: { mul: mul("toki pona") }, titles: { pl: "Toki pona" } }, "pl")).toEqual({ s: "M" });
+    expect(cell({ names: { mul: mul("toki pona") }, titles: { pl: "Toki pona" } }, "pl")).toEqual({ s: "M", t: "Toki pona" });
     expect(cell({ names: { mul: mul("Tehrān") }, titles: { pl: "Tehran" } }, "pl")).toMatchObject({ s: "~", k: ["sd"] });
     expect(cell({ names: {}, titles: { de: "Ozeanien" }, redirects: ["de"] }, "de")).toEqual({ s: "↪", t: "Ozeanien" });
     expect(cell({ names: {}, titles: { de: "Ozeanien" } }, "de")).toEqual({ s: "~", t: "Ozeanien" });
@@ -79,6 +86,26 @@ describe("checkCell, the alias mark", () => {
   });
   it("adds to an \"A\" cell", () => {
     expect(cell({ names: { fr: al("Кишинёв") } }, "fr")).toEqual({ s: "A", a: ["Кишинёв"], k: ["als"] });
+  });
+});
+
+describe("checkCell, aliases and stray space", () => {
+  it("marks an alias repeating the label in another case, one with a bracket, and one naming another item", () => {
+    const a = { names: { de: [{ name: "Klingonisch", pref: true }, { name: "klingonisch", alias: true }, { name: "Klingon (Sprache)", alias: true }, { name: "Tlhingan", alias: true }] } };
+    const b = { names: { de: lab("Tlhingan") } };
+    expect(cell(a, "de", { Q2: b })).toMatchObject({ k: ["alc", "alb", "alx"], oa: "Q2", a: ["klingonisch", "Klingon (Sprache)", "Tlhingan"] });
+  });
+  it("tells an alias that is another item's title apart from one that is its label", () => {
+    const a = { names: { de: [{ name: "Okzitanisch", pref: true }, { name: "Provenzalisch", alias: true }] } };
+    const b = { names: { de: lab("Provenzalische Sprache") }, titles: { de: "Provenzalisch" } };
+    expect(cell(a, "de", { Q2: b })).toMatchObject({ k: ["alt"], ot: "Q2", a: ["Provenzalisch"] });
+  });
+  it("takes a sign in place of the click letter it looks like for a look-alike, and judges no case after it", () => {
+    expect(cell({ names: { hu: lab("!Kung nyelv") }, titles: { hu: "ǃKung nyelv" } }, "hu")?.k).toEqual(["look"]);
+  });
+  it("finds invisible characters or stray space in an alias and in the title", () => {
+    expect(cell({ names: { en: [{ name: "Gwak", pref: true }, { name: "Bangim  Bununu", alias: true }] } }, "en")).toMatchObject({ k: ["inva"], a: ["Bangim  Bununu"] });
+    expect(cell({ names: {}, titles: { de: "Ozeanien\u200E" } }, "de")).toEqual({ s: "~", t: "Ozeanien\u200E", k: ["invt"] });
   });
 });
 

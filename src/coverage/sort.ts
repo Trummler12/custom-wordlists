@@ -57,14 +57,17 @@ function criteria(state: SortState): Criterion[] {
 const cmp = (a: number | string, b: number | string): number =>
   typeof a === "string" || typeof b === "string" ? String(a).localeCompare(String(b)) : a - b;
 
-/** A stable, total ordering of the items for the given sort state. */
+/** A stable, total ordering of the items for the given sort state. Each criterion is read
+ *  once per item, not once per comparison: a row's weight walks all its cells. */
 export function sortItems<T extends SortableItem>(items: readonly T[], state: SortState): T[] {
   const crit = criteria(state);
-  return [...items].sort((a, b) => {
-    for (const { of, dir } of crit) {
-      const d = cmp(of(a), of(b)) * (dir === "desc" ? -1 : 1);
+  const keyed = items.map((item) => ({ item, keys: crit.map(({ of }) => of(item)) }));
+  keyed.sort((a, b) => {
+    for (let i = 0; i < crit.length; i++) {
+      const d = cmp(a.keys[i], b.keys[i]) * (crit[i].dir === "desc" ? -1 : 1);
       if (d) return d;
     }
     return 0;
   });
+  return keyed.map((k) => k.item);
 }

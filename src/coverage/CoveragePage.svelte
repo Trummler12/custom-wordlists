@@ -67,7 +67,7 @@
   // Topic names come from the topic data, not a duplicated locale table (the "locale-like
   // data" rule): the manifest carries each topic's localized title, and the pages hang in
   // its category tree (tree.ts), named by their long titles.
-  let manifest = $state<Manifest | null>(null);
+  let manifest = $state.raw<Manifest | null>(null);
   loadManifest().then((m) => (manifest = m)).catch(() => {});
   const tree = $derived(manifest ? coverageTree(manifest.topics, COVERAGE_TOPICS) : null);
   const trail = $derived(tree && route.topic ? pathTo(tree, route.topic) : []);
@@ -120,7 +120,11 @@
     }
   };
   // A shortened zh tag shows its real code first, then the name on a second line.
-  const langTitle = (lang: string): string => (SHORT_LANG[lang] ? `${lang}\n${langName(lang)}` : langName(lang));
+  const langTitle = (lang: string): string => {
+    if (!SHORT_LANG[lang]) return langName(lang);
+    const name = langName(lang);
+    return name.includes("(") ? `${lang}: ${name}` : `${lang} (${name})`;
+  };
 
   // The interface language is applied but not shown: the shareable URL stays
   // <base>coverage/<topic>/<lang>. Drop any /<uiLang> segment or ?/ leftover once.
@@ -129,7 +133,9 @@
     if (location.pathname !== canonical || location.search) history.replaceState(null, "", canonical);
   }
 
-  let data = $state<Coverage | null>(null);
+  // Raw, not deep: the dataset is only ever replaced, and a deep proxy over its thousands of
+  // items made every read of a sort go through one (seconds on languages).
+  let data = $state.raw<Coverage | null>(null);
   let error = $state<string | null>(null);
 
   // The URL's language starts "pre-clicked" (its gaps on top); with none, the most-gaps
@@ -222,15 +228,31 @@
     return foreignMul(item) ? `${name}\n${plain(ui.foreignMulRow(item.mul ?? ""))}` : name;
   };
 
-  // A cell's hover: the language, what its state means, every field its case involves, and
-  // a line per mark; on a row framed for its non-Latin `mul`, why.
+  // A cell's hover: the language, then the fields its case involves (states.ts), each as
+  // "Label: …" or "- no label" with what is wrong with it below; on a row framed for its
+  // non-Latin `mul`, why.
   const nameOf = $derived(new Map((data?.items ?? []).map((it) => [it.qid, it.name ?? it.qid])));
   function cellHover(item: CoverageItem, lang: string): string {
-    const h = hoverOf(item, lang);
-    const lines = [langTitle(lang), plain(ui.legend.cases[h.state])];
-    for (const f of h.fields) lines.push(f.kind === "crossed" ? ui.cellHover.crossed(nameOf.get(f.value) ?? f.value) : ui.cellHover[f.kind](f.value));
-    for (const m of h.marks) lines.push(`• ${plain(ui.legend.cases[m.id])}${m.cosmetic ? ` ${plain(ui.legend.cosmetic)}` : ""}`);
-    if (foreignMul(item)) lines.push(plain(ui.foreignMulRow(item.mul ?? "")));
+    const h = ui.cellHover;
+    const lines = [langTitle(lang)];
+    const named = (qid: string) => nameOf.get(qid) ?? qid;
+    for (const f of hoverOf(item, lang)) {
+      lines.push(f.value === undefined ? `- ${h.none[f.kind]}` : `${h.fields[f.kind]}: ${f.value}`);
+      for (const n of f.notes) {
+        const text =
+          n.id === "crossed"
+            ? h.crossed(named(n.other!))
+            : n.id === "aliasOther"
+              ? h.aliasOther(named(n.other!))
+              : n.id === "aliasOtherTitle"
+                ? h.aliasOtherTitle(named(n.other!))
+                : n.own
+                  ? h.notes[n.id as keyof typeof h.notes]
+                  : plain(ui.legend.cases[n.id]);
+        lines.push(`- ${text}${n.cosmetic ? ` ${plain(ui.legend.cosmetic)}` : ""}`);
+      }
+    }
+    if (foreignMul(item) && item.c?.[lang]?.s !== "¿") lines.push(plain(ui.foreignMulRow(item.mul ?? "")));
     return lines.join("\n");
   }
 
@@ -940,6 +962,9 @@
   }
   .legend-panel {
     position: absolute; /* top, left and the caps written by `placement` */
+    /* A fixed width, so the head stays put whether Table or Details is on. */
+    width: 36rem;
+    box-sizing: border-box;
     z-index: 10; /* over the sticky table header */
     overscroll-behavior: contain;
     padding: 0 0.8rem 0.6rem;
@@ -1014,16 +1039,21 @@
     z-index: 1;
     background: Canvas;
     font-weight: 600;
+    /* Covers the sub-pixel gap to the panel's head, where a row slid under it peeked through. */
+    box-shadow: 0 -0.2rem 0 Canvas;
   }
   .legend-table tbody.special {
     border-top: 3px solid rgba(128, 128, 128, 0.6);
   }
-  /* Cases left in the first column, their subcases right (Trummler, 2026-12-04). */
+  /* Cases sit left in the first column, their subcases right, by padding alone so the
+     column stays as narrow as before (Trummler, 2026-12-04). */
   .legend-table td.chip-cell {
-    text-align: left;
+    padding-left: 0.1rem;
+    padding-right: 0.9rem;
   }
   .legend-table tr.sub td.chip-cell {
-    text-align: right;
+    padding-left: 0.9rem;
+    padding-right: 0.1rem;
   }
   .legend-table td.special-col {
     text-align: left;

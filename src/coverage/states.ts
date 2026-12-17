@@ -2,7 +2,7 @@
 // (scripts/lib/coverage-check.mjs decides them, #40 step 4b; this side only reads). Pure, so
 // the page and the sort share it and the tests run in node.
 
-import { MARK_CASE, STATE_CASE } from "./legend";
+import { MARK_CASE } from "./legend";
 import { enTitleOnly, isCosmetic } from "./marks";
 
 /** A cell that isn't a plain label. `s` is the state where there is no label; `k` the marks
@@ -15,6 +15,9 @@ export interface Cell {
   l?: string;
   a?: string[];
   o?: string;
+  /** The other item an alias names: by its label (`oa`), by its title (`ot`). */
+  oa?: string;
+  ot?: string;
 }
 
 /** An item as data/coverage/<topic>.json carries it; a language in neither `miss` nor `c`
@@ -29,6 +32,8 @@ export interface CoverageItem {
   c?: Record<string, Cell>;
   /** The `mul` label, where a hover or the row mark needs it. */
   mul?: string;
+  /** A plain label's text where it isn't `name`, for the hover. */
+  p?: Record<string, string>;
 }
 
 export type CellState = "label" | "bracket" | "mul" | "title" | "alias" | "suggest" | "foreign" | "none";
@@ -120,33 +125,72 @@ export function severity(item: CoverageItem): number {
  *  so its whole row is marked. */
 export const foreignMul = (item: CoverageItem): boolean => !!item.mul && !/\p{Script=Latin}/u.test(item.mul);
 
-/** What a cell's hover shows: the case its state is explained by, every field its case
- *  and marks involve, and the case each mark is explained by (src/coverage/legend.ts).
- *  `crossed` is the other item's id; the page names it. */
-export interface Hover {
-  state: string;
-  fields: { kind: "label" | "title" | "mul" | "aliases" | "crossed"; value: string }[];
-  marks: { id: string; cosmetic: boolean }[];
+/** A hover's fields, in its order. */
+export type HoverKind = "label" | "mul" | "aliases" | "wiki";
+/** What a hover says under a field: a legend case's text (`id`), or one of the hover's own
+ *  notes (`own`, ui.cellHover.notes); `other` the qid a note names. */
+export interface HoverNote {
+  id: string;
+  own?: boolean;
+  cosmetic?: boolean;
+  other?: string;
+}
+/** A field with its value ("- no …" without one) and what is wrong with it. */
+export interface HoverField {
+  kind: HoverKind;
+  value?: string;
+  notes: HoverNote[];
 }
 
-export function hoverOf(item: CoverageItem, lang: string): Hover {
-  if (item.miss?.includes(lang)) return { state: "x", fields: [], marks: [] };
-  const cell = cellOf(item, lang);
-  const fields: Hover["fields"] = [];
-  if (cell?.l) fields.push({ kind: "label", value: cell.l });
-  if (cell?.t) fields.push({ kind: "title", value: cell.t });
-  const readsMul = cell?.s === "M" || cell?.s === "?" || cell?.s === "¿" || (cell?.s === "~" && !!cell.k) || !!cell?.k?.some((m) => m === "mull" || m === "muln");
-  if (readsMul && item.mul) fields.push({ kind: "mul", value: item.mul });
-  if (cell?.a) fields.push({ kind: "aliases", value: cell.a.join(", ") });
-  if (cell?.o) fields.push({ kind: "crossed", value: cell.o });
+/** The field each mark speaks about. */
+const FIELD_OF: Record<string, HoverKind> = {
+  inv: "label", case: "label", dup: "label", scr: "label", look: "label", br: "label", brs: "label", brm: "label", bra: "label",
+  two: "label", e: "label",
+  mull: "mul", muln: "mul",
+  als: "aliases", alc: "aliases", alb: "aliases", alx: "aliases", alt: "aliases", inva: "aliases", codes: "aliases",
+  sc: "wiki", sd: "wiki", sp: "wiki", ss: "wiki", more: "wiki", less: "wiki", al: "wiki", ab: "wiki", rd: "wiki", w: "wiki",
+  ws: "wiki", l1: "wiki", l2: "wiki", x: "wiki", en: "wiki", invt: "wiki",
+};
+
+/** States whose meaning rests on `mul` and the Wikipedia page, so the hover shows both. */
+const READS_MUL_AND_WIKI = new Set(["M", "~", "↪", "?", "¿", "x"]);
+
+/** A cell's hover after the language: the label, then `mul`, the aliases and the Wikipedia
+ *  page where the case involves them, each with what is wrong with it (Trummler,
+ *  2026-12-17). A plain label shows the label alone. */
+export function hoverOf(item: CoverageItem, lang: string): HoverField[] {
+  const missing = !!item.miss?.includes(lang);
+  const cell = missing ? undefined : cellOf(item, lang);
+  const s = missing ? "x" : cell?.s;
+  const notes: Record<HoverKind, HoverNote[]> = { label: [], mul: [], aliases: [], wiki: [] };
+  const note = (kind: HoverKind, n: HoverNote) => {
+    if (!notes[kind].some((x) => x.id === n.id)) notes[kind].push(n);
+  };
+
   const enOnly = enTitleOnly(cell);
-  const ids = new Map<string, boolean>();
   for (const m of cell?.k ?? []) {
     if (enOnly && m === "w") continue;
+    if (m === "x" && cell?.o) { note("wiki", { id: "crossed", own: true, other: cell.o }); continue; }
+    if (m === "alx" && cell?.oa) { note("aliases", { id: "aliasOther", own: true, cosmetic: true, other: cell.oa }); continue; }
+    if (m === "alt" && cell?.ot) { note("aliases", { id: "aliasOtherTitle", own: true, cosmetic: true, other: cell.ot }); continue; }
     let id = MARK_CASE[m];
-    if (m === "muln" && cell?.s) id = cell.s === "?" ? "qNowhere" : "tildeNowhere";
-    if (["sc", "sd", "sp"].includes(m) && cell?.s === "~") id = "Mspell";
-    if (id && !ids.has(id)) ids.set(id, isCosmetic(m, cell) || (enOnly && m === "en"));
+    if (m === "muln" && s) id = s === "?" ? "qNowhere" : "tildeNowhere";
+    if (["sc", "sd", "sp"].includes(m) && s === "~") id = "Mspell";
+    if (id && FIELD_OF[m]) note(FIELD_OF[m], { id, cosmetic: isCosmetic(m, cell) || (enOnly && m === "en") });
   }
-  return { state: cell?.s ? STATE_CASE[cell.s] : "check", fields, marks: [...ids].map(([id, cosmetic]) => ({ id, cosmetic })) };
+  if (s === "M") note("wiki", { id: "M", own: true });
+  if (s === "~" && !notes.wiki.some((n) => n.id === "Mspell")) note("wiki", { id: item.mul ? "tilde" : "tildeNoMul", own: true });
+  if (s === "↪") note("wiki", { id: "redirect", own: true });
+  if (s === "?") note("mul", { id: "q", own: true });
+  if (s === "¿") note("mul", { id: "foreign", own: true });
+  if (s === "A") note("aliases", { id: "A", own: true });
+  if (s === "x" && item.mul) note("mul", { id: "mulUnfit", own: true });
+
+  const both = !!s && READS_MUL_AND_WIKI.has(s);
+  const label = s ? undefined : cell ? cell.l : (item.p?.[lang] ?? item.name);
+  const fields: HoverField[] = [{ kind: "label", value: label, notes: notes.label }];
+  if (both || notes.mul.length) fields.push({ kind: "mul", value: item.mul, notes: notes.mul });
+  if (s === "A" || cell?.a || notes.aliases.length) fields.push({ kind: "aliases", value: cell?.a?.join(", "), notes: notes.aliases });
+  if (both || cell?.t || notes.wiki.length) fields.push({ kind: "wiki", value: cell?.t, notes: notes.wiki });
+  return fields;
 }

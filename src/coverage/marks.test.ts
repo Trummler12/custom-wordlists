@@ -31,6 +31,39 @@ describe("drawingOf", () => {
     expect(drawingOf({ s: "?", k: ["muln"] }, false, false).corners).toEqual([{ at: "tr", size: "large", fill: "out" }]);
     expect(drawingOf({ s: "~", k: ["muln"] }, false, false).corners).toEqual([{ at: "tr", size: "small", fill: "suggest" }]);
   });
+  it("gives \"~\" whose page spells mul otherwise a yellow-green corner, not a yellow tile", () => {
+    const d = drawingOf({ s: "~", k: ["sd"] }, false, false);
+    expect(d.tiles).toEqual([]);
+    expect(d.corners).toEqual([{ at: "tr", size: "small", fill: "mul" }]);
+    expect(drawingOf({ k: ["sd"] }, false, false).tiles).toEqual(["spDia"]);
+  });
+  it("draws a label's redirect as a cosmetic blue corner, nested inside the forms' one", () => {
+    expect(hasMarks({ k: ["rd"] }, false)).toBe(false);
+    expect(drawingOf({ k: ["rd"] }, false, true).corners).toEqual([{ at: "br", size: "small", fill: "redirect" }]);
+    expect(drawingOf({ k: ["less", "rd"] }, false, true).corners.at(-1)).toEqual({ at: "br", size: "tiny", fill: "redirect" });
+  });
+  it("edges the stray-space hole magenta for an alias and yellow for the title, inside the hole's corner", () => {
+    expect(drawingOf({ k: ["inv"] }, false, true).corners).toEqual([{ at: "tl", size: "small", fill: "hole" }]);
+    expect(drawingOf({ k: ["inva", "invt"] }, false, true).corners).toEqual([
+      { at: "tl", size: "small", fill: "alias" },
+      { at: "tl", size: "rim", fill: "title" },
+      { at: "tl", size: "inner", fill: "hole" },
+    ]);
+  });
+  it("draws the alias cases: a magenta corner top left, a square top right, a corner between the forms' two", () => {
+    expect(drawingOf({ k: ["alc"] }, false, true).corners).toEqual([{ at: "tl", size: "sub", fill: "alias" }]);
+    expect(drawingOf({ k: ["alb"] }, false, true).square).toBe(true);
+    expect(drawingOf({ k: ["al", "alx", "rd"] }, false, true).corners).toEqual([
+      { at: "br", size: "large", fill: "title" },
+      { at: "br", size: "small", fill: "alias" },
+      { at: "br", size: "sub", fill: "alias" },
+      { at: "br", size: "tiny", fill: "redirect" },
+    ]);
+    expect(drawingOf({ k: ["alt"] }, false, true).corners).toEqual([
+      { at: "br", size: "small", fill: "alias" },
+      { at: "br", size: "sub", fill: "title" },
+    ]);
+  });
   it("puts the title's other forms bottom right, with the alias or abbreviation sub-corner", () => {
     expect(drawingOf({ k: ["less", "al"] }, false, false).corners).toEqual([
       { at: "br", size: "large", fill: "title" },

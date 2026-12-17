@@ -12,7 +12,7 @@ export type Cond =
   | "mLatin" | "mLatinNowhere" | "mNowhere" | "mNone" | "mForeign" | "mOther" | "mOtherNowhere"
   | "wCase" | "wDia" | "wPunct" | "wStem" | "wMore" | "wLess" | "wAlias" | "wFull" | "wEn" | "wEqual" | "wNear"
   | "wOther" | "wNone" | "wRedirect" | "wLabelOther" | "wLabelNear" | "wScript" | "wCrossed"
-  | "sAlias" | "sAliasScript" | "sCodes" | "sFramed";
+  | "wChars" | "sAlias" | "sAliasScript" | "sAliasChars" | "sAliasCase" | "sAliasBracket" | "sAliasOther" | "sAliasOtherTitle" | "sCodes" | "sFramed";
 
 export interface Case {
   id: string;
@@ -31,6 +31,8 @@ const sub = (parent: string) => ({ parent });
 export const CASES: Case[] = [
   c("check", undefined, ["lYes", "any", "any"]),
   c("invis", { l: "", k: ["inv"] }, ["lChars", "any", "any"], sub("check")),
+  c("invisAlias", { l: "", k: ["inva"] }, ["lYes", "any", "any", "sAliasChars"], sub("check")),
+  c("invisTitle", { l: "", k: ["invt"] }, ["lYes", "any", "wChars"], sub("check")),
   c("case", { l: "", k: ["case"] }, ["lCase", "any", "any"], sub("check")),
   c("spCase", { l: "", k: ["sc"] }, ["lYes", "any", "wCase"], sub("check")),
   c("spDia", { l: "", k: ["sd"] }, ["lYes", "any", "wDia"], sub("check")),
@@ -38,10 +40,14 @@ export const CASES: Case[] = [
   c("spStem", { l: "", k: ["ss"] }, ["lYes", "any", "wStem"], sub("check")),
   c("more", { l: "", k: ["more"] }, ["lYes", "any", "wMore"], sub("check")),
   c("less", { l: "", k: ["less"] }, ["lYes", "any", "wLess"], sub("check")),
-  c("alias", { l: "", k: ["al"] }, ["lYes", "any", "wAlias"], sub("check")),
   c("abbr", { l: "", k: ["ab"] }, ["lAbbr", "any", "wFull"], sub("check")),
+  c("alias", { l: "", k: ["al"] }, ["lYes", "any", "wAlias"], sub("check")),
+  c("aliasOther", { l: "", k: ["alx"] }, ["lYes", "any", "any", "sAliasOther"], sub("check")),
+  c("aliasOtherTitle", { l: "", k: ["alt"] }, ["lYes", "any", "any", "sAliasOtherTitle"], sub("check")),
+  c("redirectLabel", { l: "", k: ["rd"] }, ["lYes", "any", "wRedirect"], sub("check")),
   c("mulLocal", { l: "", k: ["mull"] }, ["lYes", "mOther", "any"], sub("check")),
   c("mulNowhere", { l: "", k: ["muln"] }, ["lYes", "mOtherNowhere", "any"], sub("check")),
+  c("aliasCase", { l: "", k: ["alc"] }, ["lYes", "any", "any", "sAliasCase"], sub("check")),
   c("dup", { l: "", k: ["dup"] }, ["lDup", "any", "any"], sub("check")),
   c("wEn", { l: "", k: ["w", "en"] }, ["lYes", "any", "wEn"], sub("check")),
   c("M", { s: "M" }, ["lNo", "mLatin", "wEqual"]),
@@ -62,6 +68,7 @@ export const CASES: Case[] = [
   c("brStart", { l: "", k: ["brs"] }, ["lBrStart", "any", "any"], { special: true, parent: "brEnd" }),
   c("brMid", { l: "", k: ["brm"] }, ["lBrMid", "any", "any"], { special: true, parent: "brEnd" }),
   c("brAlias", { l: "", k: ["br", "bra"] }, ["lBrAlias", "any", "any"], { special: true, parent: "brEnd" }),
+  c("aliasBracket", { l: "", k: ["alb"] }, ["lYes", "any", "any", "sAliasBracket"], { special: true, parent: "brEnd" }),
   c("twoNames", { l: "", k: ["two"] }, ["lTwo", "any", "any"], { special: true, parent: "brEnd" }),
   c("w", { l: "", k: ["w"] }, ["lYes", "any", "wLabelOther"], { special: true }),
   c("e", { l: "", k: ["w", "e"] }, ["lEn", "any", "wLabelOther"], { special: true, parent: "w" }),
@@ -75,7 +82,8 @@ export const MARK_CASE: Record<string, string> = {
   inv: "invis", case: "case", sc: "spCase", sd: "spDia", sp: "spPunct", ss: "spStem", more: "more", less: "less", al: "alias",
   ab: "abbr", mull: "mulLocal", muln: "mulNowhere", dup: "dup", en: "wEn", scr: "script", look: "scriptLook", als: "aliasScript",
   br: "brEnd", brs: "brStart", brm: "brMid", bra: "brAlias", two: "twoNames", w: "w", e: "e", ws: "wScript", l1: "wL1", l2: "wL1",
-  x: "wCrossed", codes: "Acodes",
+  x: "wCrossed", codes: "Acodes", rd: "redirectLabel",
+  inva: "invisAlias", invt: "invisTitle", alc: "aliasCase", alb: "aliasBracket", alx: "aliasOther", alt: "aliasOtherTitle",
 };
 
 /** The case a cell's state is explained by. */
