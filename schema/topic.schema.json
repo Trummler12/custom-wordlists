@@ -253,12 +253,21 @@
     "namePair": {
       "type": "object",
       "additionalProperties": false,
-      "anyOf": [{ "required": ["pref"] }, { "required": ["short"] }, { "required": ["long"] }],
-      "description": "An entry with a `pref` canonical name and/or a short (common) and long (full) form, plus any further `others` variants; the UI's per-group Names dropdown picks pref / short / long / both, and `all` where a list carries `others`. Each field may itself be a language map when only that part translates — the preferred form. `pref` is the default and the fallback: a mode with no form of its own falls back to it, so an entry need only spell out short/long where they differ. With no pref, at least one of short/long must be present and omitting one binds the entry to the other mode, so a `{ short }` never loads under `long` and a `{ long }` never under `short` — how a continent with no eponymous plate, or a plate with no continent, drops out of the dropdown that doesn't fit it.",
+      "anyOf": [{ "required": ["pref"] }, { "required": ["short"] }, { "required": ["long"] }, { "required": ["official"] }, { "required": ["full"] }],
+      "description": "An entry with a `pref` canonical name and/or a short (common) and long (full) form, the further forms schema/name-variants.json lists (official, full, old), plus any further `others` variants; the UI's per-group Names dropdown picks pref / short / long / both, and `all` where a list carries `others`. Each field may itself be a language map when only that part translates — the preferred form. `pref` is the default and the fallback: a mode with no form of its own falls back to it, so an entry need only spell out short/long where they differ. With no pref, at least one of short/long must be present and omitting one binds the entry to the other mode, so a `{ short }` never loads under `long` and a `{ long }` never under `short` — how a continent with no eponymous plate, or a plate with no continent, drops out of the dropdown that doesn't fit it.",
       "properties": {
         "pref": { "$ref": "#/$defs/locString" },
         "short": { "$ref": "#/$defs/locString" },
         "long": { "$ref": "#/$defs/locString" },
+        "official": { "description": "The official name (Wikidata P1448, current). Read by the `long` names mode ahead of `full` and `long`.", "$ref": "#/$defs/locString" },
+        "full": { "description": "A full name (a character's), per topic. Read by the `long` names mode after `official`.", "$ref": "#/$defs/locString" },
+        "old": {
+          "description": "Official names no longer in use (P1448 with an end time): a single string or a list. Surfaced only by the `all` names mode.",
+          "oneOf": [
+            { "$ref": "#/$defs/locString" },
+            { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/locString" } }
+          ]
+        },
         "others": {
           "description": "Further name variants that are neither the shortest nor the longest form (Taiwan's additional English names) — a single string or a list, each localizing like short/long. Surfaced only by the `all` names mode.",
           "oneOf": [

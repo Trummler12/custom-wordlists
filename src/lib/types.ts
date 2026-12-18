@@ -144,6 +144,12 @@ export interface NamePair {
   pref?: LocalizedString;
   short?: LocalizedString;
   long?: LocalizedString;
+  /** The official name (P1448), read by the `long` mode ahead of `full` and `long`. */
+  official?: LocalizedString;
+  /** A full name (a character's), read by the `long` mode after `official`. */
+  full?: LocalizedString;
+  /** Official names no longer in use, surfaced only by the `all` mode. */
+  old?: LocalizedString | LocalizedString[];
   others?: LocalizedString | LocalizedString[];
 }
 
@@ -164,7 +170,18 @@ type LangMapEntry = { en: string | NamePair; "?"?: string[] } & Record<
 /** A word resolved to the active language: a plain string, or a named-forms object
  *  carrying whichever of `pref`/`short`/`long` the entry had, plus `others` for the
  *  `all` mode — each present exactly when the entry carried it. */
-export type Word = string | { pref?: string; short?: string; long?: string; others?: string[] };
+export type Word = string | ResolvedForms;
+
+/** The forms of a named-forms entry in one language; the list forms as lists. */
+export interface ResolvedForms {
+  pref?: string;
+  short?: string;
+  long?: string;
+  official?: string;
+  full?: string;
+  old?: string[];
+  others?: string[];
+}
 
 /** Which form(s) of a named-forms entry a group emits. Per group, default "long"
  *  (or "pref" for a list that has one). `pref` is the canonical name and the fallback

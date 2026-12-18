@@ -36,6 +36,10 @@ export const PREVIEW_CHARS_DEFAULT = 420;
 /** Coverage table — rows shown per page (a size control is a later batch). */
 export const PAGE_SIZE = 100;
 
+/** Coverage page — whether the topic tree shows the categories' icons (emoji). Off: in a
+ *  dense menu they distract more than they help. Consumed in coverage/CoverageTree. */
+export const COVERAGE_TREE_ICONS = false;
+
 // ── Elsewhere ────────────────────────────────────────────────────────────────────────
 // Tunables kept with the logic they belong to, listed here so this file is still the one
 // place to start looking:

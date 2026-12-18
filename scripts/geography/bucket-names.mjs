@@ -23,6 +23,17 @@ const longest = (list) => (list.length ? [...list].sort((a, b) => b.name.length 
  *  or technical code (NG, EC, U.S., É-U), not a drawable name. Wikidata mis-files these under
  *  P1813; a genuine abbreviation (USA, UK) is whitelisted by the caller. CJK, Hebrew and
  *  Arabic (uncased) never match, so their names are safe. */
+import { LANG_SRC } from "../lib/wikidata.mjs";
+
+/** The term list a content tag reads: the first Wikidata tag down its LANG_SRC chain that
+ *  carries a label, official or short name. Not merely the first with any term: Norwegian
+ *  reads `no`, then `nb`, and once an editor removed the `no` label as redundant, `no` held
+ *  only the article title while the Bokmål label sat unread under `nb` (Mozambique, 2026-12). */
+export function pickLang(names, tag) {
+  const chain = LANG_SRC[tag].map((s) => names?.[s]).filter((l) => l?.length);
+  return chain.find((l) => l.some((e) => e.pref || e.official || e.short)) ?? chain[0];
+}
+
 export const isCode = (s) => /\p{Lu}/u.test(s) && !/\p{Ll}/u.test(s) && !/\p{Lo}/u.test(s);
 
 /** One language's Wikidata term list => a plain string (a lone name) or

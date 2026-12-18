@@ -23,6 +23,7 @@ const Ajv = AjvModule.default ?? AjvModule;
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const TOPICS_DIR = join(ROOT, "data", "topics");
 const SCHEMA_FILE = join(ROOT, "schema", "topic.schema.json");
+const NAME_FORMS_FILE = join(ROOT, "schema", "name-variants.json");
 const CATEGORY_SCHEMA_FILE = join(ROOT, "schema", "category.schema.json");
 
 // A language tag: two-letter base, optionally a region (-CH) or script (-Hant) subtag.
@@ -120,9 +121,11 @@ function entryKey(word) {
 
 /** A name pair's `others` as a flat list (a single value, a list, or none). */
 function othersOf(word) {
-  if (word.others === undefined) return [];
-  return Array.isArray(word.others) ? word.others : [word.others];
+  return listOf(word.others);
 }
+
+/** A form that may hold one value or several, as a list. */
+const listOf = (v) => (v === undefined ? [] : Array.isArray(v) ? v : [v]);
 
 /** Every language code referenced anywhere in a topic's entries (leaf field maps
  *  and entry-level maps alike). */
@@ -169,12 +172,14 @@ function allEntries(topic) {
  *  A plain string is both forms at once; a single-form pair is one of them. */
 function dupForms(word) {
   if (typeof word === "string") return { pref: word, short: word, long: word, others: [] };
-  if ("pref" in word || "short" in word || "long" in word) {
+  if (["pref", "short", "long", "official", "full"].some((k) => k in word)) {
+    // The long names mode reads official, then full, then long (src/lib/words.ts).
+    const long = word.official ?? word.full ?? word.long;
     return {
       pref: word.pref !== undefined ? baseStr(word.pref) : undefined,
       short: word.short !== undefined ? baseStr(word.short) : undefined,
-      long: word.long !== undefined ? baseStr(word.long) : undefined,
-      others: othersOf(word).map(baseStr),
+      long: long !== undefined ? baseStr(long) : undefined,
+      others: [...listOf(word.old), ...othersOf(word)].map(baseStr),
     };
   }
   return dupForms(word.en); // entry-level language map: its en value decides the forms
@@ -205,6 +210,14 @@ async function main() {
     disambiguate(found.topics);
   } catch {
     errors.push(`No topics directory at ${TOPICS_DIR}`);
+  }
+
+  // The name forms are listed once (schema/name-variants.json); the schema's namePair must
+  // carry exactly those, so a form added in one place can't be missing in the other.
+  const formKeys = JSON.parse(await readFile(NAME_FORMS_FILE, "utf8")).forms.map((f) => f.key);
+  const pairKeys = Object.keys(schema.$defs.namePair.properties);
+  if ([...formKeys].sort().join() !== [...pairKeys].sort().join()) {
+    errors.push(`schema namePair forms (${pairKeys.join(", ")}) differ from schema/name-variants.json (${formKeys.join(", ")})`);
   }
 
   // Category `_category.json` sidecars: schema-check each one.

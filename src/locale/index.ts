@@ -15,6 +15,7 @@
 
 import type { FlagType } from "./flags";
 import type { VariantId } from "./variants";
+import type { Cond } from "../coverage/legend";
 
 /** The banner. */
 export interface HeaderStrings {
@@ -372,6 +373,52 @@ export interface CoveragePageStrings {
   /** The table view's lead paragraph: where the data comes from and what the table shows.
    *  Carries a [Wikidata](url) link, so it renders through html/Msg. */
   lead: string;
+  /** The legend behind its own button: a panel that stays open until its ✕, one line per
+   *  case (src/coverage/legend.ts, keyed by its ids) with its chip drawn beside it, the core
+   *  states first, then the special cases; Details shows the subcases under their parents. */
+  legend: {
+    button: string;
+    heading: string;
+    close: string;
+    /** The Details toggle, and the hint on "✓" while Details is off. */
+    details: string;
+    detailsHint: string;
+    /** One text per case; the cell hovers reuse them for the state and the marks. */
+    cases: Record<string, string>;
+    /** Appended to a cosmetic case. */
+    cosmetic: string;
+    /** The line under the core states: which of them ask for work. */
+    action: string;
+    special: string;
+    /** The table view behind its toggle: one row per case, what each condition must be. */
+    table: {
+      toggle: string;
+      columns: Record<"cell" | "label" | "mul" | "wiki" | "special", string>;
+      /** Each condition's short entry and its hover (src/coverage/legend.ts, Cond). */
+      conds: Record<Cond, { text: string; hover: string }>;
+      /** The special column's entry for a cosmetic case, alone and before another entry. */
+      cosmetic: string;
+      cosmeticShort: string;
+    };
+  };
+  /** The box above the table that shows the cosmetic marks, and its hover. */
+  cosmetic: string;
+  cosmeticHint: string;
+  /** A cell's hover: the fields its case involves, each on a line. */
+  /** A cell's hover: per field its name ("Label: …") or its absence ("no label"), and the
+   *  hover's own notes beside the legend's case texts. */
+  cellHover: {
+    fields: Record<"label" | "mul" | "aliases" | "wiki", string>;
+    none: Record<"label" | "mul" | "aliases" | "wiki", string>;
+    notes: Record<"M" | "tilde" | "tildeNoMul" | "redirect" | "q" | "foreign" | "A" | "mulUnfit", string>;
+    /** The other item of a crossed label, by its name. */
+    crossed: (name: string) => string;
+    /** The other item an alias names, by its name: by its label, by its Wikipedia title. */
+    aliasOther: (name: string) => string;
+    aliasOtherTitle: (name: string) => string;
+  };
+  /** The hover on the name of a row framed for its non-Latin `mul` label. */
+  foreignMulRow: (mul: string) => string;
   /** The "how to help" notes: a heading and four points — add a listed label, add a
    *  language not listed at all (links to the gadget preferences), the protection
    *  caveat, and the note that this table is a manual dump that may lag Wikidata.
