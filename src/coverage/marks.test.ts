@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { drawingOf, hasMarks } from "./marks";
+import { drawingOf, hasMarks, shapesOf } from "./marks";
 
 describe("drawingOf", () => {
   it("fills by state, red for a missing cell", () => {
@@ -22,8 +22,8 @@ describe("drawingOf", () => {
     const cell = { k: ["w", "en", "case", "als"] };
     const plain = drawingOf(cell, false, false);
     expect(plain.bottom).toBeUndefined();
-    expect(plain).toMatchObject({ corners: [], notch: false });
-    expect(drawingOf(cell, false, true)).toMatchObject({ bottom: { fill: "title", half: true }, notch: true });
+    expect(plain).toMatchObject({ corners: [], notches: [] });
+    expect(drawingOf(cell, false, true)).toMatchObject({ bottom: { fill: "title", half: true }, notches: ["script"] });
     expect(hasMarks({ k: ["dup"] }, false)).toBe(false);
     expect(hasMarks({ k: ["dup"] }, true)).toBe(true);
   });
@@ -64,11 +64,36 @@ describe("drawingOf", () => {
       { at: "br", size: "sub", fill: "title" },
     ]);
   });
+  it("splits the alias notch: edge to edge for another script, the narrow one for look-alikes", () => {
+    expect(drawingOf({ k: ["als", "alk"] }, false, true).notches).toEqual(["script", "look"]);
+  });
+  it("flips the abbreviation's corner where the title abbreviates the label, and shrinks an intentional redirect", () => {
+    expect(drawingOf({ k: ["abt"] }, false, true).corners).toEqual([
+      { at: "br", size: "large", fill: "title" },
+      { at: "br", size: "sub", fill: "form", flip: true },
+    ]);
+    expect(drawingOf({ k: ["rdi"] }, false, true).corners).toEqual([{ at: "br", size: "sub", fill: "redirect" }]);
+    expect(drawingOf({ k: ["less", "rdi"] }, false, true).corners.at(-1)).toEqual({ at: "br", size: "mini", fill: "redirect" });
+  });
   it("puts the title's other forms bottom right, with the alias or abbreviation sub-corner", () => {
     expect(drawingOf({ k: ["less", "al"] }, false, false).corners).toEqual([
       { at: "br", size: "large", fill: "title" },
       { at: "br", size: "sub", fill: "alias" },
     ]);
     expect(drawingOf({ k: ["ab"] }, false, false).corners[1]).toEqual({ at: "br", size: "sub", fill: "form" });
+  });
+});
+
+describe("shapesOf", () => {
+  it("paints bands first, then corners (a flipped one with its right angle inside), the notch, the frame", () => {
+    const shapes = shapesOf(drawingOf({ k: ["br", "abt", "als", "dup"] }, false, true));
+    expect(shapes.map((s) => s.kind + ":" + (s.kind === "poly" ? s.points : s.edge))).toEqual([
+      "rect:none",
+      "poly:100,100 30,100 100,30",
+      "poly:65,65 65,100 100,65",
+      "poly:100,0 100,100 66.67,50",
+      "poly:100,25 100,75 66.67,50",
+      "rect:dashed",
+    ]);
   });
 });

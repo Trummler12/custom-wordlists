@@ -138,13 +138,21 @@ export function scriptFinding(label, tag) {
  *  the en label. */
 function aliasOffScript(alias, tag, item) {
   const f = scriptFinding(alias, tag);
-  if (f !== "foreign") return f === "look";
+  if (f !== "foreign") return f === "look" ? "look" : null;
   const same = (x) => !!x && low(x) === low(alias);
-  if (SYMBOL.test(alias) || same(mulOf(item)) || same(labelIn(item, "en"))) return false;
+  if (SYMBOL.test(alias) || same(mulOf(item)) || same(labelIn(item, "en"))) return null;
   const s = scriptsOf(alias);
-  if (tag === "sr") return s.some((x) => x !== "Latin" && x !== "Cyrillic");
-  if (s.length > 1 && s.some((x) => columnScripts(tag).includes(x))) return false;
-  return !(tag.startsWith("zh") && PINYIN_TONE.test(alias) && s.every((x) => x === "Latin"));
+  if (tag === "sr") return s.some((x) => x !== "Latin" && x !== "Cyrillic") ? "foreign" : null;
+  if (s.length > 1 && s.some((x) => columnScripts(tag).includes(x))) return null;
+  return tag.startsWith("zh") && PINYIN_TONE.test(alias) && s.every((x) => x === "Latin") ? null : "foreign";
+}
+
+/** The script marks of a column's aliases: `als` for one in another script, `alk` for one
+ *  with look-alike letters; the aliases concerned go to `named`. */
+function aliasScriptMarks(aliases, tag, item, named) {
+  const kinds = aliases.map((a) => aliasOffScript(a, tag, item));
+  named.push(...aliases.filter((_, i) => kinds[i]));
+  return [...(kinds.includes("foreign") ? ["als"] : []), ...(kinds.includes("look") ? ["alk"] : [])];
 }
 
 /** The first letter's case: "U", "l", or null where it has none. */
@@ -237,7 +245,8 @@ function compareTitle(item, tag, label, title, ctx) {
   if (stem === "") return ["ss"];
   const base = title.replace(BR_END, "");
   const la = acronym(label), ta = acronym(base);
-  if ((la && abbreviates(la, base)) || (ta && abbreviates(ta, label))) return ["ab"];
+  if (la && abbreviates(la, base)) return ["ab"];
+  if (ta && abbreviates(ta, label)) return ["abt"];
   if (alias) return ["al"];
   // A word of the title with the label's other ending (*Teheran* / *Teherán*), not a compound it starts.
   const head = low([...label].slice(0, -2).join(""));
@@ -333,19 +342,18 @@ export function checkCell(qid, item, tag, ctx) {
         k.push(...marks);
         if (crossed) { k.push("x"); cell.o = crossed; }
       }
-      const otherName = ["w", "less", "al", "ab", "ss"].some((m) => titleMarks.includes(m));
+      const otherName = ["w", "less", "al", "ab", "abt", "ss"].some((m) => titleMarks.includes(m));
       if (otherName && tag !== "en" && label === labelIn(item, "en")) k.push("e");
       // A page reached through a redirect, the label there regardless: worth a look, rarely wrong.
-      if (item.redirects?.includes(tag)) k.push("rd");
+      if (item.redirects?.includes(tag)) k.push(item.intentional?.includes(tag) ? "rdi" : "rd");
       // The title shows in the hover wherever it is the evidence, a look-alike it reveals too.
-      if (t.length || k.includes("rd")) cell.t = title;
+      if (t.length || k.includes("rd") || k.includes("rdi")) cell.t = title;
     }
     // The alias the title matches, with or without its bracket, is named in the hover.
     const cuts = title ? cutsOf(title) : [];
     const matched = k.includes("al") ? aliasesIn(item, tag).filter((a) => cuts.some((c) => low(c) === low(a))) : [];
-    const off = aliasesIn(item, tag).filter((a) => aliasOffScript(a, tag, item));
-    if (off.length) k.push("als");
-    const named = [...matched, ...off];
+    const named = [...matched];
+    k.push(...aliasScriptMarks(aliasesIn(item, tag), tag, item, named));
     const repeats = aliasesIn(item, tag).filter((a) => a !== label && low(a) === low(label));
     if (repeats.length) { k.push("alc"); named.push(...repeats); }
     k.push(...aliasMarks(qid, item, tag, ctx, cell, named));
@@ -359,7 +367,7 @@ export function checkCell(qid, item, tag, ctx) {
   const aliases = aliasesIn(item, tag);
   if (aliases.length) {
     const named = [];
-    const k = [...(aliases.every((a) => CODE.test(a)) ? ["codes"] : []), ...(aliases.some((a) => aliasOffScript(a, tag, item)) ? ["als"] : []), ...aliasMarks(qid, item, tag, ctx, cell, named)];
+    const k = [...(aliases.every((a) => CODE.test(a)) ? ["codes"] : []), ...aliasScriptMarks(aliases, tag, item, named), ...aliasMarks(qid, item, tag, ctx, cell, named)];
     return { s: "A", a: aliases, ...cell, ...(k.length ? { k } : {}) };
   }
   const unconfirmed = fits && !mulConfirmed(item, mul) ? ["muln"] : [];

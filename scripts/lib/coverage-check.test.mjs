@@ -48,6 +48,10 @@ describe("checkCell, a label", () => {
     const item = { names: { de: [{ name: "Republik Tschad", pref: true }, { name: "Tschad", alias: true }] }, titles: { de: "Tschad (Staat)" } };
     expect(cell(item, "de")).toMatchObject({ k: ["less", "al"], a: ["Tschad"] });
   });
+  it("tells an intentional redirect apart, and a title abbreviating the label", () => {
+    expect(cell({ names: { de: lab("Ozeanien") }, titles: { de: "Ozeanien" }, redirects: ["de"], intentional: ["de"] }, "de")?.k).toEqual(["rdi"]);
+    expect(cell({ names: { de: lab("Vereinigte Staaten") }, titles: { de: "VS" } }, "de")?.k).toEqual(["abt"]);
+  });
   it("marks a label whose page is reached through a redirect", () => {
     expect(cell({ names: { de: lab("Ozeanien") }, titles: { de: "Ozeanien" }, redirects: ["de"] }, "de")).toEqual({ l: "Ozeanien", k: ["rd"], t: "Ozeanien" });
   });
@@ -75,7 +79,7 @@ describe("checkCell, no label", () => {
 describe("checkCell, the alias mark", () => {
   const al = (...xs) => xs.map((name) => ({ name, alias: true }));
   it("marks look-alike letters and another language's name in another script", () => {
-    expect(cell({ names: { ru: [...lab("алтайский язык"), ...al("aлтайский")] } }, "ru")).toEqual({ l: "алтайский язык", a: ["aлтайский"], k: ["als"] });
+    expect(cell({ names: { ru: [...lab("алтайский язык"), ...al("aлтайский")] } }, "ru")).toEqual({ l: "алтайский язык", a: ["aлтайский"], k: ["alk"] });
     expect(cell({ names: { mk: [...lab("Ашхабад"), ...al("Aşkabat", "Ашгабат")] } }, "mk")).toEqual({ l: "Ашхабад", a: ["Aşkabat"], k: ["als"] });
   });
   it("leaves codes, Serbian Latin, Han with Latin, pinyin and the mul or en label alone", () => {

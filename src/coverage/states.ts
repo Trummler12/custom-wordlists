@@ -147,8 +147,8 @@ const FIELD_OF: Record<string, HoverKind> = {
   inv: "label", case: "label", dup: "label", scr: "label", look: "label", br: "label", brs: "label", brm: "label", bra: "label",
   two: "label", e: "label",
   mull: "mul", muln: "mul",
-  als: "aliases", alc: "aliases", alb: "aliases", alx: "aliases", alt: "aliases", inva: "aliases", codes: "aliases",
-  sc: "wiki", sd: "wiki", sp: "wiki", ss: "wiki", more: "wiki", less: "wiki", al: "wiki", ab: "wiki", rd: "wiki", w: "wiki",
+  als: "aliases", alk: "aliases", alc: "aliases", alb: "aliases", alx: "aliases", alt: "aliases", inva: "aliases", codes: "aliases",
+  sc: "wiki", sd: "wiki", sp: "wiki", ss: "wiki", more: "wiki", less: "wiki", al: "wiki", ab: "wiki", abt: "wiki", rd: "wiki", rdi: "wiki", w: "wiki",
   ws: "wiki", l1: "wiki", l2: "wiki", x: "wiki", en: "wiki", invt: "wiki",
 };
 
