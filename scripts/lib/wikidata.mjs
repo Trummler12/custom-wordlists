@@ -153,8 +153,22 @@ export async function terms(ids) {
 
 // Wikidata's badges for a sitelink that leads to a redirect: *sitelink to redirect* and
 // *intentional sitelink to redirect*. The title then names the item, the page behind it is
-// about something wider.
+// about something wider; the second says an editor meant it so.
 const REDIRECT_BADGES = new Set(["Q70893996", "Q70894304"]);
+const INTENTIONAL_BADGE = "Q70894304";
+
+/** An entity's redirect badges per content tag: `redirects`, the tags whose article is a
+ *  sitelink to a redirect, and `intentional`, those of them marked as meant so. */
+export function redirectBadges(entity) {
+  const badges = (tag) => {
+    const site = WIKI_SRC[tag].find((w) => entity.sitelinks?.[w]);
+    return site ? (entity.sitelinks[site].badges ?? []) : [];
+  };
+  return {
+    redirects: NAME_LANGS.filter((tag) => badges(tag).some((b) => REDIRECT_BADGES.has(b))),
+    intentional: NAME_LANGS.filter((tag) => badges(tag).includes(INTENTIONAL_BADGE)),
+  };
+}
 
 // zhwiki stores a title in one script and converts it on display; the converted forms per
 // Chinese content tag, by the variants that tag's label chain reads.
@@ -179,8 +193,8 @@ async function postJson(url, params, tries = 5) {
 }
 
 /** What the coverage check reads beside the article titles, added in place to the items of
- *  a dump `{ Q…: item }` (other keys are left alone): `redirects`, the content tags whose
- *  article is a sitelink to a redirect, and `titleForms`, zhwiki's converted forms of the
+ *  a dump `{ Q…: item }` (other keys are left alone): `redirects` and `intentional`
+ *  (redirectBadges), and `titleForms`, zhwiki's converted forms of the
  *  title per Chinese content tag where they differ from the stored title. Sorted, so a
  *  re-dump only diffs on real change. */
 export async function addTitleExtras(byQid) {
@@ -190,11 +204,9 @@ export async function addTitleExtras(byQid) {
       `${API}?${new URLSearchParams({ format: "json", action: "wbgetentities", props: "sitelinks", ids: ids.slice(i, i + 45).join("|") })}`,
     );
     for (const [q, e] of Object.entries(r.entities)) {
-      const redirects = NAME_LANGS.filter((tag) => {
-        const site = WIKI_SRC[tag].find((w) => e.sitelinks?.[w]);
-        return site && (e.sitelinks[site].badges ?? []).some((b) => REDIRECT_BADGES.has(b));
-      });
+      const { redirects, intentional } = redirectBadges(e);
       if (redirects.length && byQid[q]) byQid[q].redirects = redirects;
+      if (intentional.length && byQid[q]) byQid[q].intentional = intentional;
     }
     await sleep(300);
   }

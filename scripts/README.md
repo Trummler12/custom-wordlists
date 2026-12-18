@@ -24,6 +24,7 @@ Contributors almost never need a 🔒 script: proposing or fixing a list goes th
 | `build-index.mjs` | `build:index` | Scans `data/topics/**` into `data/index.json`, the light manifest the frontend loads first. Runs automatically before `dev` and `build`. |
 | `validate-data.mjs` | `validate` | Checks every topic against the schema plus the cross-checks it can't express — inherited tier bands, duplicate words, declared languages, omission rules still live. Run before opening a PR. |
 | `check-wraps.mjs` | `check:wraps` | Flags mid-sentence line breaks in the project's Markdown (house style). Only reports, never fails. |
+| `build-coverage-doc.mjs` | – | Writes `docs/Coverage.md` and its cell images (`docs/coverage/`) from the coverage page's own cases, drawings, texts and data, so the document matches the page. Run after the case system or the coverage data changes. |
 | `check-romaji.mjs` | `check:romaji` | Lists the Japanese names on `generatedRomaji` lists that `src/lib/languages/kana.mjs` can't yet read — the ones that fall back to raw kanji — and the missing characters. Only reports; run after adding such a list. Pass one topic's path to check just it. |
 
 ## 🔒 Geography, languages & plates
