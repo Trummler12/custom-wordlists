@@ -8415,6 +8415,10 @@
     "redirects": [
       "de",
       "nl"
+    ],
+    "intentional": [
+      "de",
+      "nl"
     ]
   },
   "Q10980": {
@@ -11059,6 +11063,9 @@
     "redirects": [
       "ru",
       "cs"
+    ],
+    "intentional": [
+      "ru"
     ]
   },
   "Q29358": {
@@ -14101,6 +14108,9 @@
       "tl": "Pamumundok"
     },
     "redirects": [
+      "sv"
+    ],
+    "intentional": [
       "sv"
     ],
     "titleForms": {
@@ -18415,6 +18425,10 @@
       "nl",
       "sv"
     ],
+    "intentional": [
+      "nl",
+      "sv"
+    ],
     "titleForms": {
       "zh-Hant": [
         "騎車"
@@ -18976,6 +18990,9 @@
       "sv": "Vattensport"
     },
     "redirects": [
+      "en"
+    ],
+    "intentional": [
       "en"
     ],
     "titleForms": {
@@ -37025,6 +37042,9 @@
     },
     "redirects": [
       "nl"
+    ],
+    "intentional": [
+      "nl"
     ]
   },
   "Q192937": {
@@ -54376,6 +54396,9 @@
     "redirects": [
       "no"
     ],
+    "intentional": [
+      "no"
+    ],
     "titleForms": {
       "zh-Hans": [
         "竞轮赛"
@@ -56250,6 +56273,9 @@
       "sv": "Bouldering"
     },
     "redirects": [
+      "sv"
+    ],
+    "intentional": [
       "sv"
     ]
   },
@@ -58889,6 +58915,9 @@
       "tl": "Pagsasayaw sa yelo"
     },
     "redirects": [
+      "no"
+    ],
+    "intentional": [
       "no"
     ]
   },
@@ -61884,6 +61913,9 @@
     "redirects": [
       "fr"
     ],
+    "intentional": [
+      "fr"
+    ],
     "titleForms": {
       "zh-Hant": [
         "超級大迴轉"
@@ -63073,6 +63105,10 @@
       "sv": "Klippklättring"
     },
     "redirects": [
+      "de",
+      "sv"
+    ],
+    "intentional": [
       "de",
       "sv"
     ]
@@ -64590,6 +64626,10 @@
       "zh-Hans",
       "zh-Hant"
     ],
+    "intentional": [
+      "zh-Hans",
+      "zh-Hant"
+    ],
     "titleForms": {
       "zh-Hant": [
         "花式溜冰",
@@ -65673,6 +65713,9 @@
       "sv": "Sportklättring"
     },
     "redirects": [
+      "sv"
+    ],
+    "intentional": [
       "sv"
     ],
     "titleForms": {
@@ -75605,6 +75648,9 @@
     "redirects": [
       "en",
       "fr"
+    ],
+    "intentional": [
+      "fr"
     ]
   },
   "Q22907956": {
@@ -76155,6 +76201,9 @@
       "ja": "凧揚げ"
     },
     "redirects": [
+      "ja"
+    ],
+    "intentional": [
       "ja"
     ]
   },

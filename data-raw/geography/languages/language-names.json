@@ -3537,6 +3537,9 @@
       "en",
       "de"
     ],
+    "intentional": [
+      "de"
+    ],
     "titleForms": {
       "zh-Hant": [
         "北烏茲別克語"
@@ -3697,6 +3700,9 @@
       "lv": "Dienviduzbeku valoda"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -4287,6 +4293,9 @@
       "tl": "Wikang Arbëreshë"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -6362,6 +6371,9 @@
     },
     "redirects": [
       "en"
+    ],
+    "intentional": [
+      "en"
     ]
   },
   "Q11137618": {
@@ -7922,6 +7934,9 @@
     },
     "redirects": [
       "en"
+    ],
+    "intentional": [
+      "en"
     ]
   },
   "Q11732345": {
@@ -7969,6 +7984,9 @@
       "pl": "Język konongo"
     },
     "redirects": [
+      "en"
+    ],
+    "intentional": [
       "en"
     ]
   },
@@ -11042,6 +11060,11 @@
       "sr": "Standardni arapski jezik"
     },
     "redirects": [
+      "de",
+      "ko",
+      "nl"
+    ],
+    "intentional": [
       "de",
       "ko",
       "nl"
@@ -15473,6 +15496,9 @@
     },
     "redirects": [
       "en"
+    ],
+    "intentional": [
+      "en"
     ]
   },
   "Q1307730": {
@@ -18452,6 +18478,9 @@
       "sv": "Nyankole"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -22364,6 +22393,9 @@
     "redirects": [
       "fi"
     ],
+    "intentional": [
+      "fi"
+    ],
     "titleForms": {
       "zh-Hant": [
         "上索布語"
@@ -24844,6 +24876,9 @@
       "sk": "Dolnolužická srbčina"
     },
     "redirects": [
+      "fi"
+    ],
+    "intentional": [
       "fi"
     ],
     "titleForms": {
@@ -28366,6 +28401,9 @@
     },
     "redirects": [
       "de"
+    ],
+    "intentional": [
+      "de"
     ]
   },
   "Q13324": {
@@ -29641,6 +29679,9 @@
       "tl": "Wikang Moksha"
     },
     "redirects": [
+      "tl"
+    ],
+    "intentional": [
       "tl"
     ],
     "titleForms": {
@@ -35224,6 +35265,9 @@
     "redirects": [
       "de"
     ],
+    "intentional": [
+      "de"
+    ],
     "titleForms": {
       "zh-Hans": [
         "宽亚玛语"
@@ -37879,6 +37923,9 @@
     "redirects": [
       "nl"
     ],
+    "intentional": [
+      "nl"
+    ],
     "titleForms": {
       "zh-Hant": [
         "東斯拉夫語支"
@@ -38015,6 +38062,9 @@
       "sv": "Portugisiskbaserade kreolspråk"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -41551,6 +41601,10 @@
       "sv": "Sydkurdiska"
     },
     "redirects": [
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "intentional": [
       "zh-Hans",
       "zh-Hant"
     ],
@@ -45561,6 +45615,9 @@
       "tl": "Wikang Marathi"
     },
     "redirects": [
+      "tl"
+    ],
+    "intentional": [
       "tl"
     ],
     "titleForms": {
@@ -53465,6 +53522,11 @@
       "zh-Hant",
       "ru"
     ],
+    "intentional": [
+      "zh-Hans",
+      "zh-Hant",
+      "ru"
+    ],
     "titleForms": {
       "zh-Hant": [
         "康柏語"
@@ -57894,6 +57956,11 @@
       "zh-Hans",
       "zh-Hant"
     ],
+    "intentional": [
+      "de",
+      "zh-Hans",
+      "zh-Hant"
+    ],
     "titleForms": {
       "zh-Hant": [
         "南阿爾泰語"
@@ -58306,6 +58373,10 @@
       "ja": "ツィムシアン語"
     },
     "redirects": [
+      "en",
+      "de"
+    ],
+    "intentional": [
       "en",
       "de"
     ]
@@ -60115,6 +60186,9 @@
     },
     "redirects": [
       "de"
+    ],
+    "intentional": [
+      "de"
     ]
   },
   "Q2070591": {
@@ -61092,6 +61166,11 @@
       "en",
       "de",
       "fr"
+    ],
+    "intentional": [
+      "en",
+      "de",
+      "fr"
     ]
   },
   "Q2093214": {
@@ -61382,6 +61461,9 @@
       "zh-Hant": "北海道阿伊努語"
     },
     "redirects": [
+      "en"
+    ],
+    "intentional": [
       "en"
     ],
     "titleForms": {
@@ -61943,6 +62025,9 @@
       "no": "Gwich’in (språk)"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -65127,6 +65212,10 @@
     "redirects": [
       "en",
       "de"
+    ],
+    "intentional": [
+      "en",
+      "de"
     ]
   },
   "Q22711": {
@@ -65641,6 +65730,10 @@
       "sv": "Nordlevantinsk arabiska"
     },
     "redirects": [
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "intentional": [
       "zh-Hans",
       "zh-Hant"
     ],
@@ -72124,6 +72217,9 @@
       "sv": "Squamish (språk)"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -81207,6 +81303,9 @@
     },
     "redirects": [
       "de"
+    ],
+    "intentional": [
+      "de"
     ]
   },
   "Q257829": {
@@ -83327,6 +83426,9 @@
     },
     "redirects": [
       "en"
+    ],
+    "intentional": [
+      "en"
     ]
   },
   "Q2605045": {
@@ -83805,6 +83907,9 @@
       "sr": "Помојски језици"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -84902,6 +85007,9 @@
       "no": "Sukuma (språk)"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -93665,6 +93773,9 @@
     },
     "redirects": [
       "de"
+    ],
+    "intentional": [
+      "de"
     ]
   },
   "Q27785": {
@@ -95935,6 +96046,9 @@
     "redirects": [
       "de"
     ],
+    "intentional": [
+      "de"
+    ],
     "titleForms": {
       "zh-Hant": [
         "尤皮克語"
@@ -97215,6 +97329,9 @@
     },
     "redirects": [
       "de"
+    ],
+    "intentional": [
+      "de"
     ]
   },
   "Q28062": {
@@ -97501,6 +97618,9 @@
       "no": "Tagish (språk)"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -99464,6 +99584,9 @@
     "redirects": [
       "de"
     ],
+    "intentional": [
+      "de"
+    ],
     "titleForms": {
       "zh-Hant": [
         "汗語"
@@ -101100,6 +101223,9 @@
     "redirects": [
       "tl"
     ],
+    "intentional": [
+      "tl"
+    ],
     "titleForms": {
       "zh-Hant": [
         "阿奧語簇"
@@ -101648,6 +101774,9 @@
     },
     "redirects": [
       "en"
+    ],
+    "intentional": [
+      "en"
     ]
   },
   "Q2872082": {
@@ -102021,6 +102150,9 @@
       "fr": "Bajau de la côte occidentale"
     },
     "redirects": [
+      "en"
+    ],
+    "intentional": [
       "en"
     ]
   },
@@ -107730,6 +107862,9 @@
     "redirects": [
       "de"
     ],
+    "intentional": [
+      "de"
+    ],
     "titleForms": {
       "zh-Hant": [
         "東部裕固語"
@@ -108909,6 +109044,9 @@
       "fi": "Urun kieli"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -116614,6 +116752,9 @@
     },
     "redirects": [
       "de"
+    ],
+    "intentional": [
+      "de"
     ]
   },
   "Q3101212": {
@@ -116906,6 +117047,9 @@
       "pl": "Język gitxsan"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -121283,6 +121427,10 @@
       "de",
       "es",
       "ru"
+    ],
+    "intentional": [
+      "de",
+      "ru"
     ]
   },
   "Q3198399": {
@@ -121614,6 +121762,9 @@
       "sv": "Engelskbaserade kreolspråk"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -124151,6 +124302,9 @@
       "no": "Daur (språk)"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -129128,6 +129282,9 @@
     "redirects": [
       "de"
     ],
+    "intentional": [
+      "de"
+    ],
     "titleForms": {
       "zh-Hant": [
         "巴拿語"
@@ -129981,6 +130138,9 @@
       "mk": "Команчејски јазик"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -140448,6 +140608,9 @@
     "redirects": [
       "de"
     ],
+    "intentional": [
+      "de"
+    ],
     "titleForms": {
       "zh-Hant": [
         "班尤馬山語"
@@ -140855,6 +141018,9 @@
     "redirects": [
       "tl"
     ],
+    "intentional": [
+      "tl"
+    ],
     "titleForms": {
       "zh-Hant": [
         "博多語"
@@ -141253,6 +141419,9 @@
       "tl": "Wikang Bhili"
     },
     "redirects": [
+      "tl"
+    ],
+    "intentional": [
       "tl"
     ]
   },
@@ -144054,6 +144223,9 @@
     },
     "redirects": [
       "de"
+    ],
+    "intentional": [
+      "de"
     ]
   },
   "Q33262": {
@@ -145017,6 +145189,9 @@
       "tl": "Wikang Bhojpuri"
     },
     "redirects": [
+      "tl"
+    ],
+    "intentional": [
       "tl"
     ],
     "titleForms": {
@@ -151969,6 +152144,10 @@
       "de",
       "tl"
     ],
+    "intentional": [
+      "de",
+      "tl"
+    ],
     "titleForms": {
       "zh-Hant": [
         "景頗語"
@@ -157551,6 +157730,9 @@
     "redirects": [
       "tl"
     ],
+    "intentional": [
+      "tl"
+    ],
     "titleForms": {
       "zh-Hans": [
         "哈里亚纳语"
@@ -157762,6 +157944,9 @@
       "sv": "Hadza"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -158663,6 +158848,9 @@
     },
     "redirects": [
       "de"
+    ],
+    "intentional": [
+      "de"
     ]
   },
   "Q33424": {
@@ -159260,6 +159448,9 @@
       "fi": "Kutenain kieli"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -163842,6 +164033,9 @@
       "tl": "Wikang Kurukh"
     },
     "redirects": [
+      "tl"
+    ],
+    "intentional": [
       "tl"
     ],
     "titleForms": {
@@ -181867,6 +182061,9 @@
     "redirects": [
       "tl"
     ],
+    "intentional": [
+      "tl"
+    ],
     "titleForms": {
       "zh-Hans": [
         "摩揭陀语"
@@ -184278,6 +184475,10 @@
       "en",
       "de",
       "ko"
+    ],
+    "intentional": [
+      "en",
+      "de"
     ],
     "titleForms": {
       "zh-Hant": [
@@ -193328,6 +193529,9 @@
     "redirects": [
       "de"
     ],
+    "intentional": [
+      "de"
+    ],
     "titleForms": {
       "zh-Hant": [
         "恩東加語"
@@ -194644,6 +194848,9 @@
       "sv": "Pama-nyunganska språk"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -202035,6 +202242,9 @@
     "redirects": [
       "de"
     ],
+    "intentional": [
+      "de"
+    ],
     "titleForms": {
       "zh-Hant": [
         "桑達韋語"
@@ -209131,6 +209341,9 @@
       "en",
       "ru",
       "sr"
+    ],
+    "intentional": [
+      "ru"
     ],
     "titleForms": {
       "zh-Hans": [
@@ -217185,6 +217398,9 @@
     "redirects": [
       "tl"
     ],
+    "intentional": [
+      "tl"
+    ],
     "titleForms": {
       "zh-Hant": [
         "彝語北部方言"
@@ -217503,6 +217719,9 @@
       "tl": "Wikang Konkani"
     },
     "redirects": [
+      "tl"
+    ],
+    "intentional": [
       "tl"
     ],
     "titleForms": {
@@ -218205,6 +218424,9 @@
       "tl": "Wikang Tulu"
     },
     "redirects": [
+      "tl"
+    ],
+    "intentional": [
       "tl"
     ],
     "titleForms": {
@@ -225757,6 +225979,9 @@
     "redirects": [
       "en"
     ],
+    "intentional": [
+      "en"
+    ],
     "titleForms": {
       "zh-Hans": [
         "南阿塞拜疆语"
@@ -226954,6 +227179,9 @@
       "ru": "Сабане"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -235453,6 +235681,9 @@
       "no": "Nordazerisk"
     },
     "redirects": [
+      "en"
+    ],
+    "intentional": [
       "en"
     ],
     "titleForms": {
@@ -254570,6 +254801,9 @@
     "redirects": [
       "tl"
     ],
+    "intentional": [
+      "tl"
+    ],
     "titleForms": {
       "zh-Hans": [
         "拉祜语"
@@ -255404,6 +255638,9 @@
       "tl": "Wikang Ladakhi"
     },
     "redirects": [
+      "tl"
+    ],
+    "intentional": [
       "tl"
     ],
     "titleForms": {
@@ -260726,6 +260963,9 @@
       "pl": "Język mbo"
     },
     "redirects": [
+      "en"
+    ],
+    "intentional": [
       "en"
     ]
   },
@@ -277136,6 +277376,10 @@
       "tl": "Modernong Griyego"
     },
     "redirects": [
+      "ja",
+      "hu"
+    ],
+    "intentional": [
       "ja",
       "hu"
     ],
@@ -300219,6 +300463,9 @@
     "redirects": [
       "tl"
     ],
+    "intentional": [
+      "tl"
+    ],
     "titleForms": {
       "zh-Hant": [
         "瑪拉語"
@@ -301720,6 +301967,9 @@
       "no": "Mirndispråk"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -309369,6 +309619,9 @@
     },
     "redirects": [
       "de"
+    ],
+    "intentional": [
+      "de"
     ]
   },
   "Q5137": {
@@ -313395,6 +313648,9 @@
     },
     "redirects": [
       "en"
+    ],
+    "intentional": [
+      "en"
     ]
   },
   "Q5328200": {
@@ -313655,6 +313911,9 @@
     "redirects": [
       "de",
       "es"
+    ],
+    "intentional": [
+      "de"
     ]
   },
   "Q53493410": {
@@ -315024,6 +315283,10 @@
       "zh-Hant": "果阿孔卡尼语"
     },
     "redirects": [
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "intentional": [
       "zh-Hans",
       "zh-Hant"
     ],
@@ -317529,6 +317792,9 @@
     "redirects": [
       "tl"
     ],
+    "intentional": [
+      "tl"
+    ],
     "titleForms": {
       "zh-Hans": [
         "马瓦里语"
@@ -318194,6 +318460,9 @@
       "no": "Komipermjakisk"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -320135,6 +320404,9 @@
     "redirects": [
       "tl"
     ],
+    "intentional": [
+      "tl"
+    ],
     "titleForms": {
       "zh-Hant": [
         "獨龍語"
@@ -321144,6 +321416,9 @@
       "sv": "Arapaho (språk)"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -324455,6 +324730,10 @@
       "de",
       "ja"
     ],
+    "intentional": [
+      "de",
+      "ja"
+    ],
     "titleForms": {
       "zh-Hant": [
         "現代標準阿拉伯語"
@@ -325880,6 +326159,9 @@
       "sv": "Shan (språk)"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -328902,6 +329184,9 @@
       "tl": "Wikang Hani"
     },
     "redirects": [
+      "tl"
+    ],
+    "intentional": [
       "tl"
     ],
     "titleForms": {
@@ -332237,6 +332522,9 @@
     "redirects": [
       "de"
     ],
+    "intentional": [
+      "de"
+    ],
     "titleForms": {
       "zh-Hant": [
         "阿提卡梅克語"
@@ -334372,6 +334660,9 @@
       "et": "Kaiova keel"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
@@ -338035,6 +338326,9 @@
     "redirects": [
       "tl"
     ],
+    "intentional": [
+      "tl"
+    ],
     "titleForms": {
       "zh-Hant": [
         "尼希語"
@@ -339885,6 +340179,9 @@
       "tl": "Wikang Panyabi"
     },
     "redirects": [
+      "tl"
+    ],
+    "intentional": [
       "tl"
     ],
     "titleForms": {
@@ -342782,6 +343079,9 @@
     },
     "redirects": [
       "en"
+    ],
+    "intentional": [
+      "en"
     ]
   },
   "Q6310991": {
@@ -342993,6 +343293,9 @@
       "fr": "Hun (langue)"
     },
     "redirects": [
+      "en"
+    ],
+    "intentional": [
       "en"
     ]
   },
@@ -344179,6 +344482,9 @@
       "sv": "Khalkha (dialekt)"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -351724,6 +352030,9 @@
     },
     "redirects": [
       "de"
+    ],
+    "intentional": [
+      "de"
     ]
   },
   "Q7071227": {
@@ -351934,6 +352243,9 @@
       "tr": "İmparatorluk Aramicesi"
     },
     "redirects": [
+      "ja"
+    ],
+    "intentional": [
       "ja"
     ]
   },
@@ -352992,6 +353304,9 @@
       "mk": "Пајвански јазик"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -368383,6 +368698,9 @@
       "mk": "Занде-јазици"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ],
     "titleForms": {
@@ -393251,6 +393569,9 @@
       "sk": "Pahárske jazyky"
     },
     "redirects": [
+      "de"
+    ],
+    "intentional": [
       "de"
     ]
   },
