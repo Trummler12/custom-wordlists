@@ -20,7 +20,7 @@ console.log(`pairs ${pairs.length} | held elsewhere ${hits}`);
 // created by another editor on 2026-12-09 while the CREATE waited for its episodes)
 const ids = []; for (const f of files) { let n = 0; for (const l of fs.readFileSync(f, "utf8").split("\n")) { if (l === "CREATE") n++; const p = l.match(/^LAST\|P6262\|"(.*)"$/); if (p) ids.push({ f, n, v: p[1] }); } }
 let had = 0;
-for (let k = 0; k < ids.length; k += 100) { const chunk = ids.slice(k, k + 100);
+for (let k = 0; k < ids.length; k += 40) { const chunk = ids.slice(k, k + 40);   // 40: long IDs (Dragon Ball episode titles) overflow a GET of 100
   for (const b of await sparql(`SELECT ?i ?v WHERE { VALUES ?v { ${chunk.map(x => `"${esc(x.v)}"`).join(" ")} } ?i wdt:P6262 ?v }`, { fresh: true })) {
     const x = chunk.find(y => y.v === b.v); had++; console.log(`${x.f.split(/[\\/]/).pop()} block ${x.n}: ${b.v} on ${b.i.split("/").pop()}`); } }
 console.log(`fan wiki IDs ${ids.length} | on an item already ${had}`);

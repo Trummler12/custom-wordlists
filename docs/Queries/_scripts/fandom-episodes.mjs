@@ -60,10 +60,33 @@ const CFG = {
     needAir: true, titleIfEmpty: true,
     f: { en: "en title", ja: "orig title", overall: "number", air: "ja" } },
   // pages "Episode 12 (2009 Anime)" beside the 2003 series' ones; "japan airdate = 2009 April 5"; no Japanese title in the box
+  // the 2003 anime (Q711257) on the same wiki: "Episode 12 (2003 Anime)", kanji "太陽に挑む者<br>''Taiyō ni Idomu Mono''"
+  fma2003: { name: "Fullmetal Alchemist", host: "fma.fandom.com", prefix: "fma", cat: "Category:Episodes", series: "Q711257", box: /\{\{Episode Infobox/, title: /^Episode (\d+) \(2003 Anime\)$/,
+    noSeason: true, chainByNumber: true, f: { en: "title", ja: "kanji", air: "japan airdate" } },
   fmab: { name: "Fullmetal Alchemist: Brotherhood", host: "fma.fandom.com", prefix: "fma", cat: "Category:Episodes", series: "Q437808", box: /\{\{Episode Infobox/, title: /^Episode (\d+) \(2009 Anime\)$/,
     noSeason: true, chainByNumber: true, f: { en: "title", air: "japan airdate" } },
   // pages "Episode 12" with {{Character Template (Episode)}}, numbered through all three runs (2009, 2014, 2018); en the FUNimation
   // dub's title, else the wiki's
+  // 100 Years Quest (Q124817637) on the same wiki: pages "FT100YQ Episode 12", {{Character Template (100YQEpisode)}}
+  ft100yq: { name: "Fairy Tail: 100 Years Quest", host: "fairytail.fandom.com", prefix: "fairytail", cat: "Category:Episodes", series: "Q124817637", box: /\{\{Character Template \(100YQEpisode\)/, title: /^FT100YQ Episode (\d+)$/,
+    noSeason: true, chainByNumber: true, f: { en: ["Funimation Title", "Episode Title"], ja: "Story Kanji Title", romaji: "Story Romaji Title", air: "Air Date" } },
+  // pages "Episode 27" ({{Episode Box |ename= |jname= |airdate=}}; written "Episode_Box" too); the wiki's seasons 1–4 are the broadcast
+  // years (1–49, 50–99, 100–150, 151–201), as Wikidata's season items; 368 and 369 are the 2021 web episodes, out. "Episode 1-2" by hand
+  gintama: { name: "Gintama", host: "gintama.fandom.com", prefix: "gintama", cat: "Category:Episodes", series: "Q709716", box: /\{\{(?:Template:)?Episode[ _]Box/i, title: /^Episode (\d+)$/,
+    maxOverall: 367, seasonStart: [1, 50, 100, 151, 202, 253, 266, 317], chainByNumber: true, f: { en: ["ename", "title"], ja: "jname", romaji: "rname", air: "airdate" } },
+  // Dragon Ball Kai (Q704651, the 2009 run): pages under their titles, {{EpisodeInfobox |Series=DBKai |Number= |Japanese title={{ruby|…}}}};
+  // the wiki numbers The Final Chapters on in the international count (98–167); Japan aired 97 (MADB C12023 too): up to 97
+  dbkai: { name: "Dragon Ball Kai", host: "dragonball.fandom.com", prefix: "dragonball", cat: "Category:Dragon Ball Z Kai episodes", series: "Q704651", box: /\{\{EpisodeInfobox/,
+    where: { Series: /^DBZ?Kai$/i, Number: /^\d+$/ }, maxOverall: 97, noSeason: true, chainByNumber: true, f: { overall: "Number", en: "Name", ja: "Japanese title", romaji: "Rōmaji title", air: "Airdate" } },
+  // Sailor Moon (Q704353, 1992–1997, 200 episodes in five season items): pages under their titles, {{Episode Anime |ep number= (overall)
+  // |season number= |kanji= |j airdate=}}; 82 episodes have items already (P6262 = the page title), the rest are made here
+  // (episode 156's box swaps the two numbers: out, by hand)
+  // Black Clover (Q70331950, 2017–2021): pages "Episode N" with {{Infobox/Episode |episode= |title= |kanji= |romaji= |airdate=}};
+  // Wikidata's "season 1" (Q60746544) holds all 170 episodes, the in-season number is the overall one
+  blackclover: { name: "Black Clover", host: "blackclover.fandom.com", prefix: "blackclover", embed: "Template:Infobox/Episode", series: "Q70331950", box: /\{\{Infobox\/Episode/, title: /^Episode (\d+)$/,
+    maxOverall: 170, seasonStart: [1], chainByNumber: true, f: { en: "title", ja: "kanji", romaji: "romaji", air: "airdate" } },
+  sailormoon: { name: "Sailor Moon", host: "sailormoon.fandom.com", prefix: "sailormoon", cat: "Category:Anime episodes", series: "Q704353", box: /\{\{Episode Anime/,
+    labelFromTitle: true, fieldsAnywhere: true, only: /^(?!Don't Lose Sight of Your Dreams)/, needOverall: true, overallLead: /the (\d+)(?:st|nd|rd|th) episode overall/, maxOverall: 200, seasonStart: [1, 47, 90, 128, 167], chainByNumber: true, f: { season: "season number", overall: "ep number", ja: "kanji", romaji: "romaji", air: "j airdate", en: "title" } },
   fairytail: { name: "Fairy Tail", host: "fairytail.fandom.com", prefix: "fairytail", cat: "Category:Episodes", series: "Q16510277", box: /\{\{Character Template \(Episode\)/, title: /^Episode (\d+)$/,
     noSeason: true, chainByNumber: true, f: { en: ["Funimation Title", "Episode Title"], ja: "Story Kanji Title", romaji: "Story Romaji Title", air: "Air Date" } },
   // pages "Episode 12" ({{Episode infobox |title= |Season= |Piece= (in the season) |Nihongo= |Airdate=}}); Yashahime's are "Episode 12
@@ -71,6 +94,10 @@ const CFG = {
   inuyasha: { name: "Inuyasha", host: "inuyasha.fandom.com", prefix: "inuyasha", cat: "Category:Episodes", series: "Q21587460", box: /\{\{Episode infobox/i, title: /^Episode (\d+)$/,
     // seasonStart: the first episode of each season (the boxes that have the field; 12 lack it)
     maxOverall: 167, seasonStart: [1, 28, 55, 83, 111, 139], chainByNumber: true, f: { season: "Season", inSeason: "Piece", en: "title", ja: "Nihongo", romaji: "Romaji", air: "Airdate" } },
+  // Yashahime (Q97171756) on the same wiki: "Episode 12 (Hanyō no Yashahime)", Season / Piece empty; season 2 (Second Act) from 25
+  yashahime: { name: "Yashahime: Princess Half-Demon", host: "inuyasha.fandom.com", prefix: "inuyasha", cat: "Category:Episodes", series: "Q97171756", box: /\{\{Episode[ _]infobox/i, title: /^Episode (\d+) \(Hanyō no Yashahime\)$/,
+    seasonStart: [1, 25], seasonSrc: n => `|S4656|"https://en.wikipedia.org/wiki/List_of_Yashahime:_Princess_Half-Demon_episodes"`, chainByNumber: true,
+    f: { en: "title", ja: ["Nihongo", "nihongo"], romaji: ["Romaji", "romaji"], air: ["Airdate", "airdate"] } },
   // The Final Act (Q3728811): the same wiki numbers it on from the 2000 anime (168 to 193); its own count starts at 1, no seasons
   inuyashafa: { name: "Inuyasha: The Final Act", host: "inuyasha.fandom.com", prefix: "inuyasha", cat: "Category:Episodes", series: "Q3728811", box: /\{\{Episode infobox/i, title: /^Episode (\d+)$/,
     minOverall: 168, noSeason: true, chainByNumber: true, f: { en: "title", ja: ["Nihongo", "nihongo"], romaji: ["Romaji", "romaji"], air: ["Airdate", "airdate"] } },
@@ -128,10 +155,14 @@ for (let k = 0; k < titles.length; k += 20) { let cc = "";
     cc = j.continue ? "&" + new URLSearchParams(j.continue).toString() : ""; } while (cc);
   await sleep(400); }
 // k: a name, or names of two box versions on one wiki (Kingdom: "season number" / "season"), the first one with a value
-const field = (w, k) => { if (Array.isArray(k)) return k.map(x => field(w, x)).find(Boolean) || ""; if (!k) return ""; const m = w.match(new RegExp(`^\\s*\\|\\s*${k.replace(/[()]/g, "\\$&")}\\s*=(.*)$`, "m")); return m ? m[1].replace(/\s+\|\s*[^|=[\]{}]+=.*$/, "").replace(/\}\}\s*$/, s => m[1].split("{{").length < m[1].split("}}").length ? "" : s).trim() : ""; };   // two fields on one line: "… |Rōmaji title = …"; the box closed on the field's line ("Spider Hunting}}")
+const field = (w, k) => { if (Array.isArray(k)) return k.map(x => field(w, x)).find(Boolean) || ""; if (!k) return ""; const m = w.match(new RegExp(`^\\s*\\|\\s*${k.replace(/[()]/g, "\\$&")}\\s*=(.*)$`, "m"))
+  // fieldsAnywhere: a box line broken inside a value ("…S⏎aigo|ep number = 13", Sailor Moon): the field after a "|" mid-line
+  || (CFG.fieldsAnywhere ? w.match(new RegExp(`\\|\\s*${k.replace(/[()]/g, "\\$&")}\\s*=([^|\\n]*)`)) : null); return m ? m[1].replace(CFG.fieldsAnywhere ? /\s*\|\s*[^|=[\]{}]+=.*$/ : /\s+\|\s*[^|=[\]{}]+=.*$/, "").replace(/\}\}\s*$/, s => m[1].split("{{").length < m[1].split("}}").length ? "" : s).trim() : ""; };   // two fields on one line: "… |Rōmaji title = …"; the box closed on the field's line ("Spider Hunting}}")
 const link = s => (s.match(/\[\[([^\]|#]+)/) || [])[1]?.trim() || (s && !/[[{<]/.test(s) ? s.trim() : null);
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-const date = s0 => { const s = (s0 || "").replace(/(\d)(st|nd|rd|th)\b/g, "$1");   // "December 18th, 1999" (Hunter × Hunter)
+const date = s0 => { const s = (s0 || "").replace(/(\d)(st|nd|rd|th)\b/g, "$1")   // "December 18th, 1999" (Hunter × Hunter)
+  // "Feb 13, 2017", "Feburary 6, 2017" (Gintama): a month by its first three letters
+  .replace(/\b([A-Z][a-z]{2})[a-z]*\.?(?= \d)/g, (w, p) => MON.find(m => m.startsWith(p)) || w)
   const y = (s || "").match(/(\d{4})[/-](\d{2})[/-](\d{2})/); if (y) return `${y[1]}-${y[2]}-${y[3]}`;   // 2002/10/03
   const m =(s || "").match(/([A-Z][a-z]+) (\d{1,2}), (\d{4})/); const mo = m && MON.indexOf(m[1]) + 1; if (mo) return `${m[3]}-${String(mo).padStart(2, "0")}-${m[2].padStart(2, "0")}`;
   const r = (s || "").match(/^\s*(\d{4}) ([A-Z][a-z]+) (\d{1,2})\b/); const ro = r && MON.indexOf(r[2]) + 1;   // "2009 April 5" (FMA)
@@ -155,7 +186,7 @@ for (const [t, w] of Object.entries(P)) { if (!(CFG.box || /\{\{Infobox episode/
   const season = CFG.noSeason ? 0 : CFG.seasonCat ? +((CAT[t] || []).map(c => c.match(CFG.seasonCat)?.[1]).find(Boolean) || 0) : +(clean(field(w, f.season)).match(/\d+/) || [])[0]   // "2", "[[Season 2|2]]", "Season 2"
     || (CFG.seasonStart && CFG.title ? CFG.seasonStart.findLastIndex(n => n <= +t.match(CFG.title)?.[1]) + 1 : 0);   // a box without the field
   if ((!season && !CFG.noSeason) || (CFG.title && !CFG.title.test(t)) || (CFG.only && !CFG.only.test(t))) continue;
-  if (CFG.where && Object.entries(CFG.where).some(([k, v]) => (field(w, k) || "No") !== v)) continue;   // the older pages lack "boruto anime"
+  if (CFG.where && Object.entries(CFG.where).some(([k, v]) => v instanceof RegExp ? !v.test(field(w, k)) : (field(w, k) || "No") !== v)) continue;   // the older pages lack "boruto anime"
   if (!date(clean(field(w, f.air))) && !(CFG.title || +field(w, f.overall || "-") || (CFG.epPair && /\d+\s*\(\d+\)/.test(field(w, f.overall || "-"))))) continue;   // neither date nor number
   if (CFG.needAir && !date(clean(field(w, f.air)))) continue;
   if (f.overall && /^\d+\.\d+$/.test(field(w, f.overall))) continue;   // 16.5: FUNimation's English-only recap "A Grand Problem", no Japanese episode
@@ -163,12 +194,19 @@ for (const [t, w] of Object.entries(P)) { if (!(CFG.box || /\{\{Infobox episode/
   const jp = CFG.dateTable ? DT[t] || null : date(clean(field(w, f.air)));
   if (jp && jp > TODAY) continue;   // not aired yet
   eps.push({ page: t, en: CFG.labelFromTitle ? t.replace(/\s*\([^)]*\)$/, "") : f.en && (enOf(w, f.en) || !CFG.titleIfEmpty) ? enOf(w, f.en) : CFG.titleIfEmpty ? t.replace(/\s*\([^)]*\)$/, "") : t.replace(/\s*\(Episode\)$/, ""),
-    ja: clean(field(w, f.ja)).replace(/\{\{Ruby\|([^|}]*)\|[^}]*\}\}/gi, "$1").replace(/<[^>]+>/g, "").trim(), season,
+    ja: clean(field(w, f.ja).split(/<br\s*\/?>/i)[0]).replace(/\{\{Ruby\|([^|}]*)\|[^}]*\}\}/gi, "$1").replace(/<[^>]+>/g, "").trim(), season,
     // epPair: "18 (44)", the place in the season and the overall number in one field; epPlain: a lone number is both (jojowiki's season 1)
     ...(CFG.epPair ? (([, a, b]) => ({ inSeason: +a || null, overall: +b || null }))(field(w, f.overall).match(/(\d+)\s*\((\d+)\)/) || (CFG.epPlain && /^\s*\d+\s*$/.test(field(w, f.overall)) ? [, field(w, f.overall), field(w, f.overall)] : [])) :
-    { inSeason: f.inSeason ? +field(w, f.inSeason) || null : null, overall: CFG.title ? +t.match(CFG.title)[1] : +field(w, f.overall) || null }),
+    { inSeason: f.inSeason ? +field(w, f.inSeason) || null : null, overall: CFG.title ? +t.match(CFG.title)[1] : +field(w, f.overall) || (CFG.overallLead ? +(field(w, f.overall).match(/^(\d+)(?:st|nd|rd|th)?\s*(?:\}\}|$)/) || [])[1] || +(w.match(CFG.overallLead) || [])[1] || null : null) }),
     romaji: field(w, f.romaji), jp, director: f.director ? people(field(w, f.director)) : [], writer: f.writer ? people(field(w, f.writer)) : [],
     prev: link(field(w, f.prev)), next: link(field(w, f.next)) }); }
+// copy errors in a wiki's boxes (Kingdom 2026-12-14: three episodes "In an Instant", one in season 1 past its end): a title two
+// episodes share, a season number out of step with its neighbours
+{ const by = [...eps].sort((x, y) => (x.overall || 0) - (y.overall || 0)), seen = new Map();
+  for (const [i, e] of by.entries()) { if (e.en && seen.has(e.en)) console.error(`warning: "${e.en}" on ${seen.get(e.en)} and ${e.overall}`); else if (e.en) seen.set(e.en, e.overall);
+    const p = by[i - 1], q = by[i + 1]; if (e.season && p?.season && q?.season && p.season === q.season && e.season !== p.season) console.error(`warning: ${e.overall} in season ${e.season} between two of season ${p.season}`); } }
+// needOverall: pages without any overall number are specials (Sailor Moon), not episodes of the run
+if (CFG.needOverall) eps.splice(0, eps.length, ...eps.filter(e => e.overall));
 if (CFG.maxOverall) eps.splice(0, eps.length, ...eps.filter(e => !e.overall || e.overall <= CFG.maxOverall));
 // minOverall: a sequel the wiki counts on from the first series; renumbered from 1
 if (CFG.minOverall) eps.splice(0, eps.length, ...eps.filter(e => e.overall >= CFG.minOverall).map(e => ({ ...e, overall: e.overall - CFG.minOverall + 1 })));
@@ -186,7 +224,7 @@ if (CFG.seasonStart) for (const e of eps) if (e.overall) { if (!e.season) e.seas
 if (CFG.chainByNumber) { const byN = Object.fromEntries(eps.filter(e => e.overall).map(e => [e.overall, e.page]));
   for (const e of eps) if (e.overall) { e.prev = byN[e.overall - 1] || null; e.next = byN[e.overall + 1] || null; } }
 // no place in the season in the box: by the overall order
-if (!CFG.f.inSeason && !CFG.epPair) { const bySeason = {}; for (const e of eps) (bySeason[e.season] ||= []).push(e);
+if (!CFG.f.inSeason && !CFG.epPair && !CFG.seasonStart) { const bySeason = {}; for (const e of eps) (bySeason[e.season] ||= []).push(e);
   for (const l of Object.values(bySeason)) l.sort((a, b) => a.overall - b.overall).forEach((e, i) => e.inSeason = i + 1); }
 // seasons only: the series' P179 + P1545 is on its episodes too
 const SJ = (await seriesJa([CFG.series]))[CFG.series];

@@ -13,7 +13,7 @@ const CFG = {
     desc: (s, n) => `épisode de ${s}${n}`, se: (s, e) => `saison ${s}, épisode ${e}`, ov: o => `épisode ${o}` },
   it: { tpl: "Episodio Anime", num: "numero episodio", kanji: "titolo kanji", titles: [["it", "titolo italiano"]], season: /Stagione\s+(\d+)/i,
     desc: (s, n) => `episodio di ${s}${n}`, se: (s, e) => `stagione ${s}, episodio ${e}`, ov: o => `episodio ${o}` },
-  es: { tpl: "EpisodiosAnime", num: "episodionumero", kanji: "kanji", titles: [["es", "españa"], ["es-419", "ALatina"]], season: /Temporada\s+(\d+)/i,
+  es: { tpl: "EpisodiosAnime", num: "episodionumero", kanji: "kanji", titles: [["es", "españa"], ["es-419", "ALatina"], ["es-419", "hisp"]], season: /Temporada\s+(\d+)/i,
     desc: (s, n) => `episodio de ${s}${n}`, se: (s, e) => `temporada ${s}, episodio ${e}`, ov: o => `episodio ${o}` },
 };
 const args = process.argv.slice(2), dry = args.includes("--dry"), LG = args[0], C = CFG[LG], S = args.find(a => /^Q\d+$/.test(a));
@@ -21,6 +21,7 @@ const PAGES = args.slice(1).filter(a => !/^Q\d+$/.test(a) && !a.startsWith("--")
 const T = new Date().toLocaleDateString("sv-SE"), sleep = ms => new Promise(r => setTimeout(r, ms));
 const fold = s => (s || "").normalize("NFKC").replace(/[\s\p{P}\p{S}]/gu, "").toLowerCase();
 const plain = s => (s || "").replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g, "").replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "")
+  .replace(/\{\{ruby-ja\|([^{}|]*)\|[^{}]*\}\}/gi, "$1")
   .replace(/\{\{(?:lang|langue|japonais|nihongo|nowrap)\|(?:[^{}|]*\|)?([^{}|]*)[^{}]*\}\}/gi, "$1")
   // ordinals are templates on frwiki: {{1re|partie}} reads "1re partie"
   .replace(/\{\{(\d+(?:er|re|e|ers|res|es))(?:\|([^{}|]*))?\}\}/g, (m, o, w) => w ? `${o} ${w}` : o).replace(/\{\{[^{}]*\}\}/g, "")
@@ -38,6 +39,8 @@ for (const arg of PAGES) { const [title, fixed] = arg.split("@");
     const f = {}; for (const m of part.matchAll(/^\s*\|\s*([^=|\n]+?)\s*=(.*)$/gm)) f[m[1].trim().toLowerCase()] ||= m[2].trim();
     const n = +(f[C.num.toLowerCase()] || "").match(/\d+/)?.[0]; if (!n) continue;
     const t = {}; for (const [lg, fld] of C.titles) { const v = tidy(plain(f[fld.toLowerCase()])); if (v) t[lg] = v; }
+    // eswiki's Reborn! writes both dubs into one field: "¿¡Qué!? … (LA)<br />¿¡Qué!? … (ES)"
+    if (LG === "es" && !Object.keys(t).length) for (const m of plain(f["título"] || f["titulo"] || "").matchAll(/(.+?)\s*\((LA|ES)\)/g)) t[m[2] === "ES" ? "es" : "es-419"] = tidy(m[1].trim());
     if (Object.keys(t).length) E.push({ n, s: season, t, kanji: plain(f[C.kanji.toLowerCase()]), page: p.title }); } }
 // pages that overlap (eswiki splits Detective Conan by episodes and by seasons) give an entry twice: keep the first
 { const seen = new Set(); const keep = E.filter(e => { const k = `${e.n}|${fold(e.kanji) || fold(Object.values(e.t)[0])}`; if (seen.has(k)) return false; seen.add(k); return true; }); E.length = 0; E.push(...keep); }
@@ -74,7 +77,7 @@ for (const e of [...E.filter(hasJa), ...E.filter(e => !hasJa(e))]) {
     const [v1, v2] = v.split(" / ").length === 2 ? v.split(" / ").map(x => x.trim()) : [v, null];
     out.push(`${it.q}|L${lg}|"${v1}"`); if (v2 && v2 !== v1) out.push(`${it.q}|A${lg}|"${v2}"`); if (!it.d[lg]) out.push(`${it.q}|D${lg}|"${C.desc(seriesL, num)}"`); }
   note(`by ${how}`, it.q); }
-console.log(`${LG} ${S} ${info?.en}: entries ${E.length} (${overall ? "overall" : "per season"} numbers) | items ${Object.keys(items).length} | numbers agree ${cmp.filter(Boolean).length}/${cmp.length} | labels ${out.filter(l => /\|L[a-z-]+\|/.test(l)).length}`);
+console.log(`${LG} ${S} ${info?.en}: entries ${E.length} (${overall ? "overall" : "per season"} numbers) | items ${Object.keys(items).length} | numbers agree ${cmp.filter(Boolean).length}/${cmp.length} | labels ${out.filter(l => /\|L[a-z0-9-]+\|/.test(l)).length}`);
 for (const [k, v] of Object.entries(notes)) console.log(`  ${k} ${v.length}: ${v.slice(0, 5).join("; ")}`);
 if (!dry && out.length) { const f = new URL(`../_data/QuickStatements/backlog/${T}_wiki-episode-labels-${LG}-${S}.txt`, import.meta.url);
   fs.writeFileSync(f, [`${info?.en}: ${{ fr: "French", it: "Italian", es: "Spanish" }[LG]} episode titles as ${{ fr: "French", it: "Italian", es: "Spanish" }[LG]} Wikipedia's episode list gives them, matched by the Japanese title or the number`, ...out].join("\n") + "\n"); console.log("written", out.length); }

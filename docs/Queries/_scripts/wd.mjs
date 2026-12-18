@@ -33,8 +33,12 @@ export async function sparql(query, { fresh = process.env.WD_FRESH === "1" } = {
     // as a thrown fetch, not as a status.
     try {
       // fresh: a comment makes the URL new, or the endpoint's HTTP cache answers from before the edit (2026-12-04)
-      res = await fetch(`${ENDPOINT}?format=json&query=${encodeURIComponent(fresh ? `${query}\n#${Date.now()}` : query)}`, {
-        headers: { "User-Agent": UA, Accept: "application/sparql-results+json" },
+      const q = encodeURIComponent(fresh ? `${query}\n#${Date.now()}` : query);
+      // a long GET fails with 431 or 503 (80 label/description pairs, 15 kB, 2026-12-18), so long queries go as POST
+      const long = q.length > 6000;
+      res = await fetch(long ? ENDPOINT : `${ENDPOINT}?format=json&query=${q}`, {
+        ...(long && { method: "POST", body: `query=${q}` }),
+        headers: { "User-Agent": UA, Accept: "application/sparql-results+json", ...(long && { "Content-Type": "application/x-www-form-urlencoded" }) },
         // WDQS ends a query at 60 s; a connection that never answers would otherwise hang the script (2026-12-11)
         signal: AbortSignal.timeout(120000),
       });

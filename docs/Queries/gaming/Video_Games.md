@@ -102,6 +102,7 @@ Tiers 5 and 4 (2026-12-01):
   - Rows the prompts confirmed outside a sweep:
     - `2026-12-02_first-appearances-19.txt` (11, answers 16a to 16c)
     - `-20.txt` (26, answers 16d, 16e, 18a to 18d: Touhou, Honkai: Star Rail, KOTOR, Thief, Mass Effect, Syberia, Guilty Gear …)
+    - `2026-12-14_first-appearances-20abc.txt` (17, answers 20a to 20c, part 19's 40 left in three parts run in one session: 8 of 14, 13 of 13 and 6 of 13 rows with an opened page, against 8 of 45 for part 19, so the size broke part 19, not the parallel load). Left out: Gogeta (the page gives Super Saiyan 4 Gogeta's *GT* episode; the character came first in the 1995 film *Fusion Reborn*), Kael'thas (*The Frozen Throne* on Wowpedia, but he is in earlier works), Amanda Ripley (the *Aliens* Special Edition, which has no item), SCP-173 (a 4chan post), and the rows whose issue or volume has no item: Shiera Sanders Hall (*Flash Comics* #1), Copperhead (*The Brave and the Bold* #78), Electrocutioner (*Batman* #331), Atom (*Showcase* #34, three Atom items), Leafa and Sinon (light novel volumes 3 and 5). Genji: the wiki gives the game (May 2016); the animated short *Dragons* came a week earlier.
   - Open doubt: Vector the Crocodile got *Knuckles' Chaotix* from the Sonic Wiki's box, but its prose has the band in the 1992 *Story Comic* first (answer 16e). No item for the comic yet.
   - Prompts 18e to 18h are still out. Per franchise, also in `optional/`: Final Fantasy (4), Honkai: Star Rail (3), Touhou (3), Kingdom Hearts (1).
   - Also swept: Pixar 20, Looney Tunes 5, SpongeBob 42.
