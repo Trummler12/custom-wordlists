@@ -141,6 +141,9 @@ export type LocalizedString = string | LangMap<string>;
  *  (Taiwan's further English names) — surfaced only by the `all` mode. Every field
  *  localizes. */
 export interface NamePair {
+  /** The languages it has no `pref` in (see `UNKNOWN` in lib/words), where its other forms
+   *  stand for every language (the constellations' Latin official name). */
+  "?"?: string[];
   pref?: LocalizedString;
   short?: LocalizedString;
   long?: LocalizedString;

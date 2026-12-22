@@ -6,6 +6,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Boötes",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -359,6 +367,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Draco",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -692,6 +708,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Pisces",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -991,6 +1015,14 @@
         1612
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Camelopardalis",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -1285,6 +1317,14 @@
     "statements": {
       "discovered": [
         1598
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Dorado",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -1596,6 +1636,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Cetus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -1920,6 +1968,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Virgo",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -2209,6 +2265,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Centaurus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -2527,6 +2591,14 @@
     "in": [
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Cancer",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -2793,6 +2865,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Leo",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -3059,6 +3139,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Orion",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -3366,6 +3454,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Pegasus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -3681,6 +3777,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Scorpius",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -3968,6 +4072,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Sagittarius",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -4291,6 +4403,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Ophiuchus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -4612,6 +4732,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Serpens",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -4870,6 +4998,14 @@
     "statements": {
       "discovered": [
         1756
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Fornax",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -5148,6 +5284,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Ursa Major",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -5478,6 +5622,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Cygnus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -5776,6 +5928,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Gemini",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -6151,6 +6311,14 @@
         1763
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Puppis",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -6434,6 +6602,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Ara",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -6760,6 +6936,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Andromeda",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -7303,6 +7487,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Crater",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -7574,6 +7766,14 @@
       "discovered": [
         -244,
         1536
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Coma Berenices",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -7873,6 +8073,14 @@
     "statements": {
       "discovered": [
         1752
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Sculptor",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -8175,6 +8383,14 @@
     "statements": {
       "discovered": [
         1760
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Mensa",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -8492,6 +8708,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Delphinus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -8797,6 +9021,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Canis Minor",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -9045,6 +9277,14 @@
     "statements": {
       "discovered": [
         1687
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Leo Minor",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -9323,6 +9563,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Corona Borealis",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -9674,6 +9922,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Piscis Austrinus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -9972,6 +10228,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Corona Australis",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -10276,6 +10540,14 @@
         1597
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Hydrus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -10558,6 +10830,14 @@
         1600
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Triangulum Australe",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -10824,6 +11104,14 @@
     "statements": {
       "discovered": [
         1592
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Columba",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -11121,6 +11409,14 @@
         1612
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Monoceros",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -11403,6 +11699,14 @@
         1687
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Lacerta",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -11672,6 +11976,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Eridanus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -11947,6 +12259,14 @@
         1756
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Musca",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -12216,6 +12536,14 @@
     "statements": {
       "discovered": [
         1597
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Volans",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -12492,6 +12820,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Equuleus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -12769,6 +13105,14 @@
     "statements": {
       "discovered": [
         1597
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Phoenix",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -13052,6 +13396,14 @@
     "statements": {
       "discovered": [
         1687
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Lynx",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -13340,6 +13692,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Lepus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -13601,6 +13961,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Hercules",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -13879,6 +14247,14 @@
         1597
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Indus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -14151,6 +14527,14 @@
     "statements": {
       "discovered": [
         1687
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Canes Venatici",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -14452,6 +14836,14 @@
         1597
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Chamaeleon",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -14725,6 +15117,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Cassiopeia",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -15018,6 +15418,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Cepheus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -15298,6 +15706,14 @@
     "statements": {
       "discovered": [
         1763
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Carina",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -15618,6 +16034,14 @@
         1752
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Pyxis",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -15918,6 +16342,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Auriga",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -16223,6 +16655,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Ursa Minor",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -16598,6 +17038,14 @@
         1752
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Antlia",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -16871,6 +17319,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Lyra",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -17166,6 +17622,14 @@
         1756
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Pictor",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -17435,6 +17899,14 @@
     "statements": {
       "discovered": [
         1750
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Caelum",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -17733,6 +18205,14 @@
     "statements": {
       "discovered": [
         1751
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Microscopium",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -18188,6 +18668,14 @@
         1750
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Reticulum",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -18466,6 +18954,14 @@
         1752
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Octans",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -18731,6 +19227,14 @@
     "statements": {
       "discovered": [
         1598
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Apus",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -18999,6 +19503,14 @@
     "statements": {
       "discovered": [
         1756
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Circinus",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -19275,6 +19787,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Perseus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -19559,6 +20079,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Sagitta",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -19845,6 +20373,14 @@
         1597
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Pavo",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -20106,6 +20642,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Corvus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -20393,6 +20937,14 @@
     "statements": {
       "discovered": [
         1683
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Vulpecula",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -20697,6 +21249,14 @@
         1763
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Vela",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -20985,6 +21545,14 @@
         1687
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Sextans",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -21254,6 +21822,14 @@
     "statements": {
       "discovered": [
         1684
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Scutum",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -21588,6 +22164,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Capricornus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -21915,6 +22499,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Canis Major",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -22234,6 +22826,14 @@
     "statements": {
       "discovered": [
         1598
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Crux",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -22558,6 +23158,14 @@
         1751
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Telescopium",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -22827,6 +23435,14 @@
     "statements": {
       "discovered": [
         1597
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Grus",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -23099,6 +23715,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Triangulum",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -23395,6 +24019,14 @@
         1597
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Tucana",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -23662,6 +24294,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Taurus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -23983,6 +24623,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Lupus",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -24239,6 +24887,14 @@
     "statements": {
       "discovered": [
         1752
+      ]
+    },
+    "official": {
+      "la": [
+        {
+          "name": "Horologium",
+          "official": true
+        }
       ]
     },
     "names": {
@@ -24512,6 +25168,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Aquarius",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -24816,6 +25480,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Hydra",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -25089,6 +25761,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Libra",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -25385,6 +26065,14 @@
         1751
       ]
     },
+    "official": {
+      "la": [
+        {
+          "name": "Norma",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -25667,6 +26355,14 @@
       "constellation",
       "zodiac"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Aries",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {
@@ -25952,6 +26648,14 @@
     "in": [
       "constellation"
     ],
+    "official": {
+      "la": [
+        {
+          "name": "Aquila",
+          "official": true
+        }
+      ]
+    },
     "names": {
       "en": [
         {

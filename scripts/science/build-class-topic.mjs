@@ -25,11 +25,17 @@
 // name that another entry carries in some language would hide that entry too (Chinese *Net*
 // is Reticulum in Dutch). The build lists such an entry in the rule's `except`. An English
 // name twice over stops the build.
+//
+// AN OFFICIAL NAME IN `officialLanguage` (the constellations' Latin) is the entry's `official`
+// in every language, chosen among the item's values as the country build chooses; the labels
+// move under `pref`.
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { writeCoverage } from "../geography/coverage.mjs";
-import { capitalize, entryOf, formsOf } from "../lib/entries.mjs";
+import { bucketLangWiki, dissolvedAt } from "../geography/bucket-names.mjs";
+import { capitalize, entryOf } from "../lib/entries.mjs";
+import { entryForms } from "../lib/omissions.mjs";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
 import { NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
 import { CLASS_TOPICS } from "./class-topics.mjs";
@@ -49,6 +55,22 @@ function fillTitle(old, seed) {
 
 const readJson = async (path) => JSON.parse(await readFile(path, "utf8"));
 const link = (qs) => Object.values(qs).map((q) => `https://www.wikidata.org/wiki/${q}`).join(", ");
+
+/** An entry's English name, whether its labels stand alone or under `pref`. */
+const enOf = (e) => {
+  const v = typeof e === "string" ? e : (e.pref ?? e);
+  return typeof v === "string" ? v : v.en;
+};
+
+/** The labels' entry (entryOf) with an official name for every language: the labels go
+ *  under `pref`, and `?` stays on the entry, where the app reads it. */
+function withOfficial(entry, official) {
+  if (official === undefined) return entry;
+  if (typeof entry === "string") return { pref: entry, official };
+  const { "?": unknown, ...labels } = entry;
+  const pref = Object.keys(labels).length === 1 ? labels.en : labels;
+  return { pref, official, ...(unknown ? { "?": unknown } : {}) };
+}
 
 async function main() {
   const id = process.argv[2];
@@ -74,11 +96,15 @@ async function main() {
   const items = sources.filter((it) => labelFor(it.names, "en"));
   const unnamed = sources.filter((it) => !labelFor(it.names, "en")).map((it) => it.qid);
 
+  const officialOf = (it) => {
+    const b = bucketLangWiki(it.official?.[cfg.officialLanguage], undefined, dissolvedAt(it.official));
+    return typeof b === "object" ? b.official : undefined;
+  };
   const tiers = cfg.tiers.map(() => []);
   const members = Object.fromEntries(rules.map((r) => [r.id, []]));
   for (const it of items) {
-    const entry = entryOf(it.names);
-    const en = typeof entry === "string" ? entry : entry.en;
+    const entry = withOfficial(entryOf(it.names), officialOf(it));
+    const en = enOf(entry);
     tiers[cfg.tiers.findIndex((t) => t.test(it))].push(entry);
     for (const r of rules) if (r.test(it)) members[r.id].push(en);
   }
@@ -107,14 +133,14 @@ async function main() {
   for (const r of rules) {
     const own = new Set(members[r.id]);
     for (const e of entries) {
-      const en = typeof e === "string" ? e : e.en;
-      if (!own.has(en) && formsOf(e).some((f) => own.has(f))) except[r.id].push(en);
+      const en = enOf(e);
+      if (!own.has(en) && entryForms(e).some((f) => own.has(f))) except[r.id].push(en);
     }
   }
   const clashes = [];
   const seen = new Set();
   for (const e of entries) {
-    const en = typeof e === "string" ? e : e.en;
+    const en = enOf(e);
     if (seen.has(en)) clashes.push(`"${en}" twice`);
     seen.add(en);
   }
@@ -173,7 +199,7 @@ async function main() {
   for (const w of cfg.check?.(items) ?? []) console.log(`  CHECK: ${w}`);
   if (unnamed.length) console.log(`  no English label, left out (${unnamed.length}): ${unnamed.join(", ")}`);
   const gaps = entries.filter((e) => typeof e !== "string" && e["?"]);
-  if (gaps.length) console.log(`  missing names (${gaps.length}): ${gaps.map((e) => `${e.en} [${e["?"].join(" ")}]`).join(", ")}`);
+  if (gaps.length) console.log(`  missing names (${gaps.length}): ${gaps.map((e) => `${enOf(e)} [${e["?"].join(" ")}]`).join(", ")}`);
   if (clashes.length) {
     console.error(`  ENGLISH NAMES TWICE (${clashes.length}), nothing written:\n    ${clashes.join("\n    ")}`);
     process.exitCode = 1;

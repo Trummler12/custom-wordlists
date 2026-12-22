@@ -133,6 +133,7 @@ function usedLangs(topic) {
   const scan = (w) => {
     if (w == null || typeof w !== "object") return;
     if (isNamedForms(w)) {
+      for (const l of listOf(w[UNKNOWN])) out.add(l);
       for (const k of FORM_KEYS) for (const v of listOf(w[k])) scan(v);
       return;
     }
@@ -211,7 +212,7 @@ async function main() {
   // The name forms are listed once (schema/name-variants.json); the schema's namePair must
   // carry exactly those, so a form added in one place can't be missing in the other.
   const formKeys = JSON.parse(await readFile(NAME_FORMS_FILE, "utf8")).forms.map((f) => f.key);
-  const pairKeys = Object.keys(schema.$defs.namePair.properties);
+  const pairKeys = Object.keys(schema.$defs.namePair.properties).filter((k) => k !== UNKNOWN);
   if ([...formKeys].sort().join() !== [...pairKeys].sort().join()) {
     errors.push(`schema namePair forms (${pairKeys.join(", ")}) differ from schema/name-variants.json (${formKeys.join(", ")})`);
   }

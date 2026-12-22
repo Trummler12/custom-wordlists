@@ -63,7 +63,7 @@ const lastEnd = (sts) => sts.filter(ended).map((s) => s.end).sort().at(-1);
 
 /** Where none of an item's official names (in any language) is current, the latest end
  *  time: the dissolved item's last name. */
-function dissolvedAt(names) {
+export function dissolvedAt(names) {
   const sts = Object.values(names ?? {}).flat().flatMap((t) => statementsOf(t, "official"));
   return sts.some((s) => !ended(s)) ? undefined : lastEnd(sts);
 }

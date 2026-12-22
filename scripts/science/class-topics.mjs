@@ -16,6 +16,9 @@
 // `kind` is `omitted` (hidden by default) or `omittable` (shown by default); `wd` links its
 // reason to the class it stands for.
 //
+// `officialLanguage` names the language of an official name (P1448) that stands for every
+// language alike (the constellations' Latin); the entries carry it as a plain `official`.
+//
 // `check(items)` returns warnings for what the tests silently rely on.
 //
 // The analysis behind each topic: _untracked/docs/Queries/science/ (PR #38), the result in
@@ -97,6 +100,8 @@ export const CLASS_TOPICS = {
     // reads every rank, not only the best.
     classes: { constellation: "Q8928", zodiac: "Q4193029", former: "Q1620914" },
     statements: { discovered: { prop: "P575", year: true } },
+    // The IAU names them in Latin, which every language shares; no list carries Latin.
+    officialLanguage: "la",
     // Below it sit strays (Sah, Yakana); at it, exactly the IAU's 88 and 30 former ones.
     minSitelinks: 5,
     sources: "tiers 2 and 3: Ptolemy's groups, Almagest (G. J. Toomer's translation, 1984, pp. 341-399)",

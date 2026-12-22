@@ -28,7 +28,3 @@ export function entryOf(names) {
   if (unknown.length) out["?"] = unknown;
   return Object.keys(out).length === 1 ? en : out;
 }
-
-/** Every name an entry carries, across its languages. */
-export const formsOf = (entry) =>
-  typeof entry === "string" ? [entry] : Object.entries(entry).filter(([k]) => k !== "?").map(([, v]) => v);

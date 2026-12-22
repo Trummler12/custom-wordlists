@@ -9,14 +9,15 @@
 // config, and the build tells them apart. A class is read at every rank but deprecated, as a
 // second P31 often sits at normal rank beside a preferred one. The config's `statements`
 // (P575, P31 …) come along under their keys, for the tiers and checks to read; a `year` one
-// keeps only its years.
+// keeps only its years. With `officialLanguage`, the official names (P1448) in that language
+// come along under `official`, with rank and dates as the country dump reads them.
 //
 // It also keeps, under `category`, the labels of the topic folder's subject (`category.qid`),
 // which title the folder's _category.json when the build first writes it.
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { NAME_LANGS, addTitleExtras, labelFor, qid, sparql, terms } from "../lib/wikidata.mjs";
+import { NAME_LANGS, addTitleExtras, canonTerm, foldNameRow, labelFor, nameStatements, qid, sparql, terms } from "../lib/wikidata.mjs";
 import { CLASS_TOPICS } from "./class-topics.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -67,6 +68,18 @@ async function main() {
       (statements[qid(r.item.value)][key] ??= []).push(v);
     }
   }
+  const official = {};
+  if (cfg.officialLanguage) {
+    const rows = await sparql(`SELECT ?item ?st ?term ?rank ?best ?start ?end ?type WHERE {
+      VALUES ?item { ${ids.map((q) => `wd:${q}`).join(" ")} }
+      ${nameStatements("P1448", "official").replace(/^UNION /, "")}
+      FILTER(LANG(?term) = "${cfg.officialLanguage}")
+    }`);
+    for (const r of rows) {
+      const byName = (official[qid(r.item.value)] ??= {});
+      foldNameRow((byName[r.term.value] ??= { name: r.term.value }), r);
+    }
+  }
   const out = {};
   for (const q of ids) {
     const it = items.get(q);
@@ -78,6 +91,9 @@ async function main() {
       in: Object.keys(sources).filter((k) => it.in.has(k)),
       ...(Object.keys(statements[q]).length
         ? { statements: Object.fromEntries(Object.entries(statements[q]).map(([k, v]) => [k, sorted(v)])) }
+        : {}),
+      ...(official[q]
+        ? { official: { [cfg.officialLanguage]: Object.values(official[q]).map((t) => canonTerm(t, ["official"])) } }
         : {}),
       names: byId[q].names,
       ...(byId[q].titles ? { titles: byId[q].titles } : {}),
@@ -97,6 +113,7 @@ async function main() {
   }
   const named = NAME_LANGS.map((tag) => `${tag} ${ids.filter((q) => labelFor(out[q].names, tag)).length}`);
   console.log(`  labels: ${named.join(", ")}`);
+  if (cfg.officialLanguage) console.log(`  official (${cfg.officialLanguage}): ${ids.filter((q) => out[q].official).length}`);
 }
 
 main().catch((err) => {
