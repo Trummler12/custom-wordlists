@@ -5,8 +5,10 @@
 // choice (src/lib/nameForms.ts), so "all values" and a rank threshold can be offered.
 //   pref     = the label; none where there is none (the coverage page shows the gap, and the
 //              build lists the language under `?`).
-//   official = P1448 without an end time; an item whose every official name has ended (a
-//              dissolved state) takes its latest ones instead.
+//   official = P1448 without an end time; a dissolved item whose every official name has
+//              ended takes its latest ones instead. Not an item that still exists (`exists`,
+//              a topic of current ones): there the ended names are old ones, its current
+//              one likely in a language the dumps don't read (Kyiv's Ukrainian).
 //   old      = P1448 with an end time, the latest first.
 //   short    = P1813 without an end time; where the language has no P1813 at all, the article
 //              title when it is shorter than pref: Wikipedia titles the common name where
@@ -146,9 +148,10 @@ export function dissolvedOf(names) {
 
 /** One entity's dumped names (per Wikidata tag) bucketed into our content tags. `keep` is
  *  the abbreviation whitelist (USA, UK) that survives the code filter. A dissolved item's
- *  short names follow its official ones: the latest count where none is current. */
-export function bucketWiki(names, keep) {
-  const dissolved = dissolvedOf(names);
+ *  short names follow its official ones: the latest count where none is current; `exists`
+ *  where the item still does (Jakarta's "Batavia" is no current name). */
+export function bucketWiki(names, keep, { exists = false } = {}) {
+  const dissolved = exists ? {} : dissolvedOf(names);
   const out = {};
   for (const tag of NAME_LANGS) {
     const v = bucketLangWiki(pickLang(names, tag), keep, dissolved);

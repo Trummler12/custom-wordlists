@@ -82,9 +82,10 @@ const encodeValue = (v) =>
  * name form, sorted as the builds sort them (bucket-names.mjs), with rank and dates. With
  * `shared`, the official name in that language stands for every language (the
  * constellations' Latin, read from the dump's `official`) and sits under "*".
- * @param {{ keep?: Set<string>, shared?: string }} opts the code whitelist; the shared language
+ * @param {{ keep?: Set<string>, shared?: string, exists?: boolean }} opts the code whitelist;
+ *   the shared language; whether the topic's items all still exist (bucketWiki)
  */
-export function variantData(topic, dump, nameLangs, { keep, shared } = {}) {
+export function variantData(topic, dump, nameLangs, { keep, shared, exists = false } = {}) {
   const present = new Set();
   const items = [];
   for (const [qid, entry] of Object.entries(dump)) {
@@ -101,7 +102,7 @@ export function variantData(topic, dump, nameLangs, { keep, shared } = {}) {
     };
     if (shared) put("*", formsLangWiki(entry.official?.[shared], keep, { official: dissolvedAt(entry.official) }));
     else {
-      const dissolved = dissolvedOf(entry.names);
+      const dissolved = exists ? {} : dissolvedOf(entry.names);
       for (const tag of nameLangs) put(tag, formsLangWiki(pickLang(entry.names, tag), keep, dissolved));
     }
     if (Object.keys(v).length) items.push({ qid, v });

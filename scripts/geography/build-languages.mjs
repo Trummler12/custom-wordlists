@@ -207,7 +207,8 @@ async function main() {
    *  dialects), the first available language's name stands in, so the list never shows a
    *  bare Q-id, and `?` still lists `en`: the stand-in is no English name. */
   const entryOf = (qid) => {
-    const b = bucketWiki(withMul(nameData[qid]) ?? {});
+    // A language is no state: an ended official name of it is an old one, never its last.
+    const b = bucketWiki(withMul(nameData[qid]) ?? {}, undefined, { exists: true });
     const unknown = [];
     if (b.en === undefined) {
       const firstLang = NAME_LANGS.find((l) => b[l] !== undefined);
@@ -327,7 +328,7 @@ async function main() {
   for (const t of TYPES) console.log(`  ${t.id.padEnd(16)} ${match[t.id].length}`);
 
   logMul(Object.values(nameData).map((it) => [it.name, withMul(it)]));
-  await writeCoverage(ROOT, "languages", nameData, NAME_LANGS, "users", process.argv.includes("--write"), {});
+  await writeCoverage(ROOT, "languages", nameData, NAME_LANGS, "users", process.argv.includes("--write"), { exists: true });
 
   if (process.argv.includes("--write")) {
     await writeFile(TOPIC, serializeTopic(topic), "utf8");

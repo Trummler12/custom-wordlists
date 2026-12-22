@@ -410,11 +410,12 @@ async function main() {
     ),
   );
 
-  // Every dumped entity's names bucketed into its forms per content language.
+  // Every dumped entity's names bucketed into its forms per content language. The dump holds
+  // current states (no P576) and their capitals, so none takes a dissolved item's last name.
   const bucketByQid = new Map();
-  for (const [qid, v] of Object.entries(countryNames)) bucketByQid.set(qid, bucketWiki(withMul(v), KEEP));
+  for (const [qid, v] of Object.entries(countryNames)) bucketByQid.set(qid, bucketWiki(withMul(v), KEEP, { exists: true }));
   const capBucketByQid = new Map();
-  for (const [qid, v] of Object.entries(capitalNames)) capBucketByQid.set(qid, bucketWiki(withMul(v), KEEP));
+  for (const [qid, v] of Object.entries(capitalNames)) capBucketByQid.set(qid, bucketWiki(withMul(v), KEEP, { exists: true }));
   logMul([...Object.values(countryNames), ...Object.values(capitalNames)].map((v) => [v.name ?? mulOf(v), withMul(v)]));
 
   /** A localized name map for one bucketed item: OVERRIDE wins, else the bucket; languages
@@ -608,8 +609,8 @@ async function main() {
   for (const s of summary) console.log(s);
 
   const WRITE = process.argv.includes("--write");
-  await writeCoverage(ROOT, "countries", countryNames, NAME_LANGS, "population", WRITE, { keep: KEEP });
-  await writeCoverage(ROOT, "capitals", capitalNames, NAME_LANGS, "population", WRITE, { keep: KEEP });
+  await writeCoverage(ROOT, "countries", countryNames, NAME_LANGS, "population", WRITE, { keep: KEEP, exists: true });
+  await writeCoverage(ROOT, "capitals", capitalNames, NAME_LANGS, "population", WRITE, { keep: KEEP, exists: true });
 }
 
 const sumPop = (list) => list.reduce((n, c) => n + c.pop, 0);

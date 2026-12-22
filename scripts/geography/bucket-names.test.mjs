@@ -89,6 +89,11 @@ describe("bucketWiki", () => {
       shold: "SFRY",
     });
   });
+  it("keeps an existing item's ended names old, however none is current", () => {
+    const names = { nl: [{ name: "Jakarta", pref: true }, { name: "Batavia", official: [{ start: "1619-01-01", end: "1949-01-01" }] }] };
+    expect(bucketWiki(names, undefined, { exists: true }).nl).toEqual({ pref: "Jakarta", old: "Batavia" });
+    expect(bucketWiki(names).nl).toEqual({ pref: "Jakarta", official: "Batavia" });
+  });
 });
 
 describe("namesOf", () => {
