@@ -34,7 +34,7 @@ Cells per case across 8 topics and 102,060 cells, from the coverage data as last
 | <img src="assets/coverage/less.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is a shorter form the label contains | ✓ | - | &lt;label |  | 145 |
 | <img src="assets/coverage/abbr.svg" width="22" height="22" alt="✓"> | ↳ the label is an abbreviation of the Wikipedia page's title | abbr. | - | !abbr. |  | 6 |
 | <img src="assets/coverage/abbrTitle.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is an abbreviation of the label (cosmetic) | !abbr. | - | abbr. | Cosmetic | 0 |
-| <img src="assets/coverage/alias.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is one of the aliases | ✓ | - | = alias |  | 692 |
+| <img src="assets/coverage/alias.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is one of the aliases | ✓ | - | = alias |  | 691 |
 | <img src="assets/coverage/aliasOther.svg" width="22" height="22" alt="✓"> | ↳ an alias is another item's label in this topic (cosmetic) | ✓ | - | - | C, A. ⇄ | 225 |
 | <img src="assets/coverage/aliasOtherTitle.svg" width="22" height="22" alt="✓"> | ↳ an alias is another item's Wikipedia title in this topic (cosmetic) | ✓ | - | - | C, A. ⇄ W. | 57 |
 | <img src="assets/coverage/redirectLabel.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia title only redirects to another page (cosmetic) | ✓ | - | ↪ | Cosmetic | 112 |

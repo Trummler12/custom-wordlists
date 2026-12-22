@@ -112,7 +112,7 @@ async function main() {
   const coverage = Object.fromEntries(
     sources.map((it) => {
       const tag = NAME_LANGS.find((t) => labelFor(it.names, t));
-      return [it.qid, { name: tag && labelFor(it.names, tag), wikipedias: it.wikipedias, names: it.hard }];
+      return [it.qid, { name: tag && labelFor(it.names, tag), wikipedias: it.wikipedias, names: it.hard, ...(it.official ? { official: it.official } : {}) }];
     }),
   );
 
@@ -222,7 +222,7 @@ async function main() {
       if (serializeCategory(next) !== (cat && serializeCategory(cat))) await writeFile(catPath, serializeCategory(next), "utf8");
     }
   }
-  await writeCoverage(ROOT, id, coverage, NAME_LANGS, "wikipedias", write);
+  await writeCoverage(ROOT, id, coverage, NAME_LANGS, "wikipedias", write, cfg.officialLanguage ? { shared: cfg.officialLanguage } : undefined);
   console.log(write ? `  written => ${path}` : "  dry run - pass --write to save");
 }
 

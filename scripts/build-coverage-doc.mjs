@@ -76,7 +76,7 @@ function inCase(c, item, lang) {
 }
 const counts = Object.fromEntries(CASES.map((c) => [c.id, 0]));
 let cells = 0;
-const topics = (await readdir(join(ROOT, "data", "coverage"))).filter((f) => f.endsWith(".json")).sort();
+const topics = (await readdir(join(ROOT, "data", "coverage"))).filter((f) => f.endsWith(".json") && !f.endsWith(".variants.json")).sort();
 for (const f of topics) {
   const { meta, items } = JSON.parse(await readFile(join(ROOT, "data", "coverage", f), "utf8"));
   for (const item of items) {

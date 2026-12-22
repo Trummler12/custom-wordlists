@@ -327,7 +327,7 @@ async function main() {
   for (const t of TYPES) console.log(`  ${t.id.padEnd(16)} ${match[t.id].length}`);
 
   logMul(Object.values(nameData).map((it) => [it.name, withMul(it)]));
-  await writeCoverage(ROOT, "languages", nameData, NAME_LANGS, "users", process.argv.includes("--write"));
+  await writeCoverage(ROOT, "languages", nameData, NAME_LANGS, "users", process.argv.includes("--write"), {});
 
   if (process.argv.includes("--write")) {
     await writeFile(TOPIC, serializeTopic(topic), "utf8");

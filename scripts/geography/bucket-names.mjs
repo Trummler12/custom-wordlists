@@ -66,12 +66,13 @@ export function dissolvedAt(names, form = "official") {
   return sts.some((s) => !ended(s)) ? undefined : lastEnd(sts);
 }
 
-/** One language's values of a form: each term with statements `when` accepts, its best rank
- *  and last end among them. */
+/** One language's values of a form: each term with statements `when` accepts, its best rank,
+ *  earliest start and last end among them. */
 const valuesOf = (terms, form, when) =>
   terms.flatMap((t) => {
     const sts = statementsOf(t, form).filter(when);
-    return sts.length ? [{ name: t.name, rank: bestRank(sts), end: lastEnd(sts), count: sts.length, title: !!t.title }] : [];
+    const start = sts.map((s) => s.start).filter(Boolean).sort()[0];
+    return sts.length ? [{ name: t.name, rank: bestRank(sts), start, end: lastEnd(sts), count: sts.length, title: !!t.title }] : [];
   });
 
 /** One spelling per case-folded name: the higher rank, then the label's or the title's
@@ -97,10 +98,13 @@ const packed = (values) => (values.length === 0 ? undefined : values.length === 
 export const namesOf = (v) =>
   (v === undefined ? [] : Array.isArray(v) ? v : [v]).filter((x) => !(typeof x === "object" && "-" in x)).map((x) => (typeof x === "object" && "+" in x ? x["+"] : x));
 
-/** One language's Wikidata term list => a plain string (a lone label) or `{ pref?, short?,
- *  official?, old?, shold?, others? }`, by the rules in the header. `dissolved` holds the
- *  item's `dissolvedAt` per form; code-like names (bar those in `keep`) are dropped. */
-export function bucketLangWiki(entries, keep, dissolved = {}) {
+/** One language's Wikidata term list sorted into its forms, by the rules in the header: `pref`
+ *  (the label) and per form the values `{ name, rank, start?, end?, count, title, byTitle? }` in
+ *  the order they are written (`count` the statements behind a value, `title` whether it is
+ *  also the article title, `byTitle` where the title stands in for a missing short name). `dissolved` holds the item's `dissolvedAt` per form;
+ *  code-like names (bar those in `keep`) are dropped. The coverage page's variant view reads
+ *  these too (coverage.mjs). */
+export function formsLangWiki(entries, keep, dissolved = {}) {
   const terms = (entries ?? []).filter((t) => !(isCode(t.name) && !keep?.has(t.name)));
   const pref = terms.find((t) => t.pref)?.name;
   /** A form's current values and its ended ones (a name current anywhere is not old). */
@@ -117,22 +121,34 @@ export function bucketLangWiki(entries, keep, dissolved = {}) {
   const disambiguated = (n) => /[(（]/.test(n) || (pref !== undefined && n.startsWith(`${pref},`));
   const titles = terms.filter((t) => t.title && !disambiguated(t.name)).map((t) => t.name);
   const hasShort = terms.some((t) => statementsOf(t, "short").some((s) => s.rank !== "-"));
-  if (!hasShort) short = titles.filter((n) => pref !== undefined && len(n) < len(pref)).map((name) => ({ name }));
+  if (!hasShort) short = titles.filter((n) => pref !== undefined && len(n) < len(pref)).map((name) => ({ name, count: 0, title: true, byTitle: true }));
 
   const used = new Set([pref, ...[official, old, short, shold].flat().map((v) => v.name)]);
   const others = [...new Set(titles.filter((n) => !used.has(n)))];
+  return { pref, official, old, short, shold, others };
+}
+
+/** One language's Wikidata term list => a plain string (a lone label) or `{ pref?, short?,
+ *  official?, old?, shold?, others? }`: `formsLangWiki` as the topics write it. */
+export function bucketLangWiki(entries, keep, dissolved = {}) {
+  const { pref, official, old, short, shold, others } = formsLangWiki(entries, keep, dissolved);
   if (pref === undefined && ![official, old, short, shold].some((f) => f.length)) return undefined;
   if (![official, old, short, shold, others].some((f) => f.length)) return pref;
   const out = { pref, short: packed(short), official: packed(official), old: packed(old), shold: packed(shold), others: others.length ? others : undefined };
   return Object.fromEntries(Object.entries(out).filter(([, v]) => v !== undefined));
 }
 
+/** An item's `dissolvedAt` per form: its short names follow its official ones. */
+export function dissolvedOf(names) {
+  const official = dissolvedAt(names, "official");
+  return { official, short: official && dissolvedAt(names, "short") };
+}
+
 /** One entity's dumped names (per Wikidata tag) bucketed into our content tags. `keep` is
  *  the abbreviation whitelist (USA, UK) that survives the code filter. A dissolved item's
  *  short names follow its official ones: the latest count where none is current. */
 export function bucketWiki(names, keep) {
-  const official = dissolvedAt(names, "official");
-  const dissolved = { official, short: official && dissolvedAt(names, "short") };
+  const dissolved = dissolvedOf(names);
   const out = {};
   for (const tag of NAME_LANGS) {
     const v = bucketLangWiki(pickLang(names, tag), keep, dissolved);

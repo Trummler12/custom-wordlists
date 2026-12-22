@@ -22,8 +22,11 @@
   import { CASES, type Case } from "./legend";
   import { drawingOf, enTitleOnly, hasMarks, isCosmetic } from "./marks";
   import CellMarks from "./CellMarks.svelte";
+  import { cellOf, scaleOf, SHARED, valueLine, type VariantCell, type VariantForm, type VariantItem, type Variants } from "./variants";
   interface Coverage {
-    meta: { topic: string; numeric: string | null; langs: string[] };
+    /** `variants`: the name forms the variant view offers (`shared`: the language of one
+     *  every language shares), read before their file is loaded. */
+    meta: { topic: string; numeric: string | null; langs: string[]; variants?: VariantForm[]; shared?: string };
     items: CoverageItem[];
   }
 
@@ -143,9 +146,6 @@
   let sort = $state<SortState>(route.lang ? { key: route.lang, dir: "desc" } : { key: null, dir: "desc" });
   let page = $state(0);
 
-  const sorted = $derived(data ? sortItems(data.items, sort) : []);
-  const pageCount = $derived(Math.max(1, Math.ceil(sorted.length / PAGE_SIZE)));
-  const pageItems = $derived(sorted.slice(page * PAGE_SIZE, page * PAGE_SIZE + PAGE_SIZE));
 
   const wikidata = (qid: string) => `https://www.wikidata.org/wiki/${qid}`;
   // A link to another page keeps the content language the reader came with (/coverage/<page>/<lang>).
@@ -346,6 +346,59 @@
   const displayLangs = $derived([...officialLangs, ...otherLangs]);
   const dividerLang = $derived(otherLangs.length ? officialLangs[officialLangs.length - 1] : null);
 
+  // The variant view: "primary" is the label states; a form loads its file on first pick and
+  // swaps the cells for its counts (variants.ts). A form every language shares shows as one
+  // column. Until the file is in, the table stays as it was.
+  let variant = $state<"primary" | VariantForm>("primary");
+  let variants = $state.raw<Variants | null>(null);
+  let variantError = $state<string | null>(null);
+  const variantOn = $derived(variant !== "primary" && !!variants);
+  const variantByQid = $derived(new Map<string, VariantItem>((variants?.items ?? []).map((it) => [it.qid, it])));
+  const vcell = (item: CoverageItem, lang: string): VariantCell =>
+    cellOf(variantByQid.get(item.qid), lang, variant === "primary" ? "official" : variant);
+  const cols = $derived(variantOn && data?.meta.shared ? [SHARED] : displayLangs);
+  async function pickVariant(v: "primary" | VariantForm) {
+    variant = v;
+    page = 0;
+    if (v === "primary" || variants || !route.topic) return;
+    try {
+      const res = await fetch(`${base}data/coverage/${route.topic}.variants.json`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      variants = (await res.json()) as Variants;
+    } catch (e) {
+      variantError = e instanceof Error ? e.message : String(e);
+      variant = "primary";
+    }
+  }
+  const variantInfo = $derived.by(() => {
+    const t = ui.variant;
+    const forms = data?.meta.variants ?? [];
+    const lines = [t.info.primary, ...forms.map((f) => t.info[f])];
+    if (data?.meta.shared) lines.push(t.shared(langName(data.meta.shared)));
+    return [...lines, "", t.scale].map((l) => plain(l)).join("\n");
+  });
+  // The cell's values under the form's name (one value on its line, several as a list, none
+  // as the "- no …" line the label hover uses), then, where there are values, whether the
+  // language has a label at all, as in the label states' hover. The shared column stands for
+  // every language, so it has no one label to name.
+  function variantHover(item: CoverageItem, lang: string, cell: VariantCell): string {
+    const h = ui.variant.hover;
+    const names = h.names[variant === "primary" ? "official" : variant];
+    const head = lang === SHARED ? plain(ui.variant.allLangs) : langTitle(lang);
+    const vals = cell.values.map((v) => plain(valueLine(v, h)));
+    if (!vals.length) return [head, `- ${plain(names.none)}`].join("\n");
+    const lines = vals.length === 1 ? [head, `${plain(names.one)}: ${vals[0]}`] : [head, `${plain(names.many)}:`, ...vals.map((v) => `- ${v}`)];
+    if (lang !== SHARED) {
+      const label = hoverOf(item, lang).find((f) => f.kind === "label")?.value;
+      lines.push(label === undefined ? `- ${plain(ui.cellHover.none.label)}` : `${plain(ui.cellHover.fields.label)}: ${label}`);
+    }
+    return lines.join("\n");
+  }
+
+  const sorted = $derived(data ? sortItems(data.items, sort, variantOn ? { langs: cols, cell: vcell } : undefined) : []);
+  const pageCount = $derived(Math.max(1, Math.ceil(sorted.length / PAGE_SIZE)));
+  const pageItems = $derived(sorted.slice(page * PAGE_SIZE, page * PAGE_SIZE + PAGE_SIZE));
+
   async function load(topic: CoverageTopic) {
     try {
       const res = await fetch(`${base}data/coverage/${topic}.json`);
@@ -424,7 +477,7 @@
 {:else if !data}
   <main><p><Msg text={ui.loading(topicName)} /></p></main>
 {:else}
-  <div class="wrap" style:--lang-count={displayLangs.length}>
+  <div class="wrap" style:--lang-count={cols.length}>
   <main bind:this={mainEl}>
     <h1><Msg text={ui.title} /> — {topicName}</h1>
     <p class="lead"><Msg text={ui.lead} /></p>
@@ -439,7 +492,19 @@
     </details>
     <div class="bar">
       <span class="count"><Msg text={ui.itemCount(data.items.length)} /></span>
-      <div class="legend-host">
+      {#if data.meta.variants?.length}
+        <!-- A caption, not a <label>, as with the topic menu: a label hands its hover on. -->
+        <span class="control variant"
+          ><span id="coverage-variant-label"><Msg text={ui.variant.label} /></span>
+          <select aria-labelledby="coverage-variant-label" value={variant} onchange={(e) => pickVariant(e.currentTarget.value as "primary" | VariantForm)}>
+            <option value="primary">{plain(ui.variant.primary)}</option>
+            {#each data.meta.variants as f (f)}<option value={f}>{plain(ui.variant.forms[f])}</option>{/each}
+          </select>
+          <span class="variant-info" title={variantInfo} aria-label={variantInfo}>ℹ️</span>
+          {#if variantError}<span class="error" role="alert">{variantError}</span>{/if}</span
+        >
+      {/if}
+      <div class="legend-host" class:gone={variantOn}>
         <button bind:this={legendBtn} type="button" class="legend-btn" aria-expanded={legendOpen} aria-controls="coverage-legend" onclick={() => (legendOpen = !legendOpen)}
           >{plain(ui.legend.button)}</button
         >
@@ -510,7 +575,7 @@
         {/if}
       </div>
       <div class="bar-right">
-        <label class="uionly" title={plain(ui.cosmeticHint)}>
+        <label class="uionly" class:gone={variantOn} title={plain(ui.cosmeticHint)}>
           <input type="checkbox" bind:checked={cosmetic} />
           <div class="uionly-text"><Msg text={ui.cosmetic} /></div>
         </label>
@@ -566,12 +631,20 @@
             {#if data.meta.numeric}
               <th class="num"><button class="sort" onclick={() => sortBy("num")}><Msg text={numLabel(data.meta.numeric)} />{arrow("num")}</button></th>
             {/if}
-            {#each displayLangs as lang (lang)}
-              <th class="lang" class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && !isOfficial(lang)}>
-                <button class="sort" onclick={() => sortBy(lang)} title={langTitle(lang)}>
-                  <span class:abbr={!!SHORT_LANG[lang]}>{SHORT_LANG[lang] ?? lang}</span>{arrow(lang)}
-                </button>
-              </th>
+            {#each cols as lang (lang)}
+              {#if lang === SHARED}
+                <th class="lang shared">
+                  <button class="sort" onclick={() => sortBy(lang)} title={plain(ui.variant.shared(langName(data.meta.shared ?? "")))}>
+                    {plain(ui.variant.allLangs)}{arrow(lang)}
+                  </button>
+                </th>
+              {:else}
+                <th class="lang" class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && !isOfficial(lang)}>
+                  <button class="sort" onclick={() => sortBy(lang)} title={langTitle(lang)}>
+                    <span class:abbr={!!SHORT_LANG[lang]}>{SHORT_LANG[lang] ?? lang}</span>{arrow(lang)}
+                  </button>
+                </th>
+              {/if}
             {/each}
           </tr>
         </thead>
@@ -582,12 +655,19 @@
                 <a href={wikidata(item.qid)} target="_blank" rel="noopener noreferrer" title={nameHover(item)} class:noname={!item.name}>{item.name ?? item.qid}</a>
               </th>
               {#if data.meta.numeric}<td class="num">{item.num?.toLocaleString() ?? "—"}</td>{/if}
-              {#each displayLangs as lang (lang)}
-                {@const cell = item.c?.[lang]}
-                {@const d = drawingOf(cell, !cell && !!item.miss?.includes(lang), cosmetic)}
-                <td class="cell fill-{d.fill}" title={cellHover(item, lang)} class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && !isOfficial(lang)}>
-                  {#if hasMarks(cell, cosmetic)}<CellMarks {d} />{/if}<span class="sign">{signOf(item, lang)}</span>
-                </td>
+              {#each cols as lang (lang)}
+                {#if variantOn}
+                  {@const vc = vcell(item, lang)}
+                  <td class="cell count-{scaleOf(vc.c)}" title={variantHover(item, lang, vc)} class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && lang !== SHARED && !isOfficial(lang)}>
+                    <span class="sign">{vc.n}</span>
+                  </td>
+                {:else}
+                  {@const cell = item.c?.[lang]}
+                  {@const d = drawingOf(cell, !cell && !!item.miss?.includes(lang), cosmetic)}
+                  <td class="cell fill-{d.fill}" title={cellHover(item, lang)} class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && !isOfficial(lang)}>
+                    {#if hasMarks(cell, cosmetic)}<CellMarks {d} />{/if}<span class="sign">{signOf(item, lang)}</span>
+                  </td>
+                {/if}
               {/each}
             </tr>
           {/each}
@@ -907,6 +987,41 @@
   }
   .fill-redirect {
     background: var(--fill-redirect);
+  }
+  /* The variant view's counts (variants.ts): one scale for every form, 0 grey through green,
+     yellow and orange to red for 4 or more. */
+  .count-0 {
+    background: var(--color-gray-500);
+  }
+  .count-1 {
+    background: var(--fill-in);
+  }
+  .count-2 {
+    background: var(--fill-title);
+  }
+  .count-3 {
+    background: var(--fill-suggest);
+  }
+  .count-4 {
+    background: var(--fill-out);
+  }
+  /* The one column of a form every language shares, wide enough for its header. */
+  th.shared {
+    min-width: 6ch;
+  }
+  .variant {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    white-space: nowrap;
+  }
+  .variant-info {
+    cursor: help;
+  }
+  /* What only the label states use stays in place but out of sight in the variant view, so
+     the bar doesn't shift on a switch. */
+  .gone {
+    visibility: hidden;
   }
   /* A non-Latin `mul` concerns the whole item: the row is framed in purple, drawn as inset
      shadows on its cells so nothing shifts (a border would add width). */

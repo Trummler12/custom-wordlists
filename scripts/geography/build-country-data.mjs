@@ -608,8 +608,8 @@ async function main() {
   for (const s of summary) console.log(s);
 
   const WRITE = process.argv.includes("--write");
-  await writeCoverage(ROOT, "countries", countryNames, NAME_LANGS, "population", WRITE);
-  await writeCoverage(ROOT, "capitals", capitalNames, NAME_LANGS, "population", WRITE);
+  await writeCoverage(ROOT, "countries", countryNames, NAME_LANGS, "population", WRITE, { keep: KEEP });
+  await writeCoverage(ROOT, "capitals", capitalNames, NAME_LANGS, "population", WRITE, { keep: KEEP });
 }
 
 const sumPop = (list) => list.reduce((n, c) => n + c.pop, 0);

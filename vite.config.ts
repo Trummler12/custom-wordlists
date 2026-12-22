@@ -23,9 +23,10 @@ const REPO_BASE = "/custom-wordlists/";
 const DATA_DIR = fileURLToPath(new URL("./data", import.meta.url));
 
 // The Language Coverage pages there are: one per data/coverage/<page>.json, read when
-// the config loads, so a new Wikidata topic gets its page without a code change.
+// the config loads, so a new Wikidata topic gets its page without a code change. A page's
+// <page>.variants.json (its variant view) is no page of its own.
 const COVERAGE_PAGES = readdirSync(join(DATA_DIR, "coverage"))
-  .filter((f) => f.endsWith(".json"))
+  .filter((f) => f.endsWith(".json") && !f.endsWith(".variants.json"))
   .map((f) => f.slice(0, -".json".length))
   .sort();
 
