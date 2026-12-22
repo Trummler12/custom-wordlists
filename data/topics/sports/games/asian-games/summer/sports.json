@@ -15,8 +15,8 @@
     "Sports & names: Wikidata, the sport (P641) of every event that is part of an edition of the Asian Games — https://www.wikidata.org/wiki/Q483463 (see scripts/sports/dump-games-sports.mjs)",
     "Tiers: how many language editions of Wikipedia have an article on the sport, from its Wikidata sitelinks — https://www.wikidata.org/wiki/Help:Sitelinks"
   ],
-  "lastUpdated": "2026-12-16",
-  "lastChecked": "2026-12-16",
+  "lastUpdated": "2026-12-22",
+  "lastChecked": "2026-12-22",
   "omitted": [
     {
       "id": "discontinued",
@@ -41,7 +41,7 @@
       {"en":"Chess","de":"Schach","es":"Ajedrez","fr":"Échecs","it":"Scacchi","ja":"チェス","ko":"체스","zh-Hans":"国际象棋","zh-Hant":"國際象棋","pt":"Xadrez","ru":"Шахматы","tr":"Satranç","pl":"Szachy","nl":"Schaken","bg":"Шахмат","cs":"Šachy","da":"Skak","et":"Male","fi":"Shakki","el":"Σκάκι","he":"שחמט","hu":"Sakk","lv":"Šahs","mk":"Шах","no":"Sjakk","ro":"Șah","sr":"Шах","sk":"Šach","sv":"Schack","tl":"Ahedres"},
       {"en":"Basketball","es":"Baloncesto","fr":"Basket-ball","it":"Pallacanestro","ja":"バスケットボール","ko":"농구","zh-Hans":"篮球","zh-Hant":"籃球","pt":"Basquetebol","ru":"Баскетбол","tr":"Basketbol","pl":"Koszykówka","nl":"Basketbal","bg":"Баскетбол","cs":"Basketbal","et":"Korvpall","fi":"Koripallo","el":"Καλαθοσφαίριση","he":"כדורסל","hu":"Kosárlabda","lv":"Basketbols","mk":"Кошарка","ro":"Baschet","sr":"Кошарка","sk":"Basketbal","sv":"Basket","tl":"Basketbol"},
       {"en":"Tennis","es":"Tenis","ja":"テニス","ko":"테니스","zh-Hans":"网球","zh-Hant":"網球","pt":"Ténis","ru":"Теннис","tr":"Tenis","pl":"Tenis","bg":"Тенис","cs":"Tenis","el":"Αντισφαίριση","he":"טניס","hu":"Tenisz","lv":"Teniss","mk":"Тенис","ro":"Tenis","sr":"Тенис","sk":"Tenis","tl":"Tenis"},
-      {"en":"Cricket","es":"Críquet","ja":"クリケット","ko":"크리켓","zh-Hans":"板球","zh-Hant":"板球","pt":"Críquete","ru":"Крикет","tr":"Kriket","pl":"Krykiet","bg":"Крикет","cs":"Kriket","et":"Kriket","fi":"Kriketti","el":"Κρίκετ","he":"קריקט","hu":"Krikett","lv":"Krikets","mk":"Крикет","ro":"Crichet","sr":"Крикет","sk":"Kriket","tl":"Kriket"},
+      {"en":"Cricket","de":"Kricket","es":"Críquet","ja":"クリケット","ko":"크리켓","zh-Hans":"板球","zh-Hant":"板球","pt":"Críquete","ru":"Крикет","tr":"Kriket","pl":"Krykiet","bg":"Крикет","cs":"Kriket","et":"Kriket","fi":"Kriketti","el":"Κρίκετ","he":"קריקט","hu":"Krikett","lv":"Krikets","mk":"Крикет","ro":"Crichet","sr":"Крикет","sk":"Kriket","tl":"Kriket"},
       {"en":"Volleyball","es":"Voleibol","fr":"Volley-ball","it":"Pallavolo","ja":"バレーボール","ko":"배구","zh-Hans":"排球","zh-Hant":"排球","pt":"Voleibol","ru":"Волейбол","tr":"Voleybol","pl":"Piłka siatkowa","nl":"Volleybal","bg":"Волейбол","cs":"Volejbal","et":"Võrkpall","fi":"Lentopallo","el":"Πετοσφαίριση","he":"כדורעף","hu":"Röplabda","lv":"Volejbols","mk":"Одбојка","ro":"Volei","sr":"Одбојка","sk":"Volejbal","sv":"Volleyboll","tl":"Balibol"},
       {"en":"Baseball","es":"Béisbol","ja":"野球","ko":"야구","zh-Hans":"棒球","zh-Hant":"棒球","pt":"Basebol","ru":"Бейсбол","tr":"Beyzbol","nl":"Honkbal","bg":"Бейзбол","et":"Pesapall","el":"Μπέιζμπολ","he":"בייסבול","lv":"Beisbols","mk":"Бејзбол","sr":"Бејзбол","sk":"Bejzbal","sv":"Baseboll","tl":"Beysbol"},
       {"en":"Boxing","de":"Boxen","es":"Boxeo","fr":"Boxe","it":"Pugilato","ja":"ボクシング","ko":"권투","zh-Hans":"拳击","zh-Hant":"拳擊","pt":"Boxe","ru":"Бокс","tr":"Boks","pl":"Boks","nl":"Boksen","bg":"Бокс","cs":"Box","da":"Boksning","et":"Poks","fi":"Nyrkkeily","el":"Πυγμαχία","he":"אגרוף","hu":"Ökölvívás","lv":"Bokss","mk":"Бокс","no":"Boksing","ro":"Box","sr":"Бокс","sk":"Box","sv":"Boxning","tl":"Suntukan"},

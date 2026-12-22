@@ -4929,6 +4929,10 @@
           "title": true
         },
         {
+          "name": "JP-13",
+          "alias": true
+        },
+        {
           "name": "Stadt Tokio",
           "alias": true
         },
@@ -8161,7 +8165,7 @@
   },
   "Q90": {
     "name": "Paris",
-    "population": 2103778,
+    "population": 2089752,
     "country": "France",
     "code": "FR",
     "names": {
@@ -22637,10 +22641,6 @@
           "name": "Phenian",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Pyongyang",
-          "alias": true
         }
       ],
       "ru": [
@@ -43623,9 +43623,13 @@
       ],
       "de": [
         {
+          "name": "Aschgabat",
+          "pref": true
+        },
+        {
           "name": "Aşgabat",
-          "pref": true,
-          "title": true
+          "title": true,
+          "alias": true
         },
         {
           "name": "Achqābād",
@@ -43641,10 +43645,6 @@
         },
         {
           "name": "Aschgabad",
-          "alias": true
-        },
-        {
-          "name": "Aschgabat",
           "alias": true
         },
         {
@@ -48126,375 +48126,6 @@
       ]
     }
   },
-  "Q158119": {
-    "name": "Ramallah",
-    "population": 43880,
-    "country": "Palestine",
-    "code": "PS",
-    "names": {
-      "bg": [
-        {
-          "name": "Рамала",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "Рамалла",
-          "alias": true
-        }
-      ],
-      "cs": [
-        {
-          "name": "Rámaláh",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "Ramala",
-          "alias": true
-        },
-        {
-          "name": "Ramalláh",
-          "alias": true
-        }
-      ],
-      "da": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "de": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "el": [
-        {
-          "name": "Ραμάλα",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "Ραμάλλα",
-          "alias": true
-        }
-      ],
-      "en": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "es": [
-        {
-          "name": "Ramala",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "Ramalla",
-          "alias": true
-        }
-      ],
-      "et": [
-        {
-          "name": "Rām Allāh",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "Ram Allah",
-          "alias": true
-        }
-      ],
-      "fi": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "fr": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "he": [
-        {
-          "name": "רמאללה",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "ראם אללה",
-          "alias": true
-        },
-        {
-          "name": "ראמאללה",
-          "alias": true
-        },
-        {
-          "name": "רמאלה",
-          "alias": true
-        }
-      ],
-      "hu": [
-        {
-          "name": "Rámalláh",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "it": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "Rāmallāh",
-          "alias": true
-        }
-      ],
-      "ja": [
-        {
-          "name": "ラマッラー",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "ラーマッラー",
-          "alias": true
-        },
-        {
-          "name": "ラマッラ",
-          "alias": true
-        },
-        {
-          "name": "ラマラ",
-          "alias": true
-        }
-      ],
-      "ko": [
-        {
-          "name": "라말라",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "lv": [
-        {
-          "name": "Rāmalla",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "mk": [
-        {
-          "name": "Рамала",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "mul": [
-        {
-          "name": "Ramallah",
-          "alias": true
-        }
-      ],
-      "nb": [
-        {
-          "name": "Ramallah",
-          "pref": true
-        }
-      ],
-      "nl": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "Ramalla",
-          "alias": true
-        }
-      ],
-      "nn": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "no": [
-        {
-          "name": "Ramallah",
-          "title": true
-        }
-      ],
-      "pl": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "Ram Allah",
-          "alias": true
-        }
-      ],
-      "pt": [
-        {
-          "name": "Ramallah",
-          "pref": true
-        },
-        {
-          "name": "Ramala",
-          "title": true
-        }
-      ],
-      "ro": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "Ramala",
-          "alias": true
-        }
-      ],
-      "ru": [
-        {
-          "name": "Рамалла",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "Рама",
-          "alias": true
-        },
-        {
-          "name": "Рамаллах",
-          "alias": true
-        }
-      ],
-      "sk": [
-        {
-          "name": "Ramalláh",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "sr": [
-        {
-          "name": "Рамала",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "sr-ec": [
-        {
-          "name": "Рамала",
-          "pref": true
-        },
-        {
-          "name": "Божје брдо",
-          "alias": true
-        }
-      ],
-      "sr-el": [
-        {
-          "name": "Ramala",
-          "pref": true
-        }
-      ],
-      "sv": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "Ramalla",
-          "alias": true
-        }
-      ],
-      "tr": [
-        {
-          "name": "Ramallah",
-          "pref": true,
-          "title": true
-        }
-      ],
-      "zh": [
-        {
-          "name": "拉姆安拉",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "拉马拉",
-          "alias": true
-        },
-        {
-          "name": "藍姆安拉",
-          "alias": true
-        }
-      ],
-      "zh-cn": [
-        {
-          "name": "拉姆安拉",
-          "pref": true
-        }
-      ],
-      "zh-hans": [
-        {
-          "name": "拉姆安拉",
-          "pref": true
-        }
-      ],
-      "zh-hant": [
-        {
-          "name": "拉姆安拉",
-          "pref": true
-        }
-      ],
-      "zh-hk": [
-        {
-          "name": "拉姆安拉",
-          "pref": true
-        }
-      ],
-      "zh-sg": [
-        {
-          "name": "拉姆安拉",
-          "pref": true
-        }
-      ],
-      "zh-tw": [
-        {
-          "name": "拉馬拉",
-          "pref": true
-        },
-        {
-          "name": "拉姆安拉",
-          "alias": true
-        },
-        {
-          "name": "拉瑪拉",
-          "alias": true
-        }
-      ]
-    }
-  },
   "Q212938": {
     "name": "East Jerusalem",
     "population": 236000,
@@ -48864,6 +48495,375 @@
     "titleForms": {
       "zh-Hant": [
         "東耶路撒冷"
+      ]
+    }
+  },
+  "Q158119": {
+    "name": "Ramallah",
+    "population": 43880,
+    "country": "Palestine",
+    "code": "PS",
+    "names": {
+      "bg": [
+        {
+          "name": "Рамала",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "Рамалла",
+          "alias": true
+        }
+      ],
+      "cs": [
+        {
+          "name": "Rámaláh",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "Ramala",
+          "alias": true
+        },
+        {
+          "name": "Ramalláh",
+          "alias": true
+        }
+      ],
+      "da": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "de": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "el": [
+        {
+          "name": "Ραμάλα",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "Ραμάλλα",
+          "alias": true
+        }
+      ],
+      "en": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "es": [
+        {
+          "name": "Ramala",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "Ramalla",
+          "alias": true
+        }
+      ],
+      "et": [
+        {
+          "name": "Rām Allāh",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "Ram Allah",
+          "alias": true
+        }
+      ],
+      "fi": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "fr": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "he": [
+        {
+          "name": "רמאללה",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "ראם אללה",
+          "alias": true
+        },
+        {
+          "name": "ראמאללה",
+          "alias": true
+        },
+        {
+          "name": "רמאלה",
+          "alias": true
+        }
+      ],
+      "hu": [
+        {
+          "name": "Rámalláh",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "it": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "Rāmallāh",
+          "alias": true
+        }
+      ],
+      "ja": [
+        {
+          "name": "ラマッラー",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "ラーマッラー",
+          "alias": true
+        },
+        {
+          "name": "ラマッラ",
+          "alias": true
+        },
+        {
+          "name": "ラマラ",
+          "alias": true
+        }
+      ],
+      "ko": [
+        {
+          "name": "라말라",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "lv": [
+        {
+          "name": "Rāmalla",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "mk": [
+        {
+          "name": "Рамала",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "Ramallah",
+          "alias": true
+        }
+      ],
+      "nb": [
+        {
+          "name": "Ramallah",
+          "pref": true
+        }
+      ],
+      "nl": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "Ramalla",
+          "alias": true
+        }
+      ],
+      "nn": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "no": [
+        {
+          "name": "Ramallah",
+          "title": true
+        }
+      ],
+      "pl": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "Ram Allah",
+          "alias": true
+        }
+      ],
+      "pt": [
+        {
+          "name": "Ramallah",
+          "pref": true
+        },
+        {
+          "name": "Ramala",
+          "title": true
+        }
+      ],
+      "ro": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "Ramala",
+          "alias": true
+        }
+      ],
+      "ru": [
+        {
+          "name": "Рамалла",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "Рама",
+          "alias": true
+        },
+        {
+          "name": "Рамаллах",
+          "alias": true
+        }
+      ],
+      "sk": [
+        {
+          "name": "Ramalláh",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "sr": [
+        {
+          "name": "Рамала",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "sr-ec": [
+        {
+          "name": "Рамала",
+          "pref": true
+        },
+        {
+          "name": "Божје брдо",
+          "alias": true
+        }
+      ],
+      "sr-el": [
+        {
+          "name": "Ramala",
+          "pref": true
+        }
+      ],
+      "sv": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "Ramalla",
+          "alias": true
+        }
+      ],
+      "tr": [
+        {
+          "name": "Ramallah",
+          "pref": true,
+          "title": true
+        }
+      ],
+      "zh": [
+        {
+          "name": "拉姆安拉",
+          "pref": true,
+          "title": true
+        },
+        {
+          "name": "拉马拉",
+          "alias": true
+        },
+        {
+          "name": "藍姆安拉",
+          "alias": true
+        }
+      ],
+      "zh-cn": [
+        {
+          "name": "拉姆安拉",
+          "pref": true
+        }
+      ],
+      "zh-hans": [
+        {
+          "name": "拉姆安拉",
+          "pref": true
+        }
+      ],
+      "zh-hant": [
+        {
+          "name": "拉姆安拉",
+          "pref": true
+        }
+      ],
+      "zh-hk": [
+        {
+          "name": "拉姆安拉",
+          "pref": true
+        }
+      ],
+      "zh-sg": [
+        {
+          "name": "拉姆安拉",
+          "pref": true
+        }
+      ],
+      "zh-tw": [
+        {
+          "name": "拉馬拉",
+          "pref": true
+        },
+        {
+          "name": "拉姆安拉",
+          "alias": true
+        },
+        {
+          "name": "拉瑪拉",
+          "alias": true
+        }
       ]
     }
   },
@@ -49452,7 +49452,7 @@
   "Q1761": {
     "name": "Dublin",
     "population": 592713,
-    "country": "Ireland",
+    "country": "Republic of Ireland",
     "code": "IE",
     "names": {
       "bg": [
@@ -84940,12 +84940,6 @@
           "title": true
         }
       ],
-      "mul": [
-        {
-          "name": "Tórshavn",
-          "pref": true
-        }
-      ],
       "nb": [
         {
           "name": "Tórshavn",
@@ -88757,10 +88751,6 @@
         },
         {
           "name": "Saint-Pierre-en-l'Île",
-          "alias": true
-        },
-        {
-          "name": "Saint-Pierre, Saint-Pierre et Miquelon",
           "alias": true
         },
         {

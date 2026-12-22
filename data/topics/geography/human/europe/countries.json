@@ -13,8 +13,8 @@
     "Names & variants: Wikidata labels, official names (P1448) and short names (P1813) — https://www.wikidata.org/wiki/Q3624078 (see scripts/geography/dump-country-data.mjs)",
     "Population & tiers: Wikidata sovereign states (P1082 on P31 Q3624078) — https://www.wikidata.org/wiki/Q3624078 (see scripts/geography/dump-country-data.mjs)"
   ],
-  "lastUpdated": "2026-12-16",
-  "lastChecked": "2026-12-16",
+  "lastUpdated": "2026-12-22",
+  "lastChecked": "2026-12-22",
   "defaultNames": "pref",
   "omitted": [
     {
@@ -109,7 +109,7 @@
       {"en":"Finland","de":"Finnland","es":"Finlandia","fr":"Finlande","it":"Finlandia","ja":"フィンランド","ko":"핀란드","zh-Hans":"芬兰","zh-Hant":"芬蘭","pt":"Finlândia","ru":"Финляндия","tr":"Finlandiya","pl":"Finlandia","bg":"Финландия","cs":"Finsko","et":"Soome","fi":{"pref":"Suomi","long":"Suomen tasavalta"},"el":"Φινλανδία","he":"פינלנד","hu":"Finnország","lv":"Somija","mk":"Финска","ro":"Finlanda","sr":"Финска","sk":"Fínsko","sv":{"pref":"Finland","long":"Republiken Finland"},"tl":{"pref":"Finland","others":["Pinlandiya"]}},
       {"en":"Norway","de":"Norwegen","es":"Noruega","fr":"Norvège","it":"Norvegia","ja":{"pref":"ノルウェー","long":"ノルウェー王国"},"ko":"노르웨이","zh-Hans":"挪威","zh-Hant":"挪威","pt":"Noruega","ru":"Норвегия","tr":"Norveç","pl":"Norwegia","nl":"Noorwegen","bg":"Норвегия","cs":"Norsko","da":"Norge","et":"Norra","fi":"Norja","el":"Νορβηγία","he":"נורווגיה","hu":"Norvégia","lv":"Norvēģija","mk":"Норвешка","no":{"pref":"Norge","long":"Kongeriket Norge"},"ro":"Norvegia","sr":"Норвешка","sk":"Nórsko","sv":"Norge","tl":"Noruwega"},
       {"en":"Slovakia","de":"Slowakei","es":"Eslovaquia","fr":"Slovaquie","it":"Slovacchia","ja":"スロバキア","ko":"슬로바키아","zh-Hans":"斯洛伐克","zh-Hant":"斯洛伐克","pt":"Eslováquia","ru":"Словакия","tr":"Slovakya","pl":"Słowacja","nl":"Slowakije","bg":"Словакия","cs":"Slovensko","da":"Slovakiet","et":"Slovakkia","el":"Σλοβακία","he":"סלובקיה","hu":"Szlovákia","lv":"Slovākija","mk":"Словачка","ro":"Slovacia","sr":"Словачка","sk":{"pref":"Slovensko","long":"Slovenská republika"},"sv":"Slovakien"},
-      {"en":{"pref":"Ireland","others":["Republic of Ireland"]},"de":"Irland","es":"Irlanda","fr":"Irlande","it":"Irlanda","ja":"アイルランド","ko":"아일랜드","zh-Hans":"爱尔兰","zh-Hant":"愛爾蘭","pt":"Irlanda","ru":"Ирландия","tr":"İrlanda","pl":"Irlandia","nl":"Ierland","bg":"Ирландия","cs":"Irsko","da":"Irland","et":"Iirimaa","fi":"Irlanti","el":{"pref":"Ιρλανδία","others":["Δημοκρατία της Ιρλανδίας"]},"he":"אירלנד","hu":"Írország","lv":"Īrija","mk":"Ирска","no":"Irland","ro":"Irlanda","sr":{"pref":"Република Ирска","short":"Ирска"},"sk":"Írsko","sv":"Irland","tl":{"pref":"Irlanda","others":["Republika ng Irlanda"]}}
+      {"en":{"pref":"Republic of Ireland","short":"Ireland"},"de":"Irland","es":"Irlanda","fr":"Irlande","it":"Irlanda","ja":"アイルランド","ko":"아일랜드","zh-Hans":"爱尔兰","zh-Hant":"愛爾蘭","pt":"Irlanda","ru":"Ирландия","tr":"İrlanda","pl":"Irlandia","nl":"Ierland","bg":"Ирландия","cs":"Irsko","da":"Irland","et":"Iirimaa","fi":"Irlanti","el":{"pref":"Ιρλανδία","others":["Δημοκρατία της Ιρλανδίας"]},"he":"אירלנד","hu":"Írország","lv":"Īrija","mk":"Ирска","no":"Irland","ro":"Irlanda","sr":{"pref":"Република Ирска","short":"Ирска"},"sk":"Írsko","sv":"Irland","tl":{"pref":"Irlanda","others":["Republika ng Irlanda"]}}
     ],
 
     [

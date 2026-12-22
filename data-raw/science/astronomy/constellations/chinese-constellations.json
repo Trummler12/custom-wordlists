@@ -5002,8 +5002,8 @@
   },
   "Q7245870": {
     "name": "Celestial Kitchen",
-    "sitelinks": 3,
-    "wikipedias": 3,
+    "sitelinks": 4,
+    "wikipedias": 4,
     "in": [
       "purpleForbidden"
     ],
@@ -5043,6 +5043,7 @@
       ]
     },
     "titles": {
+      "es": "Cocina celeste (asterismo)",
       "zh-Hans": "天厨",
       "zh-Hant": "天厨"
     },
@@ -6865,8 +6866,8 @@
   },
   "Q11000041": {
     "name": "Right Wall of the Purple Forbidden Enclosure",
-    "sitelinks": 3,
-    "wikipedias": 3,
+    "sitelinks": 4,
+    "wikipedias": 4,
     "in": [
       "purpleForbidden"
     ],
@@ -6906,6 +6907,7 @@
       ]
     },
     "titles": {
+      "es": "Empalizada occidental (asterismo)",
       "zh-Hans": "紫微右垣",
       "zh-Hant": "紫微右垣"
     }

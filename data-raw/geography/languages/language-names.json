@@ -3416,6 +3416,7 @@
       "fi": "Emilian kieli",
       "hu": "Emilián nyelv",
       "mk": "Емилијански јазик",
+      "no": "Emiliansk",
       "sv": "Emilianska"
     }
   },
@@ -19084,8 +19085,7 @@
       "zh-hans": [
         {
           "name": "西班牙语",
-          "pref": true,
-          "alias": true
+          "pref": true
         },
         {
           "name": "西语",
@@ -38694,7 +38694,7 @@
           "pref": true
         },
         {
-          "name": "Langue slave occidentale",
+          "name": "langue slave occidentale",
           "alias": true
         }
       ],
@@ -43693,7 +43693,7 @@
       ]
     },
     "titles": {
-      "en": "Huambisa language",
+      "en": "Wampis language",
       "es": "Idioma wampís",
       "fr": "Huambisa",
       "pt": "Língua huambisa",
@@ -43960,6 +43960,7 @@
       "en": "Awajún language",
       "es": "Idioma awajún",
       "fr": "Aguaruna",
+      "ko": "아과루나어",
       "pt": "Língua aguaruna",
       "ru": "Агуаруна",
       "et": "Aguaruna keel"
@@ -116768,7 +116769,15 @@
           "pref": true
         },
         {
+          "name": "Kayapo",
+          "alias": true
+        },
+        {
           "name": "Kayapó",
+          "alias": true
+        },
+        {
+          "name": "Kayapo language",
           "alias": true
         },
         {
@@ -116823,6 +116832,12 @@
         },
         {
           "name": "мебенгрокре",
+          "alias": true
+        }
+      ],
+      "mul": [
+        {
+          "name": "txu",
           "alias": true
         }
       ],
@@ -119412,6 +119427,7 @@
       "lv": "Lezgīnu valoda",
       "mk": "Лезгински јазик",
       "no": "Lezgisk",
+      "sr": "Лезгински језик",
       "sv": "Lezginska"
     },
     "titleForms": {
@@ -124654,8 +124670,15 @@
     "titles": {
       "en": "Hakha Chin",
       "de": "Hakha Chin",
+      "zh-Hans": "哈卡钦语",
+      "zh-Hant": "哈卡钦语",
       "ru": "Чинский язык",
       "cs": "Hacha Čin"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "哈卡欽語"
+      ]
     }
   },
   "Q3258739": {
@@ -155942,6 +155965,7 @@
       "mk": "Черокиски јазик",
       "no": "Cherokesisk",
       "ro": "Limba cherokee",
+      "sr": "Чероки језик",
       "sv": "Cherokesiska",
       "tl": "Wikang Tseroki"
     },
@@ -161824,7 +161848,7 @@
       ],
       "pl": [
         {
-          "name": "Język inari",
+          "name": "język inari",
           "pref": true
         }
       ],
@@ -166187,7 +166211,7 @@
       ],
       "pl": [
         {
-          "name": "Język lakota",
+          "name": "język lakota",
           "pref": true
         },
         {
@@ -172518,12 +172542,19 @@
     "titles": {
       "en": "Lotha language",
       "fr": "Lotha",
+      "zh-Hans": "洛塔语",
+      "zh-Hant": "洛塔语",
       "fi": "Lothannaga",
       "tl": "Wikang Lotha"
     },
     "redirects": [
       "tl"
-    ]
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "洛塔語"
+      ]
+    }
   },
   "Q33595": {
     "name": "Iraqw",
@@ -185346,19 +185377,12 @@
       "es": "Idioma sidamo",
       "fr": "Sidamo (langue)",
       "ja": "シダモ語",
-      "zh-Hans": "錫達馬語",
-      "zh-Hant": "錫達馬語",
       "ru": "Сидамо (язык)",
       "tr": "Sidama dili",
       "pl": "Język sidamo",
       "nl": "Sidamo (taal)",
       "fi": "Sidamon kieli",
       "no": "Sidama"
-    },
-    "titleForms": {
-      "zh-Hans": [
-        "锡达马语"
-      ]
     }
   },
   "Q33790": {
@@ -190180,7 +190204,7 @@
       ],
       "ru": [
         {
-          "name": "Омотские языки",
+          "name": "омотские языки",
           "pref": true
         },
         {
@@ -190677,6 +190701,7 @@
       "lv": "Oromu valoda",
       "mk": "Оромски јазик",
       "no": "Oromo",
+      "sr": "Оромо језик",
       "sv": "Oromo (språk)"
     },
     "titleForms": {
@@ -201754,6 +201779,7 @@
       "lv": "Svatu valoda",
       "mk": "Свази (јазик)",
       "no": "Svati",
+      "sr": "Свази језик",
       "sv": "Siswati",
       "tl": "Wikang Swati"
     },
@@ -218160,7 +218186,7 @@
       "de": "Jaghnobische Sprache",
       "es": "Idioma yagnobi",
       "fr": "Yaghnobi",
-      "it": "Lingua yaghnobī",
+      "it": "Lingua jaġnobī",
       "ja": "ヤグノブ語",
       "ko": "야그노비어",
       "zh-Hans": "雅格諾比語",
@@ -233075,6 +233101,12 @@
           "pref": true
         }
       ],
+      "ko": [
+        {
+          "name": "바울레어",
+          "pref": true
+        }
+      ],
       "nl": [
         {
           "name": "Baoulé",
@@ -242913,7 +242945,7 @@
       ]
     },
     "titles": {
-      "en": "Budukh language",
+      "en": "Buduq language",
       "de": "Buduchische Sprache",
       "es": "Idioma buduj",
       "fr": "Budukh",
@@ -300449,6 +300481,12 @@
           "name": "Wikang Mara",
           "pref": true
         }
+      ],
+      "zh": [
+        {
+          "name": "玛拉语",
+          "pref": true
+        }
       ]
     },
     "titles": {
@@ -314064,7 +314102,7 @@
       ]
     },
     "titles": {
-      "en": "Kashibo language",
+      "en": "Kakataibo language",
       "es": "Idioma kakataibo",
       "fr": "Cashibo",
       "pt": "Língua cashibo",
@@ -319853,8 +319891,7 @@
       "ko": [
         {
           "name": "류큐어",
-          "pref": true,
-          "alias": true
+          "pref": true
         },
         {
           "name": "류큐어족",
@@ -353770,6 +353807,10 @@
         {
           "name": "泰雅語",
           "pref": true
+        },
+        {
+          "name": "泰雅爾語",
+          "alias": true
         }
       ],
       "zh-hans": [

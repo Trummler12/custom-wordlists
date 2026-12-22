@@ -4970,7 +4970,7 @@
       ],
       "de": [
         {
-          "name": "Cricket",
+          "name": "Kricket",
           "pref": true
         },
         {
@@ -4978,7 +4978,7 @@
           "alias": true
         },
         {
-          "name": "Kricket",
+          "name": "Cricket",
           "alias": true
         }
       ],
@@ -8111,7 +8111,7 @@
   },
   "Q8421": {
     "name": "aeronautics",
-    "wikipedias": 63,
+    "wikipedias": 64,
     "lists": [
       "olympia/summer"
     ],
@@ -12878,6 +12878,10 @@
         {
           "name": "Korean Karate",
           "alias": true
+        },
+        {
+          "name": "Taekwon-Do",
+          "alias": true
         }
       ],
       "de": [
@@ -14121,7 +14125,7 @@
   },
   "Q38108": {
     "name": "figure skating",
-    "wikipedias": 77,
+    "wikipedias": 78,
     "lists": [
       "asian-games/winter",
       "olympia/summer",
@@ -15069,7 +15073,7 @@
   },
   "Q40561": {
     "name": "sumo",
-    "wikipedias": 96,
+    "wikipedias": 97,
     "lists": [
       "world-games"
     ],
@@ -16412,7 +16416,7 @@
   },
   "Q42486": {
     "name": "wrestling",
-    "wikipedias": 110,
+    "wikipedias": 111,
     "lists": [
       "asian-games/summer",
       "commonwealth-games",
@@ -39180,7 +39184,7 @@
   },
   "Q204686": {
     "name": "winter sport",
-    "wikipedias": 53,
+    "wikipedias": 54,
     "lists": [
       "olympia/winter",
       "paralympics/winter"
@@ -39567,6 +39571,7 @@
       "no": "Vinteridrett",
       "ro": "Sport de iarnă",
       "sr": "Зимски спортови",
+      "sk": "Zimný šport",
       "sv": "Vintersport"
     },
     "titleForms": {
@@ -41747,7 +41752,7 @@
   },
   "Q213796": {
     "name": "powerlifting",
-    "wikipedias": 50,
+    "wikipedias": 51,
     "lists": [
       "commonwealth-games",
       "paralympics/summer",
@@ -42002,6 +42007,12 @@
           "alias": true
         }
       ],
+      "mk": [
+        {
+          "name": "пауерлифтинг",
+          "pref": true
+        }
+      ],
       "nb": [
         {
           "name": "styrkeløft",
@@ -42065,6 +42076,7 @@
       "fi": "Voimanosto",
       "he": "הרמת כוח",
       "lv": "Spēka trīscīņa",
+      "mk": "Пауерлифтинг",
       "no": "Styrkeløft",
       "ro": "Powerlifting",
       "sr": "Пауерлифтинг",
@@ -42678,6 +42690,16 @@
         }
       ],
       "nb": [
+        {
+          "name": "BMX-sykling",
+          "pref": true
+        },
+        {
+          "name": "BMX",
+          "alias": true
+        }
+      ],
+      "nn": [
         {
           "name": "BMX-sykling",
           "pref": true
@@ -48203,6 +48225,12 @@
           "pref": true
         }
       ],
+      "es": [
+        {
+          "name": "esquí de orientación",
+          "pref": true
+        }
+      ],
       "fr": [
         {
           "name": "course d'orientation à ski",
@@ -53603,7 +53631,7 @@
   },
   "Q752021": {
     "name": "budō",
-    "wikipedias": 30,
+    "wikipedias": 31,
     "lists": [
       "olympia/summer"
     ],
@@ -54598,7 +54626,7 @@
   },
   "Q805325": {
     "name": "ballooning",
-    "wikipedias": 11,
+    "wikipedias": 12,
     "lists": [
       "olympia/summer"
     ],
@@ -54667,6 +54695,12 @@
       "ja": [
         {
           "name": "熱気球競技",
+          "pref": true
+        }
+      ],
+      "ko": [
+        {
+          "name": "열기구 비행",
           "pref": true
         }
       ],
@@ -54739,6 +54773,7 @@
       "en": "Hot air ballooning",
       "de": "Ballonfahren",
       "ja": "熱気球競技",
+      "ko": "열기구 비행",
       "pt": "Balonismo",
       "cs": "Balonové létání",
       "da": "Ballonflyvning",
@@ -76012,6 +76047,16 @@
           "alias": true
         }
       ],
+      "es": [
+        {
+          "name": "remo indoor",
+          "pref": true
+        },
+        {
+          "name": "remo interior",
+          "alias": true
+        }
+      ],
       "fr": [
         {
           "name": "aviron indoor",
@@ -76426,6 +76471,12 @@
       "en": [
         {
           "name": "dragon boat racing",
+          "pref": true
+        }
+      ],
+      "es": [
+        {
+          "name": "carreras de botes dragón",
           "pref": true
         }
       ],

@@ -42121,6 +42121,10 @@
           "name": "Bélgica",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Reino da Bélgica",
+          "alias": true
         }
       ],
       "pt-br": [
@@ -55801,10 +55805,6 @@
           "title": true
         },
         {
-          "name": "Bulgaria",
-          "alias": true
-        },
-        {
           "name": "Bulgārijas Republika",
           "alias": true
         }
@@ -55831,6 +55831,10 @@
         },
         {
           "name": "BUL",
+          "alias": true
+        },
+        {
+          "name": "Bulgaria",
           "alias": true
         }
       ],
@@ -55901,10 +55905,6 @@
           "name": "República da Bulgária",
           "official": true,
           "alias": true
-        },
-        {
-          "name": "Bulgaria",
-          "alias": true
         }
       ],
       "pt-br": [
@@ -55958,10 +55958,6 @@
           "title": true
         },
         {
-          "name": "Bulgaria",
-          "alias": true
-        },
-        {
           "name": "Бугарска држава",
           "alias": true
         },
@@ -55991,10 +55987,6 @@
         {
           "name": "Republiken Bulgarien",
           "official": true
-        },
-        {
-          "name": "Bulgaria",
-          "alias": true
         }
       ],
       "tl": [
@@ -56017,10 +56009,6 @@
         },
         {
           "name": "Bulgareso",
-          "alias": true
-        },
-        {
-          "name": "Bulgaria",
           "alias": true
         },
         {
@@ -60570,6 +60558,18 @@
           "name": "New Zealand",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Aotearoa Ny Sjælland",
+          "alias": true
+        },
+        {
+          "name": "Det Britisk Herredømme Ny Sjælland",
+          "alias": true
+        },
+        {
+          "name": "Herredømme Ny Sjælland",
+          "alias": true
         }
       ],
       "de": [
@@ -60769,6 +60769,18 @@
           "name": "Nieuw-Zeeland",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Aotearoa Nieuw-Zeeland",
+          "alias": true
+        },
+        {
+          "name": "Brits Dominion van Nieuw-Zeeland",
+          "alias": true
+        },
+        {
+          "name": "Dominion van Nieuw-Zeeland",
+          "alias": true
         },
         {
           "name": "Nieuw Zeeland",
@@ -62957,7 +62969,7 @@
     }
   },
   "Q27": {
-    "name": "Ireland",
+    "name": "Republic of Ireland",
     "population": 5149139,
     "code": "IE",
     "names": {
@@ -63031,14 +63043,13 @@
       ],
       "en": [
         {
-          "name": "Ireland",
+          "name": "Republic of Ireland",
           "pref": true,
-          "official": true
+          "title": true
         },
         {
-          "name": "Republic of Ireland",
-          "title": true,
-          "alias": true
+          "name": "Ireland",
+          "official": true
         },
         {
           "name": "Irish Republic",
@@ -63046,32 +63057,6 @@
         },
         {
           "name": "Southern Ireland",
-          "alias": true
-        }
-      ],
-      "en-ca": [
-        {
-          "name": "Ireland",
-          "pref": true
-        },
-        {
-          "name": "Republic of Ireland",
-          "alias": true
-        }
-      ],
-      "en-gb": [
-        {
-          "name": "Ireland",
-          "pref": true
-        }
-      ],
-      "en-us": [
-        {
-          "name": "Ireland",
-          "pref": true
-        },
-        {
-          "name": "Republic of Ireland",
           "alias": true
         }
       ],
@@ -63383,8 +63368,12 @@
       ],
       "pt-br": [
         {
-          "name": "República da Irlanda",
+          "name": "Irlanda",
           "pref": true
+        },
+        {
+          "name": "República da Irlanda",
+          "alias": true
         }
       ],
       "ro": [
@@ -74041,10 +74030,6 @@
           "alias": true
         },
         {
-          "name": "LES",
-          "alias": true
-        },
-        {
           "name": "ls",
           "alias": true
         },
@@ -74076,10 +74061,6 @@
         },
         {
           "name": "Kingdom of Lesotho",
-          "alias": true
-        },
-        {
-          "name": "LES",
           "alias": true
         },
         {
@@ -74140,7 +74121,7 @@
           "alias": true
         },
         {
-          "name": "LS",
+          "name": "Royaume du Lesotho",
           "alias": true
         }
       ],
@@ -74209,6 +74190,16 @@
           "title": true
         }
       ],
+      "mul": [
+        {
+          "name": "LES",
+          "alias": true
+        },
+        {
+          "name": "LS",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Lesotho",
@@ -74227,10 +74218,6 @@
         },
         {
           "name": "Koninkrijk Lesotho",
-          "alias": true
-        },
-        {
-          "name": "LS",
           "alias": true
         },
         {
@@ -91972,10 +91959,6 @@
         {
           "name": "SVG",
           "alias": true
-        },
-        {
-          "name": "VC",
-          "alias": true
         }
       ],
       "he": [
@@ -92096,14 +92079,6 @@
           "name": "Saint Vincent en de Grenadines",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "VC",
-          "alias": true
-        },
-        {
-          "name": "VCT",
-          "alias": true
         }
       ],
       "nn": [
