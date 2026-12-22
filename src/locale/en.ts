@@ -478,6 +478,7 @@ export const en: UIStrings = {
       },
       shared: (lang) => `Here the official name is the ${lang} one, the same in every language.`,
       scale: "A cell counts the values, the deprecated ones aside; its colour follows those that make the form, the preferred ones where there are any, for the ended names the largest group sharing an end time: 0 grey, 1 green, 2 yellow, 3 orange, 4 or more red.",
+      clock: "⏱ (a blue corner): a preferred value with an end time, a contradiction worth a fix on Wikidata.",
       allLangs: "all",
       hover: {
         names: {
@@ -491,6 +492,7 @@ export const en: UIStrings = {
         from: (date) => `from ${date}`,
         until: (date) => `until ${date}`,
         title: "the Wikipedia title standing in",
+        clock: "A preferred value has ended: preferred marks the current one, so the rank or the end time wants fixing on Wikidata",
       },
     },
     item: "Item",

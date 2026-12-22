@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { cellOf, scaleOf, valueLine, variantCell } from "./variants";
+import { cellOf, clockOf, scaleOf, valueLine, variantCell } from "./variants";
 import { sortItems, type SortableItem } from "./sort";
 
 const words = {
@@ -33,6 +33,16 @@ describe("variantCell", () => {
     expect(cellOf(item, "de", "short").n).toBe(2);
     expect(cellOf(item, "fr", "short").n).toBe(0);
     expect(cellOf(undefined, "de", "short").n).toBe(0);
+  });
+});
+
+describe("clockOf", () => {
+  it("marks a preferred value of the form in view that has ended", () => {
+    const item = { qid: "Q1", v: { en: { old: [{ n: "Old", r: "+" as const, e: "1990-01-01" }, "Older"], official: [{ n: "Now", r: "+" as const }] } } };
+    expect(clockOf(item, "en", "old")).toBe(true);
+    expect(clockOf(item, "en", "official")).toBe(false);
+    expect(clockOf(item, "de", "old")).toBe(false);
+    expect(clockOf({ qid: "Q2", v: { en: { old: [{ n: "Old", e: "1990-01-01" }] } } }, "en", "old")).toBe(false);
   });
 });
 

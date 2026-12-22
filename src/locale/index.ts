@@ -451,6 +451,8 @@ export interface CoveragePageStrings {
     info: { primary: string; official: string; short: string; old: string; shold: string };
     shared: (lang: string) => string;
     scale: string;
+    /** The ℹ️ line on the ⏱ corner. */
+    clock: string;
     allLangs: string;
     hover: {
       names: Record<"official" | "short" | "old" | "shold", { one: string; many: string; none: string }>;
@@ -459,6 +461,8 @@ export interface CoveragePageStrings {
       from: (date: string) => string;
       until: (date: string) => string;
       title: string;
+      /** The ⏱ line: a preferred value with an end time. */
+      clock: string;
     };
   };
   /** The first column's header. */

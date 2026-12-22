@@ -66,6 +66,14 @@ export function cellOf(item: VariantItem | undefined, lang: string, form: Varian
   return variantCell(item?.v[lang]?.[form], form);
 }
 
+/** The ⏱ of a cell: a preferred value of the form in view that has ended, a contradiction
+ *  worth a fix on Wikidata (preferred marks the current value). Not "every official name has
+ *  ended" (#40's draft): the dumps read only the content languages, so Kyiv's current
+ *  Ukrainian name is out of sight and the item would look nameless. */
+export function clockOf(item: VariantItem | undefined, lang: string, form: VariantForm): boolean {
+  return (item?.v[lang]?.[form] ?? []).map(detail).some((v) => v.r === "+" && !!v.e);
+}
+
 /** What the hover says about one value beside its name, in the page's words. */
 export interface ValueWords {
   preferred: string;

@@ -22,7 +22,7 @@
   import { CASES, type Case } from "./legend";
   import { drawingOf, enTitleOnly, hasMarks, isCosmetic } from "./marks";
   import CellMarks from "./CellMarks.svelte";
-  import { cellOf, scaleOf, SHARED, valueLine, type VariantCell, type VariantForm, type VariantItem, type Variants } from "./variants";
+  import { cellOf, clockOf, scaleOf, SHARED, valueLine, type VariantCell, type VariantForm, type VariantItem, type Variants } from "./variants";
   interface Coverage {
     /** `variants`: the name forms the variant view offers (`shared`: the language of one
      *  every language shares), read before their file is loaded. */
@@ -379,7 +379,7 @@
     const forms = data?.meta.variants ?? [];
     const lines = [t.info.primary, ...forms.map((f) => t.info[f])];
     if (data?.meta.shared) lines.push(t.shared(langName(data.meta.shared)));
-    return [...lines, "", t.scale].map((l) => plain(l)).join("\n");
+    return [...lines, "", t.scale, t.clock].map((l) => plain(l)).join("\n");
   });
   // The cell's values under the form's name (one value on its line, several as a list, none
   // as the "- no …" line the label hover uses), then, where there are values, whether the
@@ -392,6 +392,7 @@
     const vals = cell.values.map((v) => plain(valueLine(v, h)));
     if (!vals.length) return [head, `- ${plain(names.none)}`].join("\n");
     const lines = vals.length === 1 ? [head, `${plain(names.one)}: ${vals[0]}`] : [head, `${plain(names.many)}:`, ...vals.map((v) => `- ${v}`)];
+    if (variant !== "primary" && clockOf(variantByQid.get(item.qid), lang, variant)) lines.push(`⏱ ${plain(ui.variant.hover.clock)}`);
     if (lang !== SHARED) {
       const label = hoverOf(item, lang).find((f) => f.kind === "label")?.value;
       lines.push(label === undefined ? `- ${plain(ui.cellHover.none.label)}` : `${plain(ui.cellHover.fields.label)}: ${label}`);
@@ -668,7 +669,7 @@
               {#each cols as lang (lang)}
                 {#if variantOn}
                   {@const vc = vcell(item, lang)}
-                  <td class="cell count-{scaleOf(vc.c)}" title={variantHover(item, lang, vc)} class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && lang !== SHARED && !isOfficial(lang)}>
+                  <td class="cell count-{scaleOf(vc.c)}" class:clock={variant !== "primary" && clockOf(variantByQid.get(item.qid), lang, variant)} title={variantHover(item, lang, vc)} class:here={lang === route.lang} class:divider={lang === dividerLang} class:dim={uiOnly && lang !== SHARED && !isOfficial(lang)}>
                     <span class="sign">{vc.n}</span>
                   </td>
                 {:else}
@@ -1014,6 +1015,10 @@
   }
   .count-4 {
     background: var(--fill-out);
+  }
+  /* ⏱, a preferred value that has ended: a blue corner, as the redirect's, top right. */
+  td.clock {
+    background-image: linear-gradient(225deg, var(--fill-redirect) 25%, transparent 0);
   }
   /* The one column of a form every language shares, wide enough for its header. */
   th.shared {

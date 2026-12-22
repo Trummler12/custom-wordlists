@@ -503,6 +503,7 @@ export const de: UIStrings = {
       },
       shared: (lang) => `Hier ist der offizielle Name der auf ${lang}, in jeder Sprache derselbe.`,
       scale: "Eine Zelle zählt die Werte ohne die missbilligten; ihre Farbe folgt denen, die die Form ausmachen, den bevorzugten, wo es welche gibt, bei den beendeten Namen der grössten Gruppe mit demselben Endzeitpunkt: 0 grau, 1 grün, 2 gelb, 3 orange, 4 und mehr rot.",
+      clock: "⏱ (eine blaue Ecke): ein bevorzugter Wert mit Endzeitpunkt, ein Widerspruch, der auf Wikidata eine Korrektur wert ist.",
       allLangs: "alle",
       hover: {
         names: {
@@ -516,6 +517,7 @@ export const de: UIStrings = {
         from: (date) => `ab ${date}`,
         until: (date) => `bis ${date}`,
         title: "der Wikipedia-Titel springt ein",
+        clock: "Ein bevorzugter Wert ist beendet: bevorzugt markiert den aktuellen, also gehört der Rang oder der Endzeitpunkt auf Wikidata korrigiert",
       },
     },
     item: "Eintrag",
