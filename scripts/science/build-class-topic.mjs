@@ -97,7 +97,7 @@ async function main() {
   const unnamed = sources.filter((it) => !labelFor(it.names, "en")).map((it) => it.qid);
 
   const officialOf = (it) => {
-    const b = bucketLangWiki(it.official?.[cfg.officialLanguage], undefined, dissolvedAt(it.official));
+    const b = bucketLangWiki(it.official?.[cfg.officialLanguage], undefined, { official: dissolvedAt(it.official) });
     return typeof b === "object" ? b.official : undefined;
   };
   const tiers = cfg.tiers.map(() => []);

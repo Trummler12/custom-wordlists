@@ -258,17 +258,12 @@
       "properties": {
         "?": { "$ref": "#/$defs/unknownLangs" },
         "pref": { "$ref": "#/$defs/locString" },
-        "short": { "$ref": "#/$defs/locString" },
+        "short": { "description": "The short name (Wikidata P1813, current), or several (ranked values).", "$ref": "#/$defs/rankedValues" },
         "long": { "$ref": "#/$defs/locString" },
-        "official": { "description": "The official name (Wikidata P1448, current). Read by the `long` names mode ahead of `full` and `long`.", "$ref": "#/$defs/locString" },
+        "official": { "description": "The official name (Wikidata P1448, current), or several (ranked values). Read by the `long` names mode ahead of `full` and `long`.", "$ref": "#/$defs/rankedValues" },
         "full": { "description": "A full name (a character's), per topic. Read by the `long` names mode after `official`.", "$ref": "#/$defs/locString" },
-        "old": {
-          "description": "Official names no longer in use (P1448 with an end time): a single string or a list. Surfaced only by the `all` names mode.",
-          "oneOf": [
-            { "$ref": "#/$defs/locString" },
-            { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/locString" } }
-          ]
-        },
+        "old": { "description": "Official names no longer in use (P1448 with an end time), the latest first. Surfaced only by the `all` names mode.", "$ref": "#/$defs/rankedValues" },
+        "shold": { "description": "Short names no longer in use (P1813 with an end time), the latest first. Surfaced only by the `all` names mode.", "$ref": "#/$defs/rankedValues" },
         "others": {
           "description": "Further name variants that are neither the shortest nor the longest form (Taiwan's additional English names) — a single string or a list, each localizing like short/long. Surfaced only by the `all` names mode.",
           "oneOf": [
@@ -284,6 +279,21 @@
       "uniqueItems": true,
       "items": { "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2}|-[0-9]{3}|-[A-Z][a-z]{3})?$" },
       "description": "Languages this entry has NO name in — the source data carried none. Not the same as an absent key, which means the language agrees with \"en\": without this, a bulk source that stops localizing partway would silently assert the English word as the German one. Written by the enrichment scripts, and outranked by an own key for the same language, so a name filled in by hand needs no edit here. On a name pair it speaks of `pref` alone: the entry may still carry another form in that language (the constellations' Latin official name)."
+    },
+    "rankedValue": {
+      "description": "A value of a form filled from Wikidata statements: plain at normal rank, else marked with its rank, `{ \"+\": … }` preferred or `{ \"-\": … }` deprecated.",
+      "oneOf": [
+        { "$ref": "#/$defs/locString" },
+        { "type": "object", "additionalProperties": false, "required": ["+"], "properties": { "+": { "$ref": "#/$defs/locString" } } },
+        { "type": "object", "additionalProperties": false, "required": ["-"], "properties": { "-": { "$ref": "#/$defs/locString" } } }
+      ]
+    },
+    "rankedValues": {
+      "description": "One ranked value, or a list of them in the build's order (rank first; for the ended forms the latest end first).",
+      "oneOf": [
+        { "$ref": "#/$defs/rankedValue" },
+        { "type": "array", "minItems": 2, "uniqueItems": true, "items": { "$ref": "#/$defs/rankedValue" } }
+      ]
     },
     "langMapEntry": {
       "type": "object",

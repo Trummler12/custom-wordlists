@@ -38,7 +38,7 @@ Two npm scripts drive the geography-family topics — Continents & Plates, Langu
 
 Supporting, not run directly:
 
-- `bucket-names.mjs` — the shared rule that turns one entity's flagged Wikidata names (`rdfs:label` / P1448 official / P1813 short / Wikipedia article title) into the `{ pref, short?, long?, others? }` shape. Imported by the country dump and build.
+- `bucket-names.mjs` — the shared rule that turns one entity's flagged Wikidata names (`rdfs:label` / P1448 official / P1813 short / Wikipedia article title) into the `{ pref, short?, official?, old?, shold?, others? }` shape, every value kept with its rank mark (`{ "+": … }` preferred, `{ "-": … }` deprecated); the app picks the one a single form shows (`src/lib/nameForms.ts`). Imported by the country, language and class-topic builds.
 - `coverage.mjs` — writes the slim per-topic dataset under `data/coverage/` that the app's Language Coverage page reads. Imported by every build that is fed from Wikidata.
 
 The country / capital names also draw on two raw-data files, kept as data rather than inline so they can be edited by hand:

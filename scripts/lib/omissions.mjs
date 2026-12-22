@@ -23,6 +23,10 @@ export const FORM_KEYS = JSON.parse(
 /** Whether an object entry is a named-forms entry rather than a language map. */
 export const isNamedForms = (word) => FORM_KEYS.some((k) => k in word);
 
+/** A form's values as a list, rank marks (`{ "+": v }`, `{ "-": v }`) unwrapped. */
+export const formValues = (v) =>
+  (v === undefined ? [] : Array.isArray(v) ? v : [v]).map((x) => (x && typeof x === "object" && ("+" in x || "-" in x) ? (x["+"] ?? x["-"]) : x));
+
 /** Every string an entry carries, across its forms and languages. A named-forms
  *  entry localizes per field (every form, lists flattened); anything else
  *  is a language map whose values are themselves entries. `?` is skipped: it holds
@@ -31,7 +35,7 @@ export const isNamedForms = (word) => FORM_KEYS.some((k) => k in word);
 export function entryForms(word) {
   if (typeof word === "string") return [word];
   const parts = isNamedForms(word)
-    ? FORM_KEYS.flatMap((k) => (Array.isArray(word[k]) ? word[k] : [word[k]]))
+    ? FORM_KEYS.flatMap((k) => formValues(word[k]))
     : Object.entries(word).filter(([k]) => k !== UNKNOWN).map(([, v]) => v);
   return parts.filter((p) => p !== undefined).flatMap(entryForms);
 }

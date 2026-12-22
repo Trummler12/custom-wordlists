@@ -4,9 +4,9 @@
 // tells a reader what was left out.
 
 import type { Group, Omission, WordEntry } from "./types";
-import { displayName, isUnknownIn, UNKNOWN } from "./words";
+import { displayName, isUnknownIn, ownPart, UNKNOWN } from "./words";
 import { OMISSION_SAMPLE_CAP } from "./_tunables";
-import { FORM_KEYS, isNamedForms } from "./nameForms";
+import { FORM_KEYS, isNamedForms, unmark } from "./nameForms";
 
 
 /** The reserved rule id for the entries no name is known for in a language. Not a
@@ -84,7 +84,7 @@ export function entryForms(e: WordEntry): string[] {
   // are themselves entries. Both bottom out in strings. `?` is not one of them: it
   // holds language codes, and a glob is here to match names, not tags.
   const parts = isNamedForms(obj)
-    ? FORM_KEYS.flatMap((k) => (Array.isArray(obj[k]) ? (obj[k] as unknown[]) : [obj[k]]))
+    ? FORM_KEYS.flatMap((k) => (obj[k] === undefined ? [] : Array.isArray(obj[k]) ? (obj[k] as unknown[]) : [obj[k]]).map((v) => unmark(v).value))
     : Object.entries(obj).filter(([k]) => k !== UNKNOWN).map(([, v]) => v);
   const res = parts.filter((p) => p !== undefined).flatMap((p) => entryForms(p as WordEntry));
   formsCache.set(e as object, res);
@@ -249,8 +249,15 @@ export function visibleGroup(
   // Ticked by default, like a declared `omitted` rule: a reader who wants the
   // English placeholders back says so, and the id in `toggled` is that answer.
   const hideUnknown = unknown > 0 && !toggled.includes(UNKNOWN_RULE);
+  // An entry with no name in the language gives way to what it has of its own there
+  // (`ownPart`), so another form can still bring it in; with nothing of its own it goes.
   const keep = (list: WordEntry[]) =>
-    list.filter((e) => included(e) && !isOmitted(e, rules) && !(hideUnknown && isUnknownIn(e, lang)));
+    list.flatMap((e) => {
+      if (!included(e) || isOmitted(e, rules)) return [];
+      if (!(hideUnknown && isUnknownIn(e, lang))) return [e];
+      const own = ownPart(e, lang);
+      return own !== undefined ? [own] : [];
+    });
   // One `as` per rule that is actually in force; a rule the reader switched back
   // on brings its own entries, and needs no stand-in.
   const standIns = rules.map((r) => r.as).filter((a): a is WordEntry => a !== undefined);

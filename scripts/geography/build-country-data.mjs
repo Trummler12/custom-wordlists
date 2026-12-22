@@ -50,7 +50,7 @@ import { writeCoverage } from "./coverage.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
-import { bucketWiki } from "./bucket-names.mjs";
+import { bucketWiki, namesOf } from "./bucket-names.mjs";
 import { NAME_LANGS, labelFor, logMul, mulOf, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -74,17 +74,17 @@ const TODAY = new Date().toISOString().slice(0, 10);
 const enNameOf = (b) => {
   const en = b?.en;
   if (en === undefined) return undefined;
-  return typeof en === "string" ? en : en.pref ?? en.short ?? en.official ?? en.long;
+  return typeof en === "string" ? en : en.pref ?? namesOf(en.short)[0] ?? namesOf(en.official)[0] ?? en.long;
 };
 
-/** Every English form of a bucketed entity — pref, short, official, long, old and others — since the
+/** Every English form of a bucketed entity — pref, short, official, long, old, shold and others — since the
  *  coverage lists spell a country however geohints happens to ({pref:"Czechia",
  *  long:"Czech Republic"} must still match the "Czech Republic" line). */
 const enForms = (b) => {
   const en = b?.en;
   if (en === undefined) return [];
   if (typeof en === "string") return [en];
-  return [en.pref, en.short, en.official, en.long, ...[en.old ?? []].flat(), ...(en.others ?? [])].filter((s) => s !== undefined);
+  return [en.pref, ...namesOf(en.short), ...namesOf(en.official), en.long, ...namesOf(en.old), ...namesOf(en.shold), ...(en.others ?? [])].filter((s) => s !== undefined);
 };
 
 /** P30 item => our folder. Insular Oceania folds into Oceania (see header); Eurasia
@@ -418,7 +418,8 @@ async function main() {
   logMul([...Object.values(countryNames), ...Object.values(capitalNames)].map((v) => [v.name ?? mulOf(v), withMul(v)]));
 
   /** A localized name map for one bucketed item: OVERRIDE wins, else the bucket; languages
-   *  equal to English dropped, the missing ones listed under `?`. */
+   *  equal to English dropped, those without a label listed under `?`, beside the other
+   *  forms they may still carry. */
   const localized = (qid, buckets) => {
     const b = buckets.get(qid) ?? {};
     const map = {};
@@ -429,6 +430,7 @@ async function main() {
         unknown.push(lang);
         continue;
       }
+      if (typeof v === "object" && v.pref === undefined) unknown.push(lang);
       map[lang] = v;
     }
     if (map.en === undefined) throw new Error(`no English name for ${qid}`);
@@ -485,6 +487,7 @@ async function main() {
         unknown.push(lang);
         continue;
       }
+      if (typeof v === "object" && v.pref === undefined) unknown.push(lang);
       map[lang] = v;
     }
     for (const lang of NAME_LANGS) {

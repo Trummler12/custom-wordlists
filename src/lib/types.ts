@@ -140,19 +140,26 @@ export type LocalizedString = string | LangMap<string>;
  *  `renderEntry`). `others` carries the variants that are none of pref/short/long
  *  (Taiwan's further English names) — surfaced only by the `all` mode. Every field
  *  localizes. */
+/** A form's value as a build writes it from Wikidata: plain at normal rank, else marked
+ *  `{ "+": … }` (preferred) or `{ "-": … }` (deprecated). */
+export type RankedValue = LocalizedString | { "+": LocalizedString } | { "-": LocalizedString };
+
 export interface NamePair {
   /** The languages it has no `pref` in (see `UNKNOWN` in lib/words), where its other forms
    *  stand for every language (the constellations' Latin official name). */
   "?"?: string[];
   pref?: LocalizedString;
-  short?: LocalizedString;
+  /** The short name (P1813), or several; the app shows one (`pickFirst`). */
+  short?: RankedValue | RankedValue[];
   long?: LocalizedString;
-  /** The official name (P1448), read by the `long` mode ahead of `full` and `long`. */
-  official?: LocalizedString;
+  /** The official name (P1448), or several, read by the `long` mode ahead of `full` and `long`. */
+  official?: RankedValue | RankedValue[];
   /** A full name (a character's), read by the `long` mode after `official`. */
   full?: LocalizedString;
   /** Official names no longer in use, surfaced only by the `all` mode. */
-  old?: LocalizedString | LocalizedString[];
+  old?: RankedValue | RankedValue[];
+  /** Short names no longer in use, surfaced only by the `all` mode. */
+  shold?: RankedValue | RankedValue[];
   others?: LocalizedString | LocalizedString[];
 }
 
@@ -183,6 +190,8 @@ export interface ResolvedForms {
   official?: string;
   full?: string;
   old?: string[];
+  shold?: string[];
+  /** Beside the entry's own others, the values a single form did not show (`pickFirst`). */
   others?: string[];
 }
 

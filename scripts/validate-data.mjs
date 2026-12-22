@@ -17,7 +17,7 @@ import { readFile, readdir } from "node:fs/promises";
 import { join, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import AjvModule from "ajv/dist/2020.js";
-import { entryForms, FORM_KEYS, globToRegExp, isNamedForms, UNKNOWN, unknownLangs } from "./lib/omissions.mjs";
+import { entryForms, FORM_KEYS, formValues, globToRegExp, isNamedForms, UNKNOWN, unknownLangs } from "./lib/omissions.mjs";
 
 const Ajv = AjvModule.default ?? AjvModule;
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -111,7 +111,7 @@ function entryKey(word) {
   if (typeof word === "string") return word;
   if (isNamedForms(word)) {
     // A name pair, possibly single-form: key by every form it carries.
-    return FORM_KEYS.flatMap((k) => listOf(word[k]))
+    return FORM_KEYS.flatMap((k) => formValues(word[k]))
       .map(baseStr)
       .join(" ");
   }
@@ -134,7 +134,7 @@ function usedLangs(topic) {
     if (w == null || typeof w !== "object") return;
     if (isNamedForms(w)) {
       for (const l of listOf(w[UNKNOWN])) out.add(l);
-      for (const k of FORM_KEYS) for (const v of listOf(w[k])) scan(v);
+      for (const k of FORM_KEYS) for (const v of formValues(w[k])) scan(v);
       return;
     }
     for (const [k, v] of Object.entries(w)) {
@@ -171,12 +171,13 @@ function dupForms(word) {
   if (typeof word === "string") return { pref: word, short: word, long: word, others: [] };
   if (["pref", "short", "long", "official", "full"].some((k) => k in word)) {
     // The long names mode reads official, then full, then long (src/lib/words.ts).
-    const long = word.official ?? word.full ?? word.long;
+    // A form holding several values keys by all of them.
+    const base = (v) => (v === undefined ? undefined : formValues(v).map(baseStr).join("|"));
     return {
-      pref: word.pref !== undefined ? baseStr(word.pref) : undefined,
-      short: word.short !== undefined ? baseStr(word.short) : undefined,
-      long: long !== undefined ? baseStr(long) : undefined,
-      others: [...listOf(word.old), ...othersOf(word)].map(baseStr),
+      pref: base(word.pref),
+      short: base(word.short),
+      long: base(word.official ?? word.full ?? word.long),
+      others: [...formValues(word.old), ...formValues(word.shold), ...othersOf(word)].map(baseStr),
     };
   }
   return dupForms(word.en); // entry-level language map: its en value decides the forms

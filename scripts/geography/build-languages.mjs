@@ -33,7 +33,7 @@ import { writeCoverage } from "./coverage.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serializeTopic } from "../lib/serialize.mjs";
-import { bucketWiki } from "./bucket-names.mjs";
+import { bucketWiki, namesOf } from "./bucket-names.mjs";
 import { NAME_LANGS, logMul, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -50,7 +50,7 @@ const LANGS = ["en", "de", "es", "fr", "it", "ja", "ko", "zh-Hans", "zh-Hant", "
 // build-country-data.
 /** The English name a bucketed entity draws by, for the stratum match lists. */
 const enNameOf = (en) =>
-  en === undefined ? undefined : typeof en === "string" ? en : en.pref ?? en.short ?? en.official ?? en.long;
+  en === undefined ? undefined : typeof en === "string" ? en : en.pref ?? namesOf(en.short)[0] ?? namesOf(en.official)[0] ?? en.long;
 
 // --- Classification ---------------------------------------------------------
 // The ten type flags, in the column order dump-language-data.mjs writes them.
@@ -200,8 +200,8 @@ async function main() {
   const structure = await readStructure();
   const nameData = JSON.parse(await readFile(join(RAW, "language-names.json"), "utf8"));
 
-  /** A language's localized entry: NAME_LANGS names, those equal to English dropped, the
-   *  missing ones listed under `?` (same shape build-country-data emits). Returns null for
+  /** A language's localized entry: NAME_LANGS names, those equal to English dropped, those
+   *  without a label listed under `?` (same shape build-country-data emits). Returns null for
    *  a Q-item with no name in any supported language — it cannot be a word, so it drops.
    *  Where a name exists but not an English one (a handful of obscure, default-hidden
    *  dialects), the first available language's name stands in, so the list never shows a
@@ -214,13 +214,16 @@ async function main() {
       if (firstLang === undefined) return null;
       b.en = b[firstLang];
       unknown.push("en");
-    }
+    } else if (typeof b.en === "object" && b.en.pref === undefined) unknown.push("en");
     const map = { en: b.en };
     for (const lang of NAME_LANGS) {
       if (lang === "en") continue;
       const v = b[lang];
       if (v === undefined || v === "") unknown.push(lang);
-      else if (JSON.stringify(v) !== JSON.stringify(b.en)) map[lang] = v;
+      else {
+        if (typeof v === "object" && v.pref === undefined) unknown.push(lang);
+        if (JSON.stringify(v) !== JSON.stringify(b.en)) map[lang] = v;
+      }
     }
     if (unknown.length) map["?"] = unknown;
     return map;

@@ -1,13 +1,14 @@
 {
-  "_comment": "The name forms an entry may carry beyond its label, in one place: read by the topic schema's check (scripts/validate-data.mjs: the schema's namePair must list exactly these), the app (src/lib/nameForms.ts), the coverage page and the builds. `source` is the Wikidata statement a build fills the form from (null: hand-curated or per topic); `list` marks a form that may hold several values. `cornerOrder` ranks the forms a list's variant control offers first (`others` is never a corner, always an optional extra).",
+  "_comment": "The name forms an entry may carry beyond its label, in one place: read by the topic schema's check (scripts/validate-data.mjs: the schema's namePair must list exactly these), the app (src/lib/nameForms.ts), the coverage page and the builds. `source` is the Wikidata statement a build fills the form from (null: hand-curated or per topic); `ranked` marks a form a build fills from Wikidata statements: it may hold several values, each plain (normal rank) or marked `{ \"+\": … }` (preferred) / `{ \"-\": … }` (deprecated), and the app picks one where the form is single; `list` marks a form the app reads as a whole list. `cornerOrder` ranks the forms a list's variant control offers first (`others` is never a corner, always an optional extra).",
   "forms": [
     { "key": "pref", "source": "rdfs:label" },
-    { "key": "short", "source": "P1813" },
-    { "key": "official", "source": "P1448" },
+    { "key": "short", "source": "P1813", "ranked": true },
+    { "key": "official", "source": "P1448", "ranked": true },
     { "key": "full", "source": null },
-    { "key": "old", "source": "P1448 with an end time (P582)", "list": true },
+    { "key": "old", "source": "P1448 with an end time (P582)", "ranked": true, "list": true },
+    { "key": "shold", "source": "P1813 with an end time (P582)", "ranked": true, "list": true },
     { "key": "long", "source": null },
     { "key": "others", "source": null, "list": true }
   ],
-  "cornerOrder": ["pref", "official", "short", "full", "old", "long"]
+  "cornerOrder": ["pref", "official", "short", "full", "old", "shold", "long"]
 }
