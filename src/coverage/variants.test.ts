@@ -66,19 +66,19 @@ describe("sortItems with variant counts", () => {
   const ids = (a: SortableItem[]) => a.map((i) => i.qid);
 
   it("puts the rows with the most competing values first by default", () => {
-    expect(ids(sortItems(items, { key: null, dir: "desc" }, counts))).toEqual(["Q2", "Q1", "Q3"]);
+    expect(ids(sortItems(items, { key: null, dir: "desc" }, { variants: counts }))).toEqual(["Q2", "Q1", "Q3"]);
   });
 
   it("sorts a language column by its colour, then its number", () => {
-    expect(ids(sortItems(items, { key: "de", dir: "desc" }, counts))).toEqual(["Q2", "Q1", "Q3"]);
-    expect(ids(sortItems(items, { key: "de", dir: "asc" }, counts))).toEqual(["Q3", "Q1", "Q2"]);
+    expect(ids(sortItems(items, { key: "de", dir: "desc" }, { variants: counts }))).toEqual(["Q2", "Q1", "Q3"]);
+    expect(ids(sortItems(items, { key: "de", dir: "asc" }, { variants: counts }))).toEqual(["Q3", "Q1", "Q2"]);
   });
 
   it("puts the rows with values elsewhere first where the column itself is empty", () => {
     // fr: Q2 has its one value; of the empty rest, Q1 (values in de) before Q3 (none) despite
     // Q3's larger number.
-    expect(ids(sortItems(items, { key: "fr", dir: "desc" }, counts))).toEqual(["Q2", "Q1", "Q3"]);
-    expect(ids(sortItems(items, { key: "it", dir: "desc" }, counts))).toEqual(["Q2", "Q1", "Q3"]);
-    expect(ids(sortItems(items, { key: "it", dir: "asc" }, counts))).toEqual(["Q3", "Q1", "Q2"]);
+    expect(ids(sortItems(items, { key: "fr", dir: "desc" }, { variants: counts }))).toEqual(["Q2", "Q1", "Q3"]);
+    expect(ids(sortItems(items, { key: "it", dir: "desc" }, { variants: counts }))).toEqual(["Q2", "Q1", "Q3"]);
+    expect(ids(sortItems(items, { key: "it", dir: "asc" }, { variants: counts }))).toEqual(["Q3", "Q1", "Q2"]);
   });
 });

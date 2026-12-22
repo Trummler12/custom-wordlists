@@ -437,6 +437,8 @@ export const en: UIStrings = {
     },
     cosmetic: "Cosmetic",
     cosmeticHint: "Show the cosmetic marks too: fixes on Wikidata that change nothing the word lists show",
+    sortSubcases: "Sort subcases",
+    sortSubcasesHint: "A sorted language column orders the cells of each case by their subcases too, in the legend's order (the cosmetic ones only while they are shown)",
     cellHover: {
       fields: { label: "Label", mul: "mul", aliases: "Aliases", wiki: "Wikipedia" },
       none: { label: "no label", mul: "no \"mul\" label", aliases: "no aliases", wiki: "no Wikipedia page" },

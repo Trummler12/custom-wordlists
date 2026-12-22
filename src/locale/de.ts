@@ -455,6 +455,8 @@ export const de: UIStrings = {
     },
     cosmetic: "Kosmetisch",
     cosmeticHint: "Auch die kosmetischen Markierungen zeigen: Korrekturen auf Wikidata, die an den Wortlisten nichts ändern",
+    sortSubcases: "Unterfälle sortieren",
+    sortSubcasesHint: "Eine sortierte Sprachspalte ordnet die Zellen jedes Falls auch nach ihren Unterfällen, in der Reihenfolge der Legende (die kosmetischen nur, solange sie gezeigt werden)",
     cellHover: {
       fields: { label: "Bezeichnung", mul: "mul", aliases: "Aliase", wiki: "Wikipedia" },
       none: { label: "keine Bezeichnung", mul: "keine „mul“-Bezeichnung", aliases: "keine Aliase", wiki: "keine Wikipedia-Seite" },

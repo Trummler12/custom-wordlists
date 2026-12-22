@@ -181,6 +181,7 @@
   // Which marks the table shows: the cosmetic ones only while the box is on. Remembered per
   // viewer, as the legend's view and Details are.
   const COSMETIC_KEY = "wordlists:coverageCosmetic";
+  const SUBCASES_KEY = "wordlists:coverageSortSubcases";
   const DETAILS_KEY = "wordlists:coverageLegendDetails";
   const readFlag = (key: string): boolean => {
     try {
@@ -199,6 +200,9 @@
   let cosmetic = $state(readFlag(COSMETIC_KEY));
   let details = $state(readFlag(DETAILS_KEY));
   $effect(() => writeFlag(COSMETIC_KEY, cosmetic));
+  // "Sort subcases": a sorted language column orders its states by their subcases too.
+  let sortSubcases = $state(readFlag(SUBCASES_KEY));
+  $effect(() => writeFlag(SUBCASES_KEY, sortSubcases));
   $effect(() => writeFlag(DETAILS_KEY, details));
 
   // Which view the legend opens in, remembered per viewer; the text stays the default.
@@ -395,7 +399,9 @@
     return lines.join("\n");
   }
 
-  const sorted = $derived(data ? sortItems(data.items, sort, variantOn ? { langs: cols, cell: vcell } : undefined) : []);
+  const sorted = $derived(
+    data ? sortItems(data.items, sort, variantOn ? { variants: { langs: cols, cell: vcell } } : sortSubcases ? { subcases: { cosmetic } } : {}) : [],
+  );
   const pageCount = $derived(Math.max(1, Math.ceil(sorted.length / PAGE_SIZE)));
   const pageItems = $derived(sorted.slice(page * PAGE_SIZE, page * PAGE_SIZE + PAGE_SIZE));
 
@@ -578,6 +584,10 @@
         <label class="uionly" class:gone={variantOn} title={plain(ui.cosmeticHint)}>
           <input type="checkbox" bind:checked={cosmetic} />
           <div class="uionly-text"><Msg text={ui.cosmetic} /></div>
+        </label>
+        <label class="uionly" class:gone={variantOn} title={plain(ui.sortSubcasesHint)}>
+          <input type="checkbox" bind:checked={sortSubcases} />
+          <div class="uionly-text"><Msg text={ui.sortSubcases} /></div>
         </label>
         <label class="uionly" title={plainText(ui.uiOnlyHint, "\n")}>
           <input type="checkbox" bind:checked={uiOnly} />

@@ -89,7 +89,7 @@ export function needsWork(item: CoverageItem, lang: string): boolean {
 
 /** How much work a cell takes, most first: ✗ and ¿, A, ?, ~ and ↪, a label needing work,
  *  M, ✓. */
-function stateRank(item: CoverageItem, lang: string): number {
+export function stateRank(item: CoverageItem, lang: string): number {
   const s = cellState(item, lang);
   if (s === "none" || s === "foreign") return 6;
   if (s === "alias") return 5;

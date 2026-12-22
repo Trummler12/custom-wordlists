@@ -2,7 +2,9 @@
 // the URL language's missing labels first — and clicking a column header re-sorts by it.
 // Pure and tested; the page just holds the SortState and renders sortItems' output.
 
-import { type CoverageItem, needsWork, rankOf, severity } from "./states";
+import { CASES, MARK_CASE } from "./legend";
+import { isCosmetic } from "./marks";
+import { type CoverageItem, cellOf, needsWork, rankOf, severity, stateRank } from "./states";
 
 /** A row as the sort reads it; a missing `name` sorts as "". */
 export type SortableItem = CoverageItem;
@@ -40,6 +42,27 @@ export interface VariantCounts {
   cell: (it: SortableItem, lang: string) => { n: number; c: number };
 }
 
+/** What else the order reads: the variant view's counts, or ("Sort subcases") a language
+ *  column's subcases, the cosmetic ones only while they are shown. */
+export interface SortOptions {
+  variants?: VariantCounts;
+  subcases?: { cosmetic: boolean };
+}
+
+// A subcase's place is its case's in the legend, so a sorted column groups its cells in the
+// order the legend reads. A cell's key lists its shown marks' places, earliest first; a cell
+// with none sorts after every cell with one.
+const CASE_AT = new Map(CASES.map((c, i) => [c.id, i]));
+function subcaseKey(item: SortableItem, lang: string, cosmetic: boolean): string {
+  const cell = cellOf(item, lang);
+  const at = (cell?.k ?? [])
+    .filter((m) => cosmetic || !isCosmetic(m, cell))
+    .map((m) => CASE_AT.get(MARK_CASE[m]) ?? CASES.length)
+    .sort((a, b) => a - b);
+  // Fixed-width digits only: the sort compares strings by locale, which weighs signs apart.
+  return at.length ? at.map((i) => String(i).padStart(3, "0")).join("") : "999";
+}
+
 // The ordered criteria for a sort state. The clicked column leads; shared tie-breakers —
 // fewest gaps, then largest number, then name, then id — follow so the order is total and
 // stable regardless of the input order. Under a language column the gaps count signed, so
@@ -52,7 +75,11 @@ export interface VariantCounts {
 // all values together), and a language column sorts by its colour and number, then by the
 // row's counts as the initial order does, so where the column is empty the rows with values
 // elsewhere still come first. A reversed click mirrors all of it.
-function criteria(state: SortState, counts?: VariantCounts): Criterion[] {
+//
+// "Sort subcases" splits a language column's states by their subcases before the number of
+// marks breaks a tie; the order of the rest stays as it is.
+function criteria(state: SortState, opts: SortOptions = {}): Criterion[] {
+  const counts = opts.variants;
   const name = (i: SortableItem) => (i.name ?? "").toLowerCase();
   const byName: Criterion = { of: name, dir: "asc" };
   const byNum: Criterion = { of: (i) => i.num ?? -Infinity, dir: "desc" };
@@ -79,7 +106,11 @@ function criteria(state: SortState, counts?: VariantCounts): Criterion[] {
   const lang = state.key;
   const signedGaps = (i: SortableItem) => (isMissing(i, lang) ? missingCount(i) : -missingCount(i));
   const flip: SortDir = state.dir === "desc" ? "asc" : "desc";
-  return [{ of: (i) => rankOf(i, lang), dir: state.dir }, { of: signedGaps, dir: flip }, byNum, byName, byId];
+  const byRank: Criterion = { of: (i) => rankOf(i, lang), dir: state.dir };
+  const rest = [{ of: signedGaps, dir: flip }, byNum, byName, byId];
+  const sub = opts.subcases;
+  if (!sub) return [byRank, ...rest];
+  return [{ of: (i) => stateRank(i, lang), dir: state.dir }, { of: (i) => subcaseKey(i, lang, sub.cosmetic), dir: flip }, byRank, ...rest];
 }
 
 const cmp = (a: number | string, b: number | string): number =>
@@ -87,8 +118,8 @@ const cmp = (a: number | string, b: number | string): number =>
 
 /** A stable, total ordering of the items for the given sort state. Each criterion is read
  *  once per item, not once per comparison: a row's weight walks all its cells. */
-export function sortItems<T extends SortableItem>(items: readonly T[], state: SortState, counts?: VariantCounts): T[] {
-  const crit = criteria(state, counts);
+export function sortItems<T extends SortableItem>(items: readonly T[], state: SortState, opts?: SortOptions): T[] {
+  const crit = criteria(state, opts);
   const keyed = items.map((item) => ({ item, keys: crit.map(({ of }) => of(item)) }));
   keyed.sort((a, b) => {
     for (let i = 0; i < crit.length; i++) {
