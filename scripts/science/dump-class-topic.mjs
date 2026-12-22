@@ -70,7 +70,7 @@ async function main() {
   }
   const official = {};
   if (cfg.officialLanguage) {
-    const rows = await sparql(`SELECT ?item ?st ?term ?rank ?best ?start ?end ?type WHERE {
+    const rows = await sparql(`SELECT ?item ?st ?term ?rank ?start ?end ?type WHERE {
       VALUES ?item { ${ids.map((q) => `wd:${q}`).join(" ")} }
       ${nameStatements("P1448", "official").replace(/^UNION /, "")}
       FILTER(LANG(?term) = "${cfg.officialLanguage}")

@@ -545,17 +545,29 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1421-01-01",
               "end": "1928-06-07"
             },
             {
-              "outranked": true,
               "start": "1937-07-29",
               "end": "1945-09-02"
             }
           ],
           "title": true
+        },
+        {
+          "name": "北平市",
+          "official": [
+            {
+              "start": "1928-06-08",
+              "end": "1937-07-28"
+            },
+            {
+              "start": "1945-09-03",
+              "end": "1949-09-30"
+            }
+          ],
+          "alias": true
         },
         {
           "name": "Běijīng shì",
@@ -598,22 +610,6 @@
           "alias": true
         },
         {
-          "name": "北平市",
-          "official": [
-            {
-              "outranked": true,
-              "start": "1928-06-08",
-              "end": "1937-07-28"
-            },
-            {
-              "outranked": true,
-              "start": "1945-09-03",
-              "end": "1949-09-30"
-            }
-          ],
-          "alias": true
-        },
-        {
           "name": "平",
           "alias": true
         },
@@ -632,7 +628,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1949-10-01"
             }
           ]
@@ -1061,26 +1057,13 @@
           "name": "Washington, D.C.",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Washington",
-          "alias": true
         }
       ],
       "da": [
         {
           "name": "Washington D.C.",
           "pref": true,
-          "title": true,
-          "alias": true
-        },
-        {
-          "name": "Washington",
-          "alias": true
-        },
-        {
-          "name": "Washington, District of Columbia",
-          "alias": true
+          "title": true
         }
       ],
       "de": [
@@ -1088,18 +1071,6 @@
           "name": "Washington, D.C.",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Washington",
-          "alias": true
-        },
-        {
-          "name": "Washington D.C.",
-          "alias": true
-        },
-        {
-          "name": "Washington, District of Columbia",
-          "alias": true
         }
       ],
       "de-ch": [
@@ -1147,8 +1118,7 @@
         },
         {
           "name": "Washington, District of Columbia",
-          "official": true,
-          "alias": true
+          "official": true
         },
         {
           "name": "Washington",
@@ -1159,15 +1129,7 @@
           "alias": true
         },
         {
-          "name": "D.C.",
-          "alias": true
-        },
-        {
           "name": "D.C. Washington",
-          "alias": true
-        },
-        {
-          "name": "District of Columbia",
           "alias": true
         },
         {
@@ -1191,58 +1153,18 @@
         {
           "name": "Washington, D.C.",
           "pref": true
-        },
-        {
-          "name": "Washington",
-          "alias": true
-        },
-        {
-          "name": "Washington D.C.",
-          "alias": true
         }
       ],
       "en-gb": [
         {
           "name": "Washington, D.C.",
           "pref": true
-        },
-        {
-          "name": "Washington",
-          "alias": true
-        },
-        {
-          "name": "Washington D.C.",
-          "alias": true
-        },
-        {
-          "name": "Washington DC",
-          "alias": true
-        },
-        {
-          "name": "Washington, DC",
-          "alias": true
         }
       ],
       "en-us": [
         {
           "name": "Washington, D.C.",
           "pref": true
-        },
-        {
-          "name": "District of Columbia",
-          "alias": true
-        },
-        {
-          "name": "Washington",
-          "alias": true
-        },
-        {
-          "name": "Washington D.C.",
-          "alias": true
-        },
-        {
-          "name": "Washington DC",
-          "alias": true
         }
       ],
       "es": [
@@ -1256,10 +1178,6 @@
           "alias": true
         },
         {
-          "name": "D.C.",
-          "alias": true
-        },
-        {
           "name": "district of Columbia",
           "alias": true
         },
@@ -1269,18 +1187,6 @@
         },
         {
           "name": "El Distrito",
-          "alias": true
-        },
-        {
-          "name": "Washington D.C.",
-          "alias": true
-        },
-        {
-          "name": "Washington, D.C.",
-          "alias": true
-        },
-        {
-          "name": "Washington, DC",
           "alias": true
         },
         {
@@ -1303,14 +1209,6 @@
         {
           "name": "Washington (DC)",
           "title": true
-        },
-        {
-          "name": "District of Columbia",
-          "alias": true
-        },
-        {
-          "name": "Washington, D.C.",
-          "alias": true
         }
       ],
       "fr": [
@@ -1321,26 +1219,6 @@
         {
           "name": "Washington (district de Columbia)",
           "title": true
-        },
-        {
-          "name": "D.C.",
-          "alias": true
-        },
-        {
-          "name": "DC",
-          "alias": true
-        },
-        {
-          "name": "Washington D.C.",
-          "alias": true
-        },
-        {
-          "name": "Washington DC",
-          "alias": true
-        },
-        {
-          "name": "Washington, D.C.",
-          "alias": true
         },
         {
           "name": "Washington, district de Columbia",
@@ -1375,27 +1253,14 @@
         },
         {
           "name": "Washington",
-          "title": true,
-          "alias": true
+          "title": true
         },
         {
           "name": "Distretto di Columbia",
           "alias": true
         },
         {
-          "name": "District of Columbia",
-          "alias": true
-        },
-        {
           "name": "Washington (Distretto di Columbia)",
-          "alias": true
-        },
-        {
-          "name": "Washington DC",
-          "alias": true
-        },
-        {
-          "name": "Washington, D.C.",
           "alias": true
         }
       ],
@@ -1404,14 +1269,6 @@
           "name": "ワシントンD.C.",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "D.C.",
-          "alias": true
-        },
-        {
-          "name": "DC",
-          "alias": true
         },
         {
           "name": "コロンビア特別区",
@@ -1427,14 +1284,6 @@
         },
         {
           "name": "特別区",
-          "alias": true
-        },
-        {
-          "name": "華府",
-          "alias": true
-        },
-        {
-          "name": "華盛頓",
           "alias": true
         },
         {
@@ -1491,44 +1340,19 @@
           "alias": true
         },
         {
+          "name": "District of Columbia",
+          "alias": true
+        },
+        {
           "name": "US-DC",
           "alias": true
         },
         {
-          "name": "WDC",
-          "alias": true
-        }
-      ],
-      "nb": [
-        {
-          "name": "Washington D.C.",
-          "pref": true
-        },
-        {
-          "name": "District of Columbia",
-          "alias": true
-        },
-        {
-          "name": "Washington DC",
-          "alias": true
-        }
-      ],
-      "nl": [
-        {
-          "name": "Washington D.C.",
-          "pref": true,
-          "title": true
-        },
-        {
-          "name": "D.C.",
-          "alias": true
-        },
-        {
-          "name": "District of Columbia",
-          "alias": true
-        },
-        {
           "name": "Washington",
+          "alias": true
+        },
+        {
+          "name": "Washington D.C.",
           "alias": true
         },
         {
@@ -1546,6 +1370,35 @@
         {
           "name": "Washington, District of Columbia",
           "alias": true
+        },
+        {
+          "name": "WDC",
+          "alias": true
+        },
+        {
+          "name": "哥倫比亞特區",
+          "alias": true
+        },
+        {
+          "name": "華府",
+          "alias": true
+        },
+        {
+          "name": "華盛頓",
+          "alias": true
+        }
+      ],
+      "nb": [
+        {
+          "name": "Washington D.C.",
+          "pref": true
+        }
+      ],
+      "nl": [
+        {
+          "name": "Washington D.C.",
+          "pref": true,
+          "title": true
         }
       ],
       "nn": [
@@ -1569,10 +1422,6 @@
           "name": "Waszyngton",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Washington, D.C.",
-          "alias": true
         }
       ],
       "pt": [
@@ -1601,14 +1450,6 @@
           "name": "Washington, D.C.",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "D.C.",
-          "alias": true
-        },
-        {
-          "name": "Washington D.C.",
-          "alias": true
         }
       ],
       "ru": [
@@ -1658,14 +1499,6 @@
           "name": "Washington, D.C.",
           "pref": true,
           "title": true
-        },
-        {
-          "name": "Washington",
-          "alias": true
-        },
-        {
-          "name": "Washington D.C.",
-          "alias": true
         }
       ],
       "tl": [
@@ -1703,14 +1536,6 @@
         {
           "name": "Washington D.C",
           "alias": true
-        },
-        {
-          "name": "Washington DC",
-          "alias": true
-        },
-        {
-          "name": "Washington, D.C.",
-          "alias": true
         }
       ],
       "zh": [
@@ -1723,23 +1548,11 @@
           "title": true
         },
         {
-          "name": "哥倫比亞特區",
-          "alias": true
-        },
-        {
           "name": "浣洗屯",
           "alias": true
         },
         {
           "name": "花生屯",
-          "alias": true
-        },
-        {
-          "name": "華府",
-          "alias": true
-        },
-        {
-          "name": "華盛頓",
           "alias": true
         },
         {
@@ -1809,18 +1622,6 @@
           "pref": true
         },
         {
-          "name": "哥倫比亞特區",
-          "alias": true
-        },
-        {
-          "name": "華府",
-          "alias": true
-        },
-        {
-          "name": "華盛頓",
-          "alias": true
-        },
-        {
           "name": "華盛頓市",
           "alias": true
         },
@@ -1835,18 +1636,6 @@
           "pref": true
         },
         {
-          "name": "哥倫比亞特區",
-          "alias": true
-        },
-        {
-          "name": "華府",
-          "alias": true
-        },
-        {
-          "name": "華盛頓",
-          "alias": true
-        },
-        {
           "name": "華盛頓市",
           "alias": true
         },
@@ -1859,18 +1648,6 @@
         {
           "name": "華盛頓哥倫比亞特區",
           "pref": true
-        },
-        {
-          "name": "哥倫比亞特區",
-          "alias": true
-        },
-        {
-          "name": "華府",
-          "alias": true
-        },
-        {
-          "name": "華盛頓",
-          "alias": true
         },
         {
           "name": "華盛頓市",
@@ -1937,18 +1714,6 @@
         {
           "name": "華盛頓哥倫比亞特區",
           "pref": true
-        },
-        {
-          "name": "哥倫比亞特區",
-          "alias": true
-        },
-        {
-          "name": "華府",
-          "alias": true
-        },
-        {
-          "name": "華盛頓",
-          "alias": true
         },
         {
           "name": "華盛頓市",
@@ -3753,11 +3518,7 @@
         {
           "name": "Moscow",
           "pref": true,
-          "official": [
-            {
-              "outranked": true
-            }
-          ],
+          "official": true,
           "title": true
         },
         {
@@ -3880,11 +3641,7 @@
         {
           "name": "Moszkva",
           "pref": true,
-          "official": [
-            {
-              "outranked": true
-            }
-          ],
+          "official": true,
           "title": true
         }
       ],
@@ -4013,7 +3770,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true
+              "rank": "+"
             }
           ],
           "title": true
@@ -4083,11 +3840,7 @@
         {
           "name": "Moskva",
           "pref": true,
-          "official": [
-            {
-              "outranked": true
-            }
-          ],
+          "official": true,
           "title": true
         }
       ],
@@ -5248,23 +5001,22 @@
           "pref": true,
           "official": [
             {
-              "preferred": true
+              "rank": "+"
             }
           ],
           "title": true
         },
         {
-          "name": "東京",
-          "alias": true
-        },
-        {
           "name": "江戸",
           "official": [
             {
-              "outranked": true,
               "end": "1868-09-03"
             }
           ]
+        },
+        {
+          "name": "東京",
+          "alias": true
         }
       ],
       "ko": [
@@ -5366,11 +5118,7 @@
         {
           "name": "Tokio",
           "pref": true,
-          "official": [
-            {
-              "outranked": true
-            }
-          ],
+          "official": true,
           "title": true
         },
         {
@@ -6460,7 +6208,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1966-01-01"
             }
           ],
@@ -6470,7 +6218,6 @@
           "name": "Léopoldville",
           "official": [
             {
-              "outranked": true,
               "start": "1881-01-01",
               "end": "1966-01-01"
             }
@@ -6556,7 +6303,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1966-01-01"
             }
           ],
@@ -6566,7 +6313,6 @@
           "name": "Leopoldstad",
           "official": [
             {
-              "outranked": true,
               "end": "1966-01-01"
             }
           ],
@@ -7769,24 +7515,23 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1930-03-28"
             }
           ],
           "title": true
         },
         {
-          "name": "Ankara, Türkiye",
-          "alias": true
-        },
-        {
           "name": "Angora",
           "official": [
             {
-              "outranked": true,
               "end": "1930-03-28"
             }
           ]
+        },
+        {
+          "name": "Ankara, Türkiye",
+          "alias": true
         }
       ],
       "zh": [
@@ -8562,6 +8307,11 @@
       "mul": [
         {
           "name": "Paris",
+          "short": [
+            {
+              "rank": "-"
+            }
+          ],
           "alias": true
         }
       ],
@@ -10132,7 +9882,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1814-08-13"
             }
           ],
@@ -10312,7 +10062,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "end": "1814-08-12"
             }
           ],
@@ -10369,7 +10118,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1814-08-13"
             }
           ],
@@ -10379,7 +10127,6 @@
           "name": "Капстад",
           "official": [
             {
-              "outranked": true,
               "end": "1814-08-12"
             }
           ]
@@ -10984,7 +10731,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true
+              "rank": "+"
             }
           ],
           "title": true
@@ -15382,7 +15129,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "end": "1991-01-01"
             }
           ],
@@ -20594,7 +20340,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1976-03-13"
             }
           ],
@@ -20604,7 +20350,6 @@
           "name": "Lourenço Marques",
           "official": [
             {
-              "outranked": true,
               "end": "1975-01-01"
             }
           ],
@@ -26059,22 +25804,21 @@
           "title": true
         },
         {
+          "name": "Țelinograd",
+          "official": [
+            {
+              "start": "1961-03-20",
+              "end": "1992-07-06"
+            }
+          ],
+          "alias": true
+        },
+        {
           "name": "Nur-Sultan",
           "alias": true
         },
         {
           "name": "Nursultan",
-          "alias": true
-        },
-        {
-          "name": "Țelinograd",
-          "official": [
-            {
-              "outranked": true,
-              "start": "1961-03-20",
-              "end": "1992-07-06"
-            }
-          ],
           "alias": true
         }
       ],
@@ -26084,12 +25828,11 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1998-05-06",
               "end": "2019-03-22"
             },
             {
-              "preferred": true,
+              "rank": "+",
               "start": "2022-09-17"
             }
           ],
@@ -26099,7 +25842,6 @@
           "name": "Акмола",
           "official": [
             {
-              "outranked": true,
               "start": "1992-07-06",
               "end": "1998-05-06"
             }
@@ -26110,7 +25852,6 @@
           "name": "Акмолинск",
           "official": [
             {
-              "outranked": true,
               "start": "1830-01-01",
               "end": "1961-03-20"
             }
@@ -26121,7 +25862,6 @@
           "name": "Нур-Султан",
           "official": [
             {
-              "outranked": true,
               "start": "2019-03-23",
               "end": "2022-09-17"
             }
@@ -26132,7 +25872,6 @@
           "name": "Целиноград",
           "official": [
             {
-              "outranked": true,
               "start": "1961-03-20",
               "end": "1992-07-06"
             }
@@ -26202,7 +25941,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1998-05-06",
               "end": "2019-03-22"
             }
@@ -26210,18 +25948,17 @@
           "title": true
         },
         {
-          "name": "Akmola",
-          "alias": true
-        },
-        {
           "name": "Nur-Sultan",
           "official": [
             {
-              "outranked": true,
               "start": "2019-03-22",
               "end": "2022-09-17"
             }
           ],
+          "alias": true
+        },
+        {
+          "name": "Akmola",
           "alias": true
         }
       ],
@@ -30411,11 +30148,18 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1982-01-01"
             }
           ],
           "title": true
+        },
+        {
+          "name": "Salisbury",
+          "official": [
+            {
+              "end": "1982-01-01"
+            }
+          ]
         },
         {
           "name": "Fort Salisbury",
@@ -30428,15 +30172,6 @@
         {
           "name": "Salisbury, Zimbabwe",
           "alias": true
-        },
-        {
-          "name": "Salisbury",
-          "official": [
-            {
-              "outranked": true,
-              "end": "1982-01-01"
-            }
-          ]
         }
       ],
       "en-gb": [
@@ -30484,7 +30219,6 @@
           "name": "Hararé",
           "official": [
             {
-              "outranked": true,
               "start": "1982-01-01"
             }
           ]
@@ -30600,7 +30334,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1982-01-01"
             }
           ],
@@ -30610,7 +30344,6 @@
           "name": "Солсбери",
           "official": [
             {
-              "outranked": true,
               "end": "1982-01-01"
             }
           ],
@@ -38708,18 +38441,17 @@
           "title": true
         },
         {
-          "name": "Dyushambe",
-          "alias": true
-        },
-        {
           "name": "Stalinabad",
           "official": [
             {
-              "outranked": true,
               "start": "1929-10-16",
               "end": "1961-11-09"
             }
           ],
+          "alias": true
+        },
+        {
+          "name": "Dyushambe",
           "alias": true
         }
       ],
@@ -38900,25 +38632,27 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "end": "1924-01-01"
             },
             {
-              "outranked": true,
               "start": "1961-11-10"
             }
           ],
           "title": true
         },
         {
-          "name": "Дюшамбе",
-          "alias": true
+          "name": "Дюшанбе",
+          "official": [
+            {
+              "start": "1924-01-01",
+              "end": "1929-10-15"
+            }
+          ]
         },
         {
           "name": "Сталинабад",
           "official": [
             {
-              "outranked": true,
               "start": "1929-10-16",
               "end": "1961-11-09"
             }
@@ -38926,14 +38660,8 @@
           "alias": true
         },
         {
-          "name": "Дюшанбе",
-          "official": [
-            {
-              "outranked": true,
-              "start": "1924-01-01",
-              "end": "1929-10-15"
-            }
-          ]
+          "name": "Дюшамбе",
+          "alias": true
         }
       ],
       "sk": [
@@ -39093,7 +38821,7 @@
           "name": "Bern",
           "official": [
             {
-              "preferred": true
+              "rank": "+"
             }
           ]
         }
@@ -39161,11 +38889,7 @@
         {
           "name": "Berne",
           "pref": true,
-          "official": [
-            {
-              "outranked": true
-            }
-          ],
+          "official": true,
           "title": true
         }
       ],
@@ -39858,7 +39582,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true
+              "rank": "+"
             }
           ]
         },
@@ -39866,7 +39590,6 @@
           "name": "Groß-Wien",
           "official": [
             {
-              "outranked": true,
               "start": "1938-10-15",
               "end": "1954-01-01"
             }
@@ -41771,7 +41494,6 @@
           "name": "Фрунзе",
           "official": [
             {
-              "outranked": true,
               "start": "1926-05-12",
               "end": "1991-01-31"
             }
@@ -41889,21 +41611,24 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1991-02-01"
             }
           ],
           "title": true
         },
         {
-          "name": "Bişkek",
-          "alias": true
+          "name": "Frunze",
+          "official": [
+            {
+              "start": "1926-05-12",
+              "end": "1991-01-31"
+            }
+          ]
         },
         {
           "name": "Pispek",
           "official": [
             {
-              "outranked": true,
               "start": "1825-01-01",
               "end": "1926-05-11"
             }
@@ -41911,14 +41636,8 @@
           "alias": true
         },
         {
-          "name": "Frunze",
-          "official": [
-            {
-              "outranked": true,
-              "start": "1926-05-12",
-              "end": "1991-01-31"
-            }
-          ]
+          "name": "Bişkek",
+          "alias": true
         }
       ],
       "it": [
@@ -42028,11 +41747,7 @@
         {
           "name": "Bișkek",
           "pref": true,
-          "official": [
-            {
-              "outranked": true
-            }
-          ],
+          "official": true,
           "title": true
         }
       ],
@@ -42042,32 +41757,30 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1991-02-01"
             }
           ],
           "title": true
         },
         {
+          "name": "Пишпек",
+          "official": [
+            {
+              "start": "1825-01-01",
+              "end": "1926-05-11"
+            }
+          ]
+        },
+        {
           "name": "Фрунзе",
           "official": [
             {
-              "outranked": true,
               "start": "1926-05-12",
               "end": "1991-01-31"
             }
           ],
           "alias": true
-        },
-        {
-          "name": "Пишпек",
-          "official": [
-            {
-              "outranked": true,
-              "start": "1825-01-01",
-              "end": "1926-05-11"
-            }
-          ]
         }
       ],
       "sk": [
@@ -44660,7 +44373,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1927-10-27"
             }
           ],
@@ -44670,8 +44383,17 @@
           "name": "Асхабад",
           "official": [
             {
-              "outranked": true,
               "end": "1919-07-16"
+            }
+          ],
+          "alias": true
+        },
+        {
+          "name": "Полторацк",
+          "official": [
+            {
+              "start": "1919-07-17",
+              "end": "1927-10-26"
             }
           ],
           "alias": true
@@ -44682,17 +44404,6 @@
         },
         {
           "name": "Ашгабат",
-          "alias": true
-        },
-        {
-          "name": "Полторацк",
-          "official": [
-            {
-              "outranked": true,
-              "start": "1919-07-17",
-              "end": "1927-10-26"
-            }
-          ],
           "alias": true
         }
       ],
@@ -45939,18 +45650,14 @@
         {
           "name": "Singapore",
           "pref": true,
-          "official": [
-            {
-              "outranked": true
-            }
-          ],
+          "official": true,
           "title": true
         },
         {
           "name": "Republic of Singapore",
           "official": [
             {
-              "preferred": true
+              "rank": "+"
             }
           ],
           "alias": true
@@ -46038,16 +45745,12 @@
           "title": true
         },
         {
-          "name": "République de Singapour",
-          "alias": true
+          "name": "république de Singapour",
+          "official": true
         },
         {
-          "name": "république de Singapour",
-          "official": [
-            {
-              "outranked": true
-            }
-          ]
+          "name": "République de Singapour",
+          "alias": true
         }
       ],
       "he": [
@@ -46201,16 +45904,12 @@
           "title": true
         },
         {
-          "name": "🇸🇬",
+          "name": "República de Singapura",
+          "official": true,
           "alias": true
         },
         {
-          "name": "República de Singapura",
-          "official": [
-            {
-              "outranked": true
-            }
-          ],
+          "name": "🇸🇬",
           "alias": true
         },
         {
@@ -46340,7 +46039,7 @@
           "name": "新加坡共和国",
           "official": [
             {
-              "preferred": true
+              "rank": "+"
             }
           ],
           "alias": true
@@ -46572,7 +46271,7 @@
           "name": "Helsingin kaupunki",
           "official": [
             {
-              "preferred": true
+              "rank": "+"
             }
           ],
           "alias": true
@@ -46723,7 +46422,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1917-12-06"
             }
           ],
@@ -46733,7 +46431,6 @@
           "name": "Гельсингфорс",
           "official": [
             {
-              "outranked": true,
               "end": "1917-12-05"
             }
           ],
@@ -46772,7 +46469,7 @@
           "name": "Helsingfors stad",
           "official": [
             {
-              "preferred": true
+              "rank": "+"
             }
           ],
           "alias": true
@@ -47051,24 +46748,9 @@
       ],
       "nb": [
         {
-          "name": "Oslo",
-          "official": [
-            {
-              "preferred": true,
-              "start": "1925-01-01"
-            },
-            {
-              "outranked": true,
-              "start": "http://www",
-              "end": "1624-01-01"
-            }
-          ]
-        },
-        {
           "name": "Christiania",
           "official": [
             {
-              "outranked": true,
               "start": "1624-01-01",
               "end": "1924-12-31"
             }
@@ -47078,9 +46760,21 @@
           "name": "Kristiania",
           "official": [
             {
-              "outranked": true,
               "start": "1877-01-01",
               "end": "1924-12-31"
+            }
+          ]
+        },
+        {
+          "name": "Oslo",
+          "official": [
+            {
+              "rank": "+",
+              "start": "1925-01-01"
+            },
+            {
+              "start": "http://www",
+              "end": "1624-01-01"
             }
           ]
         }
@@ -47278,7 +46972,6 @@
           "name": "Pressburg",
           "official": [
             {
-              "outranked": true,
               "end": "1920-01-01"
             }
           ],
@@ -47370,7 +47063,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "end": "1920-01-01"
             }
           ],
@@ -47556,7 +47248,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1920-01-01"
             }
           ],
@@ -52552,7 +52244,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1936-12-05"
             }
           ],
@@ -52562,7 +52253,6 @@
           "name": "Тифлис",
           "official": [
             {
-              "outranked": true,
               "end": "1936-12-05"
             }
           ]
@@ -52857,7 +52547,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1936-12-05"
             }
           ],
@@ -52867,7 +52556,6 @@
           "name": "Тифлис",
           "official": [
             {
-              "outranked": true,
               "end": "1936-12-05"
             }
           ],
@@ -55314,7 +55002,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1936-01-01"
             }
           ],
@@ -55324,7 +55011,6 @@
           "name": "Эривань",
           "official": [
             {
-              "outranked": true,
               "end": "1936-01-01"
             }
           ],
@@ -55738,7 +55424,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1922-03-22",
               "end": "1939-09-17"
             }
@@ -55788,12 +55473,10 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1918-01-01",
               "end": "1922-03-22"
             },
             {
-              "outranked": true,
               "start": "1939-09-17"
             }
           ],
@@ -55803,7 +55486,6 @@
           "name": "Вильна",
           "official": [
             {
-              "outranked": true,
               "end": "1918-01-01"
             }
           ],
@@ -55813,7 +55495,6 @@
           "name": "Вильно",
           "official": [
             {
-              "outranked": true,
               "start": "1922-03-22",
               "end": "1939-09-17"
             }
@@ -59012,7 +58693,6 @@
           "name": "Laibach",
           "official": [
             {
-              "outranked": true,
               "end": "1918-12-01"
             }
           ]
@@ -59084,6 +58764,14 @@
           "title": true
         },
         {
+          "name": "Laibach",
+          "official": [
+            {
+              "end": "1918-01-01"
+            }
+          ]
+        },
+        {
           "name": "Laybach",
           "alias": true
         },
@@ -59098,15 +58786,6 @@
         {
           "name": "Loubiana",
           "alias": true
-        },
-        {
-          "name": "Laibach",
-          "official": [
-            {
-              "outranked": true,
-              "end": "1918-01-01"
-            }
-          ]
         }
       ],
       "he": [
@@ -59267,7 +58946,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1918-01-01"
             }
           ],
@@ -59277,7 +58955,6 @@
           "name": "Лайбах",
           "official": [
             {
-              "outranked": true,
               "end": "1918-01-01"
             }
           ],
@@ -61059,7 +60736,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1912-12-03"
             }
           ],
@@ -62501,7 +62178,6 @@
           "name": "Reval",
           "official": [
             {
-              "outranked": true,
               "end": "1918-12-01"
             }
           ]
@@ -62570,7 +62246,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1919-01-01"
             }
           ],
@@ -62737,21 +62413,15 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1919-01-01"
             }
           ],
           "title": true
         },
         {
-          "name": "Колывань",
-          "alias": true
-        },
-        {
           "name": "Ревель",
           "official": [
             {
-              "outranked": true,
               "end": "1919-01-01"
             }
           ],
@@ -62761,10 +62431,13 @@
           "name": "Таллинн",
           "official": [
             {
-              "outranked": true,
               "start": "1988-12-07"
             }
           ],
+          "alias": true
+        },
+        {
+          "name": "Колывань",
           "alias": true
         }
       ],
@@ -66706,7 +66379,6 @@
           "name": "Титоград",
           "official": [
             {
-              "outranked": true,
               "start": "1952-01-01",
               "end": "1992-01-01"
             }
@@ -66796,12 +66468,20 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1400-01-01",
               "end": "1952-01-01"
             }
           ],
           "title": true
+        },
+        {
+          "name": "Titograd",
+          "official": [
+            {
+              "start": "1952-01-01",
+              "end": "1992-01-01"
+            }
+          ]
         },
         {
           "name": "Podgorića",
@@ -66810,16 +66490,6 @@
         {
           "name": "Pogdorica",
           "alias": true
-        },
-        {
-          "name": "Titograd",
-          "official": [
-            {
-              "outranked": true,
-              "start": "1952-01-01",
-              "end": "1992-01-01"
-            }
-          ]
         }
       ],
       "he": [
@@ -67116,36 +66786,32 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1400-01-01",
               "end": "1952-01-01"
             },
             {
-              "outranked": true,
               "start": "1992-01-01"
             }
           ],
           "title": true
         },
         {
+          "name": "Рибница",
+          "official": [
+            {
+              "end": "1400-01-01"
+            }
+          ]
+        },
+        {
           "name": "Титоград",
           "official": [
             {
-              "outranked": true,
               "start": "1952-01-01",
               "end": "1992-01-01"
             }
           ],
           "alias": true
-        },
-        {
-          "name": "Рибница",
-          "official": [
-            {
-              "outranked": true,
-              "end": "1400-01-01"
-            }
-          ]
         }
       ],
       "sk": [
@@ -82260,12 +81926,43 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "start": "1936-01-01",
               "end": "1992-12-04"
             }
           ],
           "title": true
+        },
+        {
+          "name": "Сухум",
+          "official": [
+            {
+              "start": "1866-01-01",
+              "end": "1936-01-01"
+            },
+            {
+              "start": "1992-12-04"
+            }
+          ],
+          "alias": true
+        },
+        {
+          "name": "Сухум-Кале",
+          "official": [
+            {
+              "start": "1578-01-01",
+              "end": "1866-01-01"
+            }
+          ],
+          "alias": true
+        },
+        {
+          "name": "Цхуми",
+          "official": [
+            {
+              "end": "1578-01-01"
+            }
+          ],
+          "alias": true
         },
         {
           "name": "Акуа",
@@ -82280,43 +81977,7 @@
           "alias": true
         },
         {
-          "name": "Сухум",
-          "official": [
-            {
-              "outranked": true,
-              "start": "1866-01-01",
-              "end": "1936-01-01"
-            },
-            {
-              "outranked": true,
-              "start": "1992-12-04"
-            }
-          ],
-          "alias": true
-        },
-        {
-          "name": "Сухум-Кале",
-          "official": [
-            {
-              "outranked": true,
-              "start": "1578-01-01",
-              "end": "1866-01-01"
-            }
-          ],
-          "alias": true
-        },
-        {
           "name": "Цхум",
-          "alias": true
-        },
-        {
-          "name": "Цхуми",
-          "official": [
-            {
-              "outranked": true,
-              "end": "1578-01-01"
-            }
-          ],
           "alias": true
         }
       ],
@@ -82806,7 +82467,6 @@
           "pref": true,
           "short": [
             {
-              "outranked": true,
               "start": "1961-01-01",
               "end": "1991-01-01"
             }
@@ -82815,31 +82475,29 @@
           "alias": true
         },
         {
+          "name": "Сталинири",
+          "short": [
+            {
+              "start": "1934-01-01",
+              "end": "1961-01-01"
+            }
+          ],
+          "alias": true
+        },
+        {
           "name": "Цхинвал",
           "short": [
             {
-              "outranked": true,
               "end": "1934-01-01"
             },
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1991-01-01"
             }
           ]
         },
         {
           "name": "Сталинир",
-          "alias": true
-        },
-        {
-          "name": "Сталинири",
-          "short": [
-            {
-              "outranked": true,
-              "start": "1934-01-01",
-              "end": "1961-01-01"
-            }
-          ],
           "alias": true
         }
       ],
@@ -84823,7 +84481,7 @@
           "pref": true,
           "official": [
             {
-              "preferred": true,
+              "rank": "+",
               "start": "1989-08-01"
             }
           ],
@@ -84836,7 +84494,6 @@
           "pref": true,
           "official": [
             {
-              "outranked": true,
               "end": "1991-08-01"
             }
           ],

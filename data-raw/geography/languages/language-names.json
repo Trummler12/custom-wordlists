@@ -138761,7 +138761,7 @@
       ],
       "pl": [
         {
-          "name": "Język czukocki",
+          "name": "język czukocki",
           "pref": true
         }
       ],
@@ -386178,7 +386178,7 @@
           "pref": true,
           "short": [
             {
-              "preferred": true
+              "rank": "+"
             }
           ]
         },

@@ -9,13 +9,17 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { checkCell, labelIn, topicContext } from "../lib/coverage-check.mjs";
-import { mulOf, truthy } from "../lib/wikidata.mjs";
+import { mulOf, preferred, truthy } from "../lib/wikidata.mjs";
 
-// Column-1 display name: an English short form (P1813) where the dump carries one, else
+// Column-1 display name: an English short form (P1813) where the dump carries one (a
+// preferred one first), else
 // the leading English pref label the dump already put first, else the `mul` label (Oslo has
 // no en label since 2026-11-23, only `mul`).
-const displayName = (entry) =>
-  entry.names?.en?.find((t) => truthy(t.short))?.name ?? entry.name ?? entry.names?.mul?.find((t) => t.pref)?.name;
+const displayName = (entry) => {
+  const en = entry.names?.en ?? [];
+  const short = en.find((t) => preferred(t.short)) ?? en.find((t) => truthy(t.short));
+  return short?.name ?? entry.name ?? entry.names?.mul?.find((t) => t.pref)?.name;
+};
 
 // Cells whose hover shows the `mul` label: those whose state or marks read it ("M", "?", "~"
 // against `mul`, the `mul` corner).

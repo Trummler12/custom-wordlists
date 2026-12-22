@@ -244,15 +244,14 @@ export function titleOf(item, tag) {
 /** The item's `mul` label, if it has one. */
 // --- name statements (P1448 official, P1813 short) -------------------------------------
 // The geography dumps read these through their statements, not `wdt:`, so a build can weigh
-// what #40 step 6b asks for: rank, start (P580) and end time (P582). A term's flag is `true`
-// for one plain statement (best rank, normal, no dates); otherwise the list of its statements,
-// each `{ preferred?, outranked?, start?, end? }`. `outranked` is a statement `wdt:` hides
-// behind a preferred one. Deprecated statements stay out, as `wdt:` keeps them out.
+// what #40 steps 6b/6c ask for: rank, start (P580) and end time (P582). A term's flag is
+// `true` for one plain statement (normal rank, no dates); otherwise the list of its
+// statements, each `{ rank?, start?, end? }`, `rank` "+" for preferred and "-" for
+// deprecated (the marks the topics carry too). Deprecated ones come in: a build weighs them,
+// by default leaving them out.
 
-/** The SPARQL branch for one name statement; select ?st ?rank ?best ?start ?end beside it. */
+/** The SPARQL branch for one name statement; select ?st ?rank ?start ?end beside it. */
 export const nameStatements = (prop, type) => `UNION { ?item p:${prop} ?st. ?st ps:${prop} ?term; wikibase:rank ?rank.
-    FILTER(?rank != wikibase:DeprecatedRank)
-    OPTIONAL { ?st a wikibase:BestRank. BIND(true AS ?best) }
     OPTIONAL { ?st pq:P580 ?start } OPTIONAL { ?st pq:P582 ?end }
     BIND("${type}" AS ?type) }`;
 
@@ -263,8 +262,8 @@ export function foldNameRow(entry, r) {
   const type = r.type.value;
   if (!r.st) return void (entry[type] = true);
   const st = ((entry.statements ??= {})[type] ??= {})[r.st.value] ??= {};
-  if (r.rank.value.endsWith("#PreferredRank")) st.preferred = true;
-  else if (!r.best) st.outranked = true;
+  if (r.rank.value.endsWith("#PreferredRank")) st.rank = "+";
+  else if (r.rank.value.endsWith("#DeprecatedRank")) st.rank = "-";
   const day = (b) => b?.value.slice(0, 10);
   if (r.start && !(st.start <= day(r.start))) st.start = day(r.start);
   if (r.end && !(st.end >= day(r.end))) st.end = day(r.end);
@@ -278,16 +277,18 @@ export function canonTerm(t, flags) {
     if (t[f]) out[f] = true;
     else if (sts.length === 1 && !Object.keys(sts[0]).length) out[f] = true;
     else if (sts.length) {
-      const key = (s) => `${s.start ?? ""}|${s.end ?? ""}|${s.preferred ? 0 : s.outranked ? 2 : 1}`;
-      out[f] = sts.map((s) => ({ ...(s.preferred ? { preferred: true } : {}), ...(s.outranked ? { outranked: true } : {}), ...(s.start ? { start: s.start } : {}), ...(s.end ? { end: s.end } : {}) })).sort((a, b) => key(a).localeCompare(key(b)));
+      const key = (s) => `${s.start ?? ""}|${s.end ?? ""}|${s.rank === "+" ? 0 : s.rank === "-" ? 2 : 1}`;
+      out[f] = sts.map((s) => ({ ...(s.rank ? { rank: s.rank } : {}), ...(s.start ? { start: s.start } : {}), ...(s.end ? { end: s.end } : {}) })).sort((a, b) => key(a).localeCompare(key(b)));
     }
   }
   return out;
 }
 
-/** Whether a term's flag holds as `wdt:` would have said: set, or one of its statements of
- *  best rank. */
-export const truthy = (flag) => flag === true || (Array.isArray(flag) && flag.some((s) => !s.outranked));
+/** Whether a term's flag holds: set, or one of its statements not deprecated. */
+export const truthy = (flag) => flag === true || (Array.isArray(flag) && flag.some((s) => s.rank !== "-"));
+
+/** Whether a term's flag has a preferred statement. */
+export const preferred = (flag) => Array.isArray(flag) && flag.some((s) => s.rank === "+");
 
 export const mulOf = (item) => item?.names?.mul?.find((t) => t.pref)?.name;
 

@@ -74,7 +74,7 @@ const SKRIBBL = [
 /** Every term for a chunk of items in the supported languages. `pref`/`official`/`short` are
  *  the flags the bucketer reads; `alias` (skos:altLabel) rides along unflagged for
  *  transparency. The language sits on each term's tag. */
-const NAMES = (values) => `SELECT ?item ?lang ?term ?type ?st ?rank ?best ?start ?end WHERE {
+const NAMES = (values) => `SELECT ?item ?lang ?term ?type ?st ?rank ?start ?end WHERE {
   VALUES ?item { ${values} }
   { ?item rdfs:label ?term. BIND("pref" AS ?type) }
   UNION { ?item skos:altLabel ?term. BIND("alias" AS ?type) }
@@ -279,7 +279,7 @@ async function dumpNames(qids, order, struct, chunk = 20) {
   // read a title as a name source, which it does for countries but never did for languages.
   const titles = await articleTitles(qids);
   const FLAGS = ["pref", "official", "short", "alias"];
-  // By what `wdt:` would show, so a term only an outranked statement brings sorts last.
+  // A term only a deprecated statement brings sorts last.
   const rank = (t) => {
     const c = canonTerm(t, FLAGS);
     const i = FLAGS.findIndex((f) => truthy(c[f]));

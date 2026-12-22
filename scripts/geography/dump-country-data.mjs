@@ -65,7 +65,7 @@ const SKRIBBL = [
  *  the flags the bucketer reads; `alias` (skos:altLabel) rides along unflagged for
  *  transparency. The language sits on each term's tag. The article titles (`title`) come
  *  from the entity API instead (articleTitles): through SPARQL they time out. */
-const NAMES = (values) => `SELECT ?item ?lang ?term ?type ?st ?rank ?best ?start ?end WHERE {
+const NAMES = (values) => `SELECT ?item ?lang ?term ?type ?st ?rank ?start ?end WHERE {
   VALUES ?item { ${values} }
   { ?item rdfs:label ?term. BIND("pref" AS ?type) }
   UNION { ?item skos:altLabel ?term. BIND("alias" AS ?type) }
@@ -168,7 +168,7 @@ async function dumpNames(qids, order, meta, chunk = 20) {
   // in that same fixed order. The build reads by flag regardless, so this is purely for the
   // file's readers and its diffs.
   const FLAGS = ["pref", "official", "short", "title", "alias"];
-  // By what `wdt:` would show, so a term only an outranked statement brings sorts last.
+  // A term only a deprecated statement brings sorts last.
   const rank = (t) => {
     const c = canonTerm(t, FLAGS);
     const i = FLAGS.findIndex((f) => truthy(c[f]));
