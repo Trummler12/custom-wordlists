@@ -9,22 +9,30 @@
 // Keeping ONE copy on this side at least means the validator, the manifest
 // builder and the report can't drift apart from each other.
 
+import { readFileSync } from "node:fs";
+
 /** The key naming the languages an entry has no name in — see UNKNOWN in
  *  src/lib/words.ts. Not a language, and not a name. */
 export const UNKNOWN = "?";
 
+/** The name form keys, from their one list (as src/lib/nameForms.ts reads it). */
+export const FORM_KEYS = JSON.parse(
+  readFileSync(new URL("../../schema/name-variants.json", import.meta.url), "utf8"),
+).forms.map((f) => f.key);
+
+/** Whether an object entry is a named-forms entry rather than a language map. */
+export const isNamedForms = (word) => FORM_KEYS.some((k) => k in word);
+
 /** Every string an entry carries, across its forms and languages. A named-forms
- *  entry localizes per field (`pref`/`short`/`long` + any `others`); anything else
+ *  entry localizes per field (every form, lists flattened); anything else
  *  is a language map whose values are themselves entries. `?` is skipped: it holds
  *  language codes, and a glob is here to match names, not tags. Mirrors
  *  src/lib/omitted.ts (kept in parity by omissions-parity.test.ts). */
 export function entryForms(word) {
   if (typeof word === "string") return [word];
-  const others = Array.isArray(word.others) ? word.others : word.others !== undefined ? [word.others] : [];
-  const parts =
-    "pref" in word || "short" in word || "long" in word
-      ? [word.pref, word.short, word.long, ...others]
-      : Object.entries(word).filter(([k]) => k !== UNKNOWN).map(([, v]) => v);
+  const parts = isNamedForms(word)
+    ? FORM_KEYS.flatMap((k) => (Array.isArray(word[k]) ? word[k] : [word[k]]))
+    : Object.entries(word).filter(([k]) => k !== UNKNOWN).map(([, v]) => v);
   return parts.filter((p) => p !== undefined).flatMap(entryForms);
 }
 

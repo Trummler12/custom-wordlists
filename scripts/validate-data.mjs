@@ -17,7 +17,7 @@ import { readFile, readdir } from "node:fs/promises";
 import { join, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import AjvModule from "ajv/dist/2020.js";
-import { entryForms, globToRegExp, UNKNOWN, unknownLangs } from "./lib/omissions.mjs";
+import { entryForms, FORM_KEYS, globToRegExp, isNamedForms, UNKNOWN, unknownLangs } from "./lib/omissions.mjs";
 
 const Ajv = AjvModule.default ?? AjvModule;
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -109,10 +109,9 @@ function baseStr(s) {
  *  name pair `{short, long}` and an entry-level language map `{en, de, …}`. */
 function entryKey(word) {
   if (typeof word === "string") return word;
-  if ("pref" in word || "short" in word || "long" in word) {
+  if (isNamedForms(word)) {
     // A name pair, possibly single-form: key by every form it carries.
-    return [word.pref, word.short, word.long, ...othersOf(word)]
-      .filter((s) => s !== undefined)
+    return FORM_KEYS.flatMap((k) => listOf(word[k]))
       .map(baseStr)
       .join(" ");
   }
@@ -133,11 +132,8 @@ function usedLangs(topic) {
   const out = new Set();
   const scan = (w) => {
     if (w == null || typeof w !== "object") return;
-    if ("pref" in w || "short" in w || "long" in w) {
-      scan(w.pref);
-      scan(w.short);
-      scan(w.long);
-      for (const o of othersOf(w)) scan(o);
+    if (isNamedForms(w)) {
+      for (const k of FORM_KEYS) for (const v of listOf(w[k])) scan(v);
       return;
     }
     for (const [k, v] of Object.entries(w)) {
