@@ -14,6 +14,7 @@
 // and a ruler only speaks in depths; a flat group's is 0 or 1.
 
 import { keepsForm, type LengthRules } from "../lib/lengths";
+import { typable } from "../lib/skribbl";
 import {
   allRules,
   BASE_RULE,
@@ -198,12 +199,13 @@ class SelectionState {
     };
   }
   /** What one form becomes in the Output under this list's rules, or null where they
-   *  leave it out: the separator first, then the length of what is left. */
+   *  leave it out: made typable first (its stand-ins may be the separator, "|"), then the
+   *  separator, then the length of what is left. */
   fitFor(tid: string, g: Group): (form: string) => string | null {
     const sep = this.separatorRules(tid, g);
     const lengths = this.lengthRules(tid, g);
     return (form) => {
-      const f = fitSeparator(form, sep);
+      const f = fitSeparator(typable(form), sep);
       return f !== null && keepsForm(f, lengths) ? f : null;
     };
   }
