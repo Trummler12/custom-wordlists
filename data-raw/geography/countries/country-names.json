@@ -23,6 +23,11 @@
         {
           "name": "Čína",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -74,6 +79,14 @@
         {
           "name": "VR China",
           "alias": true
+        },
+        {
+          "name": "China",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "de-at": [
@@ -106,10 +119,20 @@
       "en": [
         {
           "name": "People's Republic of China",
-          "pref": true
+          "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "China",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true,
           "alias": true
         },
@@ -144,6 +167,22 @@
         {
           "name": "The PRC",
           "alias": true
+        },
+        {
+          "name": "Peoples Republic of China",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
+        },
+        {
+          "name": "PRC",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "en-ca": [
@@ -204,6 +243,11 @@
         {
           "name": "República Popular China",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -213,6 +257,14 @@
         {
           "name": "República Popular de China",
           "alias": true
+        },
+        {
+          "name": "RPC",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "et": [
@@ -244,10 +296,20 @@
       "fr": [
         {
           "name": "République populaire de Chine",
-          "pref": true
+          "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "Chine",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true,
           "alias": true
         },
@@ -262,6 +324,14 @@
         {
           "name": "Chine populaire",
           "alias": true
+        },
+        {
+          "name": "RPC",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -298,6 +368,11 @@
         },
         {
           "name": "Repubblica Popolare Cinese",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -309,7 +384,20 @@
         },
         {
           "name": "中国",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
+        },
+        {
+          "name": "中",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "ko": [
@@ -409,6 +497,11 @@
         },
         {
           "name": "Chiny",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -436,6 +529,11 @@
         },
         {
           "name": "República Popular da China",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -488,14 +586,29 @@
         {
           "name": "Китай",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Китайская Народная Республика",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
           "name": "КНР",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -515,6 +628,11 @@
         {
           "name": "Čína",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -538,6 +656,11 @@
         },
         {
           "name": "Народна Република Кина",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -602,6 +725,11 @@
         },
         {
           "name": "中",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -667,11 +795,19 @@
         {
           "name": "中华人民共和国",
           "pref": true,
-          "official": true
+          "official": [
+            {
+              "preferred": true
+            }
+          ]
         },
         {
           "name": "中国",
-          "short": true,
+          "short": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -682,7 +818,12 @@
       "zh-hant": [
         {
           "name": "中華人民共和國",
-          "pref": true
+          "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "中",
@@ -690,6 +831,11 @@
         },
         {
           "name": "中國",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -846,12 +992,21 @@
         {
           "name": "India",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "short": true,
           "title": true
         },
         {
           "name": "Republic of India",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -889,6 +1044,14 @@
         {
           "name": "Tianzhu",
           "alias": true
+        },
+        {
+          "name": "Republic of Bharat",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "en-us": [
@@ -960,6 +1123,14 @@
         {
           "name": "République de l'Inde",
           "alias": true
+        },
+        {
+          "name": "République de l’Inde",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -1161,6 +1332,14 @@
           "name": "Índia",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República da Índia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -1203,6 +1382,11 @@
         },
         {
           "name": "Indická republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -1360,6 +1544,11 @@
         {
           "name": "Съединени американски щати",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -1396,6 +1585,14 @@
         {
           "name": "Spojené státy",
           "alias": true
+        },
+        {
+          "name": "USA",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "da": [
@@ -1425,6 +1622,11 @@
         {
           "name": "Vereinigte Staaten",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -1477,6 +1679,11 @@
         },
         {
           "name": "Vereinigte Staaten von Amerika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -1486,26 +1693,76 @@
         {
           "name": "VSA",
           "alias": true
+        },
+        {
+          "name": "USA",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "de-at": [
         {
           "name": "Vereinigte Staaten",
-          "pref": true
+          "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "Vereinigte Staaten von Amerika",
           "alias": true
+        },
+        {
+          "name": "Amerika",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
+        },
+        {
+          "name": "USA",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "de-ch": [
         {
           "name": "Vereinigte Staaten",
-          "pref": true
+          "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "Vereinigte Staaten von Amerika",
           "alias": true
+        },
+        {
+          "name": "Amerika",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
+        },
+        {
+          "name": "USA",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "el": [
@@ -1547,20 +1804,42 @@
         {
           "name": "United States",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "the United States of America",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
           "name": "U.S.",
-          "short": true
+          "short": [
+            {
+              "preferred": true
+            }
+          ]
         },
         {
           "name": "USA",
-          "short": true
+          "short": [
+            {
+              "preferred": true
+            }
+          ]
         },
         {
           "name": "'Murica",
@@ -1628,6 +1907,11 @@
         },
         {
           "name": "United States of America",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -1637,6 +1921,14 @@
         {
           "name": "US of America",
           "alias": true
+        },
+        {
+          "name": "America",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "en-us": [
@@ -1665,10 +1957,20 @@
         {
           "name": "Estados Unidos",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "EE.UU.",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -1681,6 +1983,11 @@
         },
         {
           "name": "Estados Unidos de América",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -1758,6 +2065,11 @@
         },
         {
           "name": "É.-U.",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -1786,6 +2098,11 @@
         },
         {
           "name": "États-Unis d’Amérique",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -1815,12 +2132,25 @@
         {
           "name": "States",
           "alias": true
+        },
+        {
+          "name": "USA",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
         {
           "name": "ארצות הברית",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -1829,6 +2159,11 @@
         },
         {
           "name": "ארה\"ב",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -1853,12 +2188,25 @@
         {
           "name": "Egyesült Államok",
           "alias": true
+        },
+        {
+          "name": "USA",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "it": [
         {
           "name": "Stati Uniti d'America",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -1886,6 +2234,11 @@
         },
         {
           "name": "アメリカ",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -1898,14 +2251,29 @@
         },
         {
           "name": "合衆国",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
           "name": "米",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
           "name": "米国",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -2052,10 +2420,20 @@
         },
         {
           "name": "Verenigde Staten van Amerika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
           "name": "VS",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -2111,7 +2489,20 @@
         },
         {
           "name": "Estados Unidos da América",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
+        },
+        {
+          "name": "EUA",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -2136,6 +2527,11 @@
         {
           "name": "Statele Unite ale Americii",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -2152,13 +2548,23 @@
         },
         {
           "name": "SUA",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
       "ru": [
         {
           "name": "США",
-          "pref": true
+          "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "Соединённые Штаты Америки",
@@ -2201,6 +2607,11 @@
         {
           "name": "Сједињене Америчке Државе",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -2210,6 +2621,14 @@
         {
           "name": "Sjedinjene Države",
           "alias": true
+        },
+        {
+          "name": "САД",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "sr-ec": [
@@ -2281,6 +2700,11 @@
         {
           "name": "Amerika Birleşik Devletleri",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -2289,6 +2713,11 @@
         },
         {
           "name": "ABD",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -2340,7 +2769,12 @@
       "zh-hans": [
         {
           "name": "美国",
-          "pref": true
+          "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "美利坚合众国",
@@ -2412,7 +2846,12 @@
       "zh-tw": [
         {
           "name": "美國",
-          "pref": true
+          "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "花旗國",
@@ -2421,6 +2860,14 @@
         {
           "name": "阿美理卡",
           "alias": true
+        },
+        {
+          "name": "美利堅合眾國",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ]
     },
@@ -2866,7 +3313,10 @@
         },
         {
           "name": "印尼",
-          "short": true
+          "short": [
+            {},
+            {}
+          ]
         },
         {
           "name": "努山達拉人民國",
@@ -3016,6 +3466,11 @@
         },
         {
           "name": "Islamic Republic of Pakistan",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -3235,6 +3690,11 @@
         },
         {
           "name": "República Islâmica do Paquistão",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -3464,6 +3924,11 @@
         },
         {
           "name": "Federative Republic of Brazil",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -3578,6 +4043,11 @@
         },
         {
           "name": "République fédérative du Brésil",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -3729,7 +4199,11 @@
         },
         {
           "name": "República Federativa do Brasil",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -3785,6 +4259,11 @@
         },
         {
           "name": "Brazílska federatívna republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -4461,6 +4940,14 @@
         {
           "name": "People's Republic of Bangladesh",
           "alias": true
+        },
+        {
+          "name": "People’s Republic of Bangladesh",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "en-ca": [
@@ -4526,6 +5013,11 @@
         },
         {
           "name": "la République populaire du Bangladesh",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -4684,6 +5176,14 @@
           "name": "Bangladesh",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República Popular do Bangladesh",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -4718,6 +5218,11 @@
         },
         {
           "name": "Bangladéšska ľudová republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -5055,6 +5560,11 @@
         },
         {
           "name": "Venemaa Föderatsioon",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -5077,6 +5587,11 @@
         },
         {
           "name": "Fédération de Russie",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -5286,12 +5801,26 @@
         {
           "name": "Россия",
           "pref": true,
-          "short": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
+          "short": [
+            {
+              "start": "1991-12-25"
+            }
+          ],
           "title": true
         },
         {
           "name": "Российская Федерация",
-          "official": true,
+          "official": [
+            {
+              "preferred": true,
+              "start": "1991-12-25"
+            }
+          ],
           "alias": true
         }
       ],
@@ -7354,6 +7883,11 @@
         {
           "name": "Egypt",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -7362,6 +7896,11 @@
         },
         {
           "name": "Arab Republic of Egypt",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -7641,6 +8180,14 @@
         {
           "name": "República Árabe do Egipto",
           "alias": true
+        },
+        {
+          "name": "República Árabe do Egito",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -7903,7 +8450,11 @@
         },
         {
           "name": "Republic of the Philippines",
-          "official": true,
+          "official": [
+            {
+              "start": "1946-07-04"
+            }
+          ],
           "alias": true
         },
         {
@@ -8181,7 +8732,11 @@
         },
         {
           "name": "Republika ng Pilipinas",
-          "official": true,
+          "official": [
+            {
+              "start": "1946-07-04"
+            }
+          ],
           "alias": true
         },
         {
@@ -9789,6 +10344,14 @@
         {
           "name": "République islamique iranienne",
           "alias": true
+        },
+        {
+          "name": "la République islamique d’Iran",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -9847,6 +10410,11 @@
         },
         {
           "name": "이란 이슬람 공화국",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -9932,6 +10500,14 @@
         {
           "name": "República Islâmica do Irão",
           "alias": true
+        },
+        {
+          "name": "República Islâmica do Irã",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -9955,7 +10531,12 @@
         {
           "name": "Иран",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "preferred": true,
+              "start": "1935-01-01"
+            }
+          ],
           "title": true
         },
         {
@@ -9964,11 +10545,43 @@
         },
         {
           "name": "Исламская Республика Иран",
+          "official": [
+            {
+              "outranked": true,
+              "start": "1979-04-01"
+            }
+          ],
           "alias": true
         },
         {
           "name": "Персия",
+          "short": [
+            {
+              "outranked": true,
+              "start": "1925-01-01",
+              "end": "1935-01-01"
+            }
+          ],
           "alias": true
+        },
+        {
+          "name": "Каджарская Персия",
+          "short": [
+            {
+              "outranked": true,
+              "start": "1785-01-01",
+              "end": "1925-01-01"
+            }
+          ]
+        },
+        {
+          "name": "Шаханшахское Государство Иран",
+          "official": [
+            {
+              "outranked": true,
+              "end": "1979-04-01"
+            }
+          ]
         }
       ],
       "sk": [
@@ -10633,10 +11246,21 @@
         {
           "name": "Германия",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Федерална република Германия",
+          "official": [
+            {
+              "outranked": true,
+              "start": "1949-05-23"
+            }
+          ],
           "alias": true
         },
         {
@@ -10648,6 +11272,11 @@
         {
           "name": "Německo",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -10661,25 +11290,54 @@
         {
           "name": "SRN",
           "alias": true
+        },
+        {
+          "name": "Spolková republika Nìmecko",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "da": [
         {
           "name": "Tyskland",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
+        },
+        {
+          "name": "Forbundsrepublikken Tyskland",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "de": [
         {
           "name": "Deutschland",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Bundesrepublik Deutschland",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -10723,6 +11381,11 @@
         },
         {
           "name": "Ομοσπονδιακή Δημοκρατία της Γερμανίας",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -10730,6 +11393,11 @@
         {
           "name": "Germany",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -10746,6 +11414,11 @@
         },
         {
           "name": "Federal Republic of Germany",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -10783,10 +11456,20 @@
         {
           "name": "Alemania",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "República Federal de Alemania",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -10794,10 +11477,20 @@
         {
           "name": "Saksamaa",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Saksamaa Liitvabariik",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -10813,13 +11506,31 @@
         },
         {
           "name": "Saksan liittotasavalta",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
+        },
+        {
+          "name": "Na Matanitu Cokovata O Jamani",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "fr": [
         {
           "name": "Allemagne",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -10840,6 +11551,11 @@
         },
         {
           "name": "République fédérale d'Allemagne",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -10851,10 +11567,20 @@
         {
           "name": "גרמניה",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "הרפובליקה הפדרלית של גרמניה",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -10867,16 +11593,34 @@
         {
           "name": "Német Szövetségi Köztársaság",
           "alias": true
+        },
+        {
+          "name": "Németországi Szövetségi Köztársaság",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "it": [
         {
           "name": "Germania",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Repubblica Federale di Germania",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -10884,10 +11628,20 @@
         {
           "name": "ドイツ",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "ドイツ連邦共和国",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -10899,6 +11653,11 @@
         {
           "name": "독일",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -10920,7 +11679,20 @@
         {
           "name": "Vācija",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
+        },
+        {
+          "name": "Vācijas Federatīvā Republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "mk": [
@@ -10936,6 +11708,14 @@
         {
           "name": "СР Германија",
           "alias": true
+        },
+        {
+          "name": "Соjузна Република Германиjа",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "mul": [
@@ -10967,7 +11747,12 @@
       "nb": [
         {
           "name": "Tyskland",
-          "pref": true
+          "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "Forbundsrepublikken Tyskland",
@@ -10986,6 +11771,11 @@
         },
         {
           "name": "Bondsrepubliek Duitsland",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -11008,16 +11798,34 @@
         {
           "name": "Tyskland",
           "title": true
+        },
+        {
+          "name": "Forbundsrepublikken Tyskland",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pl": [
         {
           "name": "Niemcy",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Republika Federalna Niemiec",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -11025,10 +11833,20 @@
         {
           "name": "Alemanha",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "República Federal da Alemanha",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -11050,10 +11868,20 @@
         {
           "name": "Germania",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Republica Federală Germania",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -11065,6 +11893,12 @@
         {
           "name": "Германия",
           "pref": true,
+          "short": [
+            {
+              "outranked": true,
+              "start": "1990-10-03"
+            }
+          ],
           "title": true
         },
         {
@@ -11073,10 +11907,23 @@
         },
         {
           "name": "Федеративная Республика Германия",
+          "official": [
+            {
+              "outranked": true,
+              "start": "1949-05-23"
+            }
+          ],
           "alias": true
         },
         {
           "name": "ФРГ",
+          "short": [
+            {
+              "outranked": true,
+              "start": "1949-05-23",
+              "end": "1990-10-03"
+            }
+          ],
           "alias": true
         }
       ],
@@ -11084,6 +11931,11 @@
         {
           "name": "Nemecko",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -11096,6 +11948,11 @@
         },
         {
           "name": "Spolková republika Nemecko",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -11128,6 +11985,14 @@
         {
           "name": "Савезна Република Њемачка",
           "alias": true
+        },
+        {
+          "name": "Савезна Република Немачка",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "sr-ec": [
@@ -11146,10 +12011,20 @@
         {
           "name": "Tyskland",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Förbundsrepubliken Tyskland",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -11158,6 +12033,14 @@
           "name": "Alemanya",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Republika Pederal ng Alemanya",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "tr": [
@@ -11168,13 +12051,23 @@
         },
         {
           "name": "Almanya Federal Cumhuriyeti",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
       "zh": [
         {
           "name": "德國",
-          "pref": true
+          "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "德国",
@@ -11224,6 +12117,14 @@
         {
           "name": "德意志联邦共和国",
           "alias": true
+        },
+        {
+          "name": "德 意 志 联 邦 共 和 国",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "zh-hant": [
@@ -11313,6 +12214,11 @@
         },
         {
           "name": "Francouzská republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -11402,6 +12308,11 @@
         },
         {
           "name": "República Francesa",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -11427,12 +12338,26 @@
         {
           "name": "France",
           "pref": true,
-          "short": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
+          "short": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
           "name": "République française",
-          "official": true
+          "official": [
+            {
+              "preferred": true,
+              "start": "1870-09-04"
+            }
+          ]
         },
         {
           "name": "Fr.",
@@ -11452,6 +12377,11 @@
         },
         {
           "name": "RF",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -11651,6 +12581,11 @@
         },
         {
           "name": "República Francesa",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -11672,6 +12607,11 @@
         },
         {
           "name": "Republica Franceză",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -11733,6 +12673,11 @@
         },
         {
           "name": "Република Француска",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -11772,6 +12717,11 @@
         },
         {
           "name": "Republiken Frankrike",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -12007,6 +12957,11 @@
         },
         {
           "name": "Spojené království Velké Británie a Severního Irska",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -12058,6 +13013,11 @@
         },
         {
           "name": "Vereinigtes Königreich Großbritannien und Nordirland",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -12095,6 +13055,14 @@
         {
           "name": "Η.Β.",
           "alias": true
+        },
+        {
+          "name": "Ηνωμένο Βασίλειο της Μεγάλης Βρετανίας και της Βόρειας Ιρλανδίας",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "en": [
@@ -12106,7 +13074,12 @@
         },
         {
           "name": "United Kingdom of Great Britain and Northern Ireland",
-          "official": true,
+          "official": [
+            {
+              "preferred": true,
+              "start": "1927-01-01"
+            }
+          ],
           "alias": true
         },
         {
@@ -12196,6 +13169,11 @@
         },
         {
           "name": "Reino Unido de Gran Bretaña e Irlanda del Norte",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -12257,11 +13235,24 @@
         },
         {
           "name": "Royaume-Uni de Grande-Bretagne et d'Irlande du Nord",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
           "name": "Royaume-Uni de Grande-Bretagne et Irlande du Nord",
           "alias": true
+        },
+        {
+          "name": "le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -12291,6 +13282,11 @@
         },
         {
           "name": "Nagy-Britannia és Észak-Írország Egyesült Királysága",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -12306,6 +13302,11 @@
         },
         {
           "name": "Regno Unito di Gran Bretagna e Irlanda del Nord",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -12502,6 +13503,11 @@
         },
         {
           "name": "Zjednoczone Królestwo Wielkiej Brytanii i Irlandii Północnej",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -12514,6 +13520,14 @@
         {
           "name": "Reino Unido da Grã-Bretanha e Irlanda do Norte",
           "alias": true
+        },
+        {
+          "name": "Reino Unido da Grã-Bretanha e da Irlanda do Norte",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -12542,12 +13556,25 @@
         },
         {
           "name": "Regatul Unit al Marii Britanii și al Irlandei de Nord",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true,
           "alias": true
         },
         {
           "name": "Marea Britanie și Irlanda de Nord",
           "alias": true
+        },
+        {
+          "name": "Regatul Unit al Marii Britanii și Irlandei de Nord",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "ru": [
@@ -12569,6 +13596,14 @@
         {
           "name": "Туманный Альбион",
           "alias": true
+        },
+        {
+          "name": "Соединённое королевство Великобритании и Северной Ирландии",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "sk": [
@@ -12579,6 +13614,11 @@
         },
         {
           "name": "Spojené kráľovstvo Veľkej Británie a Severného Írska",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -12618,6 +13658,11 @@
         },
         {
           "name": "Förenade konungariket Storbritannien och Nordirland",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -13260,7 +14305,11 @@
         {
           "name": "Таиланд",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "start": "1949-01-01"
+            }
+          ],
           "title": true
         },
         {
@@ -13270,7 +14319,16 @@
         },
         {
           "name": "Сиам",
-          "short": true,
+          "short": [
+            {
+              "start": "1238-01-01",
+              "end": "1939-01-01"
+            },
+            {
+              "start": "1945-01-01",
+              "end": "1949-01-01"
+            }
+          ],
           "alias": true
         },
         {
@@ -15054,30 +16112,58 @@
         {
           "name": "Myanmar",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "start": "1989-06-18"
+            }
+          ],
           "title": true
         },
         {
           "name": "Republic of the Union of Myanmar",
-          "official": true,
+          "official": [
+            {
+              "start": "2010-10-21"
+            }
+          ],
           "alias": true
         },
         {
           "name": "Socialist Republic of the Union of Burma",
-          "official": true
+          "official": [
+            {
+              "start": "1974-01-04",
+              "end": "1989-06-17"
+            }
+          ]
         },
         {
           "name": "Union of Burma",
-          "official": true,
+          "official": [
+            {
+              "start": "1948-01-04",
+              "end": "1974-01-03"
+            }
+          ],
           "alias": true
         },
         {
           "name": "Union of Myanmar",
-          "official": true
+          "official": [
+            {
+              "start": "1989-06-18",
+              "end": "2010-10-20"
+            }
+          ]
         },
         {
           "name": "Burma",
-          "short": true
+          "short": [
+            {
+              "start": "1948-01-04",
+              "end": "1989-06-17"
+            }
+          ]
         },
         {
           "name": "Birmania",
@@ -15184,7 +16270,12 @@
         },
         {
           "name": "République de l’Union de Birmanie",
-          "official": true,
+          "official": [
+            {},
+            {
+              "start": "2010-10-21"
+            }
+          ],
           "alias": true
         },
         {
@@ -15217,7 +16308,11 @@
         },
         {
           "name": "Repubblica dell'Unione della Birmania",
-          "official": true,
+          "official": [
+            {
+              "start": "2010-10-21"
+            }
+          ],
           "alias": true
         },
         {
@@ -15387,18 +16482,34 @@
         {
           "name": "Мьянма",
           "pref": true,
-          "official": true,
-          "short": true,
+          "official": [
+            {
+              "start": "1989-01-01"
+            }
+          ],
+          "short": [
+            {
+              "start": "1989-06-18"
+            }
+          ],
           "title": true
         },
         {
           "name": "Бирма",
-          "official": true,
+          "official": [
+            {
+              "end": "1989-01-01"
+            }
+          ],
           "alias": true
         },
         {
           "name": "Республика Союз Мьянма",
-          "official": true,
+          "official": [
+            {
+              "start": "2010-10-21"
+            }
+          ],
           "alias": true
         },
         {
@@ -16757,6 +17868,11 @@
         },
         {
           "name": "Španělské království",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -16811,6 +17927,11 @@
         },
         {
           "name": "Kingdom of Spain",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -16843,7 +17964,11 @@
         },
         {
           "name": "Reino de España",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -16879,6 +18004,14 @@
         {
           "name": "Royaume d'Espagne",
           "alias": true
+        },
+        {
+          "name": "royaume d’Espagne",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -17047,6 +18180,11 @@
         },
         {
           "name": "Reino da Espanha",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -17335,11 +18473,20 @@
         {
           "name": "Kenya",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Republic of Kenya",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -17426,7 +18573,20 @@
         },
         {
           "name": "la République du Kenya",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
+        },
+        {
+          "name": "République du Kenya",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -17588,6 +18748,14 @@
         {
           "name": "República do Quénia",
           "alias": true
+        },
+        {
+          "name": "República do Quênia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -17837,6 +19005,11 @@
         },
         {
           "name": "Republic of Argentina",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -17858,7 +19031,11 @@
         },
         {
           "name": "República Argentina",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -17904,6 +19081,11 @@
         },
         {
           "name": "République argentine",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -18078,6 +19260,14 @@
         {
           "name": "República Argentina",
           "alias": true
+        },
+        {
+          "name": "República da Argentina",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "ro": [
@@ -18122,6 +19312,11 @@
         },
         {
           "name": "Argentínska republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -18778,6 +19973,11 @@
         {
           "name": "Algeria",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -18791,6 +19991,14 @@
         {
           "name": "People's Democratic Republic of Algeria",
           "alias": true
+        },
+        {
+          "name": "People’s Democratic Republic of Algeria",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "en-ca": [
@@ -19012,6 +20220,11 @@
         },
         {
           "name": "Algierska Republika Ludowo-Demokratyczna",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -19032,6 +20245,14 @@
         {
           "name": "República Democrática e Popular da Argélia",
           "alias": true
+        },
+        {
+          "name": "República Argelina Democrática e Popular",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -19082,6 +20303,11 @@
         },
         {
           "name": "Alžírska demokratická ľudová republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -19721,7 +20947,12 @@
       "en-us": [
         {
           "name": "Ukraine",
-          "pref": true
+          "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "es": [
@@ -19757,6 +20988,11 @@
         {
           "name": "Ukraine",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -19877,6 +21113,11 @@
         {
           "name": "Ukraina",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -19920,6 +21161,11 @@
         {
           "name": "Украина",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         }
       ],
@@ -20080,7 +21326,11 @@
         {
           "name": "Sudan",
           "pref": true,
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
@@ -20105,6 +21355,11 @@
         },
         {
           "name": "Republic of the Sudan",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -20191,6 +21446,11 @@
         },
         {
           "name": "la République du Soudan",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -20333,6 +21593,14 @@
           "name": "Sudão",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República do Sudão",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -20961,6 +22229,11 @@
         },
         {
           "name": "Polská republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -20987,6 +22260,11 @@
         },
         {
           "name": "Republik Polen",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -21009,6 +22287,11 @@
         },
         {
           "name": "Republic of Poland",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -21032,6 +22315,11 @@
         },
         {
           "name": "República de Polonia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -21043,6 +22331,11 @@
         },
         {
           "name": "Poola Vabariik",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -21058,6 +22351,11 @@
         },
         {
           "name": "Puolan tasavalta",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -21065,10 +22363,20 @@
         {
           "name": "Pologne",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "la République de Pologne",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -21077,6 +22385,11 @@
         },
         {
           "name": "République de Pologne",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -21093,6 +22406,14 @@
         {
           "name": "פולניה",
           "alias": true
+        },
+        {
+          "name": "רפובליקת פולין",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "hu": [
@@ -21110,6 +22431,11 @@
         },
         {
           "name": "Repubblica di Polonia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -21215,12 +22541,20 @@
         {
           "name": "Polska",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Rzeczpospolita Polska",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -21240,7 +22574,20 @@
         },
         {
           "name": "República da Polónia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
+        },
+        {
+          "name": "República da Polônia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -21250,6 +22597,11 @@
         },
         {
           "name": "República da Polônia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -21272,10 +22624,20 @@
         {
           "name": "Польша",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Республика Польша",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -21317,6 +22679,11 @@
         },
         {
           "name": "Republiken Polen",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -21500,7 +22867,11 @@
         {
           "name": "Canada",
           "pref": true,
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
@@ -21553,10 +22924,20 @@
         {
           "name": "Canada",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "le Canada",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -22441,11 +23822,20 @@
         },
         {
           "name": "People's Republic of Angola",
-          "official": true
+          "official": [
+            {
+              "start": "1975-01-01",
+              "end": "1992-01-01"
+            }
+          ]
         },
         {
           "name": "Republic of Angola",
-          "official": true,
+          "official": [
+            {
+              "start": "1992-01-01"
+            }
+          ],
           "alias": true
         },
         {
@@ -22540,11 +23930,20 @@
         },
         {
           "name": "République d’Angola",
-          "official": true
+          "official": [
+            {
+              "start": "1992-01-01"
+            }
+          ]
         },
         {
           "name": "République populaire d'Angola",
-          "official": true
+          "official": [
+            {
+              "start": "1975-01-01",
+              "end": "1992-01-01"
+            }
+          ]
         },
         {
           "name": "république d'Angola",
@@ -22675,11 +24074,20 @@
         },
         {
           "name": "República de Angola",
-          "official": true
+          "official": [
+            {
+              "start": "1992-01-01"
+            }
+          ]
         },
         {
           "name": "República Popular de Angola",
-          "official": true
+          "official": [
+            {
+              "start": "1975-01-01",
+              "end": "1992-01-01"
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -23353,6 +24761,11 @@
         {
           "name": "Malaysia",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -23423,6 +24836,11 @@
         {
           "name": "Malaisie",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -23544,6 +24962,11 @@
         {
           "name": "Malezja",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         }
       ],
@@ -24261,10 +25684,20 @@
         {
           "name": "Saudi Arabia",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Kingdom of Saudi Arabia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -24368,6 +25801,14 @@
         {
           "name": "Royaume d’Arabie séoudite",
           "alias": true
+        },
+        {
+          "name": "le Royaume d’Arabie saoudite",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -24514,6 +25955,11 @@
         },
         {
           "name": "Reino da Arábia Saudita",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -26818,6 +28264,11 @@
         },
         {
           "name": "la République du Mozambique",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -26967,11 +28418,21 @@
         {
           "name": "Moçambique",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "República de Moçambique",
-          "official": true,
+          "official": [
+            {
+              "preferred": true,
+              "start": "1990-12-01"
+            }
+          ],
           "alias": true
         },
         {
@@ -26989,6 +28450,51 @@
         {
           "name": "Republica de Mocambique",
           "alias": true
+        },
+        {
+          "name": "Colónia de Moçambique",
+          "official": [
+            {
+              "outranked": true,
+              "start": "1926-01-01",
+              "end": "1951-01-01"
+            }
+          ]
+        },
+        {
+          "name": "Estado de Moçambique",
+          "official": [
+            {
+              "outranked": true,
+              "start": "1972-01-01",
+              "end": "1975-06-24"
+            }
+          ]
+        },
+        {
+          "name": "Província de Moçambique",
+          "official": [
+            {
+              "outranked": true,
+              "start": "1893-01-01",
+              "end": "1926-01-01"
+            },
+            {
+              "outranked": true,
+              "start": "1951-01-01",
+              "end": "1972-01-01"
+            }
+          ]
+        },
+        {
+          "name": "República Popular de Moçambique",
+          "official": [
+            {
+              "outranked": true,
+              "start": "1975-06-25",
+              "end": "1990-12-01"
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -27208,6 +28714,12 @@
         {
           "name": "Nepal",
           "pref": true,
+          "official": [
+            {
+              "outranked": true,
+              "start": "2020-01-01"
+            }
+          ],
           "title": true
         },
         {
@@ -27236,6 +28748,12 @@
         },
         {
           "name": "Federal Democratic Republic of Nepal",
+          "official": [
+            {
+              "outranked": true,
+              "end": "2020-01-01"
+            }
+          ],
           "alias": true
         },
         {
@@ -27364,6 +28882,14 @@
         {
           "name": "República Federal Democrática de Nepal",
           "alias": true
+        },
+        {
+          "name": "Republica Federal Democrática de Nepal",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "et": [
@@ -27396,6 +28922,12 @@
         },
         {
           "name": "la République démocratique fédérale du Népal",
+          "official": [
+            {
+              "outranked": true,
+              "end": "2020-01-01"
+            }
+          ],
           "alias": true
         },
         {
@@ -27543,6 +29075,11 @@
         },
         {
           "name": "República Democrática Federal do Nepal",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -28607,6 +30144,11 @@
         },
         {
           "name": "Australské společenství",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -28655,11 +30197,20 @@
         {
           "name": "Australia",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "AUS",
-          "short": true
+          "short": [
+            {
+              "preferred": true
+            }
+          ]
         },
         {
           "name": "'Straya",
@@ -28713,7 +30264,11 @@
       "en-au": [
         {
           "name": "Commonwealth of Australia",
-          "official": true
+          "official": [
+            {
+              "preferred": true
+            }
+          ]
         }
       ],
       "en-ca": [
@@ -28800,6 +30355,14 @@
         {
           "name": "Nouvelle-Hollande",
           "alias": true
+        },
+        {
+          "name": "le Commonwealth d’Australie",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -28932,6 +30495,14 @@
           "name": "Australia",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Związek Australijski",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt": [
@@ -28942,6 +30513,11 @@
         },
         {
           "name": "Comunidade da Austrália",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -28974,10 +30550,20 @@
         {
           "name": "Австралия",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Австралийский союз",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -28996,6 +30582,11 @@
         },
         {
           "name": "Austrálsky zväz",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -29237,6 +30828,11 @@
         },
         {
           "name": "Demokratische Volksrepublik Korea",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -29284,6 +30880,11 @@
         },
         {
           "name": "Democratic People's Republic of Korea",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -29358,6 +30959,11 @@
         },
         {
           "name": "República Popular Democrática de Corea",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -29424,6 +31030,11 @@
         },
         {
           "name": "République populaire démocratique de Corée",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -29455,6 +31066,11 @@
         },
         {
           "name": "Koreai Népi Demokratikus Köztársaság",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -29517,7 +31133,11 @@
         {
           "name": "조선민주주의인민공화국",
           "pref": true,
-          "official": true
+          "official": [
+            {
+              "preferred": true
+            }
+          ]
         },
         {
           "name": "공화국",
@@ -29623,6 +31243,11 @@
         },
         {
           "name": "Koreańska Republika Ludowo-Demokratyczna",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -30502,7 +32127,11 @@
         },
         {
           "name": "ROC",
-          "short": true,
+          "short": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -30535,6 +32164,11 @@
         },
         {
           "name": "Republic of China",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -30543,6 +32177,11 @@
         },
         {
           "name": "Taiwan ROC",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -30551,10 +32190,20 @@
         },
         {
           "name": "TW",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
           "name": "TWN",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -30735,6 +32384,11 @@
         {
           "name": "Taïwan",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -30756,6 +32410,14 @@
         {
           "name": "république nationaliste de Chine",
           "alias": true
+        },
+        {
+          "name": "République de Chine",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -30799,6 +32461,11 @@
         {
           "name": "中華民国",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -30828,6 +32495,14 @@
         {
           "name": "華",
           "alias": true
+        },
+        {
+          "name": "台湾",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "ko": [
@@ -31046,6 +32721,11 @@
         },
         {
           "name": "Тайвань",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -31319,11 +32999,23 @@
         {
           "name": "中華民國",
           "pref": true,
-          "official": true
+          "official": [
+            {
+              "preferred": true
+            }
+          ]
         },
         {
           "name": "中華民國台灣",
           "alias": true
+        },
+        {
+          "name": "臺灣",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ]
     },
@@ -35270,6 +36962,11 @@
         {
           "name": "Roumanie",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -35412,7 +37109,11 @@
         {
           "name": "România",
           "pref": true,
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
@@ -37492,6 +39193,14 @@
         {
           "name": "Nederland",
           "short": true
+        },
+        {
+          "name": "Nederlandene",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "de": [
@@ -37570,6 +39279,14 @@
         {
           "name": "Países Bajos",
           "alias": true
+        },
+        {
+          "name": "Reino de Los Paises Bajos",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "et": [
@@ -37593,7 +39310,12 @@
       "fr": [
         {
           "name": "Royaume des Pays-Bas",
-          "pref": true
+          "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "Pays-Bas",
@@ -37702,7 +39424,11 @@
         {
           "name": "Koninkrijk der Nederlanden",
           "pref": true,
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
@@ -37964,6 +39690,11 @@
         },
         {
           "name": "Republik Ecuador",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -38014,6 +39745,11 @@
         },
         {
           "name": "Republic of Ecuador",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -38059,12 +39795,21 @@
         {
           "name": "Ecuador",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "short": true,
           "title": true
         },
         {
           "name": "República del Ecuador",
-          "official": true
+          "official": [
+            {
+              "preferred": true
+            }
+          ]
         },
         {
           "name": "el Ecuador",
@@ -38121,6 +39866,11 @@
         },
         {
           "name": "la République d’Équateur",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -38129,6 +39879,11 @@
         },
         {
           "name": "République de l'Équateur",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -38168,6 +39923,11 @@
         },
         {
           "name": "Repubblica dell'Ecuador",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -38184,6 +39944,11 @@
         },
         {
           "name": "エクアドル共和国",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -38196,6 +39961,11 @@
         },
         {
           "name": "에콰도르 공화국",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -38272,6 +40042,11 @@
         },
         {
           "name": "Republiek Ecuador",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -38301,6 +40076,11 @@
         },
         {
           "name": "Republika Ekwadoru",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -38313,6 +40093,11 @@
         },
         {
           "name": "República do Equador",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -38336,6 +40121,11 @@
         },
         {
           "name": "Республика Эквадор",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -38475,6 +40265,11 @@
         },
         {
           "name": "厄瓜多共和國",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -38596,6 +40391,11 @@
         },
         {
           "name": "Republic of Senegal",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -38648,15 +40448,29 @@
         {
           "name": "Sénégal",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "République du Sénégal",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
           "name": "la République du Sénégal",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -38784,6 +40598,11 @@
         },
         {
           "name": "República do Senegal",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -39018,12 +40837,20 @@
         {
           "name": "Zimbabwe",
           "pref": true,
-          "official": true,
+          "official": [
+            {
+              "start": "1980-04-18"
+            }
+          ],
           "title": true
         },
         {
           "name": "Rhodesia",
-          "official": true,
+          "official": [
+            {
+              "end": "1980-04-18"
+            }
+          ],
           "alias": true
         },
         {
@@ -39602,7 +41429,11 @@
         },
         {
           "name": "Republic of Rwanda",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -39682,6 +41513,14 @@
         {
           "name": "République Rwandaise",
           "alias": true
+        },
+        {
+          "name": "République du Rwanda",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -39801,6 +41640,14 @@
           "name": "Ruanda",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República de Ruanda",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -41848,7 +43695,11 @@
         },
         {
           "name": "Königreich Belgien",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -41883,6 +43734,11 @@
         },
         {
           "name": "Kingdom of Belgium",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -41965,7 +43821,11 @@
         },
         {
           "name": "Royaume de Belgique",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -42084,7 +43944,11 @@
         },
         {
           "name": "Koninkrijk België",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -42124,6 +43988,11 @@
         },
         {
           "name": "Reino da Bélgica",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -42171,6 +44040,11 @@
         },
         {
           "name": "Belgické kráľovstvo",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -42198,6 +44072,14 @@
           "name": "Belgien",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Konungariket Belgien",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "tl": [
@@ -44102,7 +45984,11 @@
         {
           "name": "Česko",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
@@ -44112,6 +45998,11 @@
         },
         {
           "name": "ČR",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -44126,6 +46017,11 @@
         {
           "name": "Tschechien",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -44177,6 +46073,11 @@
         },
         {
           "name": "Czechia",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -44235,6 +46136,11 @@
         },
         {
           "name": "Chequia",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -44284,6 +46190,11 @@
         {
           "name": "Tchéquie",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -44597,6 +46508,11 @@
         {
           "name": "Çekya",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -47197,6 +49113,11 @@
         },
         {
           "name": "Republik Aserbaidschan",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -47231,6 +49152,11 @@
         },
         {
           "name": "Republic of Azerbaijan",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -47306,6 +49232,14 @@
         {
           "name": "la République d'Azerbaïdjan",
           "alias": true
+        },
+        {
+          "name": "la République d’Azerbaïdjan",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -47470,6 +49404,11 @@
         },
         {
           "name": "República do Azerbaijão",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -47513,6 +49452,11 @@
         },
         {
           "name": "Azerbajdžanská republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -47548,6 +49492,14 @@
           "name": "Azerbajdzjan",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Republiken Azerbajdzjan",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "tl": [
@@ -47572,6 +49524,11 @@
         },
         {
           "name": "Azerbaycan Cumhuriyeti",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -48848,6 +50805,14 @@
           "name": "Maďarsko",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Maďarská republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "da": [
@@ -48931,6 +50896,11 @@
         },
         {
           "name": "la Hongrie",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -48945,7 +50915,12 @@
         {
           "name": "Magyarország",
           "pref": true,
-          "official": true,
+          "official": [
+            {
+              "preferred": true,
+              "start": "2012-01-01"
+            }
+          ],
           "title": true
         },
         {
@@ -48954,6 +50929,13 @@
         },
         {
           "name": "Magyar Köztársaság",
+          "official": [
+            {
+              "outranked": true,
+              "start": "1989-10-23",
+              "end": "2012-01-01"
+            }
+          ],
           "alias": true
         },
         {
@@ -49318,6 +51300,11 @@
         },
         {
           "name": "República de Tayikistán",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -49356,6 +51343,14 @@
         {
           "name": "la République du Tadjikistan",
           "alias": true
+        },
+        {
+          "name": "République du Tadjikistan",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -50310,6 +52305,11 @@
         {
           "name": "Belarus",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -50408,6 +52408,11 @@
         },
         {
           "name": "Republic of Belarus",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -50480,6 +52485,11 @@
         {
           "name": "Biélorussie",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -50492,11 +52502,24 @@
         },
         {
           "name": "la République de Biélorussie",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
           "name": "république de Biélorussie",
           "alias": true
+        },
+        {
+          "name": "République de Biélorussie",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -50705,7 +52728,11 @@
         {
           "name": "Беларусь",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
@@ -50714,6 +52741,11 @@
         },
         {
           "name": "Белоруссия",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -50722,6 +52754,11 @@
         },
         {
           "name": "Республика Беларусь",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -50733,6 +52770,11 @@
         },
         {
           "name": "Bieloruská republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -50759,10 +52801,20 @@
         {
           "name": "Belarus",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Republiken Belarus",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -50923,6 +52975,11 @@
         },
         {
           "name": "Rakouská republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -50937,11 +52994,20 @@
         {
           "name": "Österreich",
           "pref": true,
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Republik Österreich",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -50980,6 +53046,11 @@
         },
         {
           "name": "Republic of Austria",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -51043,6 +53114,14 @@
         {
           "name": "République d'Autriche",
           "alias": true
+        },
+        {
+          "name": "République d’Autriche",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -51056,6 +53135,11 @@
         {
           "name": "Ausztria",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         }
       ],
@@ -51169,6 +53253,11 @@
         },
         {
           "name": "República da Áustria",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -51190,6 +53279,11 @@
         },
         {
           "name": "Republica Austria",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -51242,6 +53336,11 @@
         {
           "name": "Österrike",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         }
       ],
@@ -55560,20 +57659,40 @@
         },
         {
           "name": "Княжество България",
-          "official": true
+          "official": [
+            {
+              "start": "1878-07-13",
+              "end": "1908-10-15"
+            }
+          ]
         },
         {
           "name": "Народна република България",
-          "official": true
+          "official": [
+            {
+              "start": "1946-09-15",
+              "end": "1990-11-15"
+            }
+          ]
         },
         {
           "name": "Република България",
-          "official": true,
+          "official": [
+            {},
+            {
+              "start": "1990-11-15"
+            }
+          ],
           "alias": true
         },
         {
           "name": "Царство България",
-          "official": true
+          "official": [
+            {
+              "start": "1908-10-05",
+              "end": "1946-09-15"
+            }
+          ]
         },
         {
           "name": "бг",
@@ -56774,6 +58893,14 @@
         {
           "name": "Turkmenistan",
           "alias": true
+        },
+        {
+          "name": "le Turkménistan",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -57993,7 +60120,11 @@
         {
           "name": "Kongeriget Danmark",
           "pref": true,
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
@@ -58043,7 +60174,12 @@
       "en": [
         {
           "name": "Kingdom of Denmark",
-          "pref": true
+          "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "Denmark",
@@ -58117,6 +60253,11 @@
         {
           "name": "Taani Kuningriik",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -58177,6 +60318,11 @@
         {
           "name": "Dán Királyság",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         }
       ],
@@ -58513,11 +60659,20 @@
         {
           "name": "Singapore",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Republic of Singapore",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -58605,6 +60760,14 @@
         {
           "name": "République de Singapour",
           "alias": true
+        },
+        {
+          "name": "république de Singapour",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -58763,6 +60926,11 @@
         },
         {
           "name": "República de Singapura",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -58890,7 +61058,11 @@
         },
         {
           "name": "新加坡共和国",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -59150,6 +61322,11 @@
         },
         {
           "name": "Soome Vabariik",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -59157,11 +61334,20 @@
         {
           "name": "Suomi",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Suomen tasavalta",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -59300,6 +61486,11 @@
         },
         {
           "name": "República da Finlândia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -59381,7 +61572,11 @@
         },
         {
           "name": "Republiken Finland",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -59752,7 +61947,11 @@
         },
         {
           "name": "Kongeriket Norge",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -59779,6 +61978,11 @@
         },
         {
           "name": "Kongeriket Noreg",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -59807,6 +62011,11 @@
         },
         {
           "name": "Reino da Noruega",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -60042,6 +62251,11 @@
         },
         {
           "name": "Slovenská republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -60056,6 +62270,11 @@
         {
           "name": "Slowakei",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -60068,6 +62287,11 @@
         },
         {
           "name": "Slowakische Republik",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -60098,6 +62322,11 @@
         {
           "name": "Slovakia",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -60180,6 +62409,11 @@
         },
         {
           "name": "la République slovaque",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -60350,6 +62584,14 @@
           "name": "Eslováquia",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República Eslovaca",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -60366,6 +62608,11 @@
         {
           "name": "Slovacia",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -60392,12 +62639,20 @@
         {
           "name": "Slovensko",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Slovenská republika",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -61457,6 +63712,11 @@
         },
         {
           "name": "Palestina",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -61497,17 +63757,35 @@
         {
           "name": "Κράτος της Παλαιστίνης",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Παλαιστινιακά Εδάφη",
           "alias": true
+        },
+        {
+          "name": "Παλαιστίνη",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "en": [
         {
           "name": "Palestine",
           "pref": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -61796,6 +64074,11 @@
         },
         {
           "name": "Palestina",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -63049,7 +65332,12 @@
         },
         {
           "name": "Ireland",
-          "official": true
+          "official": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         },
         {
           "name": "Irish Republic",
@@ -63270,7 +65558,11 @@
       "mul": [
         {
           "name": "IE",
-          "short": true,
+          "short": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -63291,6 +65583,11 @@
         },
         {
           "name": "IRL",
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -63300,6 +65597,22 @@
         {
           "name": "Irlandia",
           "alias": true
+        },
+        {
+          "name": "EIR",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
+        },
+        {
+          "name": "ÉIR",
+          "short": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "nb": [
@@ -63392,6 +65705,11 @@
           "name": "Ирландия",
           "pref": true,
           "official": true,
+          "short": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -66401,6 +68719,14 @@
           "name": "Chorvatsko",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Chorvatská republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "da": [
@@ -66456,6 +68782,11 @@
         },
         {
           "name": "Republic of Croatia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -66523,6 +68854,14 @@
         {
           "name": "la République de Croatie",
           "alias": true
+        },
+        {
+          "name": "République de Croatie",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -66671,6 +69010,11 @@
         },
         {
           "name": "República da Croácia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -66693,6 +69037,11 @@
         },
         {
           "name": "Republica Croația",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -66734,6 +69083,11 @@
         },
         {
           "name": "Република Хрватска",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -66757,6 +69111,11 @@
         },
         {
           "name": "Republiken Kroatien",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -66941,7 +69300,11 @@
         {
           "name": "Bosnia and Herzegovina",
           "pref": true,
-          "official": true,
+          "official": [
+            {
+              "start": "1995-12-14"
+            }
+          ],
           "title": true
         },
         {
@@ -67239,7 +69602,11 @@
         {
           "name": "Босна и Херцеговина",
           "pref": true,
-          "official": true,
+          "official": [
+            {
+              "start": "1995-12-14"
+            }
+          ],
           "title": true
         },
         {
@@ -67932,6 +70299,11 @@
         },
         {
           "name": "Oriental Republic of Uruguay",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -67970,11 +70342,26 @@
         },
         {
           "name": "Repúbilca Oriental del Uruguay",
-          "official": true
+          "official": [
+            {
+              "preferred": true,
+              "start": "1919-03-01"
+            }
+          ]
         },
         {
           "name": "República Oriental de Uruguay",
           "alias": true
+        },
+        {
+          "name": "Estado Oriental del Uruguay",
+          "official": [
+            {
+              "outranked": true,
+              "start": "1830-01-01",
+              "end": "1919-03-01"
+            }
+          ]
         }
       ],
       "et": [
@@ -68007,6 +70394,11 @@
         },
         {
           "name": "la République orientale de l’Uruguay",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -68126,6 +70518,11 @@
         },
         {
           "name": "República Oriental do Uruguai",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -69751,6 +72148,11 @@
         {
           "name": "Αλβανία",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         }
       ],
@@ -69770,6 +72172,11 @@
         },
         {
           "name": "Republic of Albania",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -69843,6 +72250,14 @@
         {
           "name": "république d'Albanie",
           "alias": true
+        },
+        {
+          "name": "la République d’Albanie",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -69981,6 +72396,11 @@
         },
         {
           "name": "República da Albânia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -70028,6 +72448,11 @@
         },
         {
           "name": "Albánska republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -70071,6 +72496,14 @@
         {
           "name": "Shqipërisë",
           "alias": true
+        },
+        {
+          "name": "Republiken Polen",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "tl": [
@@ -70616,7 +73049,11 @@
         },
         {
           "name": "Republic of The Gambia",
-          "official": true
+          "official": [
+            {
+              "preferred": true
+            }
+          ]
         },
         {
           "name": "Gambia",
@@ -70629,6 +73066,16 @@
         {
           "name": "Republic of the Gambia",
           "alias": true
+        },
+        {
+          "name": "Islamic Republic of The Gambia",
+          "official": [
+            {
+              "outranked": true,
+              "start": "2015-12-11",
+              "end": "2017-01-29"
+            }
+          ]
         }
       ],
       "en-ca": [
@@ -70684,6 +73131,11 @@
         },
         {
           "name": "République de Gambie",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -70838,6 +73290,11 @@
         },
         {
           "name": "República da Gâmbia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -72794,6 +75251,22 @@
         {
           "name": "República Moldova",
           "alias": true
+        },
+        {
+          "name": "República da Moldávia",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
+        },
+        {
+          "name": "República da Moldova",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -72810,6 +75283,11 @@
         {
           "name": "Republica Moldova",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -72890,6 +75368,11 @@
         },
         {
           "name": "Republiken Moldavien",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -75810,12 +78293,20 @@
         },
         {
           "name": "Република Македония",
-          "official": true,
+          "official": [
+            {
+              "end": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
           "name": "Република Северна Македония",
-          "official": true,
+          "official": [
+            {
+              "start": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
@@ -75916,12 +78407,20 @@
         {
           "name": "Βόρεια Μακεδονία",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "start": "2019-02-12"
+            }
+          ],
           "title": true
         },
         {
           "name": "Δημοκρατία της Βόρειας Μακεδονίας",
-          "official": true,
+          "official": [
+            {
+              "start": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
@@ -75945,7 +78444,11 @@
         {
           "name": "North Macedonia",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "start": "2019-02-12"
+            }
+          ],
           "title": true
         },
         {
@@ -76242,7 +78745,14 @@
         },
         {
           "name": "Република Северна Македонија",
-          "official": true,
+          "official": [
+            {
+              "end": "2019-02-12"
+            },
+            {
+              "start": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
@@ -76341,22 +78851,38 @@
         {
           "name": "Macedónia do Norte",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "start": "2019-02-12"
+            }
+          ],
           "title": true
         },
         {
           "name": "República da Macedónia",
-          "official": true,
+          "official": [
+            {
+              "end": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
           "name": "República da Macedónia do Norte",
-          "official": true,
+          "official": [
+            {
+              "start": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
           "name": "Macedónia",
-          "short": true,
+          "short": [
+            {
+              "end": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
@@ -76372,21 +78898,37 @@
         {
           "name": "Macedônia do Norte",
           "pref": true,
-          "short": true
+          "short": [
+            {
+              "start": "2019-02-12"
+            }
+          ]
         },
         {
           "name": "República da Macedônia",
-          "official": true,
+          "official": [
+            {
+              "end": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
           "name": "República da Macedônia do Norte",
-          "official": true,
+          "official": [
+            {
+              "start": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
           "name": "Macedônia",
-          "short": true,
+          "short": [
+            {
+              "end": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
@@ -76417,17 +78959,29 @@
         {
           "name": "Северная Македония",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "start": "2019-02-12"
+            }
+          ],
           "title": true
         },
         {
           "name": "Республика Северная Македония",
-          "official": true,
+          "official": [
+            {
+              "start": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
           "name": "Македония",
-          "short": true,
+          "short": [
+            {
+              "end": "2019-02-12"
+            }
+          ],
           "alias": true
         },
         {
@@ -78677,7 +81231,11 @@
         {
           "name": "Trinidad and Tobago",
           "pref": true,
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "title": true
         },
         {
@@ -78768,6 +81326,11 @@
         },
         {
           "name": "République de Trinité-et-Tobago",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -80144,6 +82707,11 @@
         {
           "name": "Eswatini",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -80161,6 +82729,14 @@
         {
           "name": "Umbuso weSwatini (siSwati-Sprache)",
           "alias": true
+        },
+        {
+          "name": "Königreich Eswatini",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "de-at": [
@@ -80194,7 +82770,12 @@
         },
         {
           "name": "Kingdom of Eswatini",
-          "official": true
+          "official": [
+            {
+              "preferred": true,
+              "start": "2018-04-01"
+            }
+          ]
         },
         {
           "name": "eSwatini",
@@ -80211,6 +82792,14 @@
         {
           "name": "Umbuso weSwatini",
           "alias": true
+        },
+        {
+          "name": "Eswatini (en)",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "en-ca": [
@@ -80304,6 +82893,14 @@
         {
           "name": "sz",
           "alias": true
+        },
+        {
+          "name": "Royaume d’Eswatini",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "he": [
@@ -80549,7 +83146,14 @@
         {
           "name": "Эсватини",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "end": "2018-04-19"
+            },
+            {
+              "start": "2018-04-19"
+            }
+          ],
           "title": true
         },
         {
@@ -80562,6 +83166,12 @@
         },
         {
           "name": "Королевство Эсватини",
+          "official": [
+            {
+              "outranked": true,
+              "start": "2018-04-19"
+            }
+          ],
           "alias": true
         },
         {
@@ -80571,6 +83181,14 @@
         {
           "name": "Свазилэнд",
           "alias": true
+        },
+        {
+          "name": "Короле́вство Эсвати́ни",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "sk": [
@@ -82691,7 +85309,11 @@
         },
         {
           "name": "Kingdom of Bhutan",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -82790,6 +85412,11 @@
         },
         {
           "name": "le Royaume du Bhoutan",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -82927,6 +85554,11 @@
         },
         {
           "name": "Reino do Butão",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -82962,6 +85594,11 @@
         },
         {
           "name": "Bhutánske kráľovstvo",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -83861,6 +86498,11 @@
         },
         {
           "name": "le Monténégro",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -84035,6 +86677,16 @@
           "alias": true
         }
       ],
+      "sr-cyrl": [
+        {
+          "name": "Црна Гора",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
+        }
+      ],
       "sr-ec": [
         {
           "name": "Црна Гора",
@@ -84051,6 +86703,11 @@
         {
           "name": "Montenegro",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         }
       ],
@@ -85129,6 +87786,11 @@
         },
         {
           "name": "Republik Cabo Verde",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -85175,6 +87837,11 @@
         },
         {
           "name": "Republic of Cabo Verde",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -85239,6 +87906,11 @@
         },
         {
           "name": "la République du Cap-Vert",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -85268,6 +87940,11 @@
         {
           "name": "Capo Verde",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         }
       ],
@@ -85408,11 +88085,20 @@
         {
           "name": "Cabo Verde",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "República de Cabo Verde",
-          "official": true,
+          "official": [
+            {
+              "preferred": true
+            }
+          ],
           "alias": true
         },
         {
@@ -85502,6 +88188,11 @@
         },
         {
           "name": "Republiken Kap Verde",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -85629,6 +88320,14 @@
           "name": "Malta",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Maltská republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "da": [
@@ -85672,10 +88371,20 @@
         {
           "name": "Malta",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
           "name": "Republic of Malta",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -85738,6 +88447,11 @@
         },
         {
           "name": "la République de Malte",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -85879,6 +88593,14 @@
           "name": "Malta",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "República de Malta",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "pt-br": [
@@ -85899,6 +88621,11 @@
         },
         {
           "name": "Republica Malta",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -85957,6 +88684,11 @@
         },
         {
           "name": "Republiken Malta",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -89707,7 +92439,11 @@
         },
         {
           "name": "Western Samoa",
-          "official": true,
+          "official": [
+            {
+              "end": "1997-01-01"
+            }
+          ],
           "alias": true
         },
         {
@@ -89972,13 +92708,28 @@
         {
           "name": "Самоа",
           "pref": true,
-          "short": true,
+          "short": [
+            {
+              "start": "1997-07-04"
+            }
+          ],
           "title": true
         },
         {
           "name": "Западное Самоа",
-          "official": true,
-          "short": true
+          "official": [
+            {},
+            {
+              "start": "1914-01-01",
+              "end": "1997-01-01"
+            }
+          ],
+          "short": [
+            {
+              "start": "1914-08-29",
+              "end": "1997-07-04"
+            }
+          ]
         },
         {
           "name": "Независимое Государство Самоа",
@@ -93043,6 +95794,11 @@
         },
         {
           "name": "Andorrské knížectví",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -93087,6 +95843,11 @@
         },
         {
           "name": "Principality of Andorra",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -93149,6 +95910,11 @@
         },
         {
           "name": "la Principauté d’Andorre",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -93288,6 +96054,11 @@
         },
         {
           "name": "Principado de Andorra",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -93339,6 +96110,11 @@
         },
         {
           "name": "Andorrské kniežatstvo",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -93373,6 +96149,11 @@
         },
         {
           "name": "Furstendömet Andorra",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -95554,7 +98335,12 @@
         },
         {
           "name": "Fort-Hercule",
-          "official": true,
+          "official": [
+            {
+              "start": "1793-10-16",
+              "end": "1814-07-08"
+            }
+          ],
           "alias": true
         },
         {
@@ -97456,7 +100242,12 @@
         },
         {
           "name": "Republic of Naoero",
-          "official": true,
+          "official": [
+            {
+              "preferred": true,
+              "start": "2026-05-13"
+            }
+          ],
           "alias": true
         },
         {
@@ -97469,6 +100260,13 @@
         },
         {
           "name": "Republic of Nauru",
+          "official": [
+            {
+              "outranked": true,
+              "start": "1968-01-31",
+              "end": "2026-05-13"
+            }
+          ],
           "alias": true
         }
       ],
@@ -97541,6 +100339,11 @@
         },
         {
           "name": "la République de Nauru",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         },
         {
@@ -97722,6 +100525,11 @@
         },
         {
           "name": "República de Nauru",
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "alias": true
         }
       ],
@@ -103860,6 +106668,11 @@
         {
           "name": "Республика Абхазия",
           "pref": true,
+          "official": [
+            {
+              "outranked": true
+            }
+          ],
           "title": true
         },
         {
@@ -103880,6 +106693,14 @@
           "name": "Abcházsko",
           "pref": true,
           "title": true
+        },
+        {
+          "name": "Abcházska republika",
+          "official": [
+            {
+              "outranked": true
+            }
+          ]
         }
       ],
       "sr": [
@@ -105872,7 +108693,11 @@
         },
         {
           "name": "Hong Kong Special Administrative Region of the People's Republic of China",
-          "official": true,
+          "official": [
+            {
+              "start": "1997-07-01"
+            }
+          ],
           "alias": true
         },
         {
@@ -105881,7 +108706,11 @@
         },
         {
           "name": "HKSAR",
-          "short": true,
+          "short": [
+            {
+              "start": "1997-07-01"
+            }
+          ],
           "alias": true
         },
         {
@@ -106253,7 +109082,11 @@
         },
         {
           "name": "中華人民共和國香港特別行政區",
-          "official": true,
+          "official": [
+            {
+              "start": "1997-07-01"
+            }
+          ],
           "alias": true
         },
         {

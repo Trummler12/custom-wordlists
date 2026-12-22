@@ -23,7 +23,7 @@ const longest = (list) => (list.length ? [...list].sort((a, b) => b.name.length 
  *  or technical code (NG, EC, U.S., É-U), not a drawable name. Wikidata mis-files these under
  *  P1813; a genuine abbreviation (USA, UK) is whitelisted by the caller. CJK, Hebrew and
  *  Arabic (uncased) never match, so their names are safe. */
-import { LANG_SRC } from "../lib/wikidata.mjs";
+import { LANG_SRC, truthy } from "../lib/wikidata.mjs";
 
 /** The term list a content tag reads: the first Wikidata tag down its LANG_SRC chain that
  *  carries a label, official or short name. Not merely the first with any term: Norwegian
@@ -31,7 +31,7 @@ import { LANG_SRC } from "../lib/wikidata.mjs";
  *  only the article title while the Bokmål label sat unread under `nb` (Mozambique, 2026-12). */
 export function pickLang(names, tag) {
   const chain = LANG_SRC[tag].map((s) => names?.[s]).filter((l) => l?.length);
-  return chain.find((l) => l.some((e) => e.pref || e.official || e.short)) ?? chain[0];
+  return chain.find((l) => l.some((e) => e.pref || truthy(e.official) || truthy(e.short))) ?? chain[0];
 }
 
 export const isCode = (s) => /\p{Lu}/u.test(s) && !/\p{Ll}/u.test(s) && !/\p{Lo}/u.test(s);
@@ -40,7 +40,7 @@ export const isCode = (s) => /\p{Lu}/u.test(s) && !/\p{Ll}/u.test(s) && !/\p{Lo}
  *  `{ pref, short?, long?, others? }`. Entries carry `{ name, pref?, official?, short? }`;
  *  unflagged aliases and code-like names (bar those in `keep`) are dropped. */
 export function bucketLangWiki(entries, keep) {
-  const endorsed = (e) => e.pref || e.official || e.short;
+  const endorsed = (e) => e.pref || truthy(e.official) || truthy(e.short);
   const all = (entries ?? []).filter((e) => (endorsed(e) || e.title) && !(isCode(e.name) && !keep?.has(e.name)));
   if (!all.some(endorsed)) return undefined;
 
@@ -49,7 +49,7 @@ export function bucketLangWiki(entries, keep) {
   const prefName = prefEntry.name;
   const disambiguated = (n) => /[(（]/.test(n) || n.startsWith(`${prefName},`);
   const flagged = all.filter((e) => endorsed(e) || !disambiguated(e.name));
-  const prefIsShort = !!prefEntry.short;
+  const prefIsShort = truthy(prefEntry.short);
 
   const used = new Set([prefName]);
   const free = () => flagged.filter((e) => !used.has(e.name));
@@ -58,7 +58,7 @@ export function bucketLangWiki(entries, keep) {
   // long: the longest endorsed form beyond pref. The plan's "closest length" tiebreak among
   // rival officials waits for a real conflicting case; longest is the safe default meanwhile.
   let longName;
-  const longCand = free().filter((e) => (e.official || e.short) && e.name.length > prefName.length);
+  const longCand = free().filter((e) => (truthy(e.official) || truthy(e.short)) && e.name.length > prefName.length);
   if (longCand.length) longName = take(longest(longCand).name);
 
   // short: only when pref is not itself short-flagged, else pref already serves as the short.

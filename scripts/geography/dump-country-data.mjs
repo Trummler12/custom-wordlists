@@ -11,7 +11,9 @@
 //
 // country-names.json / capital-names.json are the faithful raw picture, keyed by Q-id: every
 // term Wikidata carries — rdfs:label (pref), skos:altLabel (alias), P1448 (official), P1813
-// (short), and the title of the item's article in that language's Wikipedia (title) — for
+// (short), each of those two with its statements' rank and dates where they say more than a
+// plain value (canonTerm in lib/wikidata.mjs), and the title of the item's article in that
+// language's Wikipedia (title) — for
 // every language skribbl supports (base-tag filter, so zh / zh-hans / zh-cn,
 // pt / pt-br all ride in on their base). Nothing is filtered here on purpose: the build
 // decides which forms count and which languages it targets, so a missing or odd tag stays
@@ -25,7 +27,7 @@
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { addTitleExtras } from "../lib/wikidata.mjs";
+import { addTitleExtras, canonTerm, foldNameRow, nameStatements, truthy } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const OUT = join(ROOT, "data-raw", "geography", "countries");
@@ -63,12 +65,12 @@ const SKRIBBL = [
  *  the flags the bucketer reads; `alias` (skos:altLabel) rides along unflagged for
  *  transparency. The language sits on each term's tag. The article titles (`title`) come
  *  from the entity API instead (articleTitles): through SPARQL they time out. */
-const NAMES = (values) => `SELECT ?item ?lang ?term ?type WHERE {
+const NAMES = (values) => `SELECT ?item ?lang ?term ?type ?st ?rank ?best ?start ?end WHERE {
   VALUES ?item { ${values} }
   { ?item rdfs:label ?term. BIND("pref" AS ?type) }
   UNION { ?item skos:altLabel ?term. BIND("alias" AS ?type) }
-  UNION { ?item wdt:P1448 ?term. BIND("official" AS ?type) }
-  UNION { ?item wdt:P1813 ?term. BIND("short" AS ?type) }
+  ${nameStatements("P1448", "official")}
+  ${nameStatements("P1813", "short")}
   BIND(LANG(?term) AS ?lang)
   FILTER(REGEX(?lang, "^(${SKRIBBL.join("|")})(-|$)") || ?lang = "mul")
 }`;
@@ -149,8 +151,7 @@ async function dumpNames(qids, order, meta, chunk = 20) {
       const item = qid(r.item.value);
       const langMap = (byItem[item] ??= {});
       const nameMap = (langMap[lang] ??= {});
-      const entry = (nameMap[r.term.value] ??= { name: r.term.value });
-      entry[r.type.value] = true;
+      foldNameRow((nameMap[r.term.value] ??= { name: r.term.value }), r);
     }
     process.stdout.write(`  ${Math.min(i + chunk, qids.length)}/${qids.length}\r`);
     await sleep(300);
@@ -167,8 +168,12 @@ async function dumpNames(qids, order, meta, chunk = 20) {
   // in that same fixed order. The build reads by flag regardless, so this is purely for the
   // file's readers and its diffs.
   const FLAGS = ["pref", "official", "short", "title", "alias"];
-  const rank = (t) => FLAGS.findIndex((f) => t[f]);
-  const canon = (t) => ({ name: t.name, ...Object.fromEntries(FLAGS.filter((f) => t[f]).map((f) => [f, true])) });
+  // By what `wdt:` would show, so a term only an outranked statement brings sorts last.
+  const rank = (t) => {
+    const c = canonTerm(t, FLAGS);
+    const i = FLAGS.findIndex((f) => truthy(c[f]));
+    return i < 0 ? FLAGS.length : i;
+  };
   const out = {};
   for (const q of order) {
     const langMap = byItem[q] ?? {};
@@ -176,7 +181,7 @@ async function dumpNames(qids, order, meta, chunk = 20) {
     for (const lang of Object.keys(langMap).sort()) {
       names[lang] = Object.values(langMap[lang])
         .sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name))
-        .map(canon);
+        .map((t) => canonTerm(t, FLAGS));
     }
     const name = (names.en ?? []).find((t) => t.pref)?.name;
     const m = meta?.[q] ?? {};

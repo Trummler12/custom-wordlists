@@ -386176,7 +386176,11 @@
         {
           "name": "Indonesian",
           "pref": true,
-          "short": true
+          "short": [
+            {
+              "preferred": true
+            }
+          ]
         },
         {
           "name": "Bahasa",
