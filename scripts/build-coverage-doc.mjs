@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Writes docs/Coverage.md and its cell images (docs/coverage/*.svg) from the coverage page's
+// Writes docs/Coverage.md and its cell images (docs/assets/coverage/*.svg) from the coverage page's
 // own sources: the cases and their sample cells (src/coverage/legend.ts), how a cell is drawn
 // (src/coverage/marks.ts), the English texts (src/locale/en.ts), the fill colours
 // (src/styles/themes.css, colors.css) and the counts in data/coverage/. So the document can't
@@ -16,19 +16,9 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DOC = join(ROOT, "docs", "Coverage.md");
-const IMG = join(ROOT, "docs", "coverage");
+const IMG = join(ROOT, "docs", "assets", "coverage");
 
-// The page's TypeScript imports its neighbours without an extension (Vite resolves them);
-// teach Node the same for this run.
-register(
-  "data:text/javascript," +
-    encodeURIComponent(`export async function resolve(spec, ctx, next) {
-  try { return await next(spec, ctx); } catch (err) {
-    if (spec.startsWith(".") && !/\\.\\w+$/.test(spec)) return next(spec + ".ts", ctx);
-    throw err;
-  }
-}`),
-);
+register("./lib/ts-hooks.mjs", import.meta.url);
 const src = (p) => import(pathToFileURL(join(ROOT, "src", p)).href);
 const { CASES } = await src("coverage/legend.ts");
 const { drawingOf, enTitleOnly, hasMarks, isCosmetic, shapesOf } = await src("coverage/marks.ts");
@@ -110,7 +100,7 @@ function caseTable(special) {
     const cond = c.cond.slice(0, 3).map((k) => xml(t.conds[k].text).replace(/\|/g, "\\|"));
     const own = c.cond[3] ? xml(t.conds[c.cond[3]].text) : "";
     const sp = cosmeticCase(c) ? (own ? `${t.cosmeticShort}, ${own}` : t.cosmetic) : own;
-    rows.push(`| <img src="coverage/${c.id}.svg" width="22" height="22" alt="${xml(signOf(sample(c), "x"))}"> | ${c.parent ? "↳ " : ""}${text} | ${cond.join(" | ")} | ${sp} | ${num(counts[c.id])} |`);
+    rows.push(`| <img src="assets/coverage/${c.id}.svg" width="22" height="22" alt="${xml(signOf(sample(c), "x"))}"> | ${c.parent ? "↳ " : ""}${text} | ${cond.join(" | ")} | ${sp} | ${num(counts[c.id])} |`);
   }
   return rows.join("\n");
 }

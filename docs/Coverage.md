@@ -21,60 +21,60 @@ Cells per case across 8 topics and 102,060 cells, from the coverage data as last
 
 | Cell | Case | Label | mul | Wikipedia | Special | Cells |
 | :-: | --- | :-: | :-: | :-: | --- | --: |
-| <img src="coverage/check.svg" width="22" height="22" alt="✓"> | has a label in that language | ✓ | - | - |  | 59,380 |
-| <img src="coverage/invis.svg" width="22" height="22" alt="✓"> | ↳ holds invisible characters or too much space (cosmetic) | !chars | - | - | Cosmetic | 0 |
-| <img src="coverage/invisAlias.svg" width="22" height="22" alt="✓"> | ↳ an alias holds invisible characters or too much space (cosmetic) | ✓ | - | - | C, A. !chars | 1 |
-| <img src="coverage/invisTitle.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia title holds invisible characters or too much space (cosmetic) | ✓ | - | !chars | Cosmetic | 0 |
-| <img src="coverage/case.svg" width="22" height="22" alt="✓"> | ↳ starts with a capital letter, while most labels of this topic in this language start in lower case (cosmetic) | !case | - | - | Cosmetic | 458 |
-| <img src="coverage/spCase.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page writes a letter inside the name in the other case | ✓ | - | case |  | 187 |
-| <img src="coverage/spDia.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page uses other diacritics | ✓ | - | àéïõü |  | 146 |
-| <img src="coverage/spPunct.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page uses other punctuation or spaces | ✓ | - | punct. |  | 166 |
-| <img src="coverage/spStem.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page gives the same word another ending | ✓ | - | ending |  | 304 |
-| <img src="coverage/more.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is more specific (cosmetic) | ✓ | - | &gt;label | Cosmetic | 244 |
-| <img src="coverage/less.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is a shorter form the label contains | ✓ | - | &lt;label |  | 145 |
-| <img src="coverage/abbr.svg" width="22" height="22" alt="✓"> | ↳ the label is an abbreviation of the Wikipedia page's title | abbr. | - | !abbr. |  | 6 |
-| <img src="coverage/abbrTitle.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is an abbreviation of the label (cosmetic) | !abbr. | - | abbr. | Cosmetic | 0 |
-| <img src="coverage/alias.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is one of the aliases | ✓ | - | = alias |  | 688 |
-| <img src="coverage/aliasOther.svg" width="22" height="22" alt="✓"> | ↳ an alias is another item's label in this topic (cosmetic) | ✓ | - | - | C, A. ⇄ | 225 |
-| <img src="coverage/aliasOtherTitle.svg" width="22" height="22" alt="✓"> | ↳ an alias is another item's Wikipedia title in this topic (cosmetic) | ✓ | - | - | C, A. ⇄ W. | 57 |
-| <img src="coverage/redirectLabel.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia title only redirects to another page (cosmetic) | ✓ | - | ↪ | Cosmetic | 112 |
-| <img src="coverage/redirectIntent.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia title redirects to another page, marked as intentional on Wikidata (cosmetic) | ✓ | - | ↪ ok | Cosmetic | 147 |
-| <img src="coverage/mulLocal.svg" width="22" height="22" alt="✓"> | ↳ the "mul" label differs, but other languages confirm it (cosmetic) | ✓ | ≠ label | - | Cosmetic | 904 |
-| <img src="coverage/mulNowhere.svg" width="22" height="22" alt="✓"> | ↳ the "mul" label differs and matches no label or Wikipedia title in any language (cosmetic) | ✓ | ≠ label? | - | Cosmetic | 436 |
-| <img src="coverage/aliasCase.svg" width="22" height="22" alt="✓"> | ↳ an alias repeats the label in another case (cosmetic) | ✓ | - | - | C, A. aA | 248 |
-| <img src="coverage/dup.svg" width="22" height="22" alt="✓"> | ↳ another item of this topic has the same label (cosmetic) | ✓* | - | - | Cosmetic | 335 |
-| <img src="coverage/wEn.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page keeps the English name, the label is a local form (cosmetic) | ✓ | - | = en | Cosmetic | 47 |
-| <img src="coverage/M.svg" width="22" height="22" alt="M"> | no label, but a Wikipedia page with the same title as the "mul" label (the default for all languages) | ✗ | ✓ Latin | = mul |  | 64 |
-| <img src="coverage/Mspell.svg" width="22" height="22" alt="~"> | ↳ the Wikipedia page spells the "mul" label slightly differently, so it isn't taken (needs checking) | ✗ | ✓ Latin | ≈ mul |  | 0 |
-| <img src="coverage/tilde.svg" width="22" height="22" alt="~"> | no label, but a Wikipedia page with a different title than "mul" (needs checking) | ✗ | - | ≠ mul |  | 427 |
-| <img src="coverage/tildeNowhere.svg" width="22" height="22" alt="~"> | ↳ the "mul" label matches no label or Wikipedia title in any language | ✗ | ? | ≠ mul |  | 0 |
-| <img src="coverage/q.svg" width="22" height="22" alt="?"> | no label and no Wikipedia page, only the "mul" label, which may not hold in this language (needs checking) | ✗ | ✓ Latin | ✗ |  | 1,607 |
-| <img src="coverage/qNowhere.svg" width="22" height="22" alt="?"> | ↳ the "mul" label matches no label or Wikipedia title in any language | ✗ | ✓ Latin? | ✗ |  | 103 |
-| <img src="coverage/x.svg" width="22" height="22" alt="✗"> | neither a label nor a corresponding Wikipedia page, nor a "mul" label that could apply | ✗ | ✗ | ✗ |  | 40,155 |
+| <img src="assets/coverage/check.svg" width="22" height="22" alt="✓"> | has a label in that language | ✓ | - | - |  | 59,386 |
+| <img src="assets/coverage/invis.svg" width="22" height="22" alt="✓"> | ↳ holds invisible characters or too much space (cosmetic) | !chars | - | - | Cosmetic | 0 |
+| <img src="assets/coverage/invisAlias.svg" width="22" height="22" alt="✓"> | ↳ an alias holds invisible characters or too much space (cosmetic) | ✓ | - | - | C, A. !chars | 1 |
+| <img src="assets/coverage/invisTitle.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia title holds invisible characters or too much space (cosmetic) | ✓ | - | !chars | Cosmetic | 0 |
+| <img src="assets/coverage/case.svg" width="22" height="22" alt="✓"> | ↳ starts with a capital letter, while most labels of this topic in this language start in lower case (cosmetic) | !case | - | - | Cosmetic | 458 |
+| <img src="assets/coverage/spCase.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page writes a letter inside the name in the other case | ✓ | - | case |  | 187 |
+| <img src="assets/coverage/spDia.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page uses other diacritics | ✓ | - | àéïõü |  | 146 |
+| <img src="assets/coverage/spPunct.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page uses other punctuation or spaces | ✓ | - | punct. |  | 166 |
+| <img src="assets/coverage/spStem.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page gives the same word another ending | ✓ | - | ending |  | 304 |
+| <img src="assets/coverage/more.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is more specific (cosmetic) | ✓ | - | &gt;label | Cosmetic | 243 |
+| <img src="assets/coverage/less.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is a shorter form the label contains | ✓ | - | &lt;label |  | 145 |
+| <img src="assets/coverage/abbr.svg" width="22" height="22" alt="✓"> | ↳ the label is an abbreviation of the Wikipedia page's title | abbr. | - | !abbr. |  | 6 |
+| <img src="assets/coverage/abbrTitle.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is an abbreviation of the label (cosmetic) | !abbr. | - | abbr. | Cosmetic | 0 |
+| <img src="assets/coverage/alias.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page's title is one of the aliases | ✓ | - | = alias |  | 692 |
+| <img src="assets/coverage/aliasOther.svg" width="22" height="22" alt="✓"> | ↳ an alias is another item's label in this topic (cosmetic) | ✓ | - | - | C, A. ⇄ | 225 |
+| <img src="assets/coverage/aliasOtherTitle.svg" width="22" height="22" alt="✓"> | ↳ an alias is another item's Wikipedia title in this topic (cosmetic) | ✓ | - | - | C, A. ⇄ W. | 57 |
+| <img src="assets/coverage/redirectLabel.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia title only redirects to another page (cosmetic) | ✓ | - | ↪ | Cosmetic | 112 |
+| <img src="assets/coverage/redirectIntent.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia title redirects to another page, marked as intentional on Wikidata (cosmetic) | ✓ | - | ↪ ok | Cosmetic | 147 |
+| <img src="assets/coverage/mulLocal.svg" width="22" height="22" alt="✓"> | ↳ the "mul" label differs, but other languages confirm it (cosmetic) | ✓ | ≠ label | - | Cosmetic | 902 |
+| <img src="assets/coverage/mulNowhere.svg" width="22" height="22" alt="✓"> | ↳ the "mul" label differs and matches no label or Wikipedia title in any language (cosmetic) | ✓ | ≠ label? | - | Cosmetic | 436 |
+| <img src="assets/coverage/aliasCase.svg" width="22" height="22" alt="✓"> | ↳ an alias repeats the label in another case (cosmetic) | ✓ | - | - | C, A. aA | 248 |
+| <img src="assets/coverage/dup.svg" width="22" height="22" alt="✓"> | ↳ another item of this topic has the same label (cosmetic) | ✓* | - | - | Cosmetic | 335 |
+| <img src="assets/coverage/wEn.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia page keeps the English name, the label is a local form (cosmetic) | ✓ | - | = en | Cosmetic | 47 |
+| <img src="assets/coverage/M.svg" width="22" height="22" alt="M"> | no label, but a Wikipedia page with the same title as the "mul" label (the default for all languages) | ✗ | ✓ Latin | = mul |  | 64 |
+| <img src="assets/coverage/Mspell.svg" width="22" height="22" alt="~"> | ↳ the Wikipedia page spells the "mul" label slightly differently, so it isn't taken (needs checking) | ✗ | ✓ Latin | ≈ mul |  | 0 |
+| <img src="assets/coverage/tilde.svg" width="22" height="22" alt="~"> | no label, but a Wikipedia page with a different title than "mul" (needs checking) | ✗ | - | ≠ mul |  | 432 |
+| <img src="assets/coverage/tildeNowhere.svg" width="22" height="22" alt="~"> | ↳ the "mul" label matches no label or Wikipedia title in any language | ✗ | ? | ≠ mul |  | 0 |
+| <img src="assets/coverage/q.svg" width="22" height="22" alt="?"> | no label and no Wikipedia page, only the "mul" label, which may not hold in this language (needs checking) | ✗ | ✓ Latin | ✗ |  | 1,606 |
+| <img src="assets/coverage/qNowhere.svg" width="22" height="22" alt="?"> | ↳ the "mul" label matches no label or Wikipedia title in any language | ✗ | ✓ Latin? | ✗ |  | 103 |
+| <img src="assets/coverage/x.svg" width="22" height="22" alt="✗"> | neither a label nor a corresponding Wikipedia page, nor a "mul" label that could apply | ✗ | ✗ | ✗ |  | 40,145 |
 
 ### Special cases
 
 | Cell | Case | Label | mul | Wikipedia | Special | Cells |
 | :-: | --- | :-: | :-: | :-: | --- | --: |
-| <img src="coverage/A.svg" width="22" height="22" alt="A"> | no label, but an alias in that language (needs checking) | ✗ | - | - | Alias | 417 |
-| <img src="coverage/Acodes.svg" width="22" height="22" alt="A"> | ↳ the aliases are only codes, no names | ✗ | - | - | codes | 381 |
-| <img src="coverage/inv.svg" width="22" height="22" alt="¿"> | the "mul" label is in a non-Latin script this language doesn't use; the row is framed in purple | ✗ | なに？ | ✗ | framed | 6 |
-| <img src="coverage/script.svg" width="22" height="22" alt="¿"> | ↳ the label is written (partly) in a script this language doesn't use | なに？ | - | - |  | 27 |
-| <img src="coverage/scriptLook.svg" width="22" height="22" alt="¿"> | ↳ the label holds look-alike letters of another script, a sign in place of a letter (! for ǃ), or characters of the other Chinese script | !script | - | - |  | 5 |
-| <img src="coverage/aliasScript.svg" width="22" height="22" alt="✓"> | ↳ an alias is written in a script this language doesn't use (cosmetic) | - | - | - | C, A. なに？ | 139 |
-| <img src="coverage/aliasLook.svg" width="22" height="22" alt="✓"> | ↳ an alias holds look-alike letters of another script (cosmetic) | - | - | - | C, A. !script | 18 |
-| <img src="coverage/redirect.svg" width="22" height="22" alt="↪"> | no label, and the Wikipedia title only redirects to another page (needs checking) | ✗ | - | ↪ |  | 4 |
-| <img src="coverage/brEnd.svg" width="22" height="22" alt=")("> | a label, but with a disambiguator in brackets, which Wikidata's labels should not carry (needs cleaning) | ✓(*) | - | - |  | 124 |
-| <img src="coverage/brStart.svg" width="22" height="22" alt=")("> | ↳ the bracket stands at the start | (*)✓ | - | - |  | 0 |
-| <img src="coverage/brMid.svg" width="22" height="22" alt="✓"> | ↳ the bracket stands inside the name, as in Cocos (Keeling) Islands (cosmetic) | ✓(*)✓ | - | - | Cosmetic | 8 |
-| <img src="coverage/brAlias.svg" width="22" height="22" alt=")("> | ↳ the bracket holds another name of the item, which belongs in the aliases | ✓(A) | - | - |  | 3 |
-| <img src="coverage/aliasBracket.svg" width="22" height="22" alt="✓"> | ↳ an alias carries a disambiguator in brackets (cosmetic) | ✓ | - | - | C, A. (*) | 456 |
-| <img src="coverage/twoNames.svg" width="22" height="22" alt="/"> | ↳ the label holds two names, one of which belongs in the aliases | ✓/✓ | - | - |  | 4 |
-| <img src="coverage/w.svg" width="22" height="22" alt="w"> | a label, but the Wikipedia page in this language uses another name (needs checking) | ✓ | - | ≠ label |  | 1,574 |
-| <img src="coverage/e.svg" width="22" height="22" alt="e"> | ↳ the label equals the English one: likely copied | = en | - | ≠ label |  | 134 |
-| <img src="coverage/wScript.svg" width="22" height="22" alt="w"> | ↳ the Wikipedia page writes it in another script | ✓ | - | !script |  | 33 |
-| <img src="coverage/wL1.svg" width="22" height="22" alt="1"> | ↳ the Wikipedia page's name is 1 (or 2) letters apart | ✓ | - | ≈ label |  | 414 |
-| <img src="coverage/wCrossed.svg" width="22" height="22" alt="⇄"> | ↳ the Wikipedia page's name is another item's label, whose own page goes by another name: labels or sitelinks crossed (needs fixing) | ⇄ | - | ⇄ |  | 0 |
+| <img src="assets/coverage/A.svg" width="22" height="22" alt="A"> | no label, but an alias in that language (needs checking) | ✗ | - | - | Alias | 417 |
+| <img src="assets/coverage/Acodes.svg" width="22" height="22" alt="A"> | ↳ the aliases are only codes, no names | ✗ | - | - | codes | 381 |
+| <img src="assets/coverage/inv.svg" width="22" height="22" alt="¿"> | the "mul" label is in a non-Latin script this language doesn't use; the row is framed in purple | ✗ | なに？ | ✗ | framed | 6 |
+| <img src="assets/coverage/script.svg" width="22" height="22" alt="¿"> | ↳ the label is written (partly) in a script this language doesn't use | なに？ | - | - |  | 27 |
+| <img src="assets/coverage/scriptLook.svg" width="22" height="22" alt="¿"> | ↳ the label holds look-alike letters of another script, a sign in place of a letter (! for ǃ), or characters of the other Chinese script | !script | - | - |  | 5 |
+| <img src="assets/coverage/aliasScript.svg" width="22" height="22" alt="✓"> | ↳ an alias is written in a script this language doesn't use (cosmetic) | - | - | - | C, A. なに？ | 139 |
+| <img src="assets/coverage/aliasLook.svg" width="22" height="22" alt="✓"> | ↳ an alias holds look-alike letters of another script (cosmetic) | - | - | - | C, A. !script | 18 |
+| <img src="assets/coverage/redirect.svg" width="22" height="22" alt="↪"> | no label, and the Wikipedia title only redirects to another page (needs checking) | ✗ | - | ↪ |  | 4 |
+| <img src="assets/coverage/brEnd.svg" width="22" height="22" alt=")("> | a label, but with a disambiguator in brackets, which Wikidata's labels should not carry (needs cleaning) | ✓(*) | - | - |  | 124 |
+| <img src="assets/coverage/brStart.svg" width="22" height="22" alt=")("> | ↳ the bracket stands at the start | (*)✓ | - | - |  | 0 |
+| <img src="assets/coverage/brMid.svg" width="22" height="22" alt="✓"> | ↳ the bracket stands inside the name, as in Cocos (Keeling) Islands (cosmetic) | ✓(*)✓ | - | - | Cosmetic | 8 |
+| <img src="assets/coverage/brAlias.svg" width="22" height="22" alt=")("> | ↳ the bracket holds another name of the item, which belongs in the aliases | ✓(A) | - | - |  | 3 |
+| <img src="assets/coverage/aliasBracket.svg" width="22" height="22" alt="✓"> | ↳ an alias carries a disambiguator in brackets (cosmetic) | ✓ | - | - | C, A. (*) | 456 |
+| <img src="assets/coverage/twoNames.svg" width="22" height="22" alt="/"> | ↳ the label holds two names, one of which belongs in the aliases | ✓/✓ | - | - |  | 4 |
+| <img src="assets/coverage/w.svg" width="22" height="22" alt="w"> | a label, but the Wikipedia page in this language uses another name (needs checking) | ✓ | - | ≠ label |  | 1,572 |
+| <img src="assets/coverage/e.svg" width="22" height="22" alt="e"> | ↳ the label equals the English one: likely copied | = en | - | ≠ label |  | 134 |
+| <img src="assets/coverage/wScript.svg" width="22" height="22" alt="w"> | ↳ the Wikipedia page writes it in another script | ✓ | - | !script |  | 33 |
+| <img src="assets/coverage/wL1.svg" width="22" height="22" alt="1"> | ↳ the Wikipedia page's name is 1 (or 2) letters apart | ✓ | - | ≈ label |  | 415 |
+| <img src="assets/coverage/wCrossed.svg" width="22" height="22" alt="⇄"> | ↳ the Wikipedia page's name is another item's label, whose own page goes by another name: labels or sitelinks crossed (needs fixing) | ⇄ | - | ⇄ |  | 0 |
 
 ## Cases we did not define
 
