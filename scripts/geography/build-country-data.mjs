@@ -17,7 +17,7 @@
 // it; Eurasia (Q5401) is dropped, its one bearer already listed under both halves.
 //
 // NAMES COME FROM THE DUMP, BUCKETED. Each language's Wikidata forms bucket into
-// pref/short/long/others (see bucket-names.mjs). Where Wikidata's label is a formal or
+// pref/short/official/old/others (see bucket-names.mjs). Where Wikidata's label is a formal or
 // realm title (China, the Kingdoms of the Netherlands and Denmark) or missing (St. John's),
 // name-overrides.json asserts the common drawable name — the only hand-set names here.
 //
@@ -50,7 +50,7 @@ import { writeCoverage } from "./coverage.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
-import { bucketLangWiki, pickLang } from "./bucket-names.mjs";
+import { bucketWiki } from "./bucket-names.mjs";
 import { NAME_LANGS, labelFor, logMul, mulOf, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -70,32 +70,21 @@ const LANGS = ["en", "de", "es", "fr", "it", "ja", "ko", "zh-Hans", "zh-Hant", "
 const TODAY = new Date().toISOString().slice(0, 10);
 
 
-/** One entity's dumped names (per Wikidata tag) bucketed into our content tags. `keep` is the
- *  abbreviation whitelist (USA, UK) that survives the code filter. */
-const bucketWiki = (names, keep) => {
-  const out = {};
-  for (const lang of NAME_LANGS) {
-    const v = bucketLangWiki(pickLang(names, lang), keep);
-    if (v !== undefined) out[lang] = v;
-  }
-  return out;
-};
-
 /** The English name a bucketed entity draws by, for matching the coverage/recognition lists. */
 const enNameOf = (b) => {
   const en = b?.en;
   if (en === undefined) return undefined;
-  return typeof en === "string" ? en : en.pref ?? en.short ?? en.long;
+  return typeof en === "string" ? en : en.pref ?? en.short ?? en.official ?? en.long;
 };
 
-/** Every English form of a bucketed entity — pref, short, long and others — since the
+/** Every English form of a bucketed entity — pref, short, official, long, old and others — since the
  *  coverage lists spell a country however geohints happens to ({pref:"Czechia",
  *  long:"Czech Republic"} must still match the "Czech Republic" line). */
 const enForms = (b) => {
   const en = b?.en;
   if (en === undefined) return [];
   if (typeof en === "string") return [en];
-  return [en.pref, en.short, en.long, ...(en.others ?? [])].filter((s) => s !== undefined);
+  return [en.pref, en.short, en.official, en.long, ...[en.old ?? []].flat(), ...(en.others ?? [])].filter((s) => s !== undefined);
 };
 
 /** P30 item => our folder. Insular Oceania folds into Oceania (see header); Eurasia
@@ -421,7 +410,7 @@ async function main() {
     ),
   );
 
-  // Every dumped entity's names bucketed into pref/short/long/others per content language.
+  // Every dumped entity's names bucketed into its forms per content language.
   const bucketByQid = new Map();
   for (const [qid, v] of Object.entries(countryNames)) bucketByQid.set(qid, bucketWiki(withMul(v), KEEP));
   const capBucketByQid = new Map();
@@ -505,8 +494,7 @@ async function main() {
     return map;
   };
 
-  /** A capital's localized entry: the same bucketing as a country — the Wikidata label the
-   *  pref, its official/short forms filling short/long, the rest `others`. */
+  /** A capital's localized entry: the same bucketing as a country (bucket-names.mjs). */
   const capitalEntry = (qid) => localized(qid, capBucketByQid);
   const capEnOf = (qid) => enNameOf(OVERRIDE[qid]?.en !== undefined ? { en: OVERRIDE[qid].en } : capBucketByQid.get(qid));
 

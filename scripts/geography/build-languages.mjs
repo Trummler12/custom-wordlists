@@ -33,7 +33,7 @@ import { writeCoverage } from "./coverage.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serializeTopic } from "../lib/serialize.mjs";
-import { bucketLangWiki, pickLang } from "./bucket-names.mjs";
+import { bucketWiki } from "./bucket-names.mjs";
 import { NAME_LANGS, logMul, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -48,18 +48,9 @@ const LANGS = ["en", "de", "es", "fr", "it", "ja", "ko", "zh-Hans", "zh-Hant", "
 // for every language the picker may later offer. A superset of LANGS, listed explicitly so
 // its order (which the coverage column order follows) stays put as LANGS grows. See
 // build-country-data.
-/** One entity's dumped names bucketed into our content tags. */
-const bucketWiki = (names) => {
-  const out = {};
-  for (const lang of NAME_LANGS) {
-    const v = bucketLangWiki(pickLang(names, lang));
-    if (v !== undefined) out[lang] = v;
-  }
-  return out;
-};
 /** The English name a bucketed entity draws by, for the stratum match lists. */
 const enNameOf = (en) =>
-  en === undefined ? undefined : typeof en === "string" ? en : en.pref ?? en.short ?? en.long;
+  en === undefined ? undefined : typeof en === "string" ? en : en.pref ?? en.short ?? en.official ?? en.long;
 
 // --- Classification ---------------------------------------------------------
 // The ten type flags, in the column order dump-language-data.mjs writes them.

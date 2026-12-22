@@ -10,8 +10,8 @@
   "languages": ["en","de","es","fr","it","ja","ja-Latn","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],
   "generatedRomaji": true,
   "sources": ["Names & variants: Wikidata labels, official and short names of the capitals (P36) — https://www.wikidata.org/wiki/Property:P36 (see scripts/geography/dump-country-data.mjs)"],
-  "lastUpdated": "2026-12-16",
-  "lastChecked": "2026-12-16",
+  "lastUpdated": "2026-12-22",
+  "lastChecked": "2026-12-22",
   "defaultNames": "pref",
   "omittable": [
     {
@@ -24,12 +24,12 @@
   ],
   "tiers": [
     [
-      {"en":{"pref":"Washington, D.C.","short":"Washington","long":"Washington, District of Columbia"},"de":"Washington, D.C.","es":"Washington D. C.","fr":"Washington","it":{"pref":"Washington D.C.","short":"Washington"},"ja":"ワシントンD.C.","ko":"워싱턴 D.C.","zh-Hans":"华盛顿哥伦比亚特区","zh-Hant":"華盛頓哥倫比亞特區","pt":"Washington, D.C.","ru":"Вашингтон","tr":"Washington","pl":"Waszyngton","nl":"Washington D.C.","bg":"Вашингтон","cs":"Washington, D.C.","da":"Washington D.C.","et":"Washington","fi":"Washington","el":"Ουάσινγκτον","he":"וושינגטון די. סי.","hu":"Washington","lv":"Vašingtona","mk":"Вашингтон","no":"Washington D.C.","ro":"Washington, D.C.","sr":"Вашингтон","sk":{"pref":"Washington D.C.","others":["Washington, D. C."]},"sv":"Washington, D.C.","tl":"Washington, D.C."},
+      {"en":{"pref":"Washington, D.C.","short":"Washington","official":"Washington, District of Columbia"},"de":"Washington, D.C.","es":"Washington D. C.","fr":"Washington","it":{"pref":"Washington D.C.","short":"Washington"},"ja":"ワシントンD.C.","ko":"워싱턴 D.C.","zh-Hans":"华盛顿哥伦比亚特区","zh-Hant":"華盛頓哥倫比亞特區","pt":"Washington, D.C.","ru":"Вашингтон","tr":"Washington","pl":"Waszyngton","nl":"Washington D.C.","bg":"Вашингтон","cs":"Washington, D.C.","da":"Washington D.C.","et":"Washington","fi":"Washington","el":"Ουάσινγκτον","he":"וושינגטון די. סי.","hu":"Washington","lv":"Vašingtona","mk":"Вашингтон","no":"Washington D.C.","ro":"Washington, D.C.","sr":"Вашингтон","sk":{"pref":"Washington D.C.","others":["Washington, D. C."]},"sv":"Washington, D.C.","tl":"Washington, D.C."},
       {"en":"Mexico City","de":"Mexiko-Stadt","es":{"pref":"Ciudad de México","short":"CDMX"},"fr":"Mexico","it":"Città del Messico","ja":"メキシコシティ","ko":"멕시코시티","zh-Hans":"墨西哥城","zh-Hant":"墨西哥城","pt":"Cidade do México","ru":"Мехико","tr":"Meksiko","pl":"Meksyk","nl":"Mexico-Stad","bg":"Мексико","cs":"Ciudad de México","et":"México","fi":"México","el":"Πόλη του Μεξικού","he":"מקסיקו סיטי","hu":"Mexikóváros","lv":"Mehiko","mk":"Мексико","no":"Mexico by","ro":"Ciudad de México","sr":"Мексико Сити","sk":"Mexiko","tl":"Lungsod ng Mehiko"}
     ],
 
     [
-      {"en":{"pref":"Ottawa","long":"City of Ottawa"},"de":"Ottawa","es":"Ottawa","fr":"Ottawa","it":"Ottawa","ja":"オタワ","ko":"오타와","zh-Hans":"渥太华","zh-Hant":"渥太華","pt":"Ottawa","ru":"Оттава","tr":"Ottawa","pl":"Ottawa","nl":"Ottawa","bg":"Отава","cs":"Ottawa","da":"Ottawa","et":"Ottawa","fi":"Ottawa","el":"Οττάβα","he":"אוטווה","hu":"Ottawa","lv":"Otava","mk":"Отава","no":"Ottawa","ro":"Ottawa","sr":"Отава","sk":"Ottawa","sv":"Ottawa","tl":"Ottawa"}
+      {"en":{"pref":"Ottawa","official":"City of Ottawa"},"de":"Ottawa","es":"Ottawa","fr":"Ottawa","it":"Ottawa","ja":"オタワ","ko":"오타와","zh-Hans":"渥太华","zh-Hant":"渥太華","pt":"Ottawa","ru":"Оттава","tr":"Ottawa","pl":"Ottawa","nl":"Ottawa","bg":"Отава","cs":"Ottawa","da":"Ottawa","et":"Ottawa","fi":"Ottawa","el":"Οττάβα","he":"אוטווה","hu":"Ottawa","lv":"Otava","mk":"Отава","no":"Ottawa","ro":"Ottawa","sr":"Отава","sk":"Ottawa","sv":"Ottawa","tl":"Ottawa"}
     ],
 
     [
@@ -44,7 +44,7 @@
     ],
 
     [
-      {"en":"Panama City","de":"Panama-Stadt","es":{"pref":"Ciudad de Panamá","short":"Panamá"},"fr":"Panama","it":"Panama","ja":"パナマ市","ko":"파나마시티","zh-Hans":"巴拿马城","zh-Hant":"巴拿馬城","pt":"Cidade do Panamá","ru":"Панама","tr":"Panama","pl":"Panama","nl":"Panama-Stad","bg":"Панама","cs":"Panamá","et":"Panamá","fi":"Panamá","el":"Πόλη του Παναμά","he":"פנמה סיטי","hu":"Panamaváros","lv":"Panama","mk":"Панама","no":"Panama by","ro":"Ciudad de Panamá","sr":"Панама","sk":"Panama","tl":"Lungsod ng Panama"},
+      {"en":"Panama City","de":"Panama-Stadt","es":{"pref":"Ciudad de Panamá","official":"Panamá"},"fr":"Panama","it":"Panama","ja":"パナマ市","ko":"파나마시티","zh-Hans":"巴拿马城","zh-Hant":"巴拿馬城","pt":"Cidade do Panamá","ru":"Панама","tr":"Panama","pl":"Panama","nl":"Panama-Stad","bg":"Панама","cs":"Panamá","et":"Panamá","fi":"Panamá","el":"Πόλη του Παναμά","he":"פנמה סיטי","hu":"Panamaváros","lv":"Panama","mk":"Панама","no":"Panama by","ro":"Ciudad de Panamá","sr":"Панама","sk":"Panama","tl":"Lungsod ng Panama"},
       {"en":"Kingston","ja":"キングストン","ko":"킹스턴","zh-Hans":"金斯敦","zh-Hant":"京斯敦","ru":"Кингстон","bg":"Кингстън","el":"Κίνγκστον","he":"קינגסטון","lv":"Kingstona","mk":"Кингстон","sr":"Кингстон"},
       {"en":"Port of Spain","es":"Puerto España","fr":"Port-d'Espagne","ja":"ポートオブスペイン","ko":"포트오브스페인","zh-Hans":"西班牙港","zh-Hant":"西班牙港","ru":"Порт-оф-Спейн","pl":{"pref":"Port of Spain","others":["Port-of-Spain"]},"bg":"Порт ъф Спейн","da":"Port-of-Spain","el":{"pref":"Πορτ-οφ-Σπέιν","others":["Πορτ οφ Σπέιν"]},"he":"פורט אוף ספיין","lv":"Portofspeina","mk":"Порт оф Спејн","sr":{"pref":"Порт ов Спејн","others":["Порт-ов-Спејн"]},"tl":{"pref":"Puwerto Espanya","short":"Puerto Espanya"}}
     ],
