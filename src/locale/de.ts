@@ -488,6 +488,34 @@ export const de: UIStrings = {
                 "während es noch kaum Themen gibt, welche diese Sprache überhaupt abdecken.{br}"+
                 "Aber je mehr mithelfen, desto früher werden neue Sprachen freigeschaltet!{br}"+
                 "=> Schau hierzu gerne in den Contribution Guide unten!",
+    variant: {
+      label: "Variante:",
+      primary: "primär",
+      forms: { official: "offiziell", short: "kurz", old: "alt", shold: "alt kurz" },
+      info: {
+        primary: "„primär“: die Bezeichnung, der Name, auf dem die Listen aufbauen; die Zellen zeigen ihre Zustände.",
+        official: "„offiziell“: die offiziellen Namen (P1448) ohne Endzeitpunkt; die Langform der Listen zeigt den kürzesten, der noch länger ist als der primäre, einen bevorzugten zuerst.",
+        short: "„kurz“: die Kurznamen (P1813) ohne Endzeitpunkt, sonst ein Wikipedia-Titel, der kürzer ist als der primäre Name; die Listen zeigen den primären Namen, wo er darunter ist, sonst den längsten, der noch kürzer ist.",
+        old: "„alt“: die offiziellen Namen mit Endzeitpunkt (P582), der jüngste zuerst.",
+        shold: "„alt kurz“: die Kurznamen mit Endzeitpunkt, der jüngste zuerst.",
+      },
+      shared: (lang) => `Hier ist der offizielle Name der auf ${lang}, in jeder Sprache derselbe.`,
+      scale: "Eine Zelle zählt die Werte ohne die missbilligten; ihre Farbe folgt denen, die die Form ausmachen, den bevorzugten, wo es welche gibt, bei den beendeten Namen der grössten Gruppe mit demselben Endzeitpunkt: 0 grau, 1 grün, 2 gelb, 3 orange, 4 und mehr rot.",
+      allLangs: "alle",
+      hover: {
+        names: {
+          official: { one: "Offizieller Name", many: "Offizielle Namen", none: "kein offizieller Name angegeben" },
+          short: { one: "Kurzname", many: "Kurznamen", none: "kein Kurzname angegeben" },
+          old: { one: "Früherer Name", many: "Frühere Namen", none: "kein früherer Name angegeben" },
+          shold: { one: "Früherer Kurzname", many: "Frühere Kurznamen", none: "kein früherer Kurzname angegeben" },
+        },
+        preferred: "bevorzugt",
+        deprecated: "missbilligt",
+        from: (date) => `ab ${date}`,
+        until: (date) => `bis ${date}`,
+        title: "der Wikipedia-Titel springt ein",
+      },
+    },
     item: "Eintrag",
     numeric: {
       population: "Einwohner",

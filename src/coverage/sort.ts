@@ -33,13 +33,26 @@ interface Criterion {
   dir: SortDir;
 }
 
+/** The variant view's cells, for sorting by them (variants.ts): `c` the count the colour
+ *  follows, `n` every value. */
+export interface VariantCounts {
+  langs: readonly string[];
+  cell: (it: SortableItem, lang: string) => { n: number; c: number };
+}
+
 // The ordered criteria for a sort state. The clicked column leads; shared tie-breakers —
 // fewest gaps, then largest number, then name, then id — follow so the order is total and
 // stable regardless of the input order. Under a language column the gaps count signed, so
 // its missing labels run from the easy wins (otherwise well covered) to the hard cases and
 // the rows that have it from the most other gaps to none: the fully covered sink to the
 // end. A reversed click mirrors that.
-function criteria(state: SortState): Criterion[] {
+//
+// In the variant view the counts take the place of the label states: the initial order puts
+// the rows with the most competing values first (the largest colour count in any column, then
+// all values together), and a language column sorts by its colour and number, then by the
+// row's counts as the initial order does, so where the column is empty the rows with values
+// elsewhere still come first. A reversed click mirrors all of it.
+function criteria(state: SortState, counts?: VariantCounts): Criterion[] {
   const name = (i: SortableItem) => (i.name ?? "").toLowerCase();
   const byName: Criterion = { of: name, dir: "asc" };
   const byNum: Criterion = { of: (i) => i.num ?? -Infinity, dir: "desc" };
@@ -47,6 +60,21 @@ function criteria(state: SortState): Criterion[] {
   const byId: Criterion = { of: (i) => i.qid, dir: "asc" };
   if (state.key === "name") return [{ of: name, dir: state.dir }, byId];
   if (state.key === "num") return [{ of: (i) => i.num ?? -Infinity, dir: state.dir }, byName, byId];
+  if (counts) {
+    const most = (i: SortableItem) => Math.max(0, ...counts.langs.map((l) => counts.cell(i, l).c));
+    const total = (i: SortableItem) => counts.langs.reduce((a, l) => a + counts.cell(i, l).n, 0);
+    if (state.key === null) return [{ of: most, dir: "desc" }, { of: total, dir: "desc" }, byNum, byName, byId];
+    const lang = state.key;
+    return [
+      { of: (i) => counts.cell(i, lang).c, dir: state.dir },
+      { of: (i) => counts.cell(i, lang).n, dir: state.dir },
+      { of: most, dir: state.dir },
+      { of: total, dir: state.dir },
+      byNum,
+      byName,
+      byId,
+    ];
+  }
   if (state.key === null) return [byGaps, byNum, byName, byId];
   const lang = state.key;
   const signedGaps = (i: SortableItem) => (isMissing(i, lang) ? missingCount(i) : -missingCount(i));
@@ -59,8 +87,8 @@ const cmp = (a: number | string, b: number | string): number =>
 
 /** A stable, total ordering of the items for the given sort state. Each criterion is read
  *  once per item, not once per comparison: a row's weight walks all its cells. */
-export function sortItems<T extends SortableItem>(items: readonly T[], state: SortState): T[] {
-  const crit = criteria(state);
+export function sortItems<T extends SortableItem>(items: readonly T[], state: SortState, counts?: VariantCounts): T[] {
+  const crit = criteria(state, counts);
   const keyed = items.map((item) => ({ item, keys: crit.map(({ of }) => of(item)) }));
   keyed.sort((a, b) => {
     for (let i = 0; i < crit.length; i++) {

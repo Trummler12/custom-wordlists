@@ -436,6 +436,28 @@ export interface CoveragePageStrings {
    *  (not through html/Msg), so they fall at clause ends rather than mid-sentence. */
   uiOnly: string;
   uiOnlyHint: string;
+  /** The variant view (#40 step 7): the dropdown beside the row count that switches the table
+   *  from the label states to a name form's values, and its ℹ️. `info` explains each choice
+   *  (one line each in the ℹ️ hover), `shared(lang)` the form every language shares, `scale`
+   *  the counts and colours. `allLangs` heads the one column of a shared form; `hover` heads a
+   *  cell's values (`names`: one, several, none) and words a value's notes. */
+  variant: {
+    label: string;
+    primary: string;
+    forms: { official: string; short: string; old: string; shold: string };
+    info: { primary: string; official: string; short: string; old: string; shold: string };
+    shared: (lang: string) => string;
+    scale: string;
+    allLangs: string;
+    hover: {
+      names: Record<"official" | "short" | "old" | "shold", { one: string; many: string; none: string }>;
+      preferred: string;
+      deprecated: string;
+      from: (date: string) => string;
+      until: (date: string) => string;
+      title: string;
+    };
+  };
   /** The first column's header. */
   item: string;
   /** The numeric column's header, chosen by the dataset's `numeric` key. */
