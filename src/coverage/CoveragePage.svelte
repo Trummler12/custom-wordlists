@@ -1581,13 +1581,18 @@
     font-style: italic; /* a bare Q-id: Wikidata has no label in any of these languages */
     opacity: 0.8;
   }
+  /* The URL language's column: a yellow line down each side. Not round each cell: its bottom
+     edge would read as the yellow band of "w" and "e", and it would melt into a yellow cell. */
   .here {
-    outline: 3px solid #e3b23c; /* the URL language's column — a thicker yellow edge */
-    outline-offset: -3px;
+    --here: inset 3px 0 #e3b23c, inset -3px 0 #e3b23c;
+    box-shadow: var(--here);
+  }
+  tbody tr:hover td.here {
+    box-shadow: var(--here), inset 0 0 0 100px rgba(127, 127, 127, 0.18);
   }
   /* The boundary between the official languages and the rest. A thicker, more opaque grey
-     than the 1px grid, so it reads as a divider in both themes; the yellow `.here` marker
-     is an outline painted on top, so it still wins where the two land on the same column. */
+     than the 1px grid, so it reads as a divider in both themes; the yellow `.here` lines
+     are painted inside the cell, so they still show where the two land on the same column. */
   .divider {
     border-right: 3px solid rgba(128, 128, 128, 0.85);
   }
