@@ -158,8 +158,8 @@
   let data = $state.raw<Coverage | null>(null);
   let error = $state<string | null>(null);
 
-  // The URL's language starts "pre-clicked" (its gaps on top); with none, the most-gaps
-  // default order kicks in (see sort.ts).
+  // The URL's language starts "pre-clicked" (its gaps on top); with none, the default order
+  // (fewest gaps first, see sort.ts) kicks in.
   let sort = $state<SortState>(route.lang ? { key: route.lang, dir: "desc" } : { key: null, dir: "desc" });
   let page = $state(0);
 

@@ -432,7 +432,6 @@ export interface CoveragePageStrings {
   /** The box beside it that sorts a language column's states by their subcases too. */
   sortSubcases: string;
   sortSubcasesHint: string;
-  /** A cell's hover: the fields its case involves, each on a line. */
   /** A cell's hover: per field its name ("Label: …") or its absence ("no label"), and the
    *  hover's own notes beside the legend's case texts. */
   cellHover: {

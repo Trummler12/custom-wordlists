@@ -241,7 +241,6 @@ export function titleOf(item, tag) {
   return item?.titles?.[tag] ?? chain.map((s) => item?.names?.[s]?.find((t) => t.title)?.name).find(Boolean);
 }
 
-/** The item's `mul` label, if it has one. */
 // --- name statements (P1448 official, P1813 short) -------------------------------------
 // The geography dumps read these through their statements, not `wdt:`, so a build can weigh
 // what #40 steps 6b/6c ask for: rank, start (P580) and end time (P582). A term's flag is
@@ -290,6 +289,7 @@ export const truthy = (flag) => flag === true || (Array.isArray(flag) && flag.so
 /** Whether a term's flag has a preferred statement. */
 export const preferred = (flag) => Array.isArray(flag) && flag.some((s) => s.rank === "+");
 
+/** The item's `mul` label, if it has one. */
 export const mulOf = (item) => item?.names?.mul?.find((t) => t.pref)?.name;
 
 /** Whether an article title confirms a `mul` label: as it is, without a trailing bracket

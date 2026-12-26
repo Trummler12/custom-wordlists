@@ -1,5 +1,6 @@
-// Ordering the coverage rows. The default order surfaces the gaps a contributor came for —
-// the URL language's missing labels first — and clicking a column header re-sorts by it.
+// Ordering the coverage rows. A URL language opens sorted by its column, its missing labels
+// on top; without one the rows run from the fewest gaps to the most. Clicking a column
+// header re-sorts by it.
 // Pure and tested; the page just holds the SortState and renders sortItems' output.
 
 import { CASES, MARK_CASE } from "./legend";
@@ -13,7 +14,7 @@ export type SortableItem = CoverageItem;
 export type SortKey = "name" | "num" | (string & {});
 export type SortDir = "asc" | "desc";
 export interface SortState {
-  /** null is the initial, no-column-clicked state (most-gaps order). */
+  /** null is the initial, no-column-clicked state (fewest gaps first). */
   key: SortKey | null;
   dir: SortDir;
 }
