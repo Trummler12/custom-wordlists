@@ -98,6 +98,16 @@
   const closeNavOutside = (e: PointerEvent) => {
     if (navOpen && !(e.target as Element | null)?.closest?.(".topic-nav")) navOpen = false;
   };
+  // Escape closes the open panel (the legend, the topic menu) and hands the focus back to
+  // its button, as its ✕ does.
+  const closeOnEscape = (e: KeyboardEvent) => {
+    if (e.key !== "Escape") return;
+    if (legendOpen) closeLegend();
+    else if (navOpen) {
+      navOpen = false;
+      navBtn?.focus();
+    }
+  };
 
   // The dropdown lists each UI language under its own name (endonym), computed once.
   const endonym = (code: string): string => {
@@ -164,6 +174,10 @@
     if (legendOpen && !(e.target as Element | null)?.closest?.(".legend-host")) legendOpen = false;
   };
   let legendBtn = $state<HTMLButtonElement>();
+  const closeLegend = () => {
+    legendOpen = false;
+    legendBtn?.focus();
+  };
   let legendHeadH = $state(0);
   let mainEl = $state<HTMLElement>();
   const rem = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
@@ -470,6 +484,7 @@
     closeLegendOutside(e);
     closeNavOutside(e);
   }}
+  onkeydown={closeOnEscape}
 />
 
 <header>
@@ -678,7 +693,7 @@
                 <label class="legend-toggle"><input type="checkbox" checked={legendTable} onchange={(e) => setLegendTable(e.currentTarget.checked)} />{plain(ui.legend.table.toggle)}</label>
                 <label class="legend-toggle"><input type="checkbox" bind:checked={details} />{plain(ui.legend.details)}</label>
               </span>
-              <button type="button" class="legend-close" aria-label={plain(ui.legend.close)} title={plain(ui.legend.close)} onclick={() => (legendOpen = false)}>✕</button>
+              <button type="button" class="legend-close" aria-label={plain(ui.legend.close)} title={plain(ui.legend.close)} onclick={closeLegend}>✕</button>
             </div>
             {#snippet chip(c: Case)}
               {@const it = sample(c)}
