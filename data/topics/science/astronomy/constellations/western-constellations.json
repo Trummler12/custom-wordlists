@@ -15,8 +15,9 @@
   },
   "languages": ["en","de","es","fr","it","ja","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],
   "sources": "Entries & names: Wikidata, the instances of https://www.wikidata.org/wiki/Q8928, https://www.wikidata.org/wiki/Q4193029, https://www.wikidata.org/wiki/Q1620914 with at least 5 sitelinks (see scripts/science/class-topics.mjs); tiers 2 and 3: Ptolemy's groups, Almagest (G. J. Toomer's translation, 1984, pp. 341-399)",
-  "lastUpdated": "2026-12-22",
-  "lastChecked": "2026-12-22",
+  "lastUpdated": "2026-12-26",
+  "lastChecked": "2026-12-26",
+  "defaultNames": "pref",
   "tiers": [
     [
       {"pref":{"en":"Gemini","de":"Zwillinge","es":"Géminis","fr":"Gémeaux","it":"Gemelli","ja":"ふたご座","ko":"쌍둥이자리","zh-Hans":"双子座","zh-Hant":"雙子座","ru":"Близнецы","pl":"Bliźnięta","nl":"Tweelingen","bg":"Близнаци","cs":"Blíženci","da":"Tvillingerne","et":"Kaksikud","fi":"Kaksoset","el":"Δίδυμοι","he":"תאומים","hu":"Ikrek","lv":"Dvīņi","mk":"Близнаци","no":"Tvillingene","ro":"Gemenii","sr":"Близанци","sk":"Blíženci","sv":"Tvillingarna"},"official":"Gemini","?":["tl"]},

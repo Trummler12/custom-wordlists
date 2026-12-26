@@ -176,6 +176,9 @@ async function main() {
     sources: `Entries & names: Wikidata, ${memberText} (see scripts/science/class-topics.mjs)${cfg.sources ? `; ${cfg.sources}` : ""}`,
     lastUpdated: old?.lastUpdated ?? today,
     lastChecked: old?.lastChecked ?? today,
+    // The official name stands for every language (Latin), so the lists open on each
+    // language's own label; "long" would show "Gemini" in German.
+    ...(cfg.officialLanguage ? { defaultNames: "pref" } : {}),
     ...(ofKind("omitted").length ? { omitted: ofKind("omitted") } : {}),
     ...(ofKind("omittable").length ? { omittable: ofKind("omittable") } : {}),
     tiers,
