@@ -877,6 +877,8 @@
   }
   .controls {
     display: flex;
+    flex-wrap: wrap; /* a long topic title on a phone: the language menu goes below it */
+    justify-content: flex-end;
     align-items: center;
     gap: 0.75rem;
   }

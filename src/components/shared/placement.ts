@@ -66,7 +66,8 @@ export function place(input: PlaceInput): Placement {
   const caps = [vp.width - 2 * gutter];
   if (frame) caps.push(frame.right - frame.left);
   if (input.maxWidth !== undefined) caps.push(input.maxWidth);
-  const maxWidth = Math.max(0, Math.min(...caps)) + (input.extraWidth ?? 0);
+  // The scrollbar's room widens the cap, but never past the viewport (a phone's legend).
+  const maxWidth = Math.min(Math.max(0, Math.min(...caps)) + (input.extraWidth ?? 0), Math.max(0, vp.width - 2 * gutter));
   const width = Math.min(size.width, maxWidth);
   // Placed by its content's width: a scrollbar is added on the right, so the content
   // stays where it was when one appears.
