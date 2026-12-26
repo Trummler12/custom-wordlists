@@ -65,14 +65,18 @@
       return FALLBACK_LANG;
     }
   })();
-  const ui = $derived(strings(uiLang, fallbackLang).coveragePage);
+  const appUi = $derived(strings(uiLang, fallbackLang));
+  const ui = $derived(appUi.coveragePage);
   const numLabel = (key: string): string => (ui.numeric as Record<string, string>)[key] ?? key;
 
   // Topic names come from the topic data, not a duplicated locale table (the "locale-like
   // data" rule): the manifest carries each topic's localized title, and the pages hang in
   // its category tree (tree.ts), named by their long titles.
   let manifest = $state.raw<Manifest | null>(null);
-  loadManifest().then((m) => (manifest = m)).catch(() => {});
+  let manifestError = $state<string | null>(null);
+  loadManifest()
+    .then((m) => (manifest = m))
+    .catch((e) => (manifestError = e instanceof Error ? e.message : String(e)));
   const tree = $derived(manifest ? coverageTree(manifest.topics, COVERAGE_TOPICS) : null);
   const trail = $derived(tree && route.topic ? pathTo(tree, route.topic) : []);
   /** A page's name; the bare id until the manifest is in. */
@@ -366,6 +370,7 @@
   const cols = $derived(variantOn && data?.meta.shared ? [SHARED] : displayLangs);
   async function pickVariant(v: "primary" | VariantForm) {
     variant = v;
+    variantError = null;
     page = 0;
     if (v === "primary" || variants || !route.topic) return;
     try {
@@ -610,6 +615,12 @@
       <div class="cov-tree-root">
         <CoverageTree node={tree} categories={manifest?.categories} lang={uiLang} current={null} open={() => true} href={topicHref} />
       </div>
+    {:else if manifestError}
+      <!-- Without the manifest there is no tree: the pages by id, so they stay reachable. -->
+      <p class="error" role="alert"><Msg text={appUi.tree.loadError(manifestError)} /></p>
+      <ul>
+        {#each COVERAGE_TOPICS as t (t)}<li><a href={topicHref(t)}>{t}</a></li>{/each}
+      </ul>
     {/if}
   </main>
 {:else if error}
