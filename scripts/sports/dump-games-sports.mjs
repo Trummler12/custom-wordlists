@@ -28,7 +28,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { labelFor, qid, sparql, terms } from "../lib/wikidata.mjs";
+import { addTitleExtras, labelFor, qid, sparql, terms } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const RAW = join(ROOT, "data-raw", "sports", "games");
@@ -138,9 +138,11 @@ async function main() {
       ...(demonstrations.length ? { demonstrations } : {}),
       ...(parents.has(q) ? { parents: [...new Set(parents.get(q))].sort() } : {}),
       names: byId[q].names,
+      ...(byId[q].titles ? { titles: byId[q].titles } : {}),
     };
   }
 
+  await addTitleExtras(out);
   const losses = lostEditions(await readFile(OUT, "utf8").then(JSON.parse).catch(() => ({})), out);
   if (losses.length) {
     console.log(`  editions lost against the previous dump (${losses.length}):`);

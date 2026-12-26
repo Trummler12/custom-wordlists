@@ -12,6 +12,7 @@ import {
   resolveWord,
   unknownLangs,
   isUnknownIn,
+  ownPart,
 } from "./words";
 import type { Group } from "./types";
 
@@ -107,6 +108,20 @@ describe("resolveWord", () => {
 describe("renderEntry", () => {
   const pair = { short: "SpongeBob", long: "SpongeBob SquarePants" };
 
+  it("reads the official name, then a full one, then the curated long under 'long'", () => {
+    const country = { pref: "Germany", official: "Federal Republic of Germany", long: "Deutschland (long)" };
+    expect(renderEntry(country, "long", "en")).toEqual(["Federal Republic of Germany"]);
+    expect(renderEntry({ pref: "Goku", full: "Son Goku", long: "Kakarot" }, "long", "en")).toEqual(["Son Goku"]);
+    expect(renderEntry({ pref: "Goku", long: "Kakarot" }, "long", "en")).toEqual(["Kakarot"]);
+  });
+
+  it("adds the old official names under 'all' only, after the current forms", () => {
+    const e = { pref: "Eswatini", official: { en: "Kingdom of Eswatini" }, old: ["Swaziland", "Kingdom of Swaziland"] };
+    expect(renderEntry(e, "pref", "en")).toEqual(["Eswatini"]);
+    expect(renderEntry(e, "both", "en")).toEqual(["Eswatini", "Kingdom of Eswatini"]);
+    expect(renderEntry(e, "all", "en")).toEqual(["Eswatini", "Kingdom of Eswatini", "Swaziland", "Kingdom of Swaziland"]);
+  });
+
   it("emits the requested form of a pair", () => {
     expect(renderEntry(pair, "short", "en")).toEqual(["SpongeBob"]);
     expect(renderEntry(pair, "long", "en")).toEqual(["SpongeBob SquarePants"]);
@@ -201,6 +216,24 @@ describe("renderEntry", () => {
       "USA",
       "America",
     ]);
+  });
+
+  it("reads ranked values: one shown per single form, the rest under 'all', deprecated ones never", () => {
+    const e = {
+      pref: "United States",
+      short: [{ "+": "USA" }, "United States", { "-": "Columbia" }],
+      official: [{ "+": "the United States of America" }, "United States of America"],
+      shold: "Colonies",
+    };
+    expect(renderEntry(e, "short", "en")).toEqual(["USA"]);
+    expect(renderEntry(e, "long", "en")).toEqual(["the United States of America"]);
+    expect(renderEntry(e, "all", "en")).toEqual(["United States", "USA", "the United States of America", "Colonies", "United States of America"]);
+  });
+
+  it("shows a label Wikidata also gives as a short name as the short one, and an official name longer than the label", () => {
+    expect(renderEntry({ pref: "Китай", short: ["Китай", "КНР"] }, "short", "ru")).toEqual(["Китай"]);
+    expect(renderEntry({ pref: "India", official: ["India", "Republic of India", "Republic of Bharat"] }, "long", "en")).toEqual(["Republic of India"]);
+    expect(renderEntry({ pref: "английский язык", short: ["англ.", "английский"] }, "short", "ru")).toEqual(["английский"]);
   });
 });
 
@@ -359,5 +392,33 @@ describe("unknownLangs / isUnknownIn", () => {
   it("leaves resolution alone: `?` is not a language", () => {
     expect(resolveWord(coin, "de")).toBe("Gimmighoul Coin");
     expect(resolveWord(coin, "fr")).toBe("Pièce de Mordudor");
+  });
+
+  it("lets only a name close the gap: an own key with other forms only leaves it open", () => {
+    const named = { en: { pref: "Liechtenstein" }, no: { official: "Fyrstedømmet Liechtenstein" }, "?": ["no"] };
+    expect(isUnknownIn(named, "no")).toBe(true);
+    expect(isUnknownIn({ ...named, no: { pref: "Liechtenstein", official: "Fyrstedømmet Liechtenstein" } }, "no")).toBe(false);
+  });
+});
+
+describe("ownPart", () => {
+  it("keeps an own block's other forms, the stand-in pref out", () => {
+    const e = { en: { pref: "Liechtenstein" }, no: { official: "Fyrstedømmet Liechtenstein" }, "?": ["no"] };
+    expect(ownPart(e, "no")).toEqual({ official: "Fyrstedømmet Liechtenstein" });
+    expect(ownPart({ en: "Gimmighoul Coin", "?": ["de"] }, "de")).toBeUndefined();
+  });
+
+  it("keeps a name pair's forms written for every language or for this one", () => {
+    const gemini = { pref: { en: "Gemini", de: "Zwillinge" }, official: "Gemini", "?": ["tl"] };
+    const own = ownPart(gemini, "tl")!;
+    expect(own).toEqual({ official: "Gemini" });
+    // A mode reading the official name finds it; one that doesn't renders nothing.
+    expect(renderEntry(own, "pref", "tl")).toEqual(["Gemini"]);
+    expect(renderEntry(own, "short", "tl")).toEqual([]);
+    expect(ownPart({ pref: { en: "Ox" }, short: { en: "Ox", de: "Rind" }, "?": ["tl"] }, "tl")).toBeUndefined();
+  });
+
+  it("has none in English, whose block is the stand-in", () => {
+    expect(ownPart({ en: { official: "X" }, "?": ["en"] }, "en")).toBeUndefined();
   });
 });

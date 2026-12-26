@@ -13,14 +13,16 @@
 /** The path segment that fronts every coverage route (and the built entry filename). */
 const PREFIX = "coverage";
 
-/** The Wikidata-sourced topics that have a coverage dataset (data/coverage/<topic>.json). */
-export const COVERAGE_TOPICS = [
-  "countries", "capitals", "languages", "continents", "elements", "sports",
-  "western-constellations", "chinese-constellations",
-] as const;
-export type CoverageTopic = (typeof COVERAGE_TOPICS)[number];
+/** The Wikidata-sourced topics that have a coverage dataset (data/coverage/<topic>.json),
+ *  read from that folder when the build starts (vite.config.ts). */
+export const COVERAGE_TOPICS: readonly string[] = __COVERAGE_PAGES__;
+export type CoverageTopic = string;
 
 const TOPICS = new Set<string>(COVERAGE_TOPICS);
+
+/** The case count page's segment in place of a topic (#40 step 7b): no topic may take it
+ *  (vite.config.ts refuses one). */
+export const CASES_PAGE = "cases";
 
 export interface Route {
   /** A known coverage topic, or null when the path names none (render the index). */
@@ -29,6 +31,8 @@ export interface Route {
   lang: string | null;
   /** The interface language for the page chrome; null when the path omits it. */
   uiLang: string | null;
+  /** The case count page (`coverage/cases/<lang?>/<uiLang?>`), present only there. */
+  cases?: true;
 }
 
 /** Which coverage page a manifest topic feeds, or null when it has none. Only a topic
@@ -52,6 +56,7 @@ export function coverageTopicOf(topic: {
 /** Segments (already base-stripped, empties removed) => the route. */
 export function segmentsToRoute(segs: string[]): Route {
   const [topic, lang = null, uiLang = null] = segs;
+  if (topic === CASES_PAGE) return { topic: null, lang, uiLang, cases: true };
   return { topic: topic && TOPICS.has(topic) ? (topic as CoverageTopic) : null, lang, uiLang };
 }
 

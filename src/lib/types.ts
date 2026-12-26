@@ -140,10 +140,26 @@ export type LocalizedString = string | LangMap<string>;
  *  `renderEntry`). `others` carries the variants that are none of pref/short/long
  *  (Taiwan's further English names) — surfaced only by the `all` mode. Every field
  *  localizes. */
+/** A form's value as a build writes it from Wikidata: plain at normal rank, else marked
+ *  `{ "+": … }` (preferred) or `{ "-": … }` (deprecated). */
+export type RankedValue = LocalizedString | { "+": LocalizedString } | { "-": LocalizedString };
+
 export interface NamePair {
+  /** The languages it has no `pref` in (see `UNKNOWN` in lib/words), where its other forms
+   *  stand for every language (the constellations' Latin official name). */
+  "?"?: string[];
   pref?: LocalizedString;
-  short?: LocalizedString;
+  /** The short name (P1813), or several; the app shows one (`pickFirst`). */
+  short?: RankedValue | RankedValue[];
   long?: LocalizedString;
+  /** The official name (P1448), or several, read by the `long` mode ahead of `full` and `long`. */
+  official?: RankedValue | RankedValue[];
+  /** A full name (a character's), read by the `long` mode after `official`. */
+  full?: LocalizedString;
+  /** Official names no longer in use, surfaced only by the `all` mode. */
+  old?: RankedValue | RankedValue[];
+  /** Short names no longer in use, surfaced only by the `all` mode. */
+  shold?: RankedValue | RankedValue[];
   others?: LocalizedString | LocalizedString[];
 }
 
@@ -164,7 +180,20 @@ type LangMapEntry = { en: string | NamePair; "?"?: string[] } & Record<
 /** A word resolved to the active language: a plain string, or a named-forms object
  *  carrying whichever of `pref`/`short`/`long` the entry had, plus `others` for the
  *  `all` mode — each present exactly when the entry carried it. */
-export type Word = string | { pref?: string; short?: string; long?: string; others?: string[] };
+export type Word = string | ResolvedForms;
+
+/** The forms of a named-forms entry in one language; the list forms as lists. */
+export interface ResolvedForms {
+  pref?: string;
+  short?: string;
+  long?: string;
+  official?: string;
+  full?: string;
+  old?: string[];
+  shold?: string[];
+  /** Beside the entry's own others, the values a single form did not show (`pickFirst`). */
+  others?: string[];
+}
 
 /** Which form(s) of a named-forms entry a group emits. Per group, default "long"
  *  (or "pref" for a list that has one). `pref` is the canonical name and the fallback

@@ -24,6 +24,7 @@ Contributors almost never need a 🔒 script: proposing or fixing a list goes th
 | `build-index.mjs` | `build:index` | Scans `data/topics/**` into `data/index.json`, the light manifest the frontend loads first. Runs automatically before `dev` and `build`. |
 | `validate-data.mjs` | `validate` | Checks every topic against the schema plus the cross-checks it can't express — inherited tier bands, duplicate words, declared languages, omission rules still live. Run before opening a PR. |
 | `check-wraps.mjs` | `check:wraps` | Flags mid-sentence line breaks in the project's Markdown (house style). Only reports, never fails. |
+| `build-coverage-doc.mjs` | – | Writes `docs/Coverage.md` and its cell images (`docs/assets/coverage/`) from the coverage page's own cases, drawings, texts and data, so the document matches the page. Run after the case system or the coverage data changes. |
 | `check-romaji.mjs` | `check:romaji` | Lists the Japanese names on `generatedRomaji` lists that `src/lib/languages/kana.mjs` can't yet read — the ones that fall back to raw kanji — and the missing characters. Only reports; run after adding such a list. Pass one topic's path to check just it. |
 
 ## 🔒 Geography, languages & plates
@@ -37,8 +38,8 @@ Two npm scripts drive the geography-family topics — Continents & Plates, Langu
 
 Supporting, not run directly:
 
-- `bucket-names.mjs` — the shared rule that turns one entity's flagged Wikidata names (`rdfs:label` / P1448 official / P1813 short / Wikipedia article title) into the `{ pref, short?, long?, others? }` shape. Imported by the country dump and build.
-- `coverage.mjs` — writes the slim per-topic dataset under `data/coverage/` that the app's Language Coverage page reads. Imported by every build that is fed from Wikidata.
+- `bucket-names.mjs` — the shared rule that turns one entity's flagged Wikidata names (`rdfs:label` / P1448 official / P1813 short / Wikipedia article title) into the `{ pref, short?, official?, old?, shold?, others? }` shape, every value kept with its rank mark (`{ "+": … }` preferred, `{ "-": … }` deprecated); the app picks the one a single form shows (`src/lib/nameForms.ts`). Imported by the country, language and class-topic builds.
+- `coverage.mjs` — writes the slim per-topic dataset under `data/coverage/` that the app's Language Coverage page reads, and for a topic whose names carry forms its `<topic>.variants.json` (the page's variant view, loaded on demand). Imported by every build that is fed from Wikidata.
 
 The country / capital names also draw on two raw-data files, kept as data rather than inline so they can be edited by hand:
 

@@ -249,6 +249,43 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pangaea",
+      "de": "Pangaea",
+      "es": "Pangea",
+      "fr": "Pangée",
+      "it": "Pangea",
+      "ja": "パンゲア大陸",
+      "ko": "판게아",
+      "zh-Hans": "盤古大陸",
+      "zh-Hant": "盤古大陸",
+      "pt": "Pangeia",
+      "ru": "Пангея",
+      "tr": "Pangea",
+      "pl": "Pangea",
+      "nl": "Pangea",
+      "bg": "Пангея",
+      "cs": "Pangea",
+      "da": "Pangæa",
+      "et": "Pangaea",
+      "fi": "Pangea",
+      "el": "Παγγαία",
+      "he": "פנגיאה",
+      "hu": "Pangea",
+      "lv": "Pangeja",
+      "mk": "Пангеја",
+      "no": "Pangea",
+      "ro": "Pangeea",
+      "sr": "Пангеа",
+      "sk": "Pangea",
+      "sv": "Pangaea",
+      "tl": "Pangaea"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "盘古大陆"
+      ]
     }
   },
   "Q80583": {
@@ -551,6 +588,43 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Gondwana",
+      "de": "Gondwana",
+      "es": "Gondwana",
+      "fr": "Gondwana",
+      "it": "Gondwana",
+      "ja": "ゴンドワナ大陸",
+      "ko": "곤드와나",
+      "zh-Hans": "冈瓦纳大陆",
+      "zh-Hant": "冈瓦纳大陆",
+      "pt": "Gondwana",
+      "ru": "Гондвана",
+      "tr": "Gondvana",
+      "pl": "Gondwana",
+      "nl": "Gondwana (continent)",
+      "bg": "Гондвана",
+      "cs": "Gondwana",
+      "da": "Gondwanaland",
+      "et": "Gondwana",
+      "fi": "Gondwana",
+      "el": "Γκοντβάνα",
+      "he": "גונדוונה",
+      "hu": "Gondwana (őskontinens)",
+      "lv": "Gondvana",
+      "mk": "Гондвана",
+      "no": "Gondwana",
+      "ro": "Gondwana",
+      "sr": "Гондвана",
+      "sk": "Gondwana",
+      "sv": "Gondwana",
+      "tl": "Gondwana"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "岡瓦納大陸"
+      ]
     }
   },
   "Q132033": {
@@ -821,6 +895,43 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Laurasia",
+      "de": "Laurasia",
+      "es": "Laurasia",
+      "fr": "Laurasie",
+      "it": "Laurasia",
+      "ja": "ローラシア大陸",
+      "ko": "로라시아",
+      "zh-Hans": "劳亚大陆",
+      "zh-Hant": "劳亚大陆",
+      "pt": "Laurásia",
+      "ru": "Лавразия",
+      "tr": "Lavrasya",
+      "pl": "Laurazja",
+      "nl": "Laurazië",
+      "bg": "Лавразия",
+      "cs": "Laurasie",
+      "da": "Laurasien",
+      "et": "Lauraasia",
+      "fi": "Lauraasia",
+      "el": "Λαυρασία",
+      "he": "לאוראסיה",
+      "hu": "Laurázsia",
+      "lv": "Laurāzija",
+      "mk": "Лавразија",
+      "no": "Laurasia",
+      "ro": "Laurasia",
+      "sr": "Лауразија",
+      "sk": "Laurázia",
+      "sv": "Laurasien",
+      "tl": "Laurasya"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "勞亞大陸"
+      ]
     }
   },
   "Q185161": {
@@ -1078,6 +1189,39 @@
           "name": "Родиния",
           "pref": true
         }
+      ]
+    },
+    "titles": {
+      "en": "Rodinia",
+      "de": "Rodinia",
+      "es": "Rodinia",
+      "fr": "Rodinia",
+      "it": "Rodinia",
+      "ja": "ロディニア大陸",
+      "ko": "로디니아",
+      "zh-Hans": "羅迪尼亞大陸",
+      "zh-Hant": "羅迪尼亞大陸",
+      "pt": "Rodínia",
+      "ru": "Родиния",
+      "tr": "Rodinya",
+      "pl": "Rodinia",
+      "nl": "Rodinia",
+      "bg": "Родиния",
+      "cs": "Rodinie",
+      "da": "Rodinia",
+      "fi": "Rodinia",
+      "he": "רודיניה",
+      "hu": "Rodinia",
+      "mk": "Родинија",
+      "no": "Rodinia",
+      "ro": "Rodinia",
+      "sr": "Родинија",
+      "sk": "Rodinia",
+      "sv": "Rodinia"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "罗迪尼亚大陆"
       ]
     }
   },
@@ -1347,6 +1491,40 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Pannotia",
+      "de": "Pannotia",
+      "es": "Pannotia",
+      "fr": "Pannotia",
+      "it": "Pannotia",
+      "ja": "パノティア大陸",
+      "ko": "판노티아",
+      "zh-Hans": "潘諾西亞大陸",
+      "zh-Hant": "潘諾西亞大陸",
+      "pt": "Panótia",
+      "ru": "Паннотия",
+      "tr": "Panotya",
+      "pl": "Pannocja",
+      "nl": "Pannotia",
+      "bg": "Панотия",
+      "cs": "Pannotie",
+      "da": "Pannotia",
+      "fi": "Pannotia",
+      "el": "Παννότια",
+      "hu": "Pannotia",
+      "mk": "Панотија",
+      "no": "Pannotia",
+      "ro": "Pannotia",
+      "sr": "Панотија",
+      "sk": "Pannotia",
+      "sv": "Pannotia",
+      "tl": "Pannotia"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "潘诺西亚大陆"
+      ]
     }
   },
   "Q858071": {
@@ -1566,6 +1744,35 @@
           "name": "Λαυρεντία",
           "pref": true
         }
+      ]
+    },
+    "titles": {
+      "en": "Laurentia",
+      "de": "Laurentia (Kontinent)",
+      "es": "Laurentia (continente)",
+      "fr": "Laurentia",
+      "it": "Laurentia",
+      "ja": "ローレンシア大陸",
+      "ko": "로렌시아",
+      "zh-Hans": "勞倫大陸",
+      "zh-Hant": "勞倫大陸",
+      "pt": "Laurência",
+      "ru": "Лаврентия (древний материк)",
+      "tr": "Kuzey Amerika Kratonu",
+      "pl": "Laurencja (kontynent)",
+      "nl": "Noord-Amerikaans Kraton",
+      "bg": "Лаврентия",
+      "cs": "Laurentie",
+      "et": "Laurentia",
+      "he": "לאורנטיה",
+      "no": "Laurentia",
+      "ro": "Laurenția",
+      "sk": "Laurentia (kontinent)",
+      "sv": "Laurentia (kontinent)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "劳伦大陆"
       ]
     }
   },
@@ -1790,6 +1997,31 @@
           "name": "Sibirya (kıta)",
           "pref": true
         }
+      ]
+    },
+    "titles": {
+      "en": "Siberia (continent)",
+      "de": "Sibiria",
+      "es": "Siberia (continente)",
+      "fr": "Craton sibérien",
+      "it": "Siberia (continente)",
+      "ja": "シベリア大陸",
+      "ko": "시베리아 대륙",
+      "zh-Hans": "西伯利亞大陸",
+      "zh-Hant": "西伯利亞大陸",
+      "ru": "Сибирская платформа",
+      "tr": "Sibirya (kıta)",
+      "pl": "Platforma syberyjska",
+      "nl": "Siberisch Kraton",
+      "bg": "Сибирска платформа",
+      "cs": "Sibiř (kraton)",
+      "no": "Siberia",
+      "ro": "Placa Siberiană",
+      "sv": "Siberia"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "西伯利亚大陆"
       ]
     }
   },
@@ -2017,6 +2249,40 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Baltica",
+      "de": "Baltica (Kontinent)",
+      "es": "Báltica",
+      "fr": "Baltica",
+      "it": "Baltica",
+      "ja": "バルティカ大陸",
+      "ko": "발티카",
+      "zh-Hans": "波羅的大陸",
+      "zh-Hant": "波羅的大陸",
+      "pt": "Báltica",
+      "ru": "Фенносарматия",
+      "tr": "Baltika",
+      "pl": "Baltika",
+      "nl": "Baltica",
+      "cs": "Baltika",
+      "da": "Baltika (kontinent)",
+      "et": "Baltika (manner)",
+      "fi": "Baltica",
+      "hu": "Baltika",
+      "lv": "Baltika (kontinents)",
+      "no": "Baltika",
+      "ro": "Baltica (paleocontinent)",
+      "sk": "Baltika",
+      "sv": "Baltika"
+    },
+    "redirects": [
+      "nl"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "波罗的大陆"
+      ]
     }
   },
   "Q1342109": {
@@ -2150,6 +2416,32 @@
           "name": "Vaalbara",
           "pref": true
         }
+      ]
+    },
+    "titles": {
+      "en": "Vaalbara",
+      "de": "Vaalbara",
+      "es": "Vaalbará",
+      "fr": "Vaalbara",
+      "it": "Vaalbara",
+      "ja": "バールバラ大陸",
+      "zh-Hans": "瓦巴拉大陸",
+      "zh-Hant": "瓦巴拉大陸",
+      "pt": "Vaalbara",
+      "ru": "Ваальбара",
+      "tr": "Vaalbara",
+      "pl": "Walbara",
+      "nl": "Vaalbara",
+      "cs": "Vaalbara",
+      "fi": "Vaalbara",
+      "el": "Βααλβάρη",
+      "no": "Vaalbara",
+      "ro": "Vaalbara",
+      "sv": "Vaalbara"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "瓦巴拉大陆"
       ]
     }
   },
@@ -2309,6 +2601,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Avalonia",
+      "de": "Avalonia",
+      "es": "Avalonia",
+      "fr": "Avalonia",
+      "it": "Avalonia",
+      "zh-Hans": "阿瓦隆尼亞大陸",
+      "zh-Hant": "阿瓦隆尼亞大陸",
+      "pt": "Avalónia",
+      "ru": "Авалония",
+      "tr": "Avalonya",
+      "pl": "Awalonia",
+      "nl": "Avalonia",
+      "cs": "Avalonie",
+      "da": "Avalonia",
+      "mk": "Авалонија",
+      "no": "Avalonia",
+      "ro": "Avalonia",
+      "sv": "Avalonia"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "阿瓦隆尼亚大陆"
+      ]
     }
   },
   "Q56276943": {
@@ -2441,6 +2758,23 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Sahul",
+      "de": "Sahul",
+      "es": "Sahul",
+      "fr": "Sahul",
+      "ja": "サフル大陸",
+      "ru": "Сахул",
+      "pl": "Sahul",
+      "nl": "Sahoel",
+      "bg": "Сахул",
+      "cs": "Sahul",
+      "fi": "Meganesia",
+      "el": "Σαχούλ",
+      "he": "סאהול",
+      "hu": "Szahul",
+      "mk": "Сахул"
     }
   },
   "Q863356": {
@@ -2771,6 +3105,36 @@
           "alias": true
         }
       ]
+    },
+    "titles": {
+      "en": "Euramerica",
+      "de": "Laurussia",
+      "es": "Euramérica",
+      "fr": "Laurussia",
+      "it": "Euramerica",
+      "ja": "ユーラメリカ大陸",
+      "ko": "유라메리카",
+      "zh-Hans": "歐美大陸",
+      "zh-Hant": "歐美大陸",
+      "pt": "Euramérica",
+      "ru": "Лавруссия",
+      "pl": "Laurosja",
+      "nl": "Euramerika",
+      "bg": "Евроамерика",
+      "cs": "Euramerika",
+      "fi": "Euramerikka",
+      "el": "Ευρωαμερική",
+      "no": "Euramerika",
+      "ro": "Euramerica",
+      "sk": "Euramerika"
+    },
+    "redirects": [
+      "en"
+    ],
+    "titleForms": {
+      "zh-Hans": [
+        "欧美大陆"
+      ]
     }
   },
   "Q870505": {
@@ -2993,6 +3357,31 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Columbia (supercontinent)",
+      "de": "Columbia (Kontinent)",
+      "es": "Columbia (supercontinente)",
+      "fr": "Columbia (supercontinent)",
+      "it": "Columbia (supercontinente)",
+      "ja": "コロンビア大陸",
+      "ko": "컬럼비아 (초대륙)",
+      "zh-Hans": "哥倫比亞大陸",
+      "zh-Hant": "哥倫比亞大陸",
+      "pt": "Colúmbia (supercontinente)",
+      "ru": "Колумбия (суперконтинент)",
+      "tr": "Kolombiya (kıta)",
+      "pl": "Kolumbia (superkontynent)",
+      "nl": "Columbia (continent)",
+      "fi": "Columbia (supermanner)",
+      "hu": "Columbia (szuperkontinens)",
+      "no": "Columbia",
+      "sv": "Columbia (superkontinent)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "哥伦比亚大陆"
+      ]
     }
   },
   "Q634216": {
@@ -3106,6 +3495,37 @@
           "name": "Kenorland",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "凯诺兰大陆",
+          "pref": true
+        }
+      ]
+    },
+    "titles": {
+      "en": "Kenorland",
+      "de": "Kenorland",
+      "es": "Kenorland",
+      "fr": "Kenorland",
+      "it": "Kenorlandia",
+      "ja": "ケノーランド大陸",
+      "zh-Hans": "凱諾蘭大陸",
+      "zh-Hant": "凱諾蘭大陸",
+      "pt": "Kenorland",
+      "ru": "Кенорленд",
+      "tr": "Kenorland",
+      "pl": "Kenorland",
+      "nl": "Kenorland",
+      "fi": "Kenorland",
+      "no": "Kenorland",
+      "ro": "Kenorland",
+      "sv": "Kenorland",
+      "tl": "Kenorland"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "凯诺兰大陆"
       ]
     }
   },
@@ -3220,6 +3640,36 @@
           "name": "Ur",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "乌尔大陆",
+          "pref": true
+        }
+      ]
+    },
+    "titles": {
+      "en": "Ur (continent)",
+      "de": "Ur (Kontinent)",
+      "es": "Ur (supercontinente)",
+      "fr": "Ur (continent)",
+      "it": "Ur (continente)",
+      "ko": "우르 (초대륙)",
+      "zh-Hans": "烏爾大陸",
+      "zh-Hant": "烏爾大陸",
+      "pt": "Ur (continente)",
+      "ru": "Ур (суперконтинент)",
+      "tr": "Ur (kıta)",
+      "pl": "Ur (superkontynent)",
+      "cs": "Ur (kontinent)",
+      "fi": "Ur (manner)",
+      "no": "Kontinentet Ur",
+      "sk": "Ur (kontinent)",
+      "sv": "Ur (superkontinent)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "乌尔大陆"
       ]
     }
   },
@@ -3320,6 +3770,33 @@
           "name": "拉臘米迪亞",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "拉腊米迪亚",
+          "pref": true
+        }
+      ]
+    },
+    "titles": {
+      "en": "Laramidia",
+      "de": "Laramidia",
+      "es": "Laramidia",
+      "fr": "Laramidia",
+      "it": "Laramidia",
+      "ja": "ララミディア大陸",
+      "zh-Hans": "拉臘米迪亞",
+      "zh-Hant": "拉臘米迪亞",
+      "pt": "Laramidia",
+      "ru": "Ларамидия",
+      "tr": "Laramidya",
+      "pl": "Laramidia",
+      "nl": "Laramidia",
+      "cs": "Laramidie"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "拉腊米迪亚"
       ]
     }
   },
@@ -3438,6 +3915,32 @@
           "name": "시미어이어",
           "pref": true
         }
+      ],
+      "mul": [
+        {
+          "name": "Cimmeria",
+          "pref": true
+        }
+      ]
+    },
+    "titles": {
+      "en": "Cimmeria (continent)",
+      "de": "Cimmeria (Kontinent)",
+      "es": "Cimmeria (continente)",
+      "it": "Cimmeria (continente)",
+      "ko": "킴메리아 (대륙)",
+      "zh-Hans": "辛梅利亞大陸",
+      "zh-Hant": "辛梅利亞大陸",
+      "pt": "Placa cimeriana",
+      "tr": "Kimmerya (kıta)",
+      "pl": "Kimmeria",
+      "nl": "Cimmeria",
+      "hu": "Kimméria",
+      "no": "Kimmeria"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "辛梅利亚大陆"
       ]
     }
   },
@@ -3573,6 +4076,29 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Nena (supercontinent)",
+      "de": "Nena (Kontinent)",
+      "es": "Nena (supercontinente)",
+      "fr": "Nena (supercontinent)",
+      "it": "Nena (supercontinente)",
+      "ja": "ヌーナ大陸",
+      "zh-Hans": "妮娜大陸",
+      "zh-Hant": "妮娜大陸",
+      "pt": "Nena (supercontinente)",
+      "ru": "Нена (суперконтинент)",
+      "tr": "Nena (kıta)",
+      "pl": "Nena (superkontynent)",
+      "nl": "Nena (supercontinent)",
+      "cs": "Nena (kontinent)",
+      "no": "Superkontinentet Nena",
+      "sv": "Nena (superkontinent)"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "妮娜大陆"
+      ]
     }
   },
   "Q756479": {
@@ -3668,6 +4194,26 @@
           "name": "大西洋大陆",
           "pref": true
         }
+      ]
+    },
+    "titles": {
+      "en": "Atlantica",
+      "de": "Atlantica (Kontinent)",
+      "es": "Atlántica (supercontinente)",
+      "fr": "Atlantica",
+      "it": "Atlantica",
+      "ja": "アトランティカ大陸",
+      "ko": "아틀란티카",
+      "zh-Hans": "大西洋大陆",
+      "zh-Hant": "大西洋大陆",
+      "pt": "Atlântica",
+      "ru": "Атлантика (континент)",
+      "no": "Atlantika",
+      "sv": "Atlantika"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "大西洋大陸"
       ]
     }
   },
@@ -3772,6 +4318,31 @@
           "name": "북극대륙",
           "pref": true
         }
+      ],
+      "zh-hans": [
+        {
+          "name": "北极大陆",
+          "pref": true
+        }
+      ]
+    },
+    "titles": {
+      "en": "Arctica",
+      "de": "Arctica (Kontinent)",
+      "fr": "Arctica (continent)",
+      "it": "Arctica",
+      "ko": "북극대륙",
+      "zh-Hans": "北極大陸",
+      "zh-Hant": "北極大陸",
+      "pt": "Ártica (continente)",
+      "ru": "Арктида",
+      "nl": "Arctica (geologie)",
+      "no": "Arktika",
+      "sv": "Arktika"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "北极大陆"
       ]
     }
   },
@@ -3871,6 +4442,19 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Appalachia (landmass)",
+      "es": "Appalachia (Mesozoico)",
+      "fr": "Appalachia",
+      "it": "Appalachia (continente)",
+      "ja": "アパラチア大陸",
+      "pt": "Appalachia (continente)",
+      "ru": "Аппалачия",
+      "pl": "Appalachia",
+      "nl": "Appalachia (continent)",
+      "cs": "Appalačie",
+      "sv": "Appalacherna (Mesozoikum)"
     }
   },
   "Q1050273": {
@@ -3971,6 +4555,22 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "South China Craton",
+      "de": "Südchinakraton",
+      "es": "China del Sur (continente)",
+      "it": "Cratone della Cina del Sud",
+      "ko": "남중국 강괴",
+      "zh-Hans": "扬子克拉通",
+      "zh-Hant": "扬子克拉通",
+      "ru": "Южно-Китайская платформа",
+      "cs": "Jižní Čína (kontinent)"
+    },
+    "titleForms": {
+      "zh-Hant": [
+        "揚子克拉通"
+      ]
     }
   },
   "Q5345037": {
@@ -4043,6 +4643,17 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Mauritia (microcontinent)",
+      "de": "Mauritia (Mikrokontinent)",
+      "es": "Mauritia (continente)",
+      "fr": "Mauritia (microcontinent)",
+      "it": "Mauritia (continente)",
+      "ko": "모리티아",
+      "pt": "Mauritia (continente)",
+      "pl": "Mauritia (mikrokontynent)",
+      "hu": "Mauritia (mikrokontinens)"
     }
   },
   "Q2567614": {
@@ -4113,6 +4724,23 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Asiamerica",
+      "fr": "Asiamérique",
+      "it": "Asiamerica",
+      "zh-Hans": "亚美大陆",
+      "zh-Hant": "亚美大陆",
+      "pt": "Asiamérica",
+      "no": "Asiamerika"
+    },
+    "redirects": [
+      "en"
+    ],
+    "titleForms": {
+      "zh-Hant": [
+        "亞美大陸"
+      ]
     }
   },
   "Q110996688": {
@@ -4159,6 +4787,14 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Balkanatolia",
+      "es": "Balkanatolia",
+      "fr": "Balkanatolia",
+      "pt": "Balkanatolia",
+      "tr": "Balkanadolu",
+      "ro": "Balkanatolia"
     }
   },
   "Q67480852": {
@@ -4195,6 +4831,13 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Greater Adria",
+      "es": "Gran Adria",
+      "ja": "大アドリア大陸",
+      "pt": "Grande Adria",
+      "bg": "Голяма Адрия"
     }
   },
   "Q688887": {
@@ -4267,6 +4910,14 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Armorican terrane",
+      "de": "Armorica (Kontinent)",
+      "fr": "Armorica",
+      "it": "Armorica (continente)",
+      "pl": "Armoryka (geologia)",
+      "nl": "Armorica (continent)"
     }
   },
   "Q123411922": {
@@ -4297,6 +4948,12 @@
           "pref": true
         }
       ]
+    },
+    "titles": {
+      "en": "Argoland",
+      "es": "Argolandia",
+      "pt": "Argolândia",
+      "ru": "Арголанд"
     }
   },
   "Q2262090": {
@@ -4360,6 +5017,19 @@
           "name": "Protolaurazië",
           "pref": true
         }
+      ]
+    },
+    "titles": {
+      "it": "Protolaurasia",
+      "zh-Hans": "原勞亞大陸",
+      "zh-Hant": "原勞亞大陸",
+      "nl": "Protolaurazië",
+      "cs": "Protolaurasie",
+      "sk": "Protolaurázia"
+    },
+    "titleForms": {
+      "zh-Hans": [
+        "原劳亚大陆"
       ]
     }
   }

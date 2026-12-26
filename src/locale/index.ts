@@ -15,6 +15,7 @@
 
 import type { FlagType } from "./flags";
 import type { VariantId } from "./variants";
+import type { Cond } from "../coverage/legend";
 
 /** The banner. */
 export interface HeaderStrings {
@@ -369,9 +370,84 @@ export interface CoveragePageStrings {
   title: string;
   /** The index page's prompt to pick a topic. */
   intro: string;
+  /** The case count page (#40 step 7b, `coverage/cases`): its link (index, legend), heading,
+   *  lead, the two views and the subcase switch, the table heads, a base case's "plain
+   *  (total)", a count's hover (its share of the topic's cells) and the stand-in while a
+   *  topic loads. */
+  cases: {
+    link: string;
+    title: string;
+    lead: string;
+    view: string;
+    byCase: string;
+    byCombo: string;
+    subcases: string;
+    subOff: string;
+    subOn: string;
+    subBoth: string;
+    cell: string;
+    case: string;
+    all: string;
+    plainTotal: (plain: string, total: string) => string;
+    plainHint: string;
+    /** The hover of a subcase listed under a case it doesn't refine. */
+    ownCells: string;
+    share: (share: string, cells: string) => string;
+    loading: string;
+  };
   /** The table view's lead paragraph: where the data comes from and what the table shows.
    *  Carries a [Wikidata](url) link, so it renders through html/Msg. */
   lead: string;
+  /** The legend behind its own button: a panel that stays open until its ✕, one line per
+   *  case (src/coverage/legend.ts, keyed by its ids) with its chip drawn beside it, the core
+   *  states first, then the special cases; Details shows the subcases under their parents. */
+  legend: {
+    button: string;
+    heading: string;
+    close: string;
+    /** The Details toggle, and the hint on "✓" while Details is off. */
+    details: string;
+    detailsHint: string;
+    /** The sentence above the cases: what the `mul` label is, which several of them read. */
+    mul: string;
+    /** One text per case; the cell hovers reuse them for the state and the marks. */
+    cases: Record<string, string>;
+    /** Appended to a cosmetic case. */
+    cosmetic: string;
+    /** The line under the core states: which of them ask for work. */
+    action: string;
+    special: string;
+    /** The table view behind its toggle: one row per case, what each condition must be. */
+    table: {
+      toggle: string;
+      columns: Record<"cell" | "label" | "mul" | "wiki" | "special", string>;
+      /** Each condition's short entry and its hover (src/coverage/legend.ts, Cond). */
+      conds: Record<Cond, { text: string; hover: string }>;
+      /** The special column's entry for a cosmetic case, alone and before another entry. */
+      cosmetic: string;
+      cosmeticShort: string;
+    };
+  };
+  /** The box above the table that shows the cosmetic marks, and its hover. */
+  cosmetic: string;
+  cosmeticHint: string;
+  /** The box beside it that sorts a language column's states by their subcases too. */
+  sortSubcases: string;
+  sortSubcasesHint: string;
+  /** A cell's hover: per field its name ("Label: …") or its absence ("no label"), and the
+   *  hover's own notes beside the legend's case texts. */
+  cellHover: {
+    fields: Record<"label" | "mul" | "aliases" | "wiki", string>;
+    none: Record<"label" | "mul" | "aliases" | "wiki", string>;
+    notes: Record<"M" | "tilde" | "tildeNoMul" | "redirect" | "q" | "foreign" | "A" | "mulUnfit", string>;
+    /** The other item of a crossed label, by its name. */
+    crossed: (name: string) => string;
+    /** The other item an alias names, by its name: by its label, by its Wikipedia title. */
+    aliasOther: (name: string) => string;
+    aliasOtherTitle: (name: string) => string;
+  };
+  /** The hover on the name of a row framed for its non-Latin `mul` label. */
+  foreignMulRow: (mul: string) => string;
   /** The "how to help" notes: a heading and four points — add a listed label, add a
    *  language not listed at all (links to the gadget preferences), the protection
    *  caveat, and the note that this table is a manual dump that may lag Wikidata.
@@ -389,6 +465,32 @@ export interface CoveragePageStrings {
    *  (not through html/Msg), so they fall at clause ends rather than mid-sentence. */
   uiOnly: string;
   uiOnlyHint: string;
+  /** The variant view (#40 step 7): the dropdown beside the row count that switches the table
+   *  from the label states to a name form's values, and its ℹ️. `info` explains each choice
+   *  (one line each in the ℹ️ hover), `shared(lang)` the form every language shares, `scale`
+   *  the counts and colours. `allLangs` heads the one column of a shared form; `hover` heads a
+   *  cell's values (`names`: one, several, none) and words a value's notes. */
+  variant: {
+    label: string;
+    primary: string;
+    forms: { official: string; short: string; old: string; shold: string };
+    info: { primary: string; official: string; short: string; old: string; shold: string };
+    shared: (lang: string) => string;
+    scale: string;
+    /** The ℹ️ line on the ⏱ corner. */
+    clock: string;
+    allLangs: string;
+    hover: {
+      names: Record<"official" | "short" | "old" | "shold", { one: string; many: string; none: string }>;
+      preferred: string;
+      deprecated: string;
+      from: (date: string) => string;
+      until: (date: string) => string;
+      title: string;
+      /** The ⏱ line: a preferred value with an end time. */
+      clock: string;
+    };
+  };
   /** The first column's header. */
   item: string;
   /** The numeric column's header, chosen by the dataset's `numeric` key. */

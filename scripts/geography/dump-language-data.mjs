@@ -23,14 +23,16 @@
 // none, and the build fills it from the English name.
 //
 // language-names.json is the faithful raw picture, keyed by Q-id: every term Wikidata
-// carries — rdfs:label (pref), skos:altLabel (alias), P1448 (official), P1813 (short) —
-// in every language skribbl supports. Nothing is filtered here (the build's job).
+// carries — rdfs:label (pref), skos:altLabel (alias), P1448 (official), P1813 (short), the
+// last two with their statements' rank and dates as in dump-country-data.mjs — in every
+// language skribbl supports. Nothing is filtered here (the build's job).
 //
 // The query/dumpNames/NAMES/SKRIBBL machinery mirrors dump-country-data.mjs; the code-
 // review pass (Z) is to extract the shared half into one module.
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { addTitleExtras, articleTitles, canonTerm, foldNameRow, nameStatements, truthy } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const OUT = join(ROOT, "data-raw", "geography", "languages");
@@ -72,14 +74,14 @@ const SKRIBBL = [
 /** Every term for a chunk of items in the supported languages. `pref`/`official`/`short` are
  *  the flags the bucketer reads; `alias` (skos:altLabel) rides along unflagged for
  *  transparency. The language sits on each term's tag. */
-const NAMES = (values) => `SELECT ?item ?lang ?term ?type WHERE {
+const NAMES = (values) => `SELECT ?item ?lang ?term ?type ?st ?rank ?start ?end WHERE {
   VALUES ?item { ${values} }
   { ?item rdfs:label ?term. BIND("pref" AS ?type) }
   UNION { ?item skos:altLabel ?term. BIND("alias" AS ?type) }
-  UNION { ?item wdt:P1448 ?term. BIND("official" AS ?type) }
-  UNION { ?item wdt:P1813 ?term. BIND("short" AS ?type) }
+  ${nameStatements("P1448", "official")}
+  ${nameStatements("P1813", "short")}
   BIND(LANG(?term) AS ?lang)
-  FILTER(REGEX(?lang, "^(${SKRIBBL.join("|")})(-|$)"))
+  FILTER(REGEX(?lang, "^(${SKRIBBL.join("|")})(-|$)") || ?lang = "mul")
 }`;
 
 /** The ISO code and type flags for a chunk of items. Bounding ?item with VALUES keeps the ten
@@ -263,8 +265,7 @@ async function dumpNames(qids, order, struct, chunk = 20) {
       const item = qid(r.item.value);
       const langMap = (byItem[item] ??= {});
       const nameMap = (langMap[lang] ??= {});
-      const entry = (nameMap[r.term.value] ??= { name: r.term.value });
-      entry[r.type.value] = true;
+      foldNameRow((nameMap[r.term.value] ??= { name: r.term.value }), r);
     }
     process.stdout.write(`  names ${Math.min(i + chunk, qids.length)}/${qids.length}\r`);
     await sleep(300);
@@ -274,9 +275,16 @@ async function dumpNames(qids, order, struct, chunk = 20) {
   // short, plain alias, alphabetical within each, and the flag keys themselves in that same
   // fixed order. The build reads by flag regardless, so this is purely for the file's readers
   // and its diffs.
+  // The article titles ride beside the names, not as a flag among them: the bucketer would
+  // read a title as a name source, which it does for countries but never did for languages.
+  const titles = await articleTitles(qids);
   const FLAGS = ["pref", "official", "short", "alias"];
-  const rank = (t) => FLAGS.findIndex((f) => t[f]);
-  const canon = (t) => ({ name: t.name, ...Object.fromEntries(FLAGS.filter((f) => t[f]).map((f) => [f, true])) });
+  // A term only a deprecated statement brings sorts last.
+  const rank = (t) => {
+    const c = canonTerm(t, FLAGS);
+    const i = FLAGS.findIndex((f) => truthy(c[f]));
+    return i < 0 ? FLAGS.length : i;
+  };
   const out = {};
   for (const q of order) {
     const langMap = byItem[q] ?? {};
@@ -284,7 +292,7 @@ async function dumpNames(qids, order, struct, chunk = 20) {
     for (const lang of Object.keys(langMap).sort()) {
       names[lang] = Object.values(langMap[lang])
         .sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name))
-        .map(canon);
+        .map((t) => canonTerm(t, FLAGS));
     }
     const name = (names.en ?? []).find((t) => t.pref)?.name;
     const s = struct?.[q] ?? {};
@@ -293,6 +301,7 @@ async function dumpNames(qids, order, struct, chunk = 20) {
       ...(s.speakers != null ? { users: s.speakers } : {}),
       ...(s.code ? { code: s.code } : {}),
       names,
+      ...(titles[q] ? { titles: titles[q] } : {}),
     };
   }
   return out;
@@ -329,6 +338,7 @@ async function main() {
   // cosmetic — a stable key keeps this file's diff to real name changes, not a re-rank reshuffle.
   const qidOrder = [...ids].sort((a, b) => a.localeCompare(b));
   const names = await dumpNames(ids, qidOrder, struct);
+  await addTitleExtras(names);
   await writeFile(join(OUT, "language-names.json"), JSON.stringify(names, null, 2) + "\n", "utf8");
   console.log(`\nnames — ${qidOrder.length}`);
 }

@@ -33,8 +33,8 @@ import { writeCoverage } from "./coverage.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serializeTopic } from "../lib/serialize.mjs";
-import { bucketLangWiki } from "./bucket-names.mjs";
-import { NAME_LANGS, LANG_SRC } from "../lib/wikidata.mjs";
+import { bucketWiki, namesOf } from "./bucket-names.mjs";
+import { NAME_LANGS, logMul, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const RAW = join(ROOT, "data-raw", "geography", "languages");
@@ -48,22 +48,9 @@ const LANGS = ["en", "de", "es", "fr", "it", "ja", "ko", "zh-Hans", "zh-Hant", "
 // for every language the picker may later offer. A superset of LANGS, listed explicitly so
 // its order (which the coverage column order follows) stays put as LANGS grows. See
 // build-country-data.
-const pickLang = (names, tag) => {
-  for (const s of LANG_SRC[tag]) if (names?.[s]?.length) return names[s];
-  return undefined;
-};
-/** One entity's dumped names bucketed into our content tags. */
-const bucketWiki = (names) => {
-  const out = {};
-  for (const lang of NAME_LANGS) {
-    const v = bucketLangWiki(pickLang(names, lang));
-    if (v !== undefined) out[lang] = v;
-  }
-  return out;
-};
 /** The English name a bucketed entity draws by, for the stratum match lists. */
 const enNameOf = (en) =>
-  en === undefined ? undefined : typeof en === "string" ? en : en.pref ?? en.short ?? en.long;
+  en === undefined ? undefined : typeof en === "string" ? en : en.pref ?? namesOf(en.short)[0] ?? namesOf(en.official)[0] ?? en.long;
 
 // --- Classification ---------------------------------------------------------
 // The ten type flags, in the column order dump-language-data.mjs writes them.
@@ -213,27 +200,31 @@ async function main() {
   const structure = await readStructure();
   const nameData = JSON.parse(await readFile(join(RAW, "language-names.json"), "utf8"));
 
-  /** A language's localized entry: NAME_LANGS names, those equal to English dropped, the
-   *  missing ones listed under `?` (same shape build-country-data emits). Returns null for
+  /** A language's localized entry: NAME_LANGS names, those equal to English dropped, those
+   *  without a label listed under `?` (same shape build-country-data emits). Returns null for
    *  a Q-item with no name in any supported language — it cannot be a word, so it drops.
    *  Where a name exists but not an English one (a handful of obscure, default-hidden
    *  dialects), the first available language's name stands in, so the list never shows a
    *  bare Q-id, and `?` still lists `en`: the stand-in is no English name. */
   const entryOf = (qid) => {
-    const b = bucketWiki(nameData[qid]?.names ?? {});
+    // A language is no state: an ended official name of it is an old one, never its last.
+    const b = bucketWiki(withMul(nameData[qid]) ?? {}, undefined, { exists: true });
     const unknown = [];
     if (b.en === undefined) {
       const firstLang = NAME_LANGS.find((l) => b[l] !== undefined);
       if (firstLang === undefined) return null;
       b.en = b[firstLang];
       unknown.push("en");
-    }
+    } else if (typeof b.en === "object" && b.en.pref === undefined) unknown.push("en");
     const map = { en: b.en };
     for (const lang of NAME_LANGS) {
       if (lang === "en") continue;
       const v = b[lang];
       if (v === undefined || v === "") unknown.push(lang);
-      else if (JSON.stringify(v) !== JSON.stringify(b.en)) map[lang] = v;
+      else {
+        if (typeof v === "object" && v.pref === undefined) unknown.push(lang);
+        if (JSON.stringify(v) !== JSON.stringify(b.en)) map[lang] = v;
+      }
     }
     if (unknown.length) map["?"] = unknown;
     return map;
@@ -336,7 +327,8 @@ async function main() {
   console.log(`tiers: ${tiers.map((t) => t.length).join(" / ")}  (first 5 = >=1M)`);
   for (const t of TYPES) console.log(`  ${t.id.padEnd(16)} ${match[t.id].length}`);
 
-  await writeCoverage(ROOT, "languages", nameData, NAME_LANGS, LANG_SRC, "users", process.argv.includes("--write"));
+  logMul(Object.values(nameData).map((it) => [it.name, withMul(it)]));
+  await writeCoverage(ROOT, "languages", nameData, NAME_LANGS, "users", process.argv.includes("--write"), { exists: true });
 
   if (process.argv.includes("--write")) {
     await writeFile(TOPIC, serializeTopic(topic), "utf8");

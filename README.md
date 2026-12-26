@@ -43,7 +43,7 @@ The obvious next steps are
 Contributions are very welcome, and **you don't need to write any code.**  
 Most lists are built from [Wikidata](https://www.wikidata.org/): one dump ideally already carries every supported and planned language at once; however, many names (labels) there are still missing, which is where you come in:
 
-- **Improve the data on Wikidata (recommended).** Each topic built from it has a [coverage page](https://trummler12.github.io/custom-wordlists/coverage/sports) showing which names are still missing per language. Every one added there reaches the lists with the next dump update.
+- **Improve the data on Wikidata (recommended).** Each topic built from it has a [coverage page](https://trummler12.github.io/custom-wordlists/coverage/sports) showing which names are still missing per language ([what its cells mean](docs/Coverage.md)). Every one added there reaches the lists with the next dump update.
 - **Propose a topic built from Wikidata**, ideally with a Query Builder link, via a [*Data source*](https://github.com/Trummler12/custom-wordlists/issues/new?template=1-data-source.yml) issue.
 - **[Request a Topic](https://github.com/Trummler12/custom-wordlists/issues/new?template=0-topic-request.yml)** (a less technical alternative to the former): just name the topic you'd like, or 👍 an [existing request](https://github.com/Trummler12/custom-wordlists/issues?q=is%3Aissue+state%3Aopen+label%3A%22Topic+Request+%F0%9F%97%B3%EF%B8%8F%22).
 - **Hand-written lists** are still welcome for topics Wikidata can't carry, but they are the costly route for everyone.

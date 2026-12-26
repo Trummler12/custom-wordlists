@@ -17,12 +17,13 @@ import { readFile, readdir } from "node:fs/promises";
 import { join, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import AjvModule from "ajv/dist/2020.js";
-import { entryForms, globToRegExp, UNKNOWN, unknownLangs } from "./lib/omissions.mjs";
+import { entryForms, FORM_KEYS, formValues, globToRegExp, isNamedForms, UNKNOWN, unknownLangs } from "./lib/omissions.mjs";
 
 const Ajv = AjvModule.default ?? AjvModule;
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const TOPICS_DIR = join(ROOT, "data", "topics");
 const SCHEMA_FILE = join(ROOT, "schema", "topic.schema.json");
+const NAME_FORMS_FILE = join(ROOT, "schema", "name-variants.json");
 const CATEGORY_SCHEMA_FILE = join(ROOT, "schema", "category.schema.json");
 
 // A language tag: two-letter base, optionally a region (-CH) or script (-Hant) subtag.
@@ -108,10 +109,9 @@ function baseStr(s) {
  *  name pair `{short, long}` and an entry-level language map `{en, de, …}`. */
 function entryKey(word) {
   if (typeof word === "string") return word;
-  if ("pref" in word || "short" in word || "long" in word) {
+  if (isNamedForms(word)) {
     // A name pair, possibly single-form: key by every form it carries.
-    return [word.pref, word.short, word.long, ...othersOf(word)]
-      .filter((s) => s !== undefined)
+    return FORM_KEYS.flatMap((k) => formValues(word[k]))
       .map(baseStr)
       .join(" ");
   }
@@ -120,9 +120,11 @@ function entryKey(word) {
 
 /** A name pair's `others` as a flat list (a single value, a list, or none). */
 function othersOf(word) {
-  if (word.others === undefined) return [];
-  return Array.isArray(word.others) ? word.others : [word.others];
+  return listOf(word.others);
 }
+
+/** A form that may hold one value or several, as a list. */
+const listOf = (v) => (v === undefined ? [] : Array.isArray(v) ? v : [v]);
 
 /** Every language code referenced anywhere in a topic's entries (leaf field maps
  *  and entry-level maps alike). */
@@ -130,11 +132,9 @@ function usedLangs(topic) {
   const out = new Set();
   const scan = (w) => {
     if (w == null || typeof w !== "object") return;
-    if ("pref" in w || "short" in w || "long" in w) {
-      scan(w.pref);
-      scan(w.short);
-      scan(w.long);
-      for (const o of othersOf(w)) scan(o);
+    if (isNamedForms(w)) {
+      for (const l of listOf(w[UNKNOWN])) out.add(l);
+      for (const k of FORM_KEYS) for (const v of formValues(w[k])) scan(v);
       return;
     }
     for (const [k, v] of Object.entries(w)) {
@@ -169,12 +169,15 @@ function allEntries(topic) {
  *  A plain string is both forms at once; a single-form pair is one of them. */
 function dupForms(word) {
   if (typeof word === "string") return { pref: word, short: word, long: word, others: [] };
-  if ("pref" in word || "short" in word || "long" in word) {
+  if (["pref", "short", "long", "official", "full"].some((k) => k in word)) {
+    // The long names mode reads official, then full, then long (src/lib/words.ts).
+    // A form holding several values keys by all of them.
+    const base = (v) => (v === undefined ? undefined : formValues(v).map(baseStr).join("|"));
     return {
-      pref: word.pref !== undefined ? baseStr(word.pref) : undefined,
-      short: word.short !== undefined ? baseStr(word.short) : undefined,
-      long: word.long !== undefined ? baseStr(word.long) : undefined,
-      others: othersOf(word).map(baseStr),
+      pref: base(word.pref),
+      short: base(word.short),
+      long: base(word.official ?? word.full ?? word.long),
+      others: [...formValues(word.old), ...formValues(word.shold), ...othersOf(word)].map(baseStr),
     };
   }
   return dupForms(word.en); // entry-level language map: its en value decides the forms
@@ -205,6 +208,14 @@ async function main() {
     disambiguate(found.topics);
   } catch {
     errors.push(`No topics directory at ${TOPICS_DIR}`);
+  }
+
+  // The name forms are listed once (schema/name-variants.json); the schema's namePair must
+  // carry exactly those, so a form added in one place can't be missing in the other.
+  const formKeys = JSON.parse(await readFile(NAME_FORMS_FILE, "utf8")).forms.map((f) => f.key);
+  const pairKeys = Object.keys(schema.$defs.namePair.properties).filter((k) => k !== UNKNOWN);
+  if ([...formKeys].sort().join() !== [...pairKeys].sort().join()) {
+    errors.push(`schema namePair forms (${pairKeys.join(", ")}) differ from schema/name-variants.json (${formKeys.join(", ")})`);
   }
 
   // Category `_category.json` sidecars: schema-check each one.
