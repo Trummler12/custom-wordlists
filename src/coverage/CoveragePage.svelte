@@ -3,7 +3,7 @@
   // data/coverage/<topic>.json, and renders which languages Wikidata has a label for, per
   // item — sortable by any column, paged, its chrome localized and switchable in place.
   import { COVERAGE_TOPICS, resolveRoute, type CoverageTopic } from "./route";
-  import { categoryName, coverageTree, pageName, pathTo } from "./tree";
+  import { categoryName, coverageTree, pageName, pagesOf, pathTo } from "./tree";
   import CoverageTree from "./CoverageTree.svelte";
   import { firstDir, sortItems, type SortKey, type SortState } from "./sort";
   import { placement } from "../components/shared/placement";
@@ -466,15 +466,59 @@
   const pct = $derived(new Intl.NumberFormat(uiLang, { style: "percent", maximumFractionDigits: 1 }));
   const cosmeticKey = $derived(cosmetic ? "on" : "off");
   const allCells = $derived(COVERAGE_TOPICS.reduce((a, t) => a + (caseCounts[t]?.cells ?? 0), 0));
-  const caseRows = $derived(CASES.filter((c) => subMode !== "off" || !c.parent));
+  // The columns: the pages in the topic tree's order, grouped by their top category. A group
+  // can be hidden, remembered per viewer; "All" then shows the shown topics' count before
+  // its own, so both stay in view.
+  const HIDDEN_KEY = "wordlists:coverageCasesHidden";
+  const readHidden = (): string[] => {
+    try {
+      const v: unknown = JSON.parse(localStorage.getItem(HIDDEN_KEY) ?? "[]");
+      return Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : [];
+    } catch {
+      return [];
+    }
+  };
+  let hiddenGroups = $state<string[]>(readHidden());
+  function showGroup(path: string, shown: boolean) {
+    hiddenGroups = shown ? hiddenGroups.filter((p) => p !== path) : [...hiddenGroups, path];
+    try {
+      localStorage.setItem(HIDDEN_KEY, JSON.stringify(hiddenGroups));
+    } catch {
+      /* storage blocked: the choice lasts for this visit */
+    }
+  }
+  interface CaseGroup {
+    path: string;
+    name: string;
+    pages: string[];
+  }
+  const caseGroups = $derived.by((): CaseGroup[] => {
+    if (!tree) return [{ path: "", name: "", pages: [...COVERAGE_TOPICS] }];
+    const groups = tree.children.map((c) => ({ path: c.path, name: categoryName(c, manifest?.categories, uiLang), pages: pagesOf(c) }));
+    return tree.topics.length ? [{ path: "", name: "", pages: tree.topics.map((t) => t.id) }, ...groups] : groups;
+  });
+  const shownGroups = $derived(caseGroups.filter((g) => g.pages.length && !hiddenGroups.includes(g.path)));
+  const shownTopics = $derived(shownGroups.flatMap((g) => g.pages));
+  const groupStart = $derived(new Set(shownGroups.map((g) => g.pages[0])));
+  const partial = $derived(shownTopics.length < COVERAGE_TOPICS.length);
+  let groupRowH = $state(0);
+  const selHint = $derived(plain(ui.cases.selHint));
+  const ownCellsHint = $derived(plain(ui.cases.ownCells));
+  const sumOver = (ts: readonly string[], f: (t: string) => number): number => ts.reduce((a, t) => a + (caseCounts[t] ? f(t) : 0), 0);
+  // Cosmetic cases only while the box shows them.
+  const caseRows = $derived(CASES.filter((c) => (subMode !== "off" || !c.parent) && (cosmetic || !caseCosmetic(c))));
+  // A combination names each case once: a refining subcase says what its case says.
+  const caseById = new Map(CASES.map((c) => [c.id, c]));
+  const comboText = (ids: string[]): string =>
+    ids
+      .filter((id) => !ids.some((o) => caseById.get(o)?.parent === id && nested(caseById.get(o)!)))
+      .map((id) => plain(ui.legend.cases[id] ?? id))
+      .join(" + ");
   /** Whether "both" splits a base case: it has refining subcases, the cosmetic ones only
    *  while shown. The others (a label in another script under "¿") are cells of their own. */
   const splits = (c: Case): boolean =>
     subMode === "both" && !c.parent && CASES.some((s) => s.parent === c.id && nested(s) && (cosmetic || !caseCosmetic(s)));
   const comboRows = $derived(caseView === "combo" ? mergeCombos(COVERAGE_TOPICS.map((t) => caseCounts[t]?.combos[cosmeticKey] ?? [])) : []);
-  /** A count's text: "–" for none, or under "both" its plain cells with the total in brackets. */
-  const countText = (n: number, plainN?: number): string =>
-    n === 0 ? "–" : plainN === undefined ? fmt.format(n) : plain(ui.cases.plainTotal(fmt.format(plainN), fmt.format(n)));
   const shareText = (n: number, cells: number): string => plain(ui.cases.share(pct.format(cells ? n / cells : 0), fmt.format(cells)));
 
 </script>
@@ -535,20 +579,40 @@
   <span class="cell chip fill-{d.fill}">{#if hasMarks(cell, true)}<CellMarks {d} />{/if}<span class="sign">{signOf(it, "x")}</span></span>
 {/snippet}
 
-{#snippet countRow(chipItem: CoverageItem, missing: boolean, text: string, muted: boolean, sub: boolean, count: (t: string) => number, plainOf?: (t: string) => number, textHover = "")}
-  {@const total = COVERAGE_TOPICS.reduce((a, t) => a + (caseCounts[t] ? count(t) : 0), 0)}
-  <tr class:sub class:muted>
+<!-- A count: "–" for none; under "both" its plain cells, its total in brackets below where
+     they differ; with topics hidden the shown topics' count first, greyed. -->
+{#snippet countCell(total: number, plainN?: number, sel?: number, selPlain?: number)}
+  {#if total === 0}–
+  {:else}
+    {@const first = plainN ?? total}
+    <span class="count-line">{#if sel !== undefined}<span class="sel">{fmt.format(selPlain ?? sel)}/</span>{/if}{fmt.format(first)}</span>
+    {#if plainN !== undefined && plainN !== total}<span class="count-line total">({#if sel !== undefined}<span class="sel">{fmt.format(sel)}/</span>{/if}{fmt.format(total)})</span>{/if}
+  {/if}
+{/snippet}
+
+{#snippet countRow(chipItem: CoverageItem, missing: boolean, text: string, sub: boolean, count: (t: string) => number, plainOf?: (t: string) => number, own = false)}
+  {@const total = sumOver(COVERAGE_TOPICS, count)}
+  <tr class:sub>
     <td class="chip-cell">{@render chipOf(chipItem, missing)}</td>
-    <td class="case-text" title={textHover}>{text}{#if textHover}<span class="own-cells"> ({plain(ui.cases.ownShort)})</span>{/if}</td>
-    {#each COVERAGE_TOPICS as t (t)}
+    <td class="case-text" title={own ? ownCellsHint : undefined}
+      >{text}{#if own}{" "}<span class="own-cells">({plain(ui.cases.ownShort)})</span>{/if}</td
+    >
+    <td class="num all" title={total ? shareText(total, allCells) : ""}>
+      {@render countCell(
+        total,
+        plainOf ? sumOver(COVERAGE_TOPICS, plainOf) : undefined,
+        partial ? sumOver(shownTopics, count) : undefined,
+        partial && plainOf ? sumOver(shownTopics, plainOf) : undefined,
+      )}
+    </td>
+    {#each shownTopics as t (t)}
       {@const tc = caseCounts[t]}
-      <td class="num">
+      <td class="num" class:group-start={groupStart.has(t)}>
         {#if !tc}<span title={caseErrors[t] ?? ""}>{#if caseErrors[t]}!{:else}{plain(ui.cases.loading)}{/if}</span>
         {:else if count(t) === 0}–
-        {:else}<a href={topicHref(t)} title={shareText(count(t), tc.cells)}>{countText(count(t), plainOf?.(t))}</a>{/if}
+        {:else}<a href={topicHref(t)} title={shareText(count(t), tc.cells)}>{@render countCell(count(t), plainOf?.(t))}</a>{/if}
       </td>
     {/each}
-    <td class="num all" title={total ? shareText(total, allCells) : ""}>{countText(total, plainOf ? COVERAGE_TOPICS.reduce((a, t) => a + (caseCounts[t] ? plainOf(t) : 0), 0) : undefined)}</td>
   </tr>
 {/snippet}
 
@@ -575,20 +639,33 @@
             </select></span
           >
         {/if}
+        {#if caseGroups.some((g) => g.path)}
+          <span class="control groups"
+            ><span><Msg text={ui.cases.topics} /></span>
+            {#each caseGroups.filter((g) => g.path) as g (g.path)}
+              <label class="group-toggle"
+                ><input type="checkbox" checked={!hiddenGroups.includes(g.path)} onchange={(e) => showGroup(g.path, e.currentTarget.checked)} />{g.name}</label
+              >
+            {/each}</span
+          >
+        {/if}
       </span>
       <label class="uionly" title={plain(ui.cosmeticHint)}>
         <input type="checkbox" bind:checked={cosmetic} />
         <div class="uionly-text"><Msg text={ui.cosmetic} /></div>
       </label>
     </div>
-    <div class="case-scroll">
+    <div class="case-scroll" style:--group-row-h={`${groupRowH}px`}>
     <table class="case-table">
       <thead>
-        <tr>
-          <th>{plain(ui.cases.cell)}</th>
-          <th class="case-text">{plain(ui.cases.case)}</th>
-          {#each COVERAGE_TOPICS as t (t)}<th class="num"><a href={topicHref(t)}>{topicTitle(t, uiLang)}</a></th>{/each}
-          <th class="num all">{plain(ui.cases.all)}</th>
+        <tr bind:clientHeight={groupRowH}>
+          <th rowspan="2" class="chip-cell">{plain(ui.cases.cell)}</th>
+          <th rowspan="2" class="case-text">{plain(ui.cases.case)}</th>
+          <th rowspan="2" class="num all" title={partial ? selHint : undefined}>{plain(ui.cases.all)}</th>
+          {#each shownGroups as g (g.path)}<th colspan={g.pages.length} class="group group-start">{g.name}</th>{/each}
+        </tr>
+        <tr class="topic-row">
+          {#each shownTopics as t (t)}<th class="num" class:group-start={groupStart.has(t)}><a href={topicHref(t)}>{topicTitle(t, uiLang)}</a></th>{/each}
         </tr>
       </thead>
       <tbody>
@@ -598,11 +675,10 @@
               sample(c),
               !!c.miss,
               plain(ui.legend.cases[c.id]) + (caseCosmetic(c) ? ` ${plain(ui.legend.cosmetic)}` : ""),
-              caseCosmetic(c) && !cosmetic,
               !!c.parent,
               (t) => caseCounts[t].byCase[c.id],
               splits(c) ? (t) => caseCounts[t].plain[cosmeticKey][c.id] : undefined,
-              c.parent && !nested(c) ? plain(ui.cases.ownCells) : "",
+              !!c.parent && !nested(c),
             )}
           {/each}
         {:else}
@@ -610,8 +686,7 @@
             {@render countRow(
               { qid: row.combo.key, ...(row.combo.missing ? { miss: ["x"] } : { c: { x: row.combo.cell! } }) },
               row.combo.missing,
-              row.combo.cases.map((id) => plain(ui.legend.cases[id] ?? id)).join(" + "),
-              false,
+              comboText(row.combo.cases),
               false,
               (t) => row.counts[COVERAGE_TOPICS.indexOf(t)],
             )}
@@ -1051,40 +1126,74 @@
     align-items: center;
     gap: 1rem;
   }
-  /* The table scrolls on its own where the window is too narrow, never the page. */
+  /* The table scrolls on its own, both ways: its header and its cell column stay in view,
+     and the sideways scrollbar sits at the window's foot, not the table's. */
   .case-scroll {
-    overflow-x: auto;
+    overflow: auto;
+    max-height: calc(100vh - 2rem);
   }
   .case-table {
-    width: auto;
-    border-collapse: collapse;
+    /* `separate`: collapsed borders belong to the table and scroll away under sticky cells. */
+    --grid: rgba(127, 127, 127, 0.25);
+    --group-edge: 3px solid rgba(128, 128, 128, 0.85);
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
     font-variant-numeric: tabular-nums;
   }
   .case-table th,
   .case-table td {
     padding: 0.2rem 0.5rem;
-    border-bottom: 1px solid rgba(127, 127, 127, 0.25);
+    border-bottom: 1px solid var(--grid);
     vertical-align: middle;
   }
-  .case-table th {
+  .case-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: Canvas;
     text-align: left;
     vertical-align: bottom;
+  }
+  .case-table thead .topic-row th {
+    top: var(--group-row-h, 0);
+  }
+  .case-table th.group {
+    text-align: center;
+    vertical-align: middle;
+    font-weight: 600;
+  }
+  /* Between the top categories, as the official languages end on a topic page. */
+  .case-table .group-start {
+    border-left: var(--group-edge);
   }
   .case-table .num {
     text-align: right;
     white-space: nowrap;
   }
+  /* A title wraps between its words, its column as wide as its longest word. */
   .case-table th.num {
     white-space: normal;
-    max-width: 10ch;
+    text-align: right;
   }
-  /* The case texts wrap (the page's table cells don't), wide enough to stay readable. */
+  .case-table .count-line {
+    display: block;
+  }
+  .case-table .count-line.total {
+    font-size: 0.9em;
+  }
+  .case-table .sel {
+    color: var(--muted);
+    font-weight: normal;
+  }
   .own-cells {
     color: var(--muted);
   }
+  /* The case texts take the room the counts leave, wide enough to stay readable. */
   .case-table .case-text {
-    white-space: normal;
+    width: 100%;
     min-width: 16rem;
+    white-space: normal;
   }
   .case-table .all {
     font-weight: 600;
@@ -1092,11 +1201,27 @@
   .case-table tr.sub .case-text {
     padding-left: 1.5rem;
   }
-  .case-table tr.muted {
-    opacity: 0.5;
-  }
-  .case-table td.chip-cell {
+  /* The cell column stays put when the table scrolls sideways. */
+  .case-table .chip-cell {
+    position: sticky;
+    left: 0;
+    z-index: 1;
     width: 1.6rem;
+    background: Canvas;
+    text-align: center;
+  }
+  .case-table thead .chip-cell {
+    z-index: 3;
+  }
+  .groups {
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  .group-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    white-space: nowrap;
   }
   .legend-more {
     margin-top: 0.6rem;

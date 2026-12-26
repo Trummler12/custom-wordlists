@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { TopicSummary } from "../lib/types";
-import { categoryName, coverageTree, pageName, pathTo } from "./tree";
+import { categoryName, coverageTree, pageName, pagesOf, pathTo } from "./tree";
 
 const wd = "Wikidata";
 const topic = (id: string, category: string, file: string, title: TopicSummary["title"], dataOrigin?: string): TopicSummary =>
@@ -24,6 +24,10 @@ describe("coverageTree", () => {
   it("hangs a page fed by several topics where they all meet", () => {
     expect(pathTo(root, "countries").map((c) => c.path)).toEqual(["geography", "geography/human"]);
     expect(pathTo(root, "western-constellations").map((c) => c.name)).toEqual(["science", "astronomy", "constellations"]);
+  });
+  it("lists a node's pages in the tree's order", () => {
+    expect(pagesOf(root)).toEqual(["western-constellations", "languages", "countries"]);
+    expect(pagesOf(root.children[1])).toEqual(["languages", "countries"]);
   });
   it("names a page by its long title and a category by its own or its folder's name", () => {
     const western = pathTo(root, "western-constellations").at(-1)!.topics[0];

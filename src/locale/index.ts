@@ -388,7 +388,10 @@ export interface CoveragePageStrings {
     cell: string;
     case: string;
     all: string;
-    plainTotal: (plain: string, total: string) => string;
+    /** The caption of the top categories' checkboxes. */
+    topics: string;
+    /** "All"'s hover while topics are hidden. */
+    selHint: string;
     plainHint: string;
     /** The hover of a subcase listed under a case it doesn't refine. */
     ownCells: string;

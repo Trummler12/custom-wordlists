@@ -41,6 +41,11 @@ export function coverageTree(topics: readonly TopicSummary[], pages: readonly st
   return buildTree(pageTopics(topics, pages));
 }
 
+/** A node's pages in the order its tree shows them: its own, then each child's in turn. */
+export function pagesOf(node: CatNode): string[] {
+  return [...node.topics.map((t) => t.id), ...node.children.flatMap(pagesOf)];
+}
+
 /** The category paths from the top down to a page's own category, for its breadcrumb and
  *  for opening the tree along it. */
 export function pathTo(root: CatNode, page: string): CatNode[] {
