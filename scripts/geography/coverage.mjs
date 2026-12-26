@@ -14,20 +14,19 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { checkCell, labelIn, topicContext } from "../lib/coverage-check.mjs";
 import { mulOf, preferred, truthy } from "../lib/wikidata.mjs";
-import { dissolvedAt, dissolvedOf, formsLangWiki, pickLang } from "./bucket-names.mjs";
+import { dissolvedAt, dissolvedOf, formsLangWiki, isCode, pickLang } from "./bucket-names.mjs";
 
-// Column-1 display name: an English short form (P1813) where the dump carries one (a
-// preferred one first), else
-// the leading English pref label the dump already put first, else the `mul` label (Oslo has
-// no en label since 2026-11-23, only `mul`).
+// Column-1 display name: the English short form (P1813) where the dump carries one (the
+// preferred one first), unless it is a code ("PH", "U.S.": the row is read and jumped to by
+// name) or no shorter than the label ("Taiwan ROC"); else the leading English pref label
+// the dump already put first, else the `mul` label (Oslo has no en label since 2026-11-23).
 const displayName = (entry) => {
   const en = entry.names?.en ?? [];
-  const short = en.find((t) => preferred(t.short)) ?? en.find((t) => truthy(t.short));
-  return short?.name ?? entry.name ?? entry.names?.mul?.find((t) => t.pref)?.name;
+  const short = (en.find((t) => preferred(t.short)) ?? en.find((t) => truthy(t.short)))?.name;
+  const usable = short && !isCode(short) && (!entry.name || short.length < entry.name.length);
+  return (usable ? short : undefined) ?? entry.name ?? entry.names?.mul?.find((t) => t.pref)?.name;
 };
 
-// Cells whose hover shows the `mul` label: those whose state or marks read it ("M", "?", "~"
-// against `mul`, the `mul` corner).
 /**
  * The coverage structure for one topic: per item and content language the cell the case
  * system of #40 step 4b gives it (scripts/lib/coverage-check.mjs). `dump` is a
