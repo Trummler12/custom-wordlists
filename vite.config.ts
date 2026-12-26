@@ -136,6 +136,9 @@ export default defineConfig(({ command }) => ({
   },
   define: { __COVERAGE_PAGES__: JSON.stringify(COVERAGE_PAGES) },
   plugins: [svelte(), serveData(), serveCoverageRoutes()],
+  // The dev server watches the whole project. _untracked/ holds the Wikidata analysis's
+  // caches (over 100,000 files), and scanning them kept the server from ever answering.
+  server: { watch: { ignored: ["**/_untracked/**"] } },
   test: {
     // Anything that runs without mounting: lib/ and the locale markup parser.
     // The rule is "no DOM, no runes", not a folder — dom.ts is the one module
