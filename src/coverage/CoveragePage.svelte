@@ -695,6 +695,7 @@
               </span>
               <button type="button" class="legend-close" aria-label={plain(ui.legend.close)} title={plain(ui.legend.close)} onclick={closeLegend}>✕</button>
             </div>
+            <p class="legend-mul"><Msg text={ui.legend.mul} /></p>
             {#snippet chip(c: Case)}
               {@const it = sample(c)}
               {@const cell = it.c?.x}
@@ -1094,6 +1095,9 @@
   }
   .legend-more {
     margin-top: 0.6rem;
+  }
+  .legend-mul {
+    margin: 0.4rem 0 0.6rem;
   }
   .index .cov-tree-root {
     line-height: 1.9;

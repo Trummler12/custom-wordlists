@@ -355,6 +355,7 @@ export const de: UIStrings = {
       close: "Schliessen",
       details: "Details",
       detailsHint: "(Unterfälle unter Details)",
+      mul: "„mul“ ist die Bezeichnung, die Wikidata einem Objekt für alle Sprachen gibt, die seinen Namen gleich schreiben, etwa einen Namen in lateinischen Buchstaben.",
       cases: {
         check: "hat eine Bezeichnung in dieser Sprache",
         invis: "enthält unsichtbare Zeichen oder zu viel Leerraum",

@@ -337,6 +337,7 @@ export const en: UIStrings = {
       close: "Close",
       details: "Details",
       detailsHint: "(check Details for subcases)",
+      mul: "\"mul\" is the label Wikidata gives an item for every language that writes its name the same way, such as a name in Latin letters.",
       cases: {
         check: "has a label in that language",
         invis: "holds invisible characters or too much space",

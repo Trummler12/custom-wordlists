@@ -408,6 +408,8 @@ export interface CoveragePageStrings {
     /** The Details toggle, and the hint on "✓" while Details is off. */
     details: string;
     detailsHint: string;
+    /** The sentence above the cases: what the `mul` label is, which several of them read. */
+    mul: string;
     /** One text per case; the cell hovers reuse them for the state and the marks. */
     cases: Record<string, string>;
     /** Appended to a cosmetic case. */
