@@ -561,6 +561,7 @@
         <div class="uionly-text"><Msg text={ui.cosmetic} /></div>
       </label>
     </div>
+    <div class="case-scroll">
     <table class="case-table">
       <thead>
         <tr>
@@ -598,6 +599,7 @@
         {/if}
       </tbody>
     </table>
+    </div>
   </main>
 {:else if !route.topic}
   <main class="index">
@@ -615,7 +617,9 @@
 {:else if !data}
   <main><p><Msg text={ui.loading(topicName)} /></p></main>
 {:else}
-  <div class="wrap" style:--lang-count={cols.length}>
+  <!-- The width follows all language columns, also in a variant view of one shared column,
+       so the bar above keeps its place. -->
+  <div class="wrap" style:--lang-count={displayLangs.length}>
   <main bind:this={mainEl}>
     <h1><Msg text={ui.title} /> — {topicName}</h1>
     <p class="lead"><Msg text={ui.lead} /></p>
@@ -906,6 +910,7 @@
   }
   .bar {
     display: flex;
+    flex-wrap: wrap; /* narrow windows: the controls go to a second line, the page stays as wide */
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
@@ -916,6 +921,7 @@
   }
   .bar-right {
     display: inline-flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 1rem;
   }
@@ -1012,10 +1018,16 @@
   }
   .bar-left {
     display: inline-flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 1rem;
   }
+  /* The table scrolls on its own where the window is too narrow, never the page. */
+  .case-scroll {
+    overflow-x: auto;
+  }
   .case-table {
+    width: auto;
     border-collapse: collapse;
     font-variant-numeric: tabular-nums;
   }
@@ -1036,6 +1048,11 @@
   .case-table th.num {
     white-space: normal;
     max-width: 10ch;
+  }
+  /* The case texts wrap (the page's table cells don't), wide enough to stay readable. */
+  .case-table .case-text {
+    white-space: normal;
+    min-width: 16rem;
   }
   .case-table .all {
     font-weight: 600;
