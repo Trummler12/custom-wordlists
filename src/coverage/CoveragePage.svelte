@@ -520,9 +520,12 @@
   };
   /** The case texts' column as narrow as lets every text fit in two lines (most need two at
    *  any sensible width): each text's narrowest two-line width, found by halving, the widest
-   *  of them wins. Measured again when the texts change. */
-  function twoLines(table: HTMLTableElement, _texts: unknown) {
+   *  of them wins. Measured on the cases only, again when their texts change; the
+   *  combinations keep that width, since their joined texts would ask for far more. */
+  function twoLines(table: HTMLTableElement, deps: [view: string, ...rest: unknown[]]) {
+    let view = deps[0];
     const fit = () => {
+      if (view !== "case") return;
       const cells = [...table.querySelectorAll<HTMLElement>("tbody td.case-text")];
       if (!cells.length) return;
       const probe = document.createElement("div");
@@ -552,7 +555,12 @@
       table.style.setProperty("--case-text-w", `${Math.ceil(need)}px`);
     };
     fit();
-    return { update: () => requestAnimationFrame(fit) };
+    return {
+      update: (next: [view: string, ...rest: unknown[]]) => {
+        view = next[0];
+        requestAnimationFrame(fit);
+      },
+    };
   }
   const selHint = $derived(plain(ui.cases.selHint));
   const ownCellsHint = $derived(plain(ui.cases.ownCells));
