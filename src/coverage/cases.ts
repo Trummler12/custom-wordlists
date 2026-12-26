@@ -27,7 +27,8 @@ export function inCase(c: Case, item: CoverageItem, lang: string): boolean {
 }
 
 /** One combination of state and marks: the sample cell its chip is drawn from, the cases its
- *  text joins (the base case first), and how many cells carry exactly it. */
+ *  text joins (the base case first, "✓" only where the cell shows it), and how many cells
+ *  carry exactly it. */
 export interface Combo {
   key: string;
   missing: boolean;
@@ -74,7 +75,9 @@ function comboOf(item: CoverageItem, lang: string, cosmetic: boolean): Omit<Comb
   const cell = item.c?.[lang];
   const k = [...shownMarks(cell, cosmetic)].sort();
   const base = cell?.s ? STATE_CASE[cell.s] : "check";
-  const cases = [...new Set([base, ...k.map((m) => MARK_CASE[m] ?? m)])];
+  // A label showing another sign ("w", ")(") is that sign's case, not also "✓", as it counts.
+  const own = base === "check" && signOf(item, lang) !== "✓" ? [] : [base];
+  const cases = [...new Set([...own, ...k.map((m) => MARK_CASE[m] ?? m)])];
   const sample: Cell = { ...(cell?.s ? { s: cell.s } : { l: "" }), ...(k.length ? { k } : {}) };
   return { key: [cell?.s ?? "✓", ...k].join(" "), missing: false, cell: sample, cases };
 }

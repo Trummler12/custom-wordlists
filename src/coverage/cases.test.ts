@@ -42,6 +42,11 @@ describe("countCases", () => {
     ]);
     expect(n.combos.on.reduce((a, c) => a + c.n, 0)).toBe(n.cells);
   });
+
+  it("names a label that shows another sign by that sign's case alone, not also by \"✓\"", () => {
+    const w = countCases(["de"], [{ qid: "Q3", c: { de: { k: ["w"] } } }]);
+    expect(w.combos.on.map((c) => c.cases)).toEqual([["w"]]);
+  });
 });
 
 describe("mergeCombos", () => {
