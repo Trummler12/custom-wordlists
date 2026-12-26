@@ -909,7 +909,7 @@
               <th class="item" scope="row">
                 <a href={wikidata(item.qid)} target="_blank" rel="noopener noreferrer" title={nameHover(item)} class:noname={!item.name}>{item.name ?? item.qid}</a>
               </th>
-              {#if data.meta.numeric}<td class="num">{item.num?.toLocaleString() ?? "—"}</td>{/if}
+              {#if data.meta.numeric}<td class="num">{item.num?.toLocaleString(uiLang) ?? "—"}</td>{/if}
               {#each cols as lang (lang)}
                 {#if variantOn}
                   {@const vc = vcell(item, lang)}

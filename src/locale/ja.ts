@@ -208,7 +208,7 @@ export const ja: LocaleDict = {
     noteLabelLister: "まったく掲載されていない言語を追加するには、[Wikidataの設定](https://www.wikidata.org/wiki/Special:Preferences#mw-prefsection-gadgets)を開き、「ガジェット」タブで{i}labelLister{/i}ガジェットを有効にしてください。すると各項目に「Labels list」（右上の「ツール」内）が表示され、任意の言語コードを受け付けます。",
     noteProtected: "一部のWikidata項目は保護されており、編集には作成から4日以上・100回以上編集したアカウントが必要です。",
     noteStale: "この表は手動ダンプに基づくため、ここに表示されるカバレッジはWikidataの最新状態より数週間、場合によっては数か月遅れることがあります。",
-    itemCount: (n) => `${n.toLocaleString()} 項目`,
+    itemCount: (n) => `${n.toLocaleString("ja")} 項目`,
     uiOnly: "UI言語のみ",
     uiOnlyHint: "生データのダンプには、skribbl.io が対応するすべての言語に加え、{br}利用者の多い言語もいくつか含まれています。{br}つまりデータはすでにすべての計画言語に対応していますが、{br}インターフェースは私たちメンテナーが手入れしているため、当然ながら大きく遅れています。{br}また、その言語を扱うトピックがまだほとんどない状態で{br}新しい UI 言語を増やそうとしても、あまり意味がありません。{br}ただし協力者が増えるほど、新しい言語が早く承認されます！{br}=> よければ下の Contribution Guide をご覧ください！",
     item: "項目",

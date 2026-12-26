@@ -503,7 +503,7 @@ export const de: UIStrings = {
     noteLabelLister: "Um eine gar nicht aufgeführte Sprache zu ergänzen, geh in deine [Wikidata-Einstellungen](https://www.wikidata.org/wiki/Special:Preferences#mw-prefsection-gadgets) und aktiviere im Tab \"Helferlein\" (\"Gadgets\") das {i}labelLister{/i}-Gadget; jeder Eintrag zeigt dann eine „Labels list“ (oben rechts unter Werkzeuge), die jeden Sprachcode annimmt.",
     noteProtected: "Manche Wikidata-Einträge sind geschützt und lassen sich nur mit einem Konto ändern, das mindestens vier Tage alt ist und 100 oder mehr Bearbeitungen hat.",
     noteStale: "Beachte, dass diese Tabelle aus einem manuellen Dump stammt; die hier gezeigte Abdeckung kann dem aktuellen Stand auf Wikidata daher um bis zu mehrere Wochen oder gar Monate hinterherhinken.",
-    itemCount: (n) => `${n.toLocaleString()} Einträge`,
+    itemCount: (n) => `${n.toLocaleString("de")} Einträge`,
     uiOnly: "Nur UI-Sprachen",
     uiOnlyHint: "Die Rohdaten-Dumps decken bereits jede von skribbl.io unterstützte Sprache ab,{br}"+
                 "plus ein paar weitere mit vielen Nutzenden.{br}"+
