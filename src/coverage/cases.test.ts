@@ -75,6 +75,6 @@ describe("the counts of the built coverage data", () => {
       for (const c of CASES.filter((x) => x.parent && x.parent !== "check" && nested(x))) expect(n.byCase[c.id], c.id).toBeLessThanOrEqual(n.byCase[c.parent!]);
       const shown = items.reduce((a, it) => a + meta.langs.filter((l) => !it.miss?.includes(l) && signOf(it, l) === "✓").length, 0);
       expect(n.byCase.check).toBe(shown);
-    });
+    }, 30_000); // the languages run over 100,000 cells, beyond the default 5 s under a full run
   }
 });
