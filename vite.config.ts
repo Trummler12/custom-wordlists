@@ -29,6 +29,8 @@ const COVERAGE_PAGES = readdirSync(join(DATA_DIR, "coverage"))
   .filter((f) => f.endsWith(".json") && !f.endsWith(".variants.json"))
   .map((f) => f.slice(0, -".json".length))
   .sort();
+// "cases" is the case count page's segment (src/coverage/route.ts), never a topic's.
+if (COVERAGE_PAGES.includes("cases")) throw new Error('data/coverage/cases.json: "cases" is the case count page, not a topic');
 
 function serveData(): Plugin {
   let outDir = "dist";

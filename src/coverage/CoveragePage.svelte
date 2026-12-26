@@ -20,8 +20,9 @@
 
   import { type CoverageItem, foreignMul, hoverOf, signOf } from "./states";
   import { CASES, type Case } from "./legend";
-  import { drawingOf, enTitleOnly, hasMarks, isCosmetic } from "./marks";
+  import { drawingOf, hasMarks } from "./marks";
   import CellMarks from "./CellMarks.svelte";
+  import { caseCosmetic as cosmeticCase, countCases, mergeCombos, type CaseCounts } from "./cases";
   import { cellOf, clockOf, scaleOf, SHARED, valueLine, type VariantCell, type VariantForm, type VariantItem, type Variants } from "./variants";
   interface Coverage {
     /** `variants`: the name forms the variant view offers (`shared`: the language of one
@@ -80,6 +81,8 @@
     return t ? pageName(t, lang) : topic;
   }
   const topicName = $derived(route.topic ? topicTitle(route.topic, uiLang) : "");
+  /** The topic menu's button: the page, the case count page, or a dash on the index. */
+  const navLabel = $derived(route.topic ? topicName : route.cases ? plain(ui.cases.title) : "—");
   /** The current page's place in the tree: its categories, then itself. */
   const crumbs = $derived([...trail.map((c) => categoryName(c, manifest?.categories, uiLang)), topicName]);
 
@@ -131,8 +134,8 @@
 
   // The interface language is applied but not shown: the shareable URL stays
   // <base>coverage/<topic>/<lang>. Drop any /<uiLang> segment or ?/ leftover once.
-  if (route.topic) {
-    const canonical = `${base}coverage/${route.topic}${route.lang ? `/${route.lang}` : ""}`;
+  if (route.topic || route.cases) {
+    const canonical = `${base}coverage/${route.topic ?? "cases"}${route.lang ? `/${route.lang}` : ""}`;
     if (location.pathname !== canonical || location.search) history.replaceState(null, "", canonical);
   }
 
@@ -162,7 +165,7 @@
   const rem = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
   // The legend's cases (legend.ts): the core states, then the special cases, each with its
   // subcases under it while Details is on. A case is cosmetic when all its marks are.
-  const caseCosmetic = (c: Case): boolean => !!c.cell?.k?.length && (enTitleOnly(c.cell) || c.cell.k.every((m) => isCosmetic(m, c.cell)));
+  const caseCosmetic = cosmeticCase;
   const legendCases = (special: boolean) => CASES.filter((c) => !!c.special === special && (details || !c.parent));
   // A sample cell to draw a case's chip from, and its sign.
   const sample = (c: Case): CoverageItem => ({ qid: c.id, ...(c.miss ? { miss: ["x"] } : c.cell ? { c: { x: c.cell } } : {}) });
@@ -418,6 +421,41 @@
 
   if (route.topic) void load(route.topic);
 
+  // The case count page (cases.ts): every topic's coverage file, each column filled in as
+  // its file arrives. The links to it keep the content language, as the topic links do.
+  const casesHref = `${base}coverage/cases${route.lang ? `/${route.lang}` : ""}`;
+  let caseCounts = $state.raw<Record<string, CaseCounts>>({});
+  let caseErrors = $state.raw<Record<string, string>>({});
+  let caseView = $state<"case" | "combo">("case");
+  let subMode = $state<"off" | "on" | "both">("both");
+  async function loadCases() {
+    await Promise.all(
+      COVERAGE_TOPICS.map(async (t) => {
+        try {
+          const res = await fetch(`${base}data/coverage/${t}.json`);
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const d = (await res.json()) as Coverage;
+          caseCounts = { ...caseCounts, [t]: countCases(d.meta.langs, d.items) };
+        } catch (e) {
+          caseErrors = { ...caseErrors, [t]: e instanceof Error ? e.message : String(e) };
+        }
+      }),
+    );
+  }
+  if (route.cases) void loadCases();
+  const fmt = $derived(new Intl.NumberFormat(uiLang));
+  const pct = $derived(new Intl.NumberFormat(uiLang, { style: "percent", maximumFractionDigits: 1 }));
+  const cosmeticKey = $derived(cosmetic ? "on" : "off");
+  const allCells = $derived(COVERAGE_TOPICS.reduce((a, t) => a + (caseCounts[t]?.cells ?? 0), 0));
+  const caseRows = $derived(CASES.filter((c) => subMode !== "off" || !c.parent));
+  /** Whether "both" splits a base case: it has subcases, the cosmetic ones only while shown. */
+  const splits = (c: Case): boolean => subMode === "both" && !c.parent && CASES.some((s) => s.parent === c.id && (cosmetic || !caseCosmetic(s)));
+  const comboRows = $derived(caseView === "combo" ? mergeCombos(COVERAGE_TOPICS.map((t) => caseCounts[t]?.combos[cosmeticKey] ?? [])) : []);
+  /** A count's text: "–" for none, or under "both" its plain cells with the total in brackets. */
+  const countText = (n: number, plainN?: number): string =>
+    n === 0 ? "–" : plainN === undefined ? fmt.format(n) : plain(ui.cases.plainTotal(fmt.format(plainN), fmt.format(n)));
+  const shareText = (n: number, cells: number): string => plain(ui.cases.share(pct.format(cells ? n / cells : 0), fmt.format(cells)));
+
 </script>
 
 <svelte:window
@@ -442,7 +480,7 @@
         aria-expanded={navOpen}
         aria-controls="coverage-topic-tree"
         title={crumbs.join(" › ")}
-        onclick={() => (navOpen = !navOpen)}>{route.topic ? topicName : "—"} ▾</button
+        onclick={() => (navOpen = !navOpen)}>{navLabel} ▾</button
       >
       {#if navOpen && tree}
         <div
@@ -469,10 +507,100 @@
   </div>
 </header>
 
-{#if !route.topic}
+{#snippet chipOf(it: CoverageItem, missing: boolean)}
+  {@const cell = it.c?.x}
+  {@const d = drawingOf(cell, missing, true)}
+  <span class="cell chip fill-{d.fill}">{#if hasMarks(cell, true)}<CellMarks {d} />{/if}<span class="sign">{signOf(it, "x")}</span></span>
+{/snippet}
+
+{#snippet countRow(chipItem: CoverageItem, missing: boolean, text: string, muted: boolean, sub: boolean, count: (t: string) => number, plainOf?: (t: string) => number)}
+  {@const total = COVERAGE_TOPICS.reduce((a, t) => a + (caseCounts[t] ? count(t) : 0), 0)}
+  <tr class:sub class:muted>
+    <td class="chip-cell">{@render chipOf(chipItem, missing)}</td>
+    <td class="case-text">{text}</td>
+    {#each COVERAGE_TOPICS as t (t)}
+      {@const tc = caseCounts[t]}
+      <td class="num">
+        {#if !tc}<span title={caseErrors[t] ?? ""}>{#if caseErrors[t]}!{:else}{plain(ui.cases.loading)}{/if}</span>
+        {:else if count(t) === 0}–
+        {:else}<a href={topicHref(t)} title={shareText(count(t), tc.cells)}>{countText(count(t), plainOf?.(t))}</a>{/if}
+      </td>
+    {/each}
+    <td class="num all" title={total ? shareText(total, allCells) : ""}>{countText(total, plainOf ? COVERAGE_TOPICS.reduce((a, t) => a + (caseCounts[t] ? plainOf(t) : 0), 0) : undefined)}</td>
+  </tr>
+{/snippet}
+
+{#if route.cases}
+  <main class="cases">
+    <h1><Msg text={ui.title} /> — <Msg text={ui.cases.title} /></h1>
+    <p class="lead"><Msg text={ui.cases.lead} /></p>
+    <div class="bar">
+      <span class="bar-left">
+        <span class="control"
+          ><span id="cases-view-label"><Msg text={ui.cases.view} /></span>
+          <select aria-labelledby="cases-view-label" bind:value={caseView}>
+            <option value="case">{plain(ui.cases.byCase)}</option>
+            <option value="combo">{plain(ui.cases.byCombo)}</option>
+          </select></span
+        >
+        {#if caseView === "case"}
+          <span class="control" title={plain(ui.cases.plainHint)}
+            ><span id="cases-sub-label"><Msg text={ui.cases.subcases} /></span>
+            <select aria-labelledby="cases-sub-label" bind:value={subMode}>
+              <option value="off">{plain(ui.cases.subOff)}</option>
+              <option value="on">{plain(ui.cases.subOn)}</option>
+              <option value="both">{plain(ui.cases.subBoth)}</option>
+            </select></span
+          >
+        {/if}
+      </span>
+      <label class="uionly" title={plain(ui.cosmeticHint)}>
+        <input type="checkbox" bind:checked={cosmetic} />
+        <div class="uionly-text"><Msg text={ui.cosmetic} /></div>
+      </label>
+    </div>
+    <table class="case-table">
+      <thead>
+        <tr>
+          <th>{plain(ui.cases.cell)}</th>
+          <th class="case-text">{plain(ui.cases.case)}</th>
+          {#each COVERAGE_TOPICS as t (t)}<th class="num"><a href={topicHref(t)}>{topicTitle(t, uiLang)}</a></th>{/each}
+          <th class="num all">{plain(ui.cases.all)}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {#if caseView === "case"}
+          {#each caseRows as c (c.id)}
+            {@render countRow(
+              sample(c),
+              !!c.miss,
+              plain(ui.legend.cases[c.id]) + (caseCosmetic(c) ? ` ${plain(ui.legend.cosmetic)}` : ""),
+              caseCosmetic(c) && !cosmetic,
+              !!c.parent,
+              (t) => caseCounts[t].byCase[c.id],
+              splits(c) ? (t) => caseCounts[t].plain[cosmeticKey][c.id] : undefined,
+            )}
+          {/each}
+        {:else}
+          {#each comboRows as row (row.combo.key)}
+            {@render countRow(
+              { qid: row.combo.key, ...(row.combo.missing ? { miss: ["x"] } : { c: { x: row.combo.cell! } }) },
+              row.combo.missing,
+              row.combo.cases.map((id) => plain(ui.legend.cases[id] ?? id)).join(" + "),
+              false,
+              false,
+              (t) => row.counts[COVERAGE_TOPICS.indexOf(t)],
+            )}
+          {/each}
+        {/if}
+      </tbody>
+    </table>
+  </main>
+{:else if !route.topic}
   <main class="index">
     <h1><Msg text={ui.title} /></h1>
     <p><Msg text={ui.intro} /></p>
+    <p><a href={casesHref}><Msg text={ui.cases.link} /></a></p>
     {#if tree}
       <div class="cov-tree-root">
         <CoverageTree node={tree} categories={manifest?.categories} lang={uiLang} current={null} open={() => true} href={topicHref} />
@@ -578,6 +706,7 @@
                 {#if !special}<p><Msg text={ui.legend.action} /></p>{/if}
               {/each}
             {/if}
+            <p class="legend-more"><a href={casesHref}><Msg text={ui.cases.link} /></a></p>
           </div>
         {/if}
       </div>
@@ -872,6 +1001,53 @@
   }
   .error {
     color: #c0392b;
+  }
+  /* The case count page: one row per case or combination, one column per topic. */
+  .cases {
+    max-width: 120ch;
+    margin-inline: auto;
+  }
+  .bar-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .case-table {
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+  .case-table th,
+  .case-table td {
+    padding: 0.2rem 0.5rem;
+    border-bottom: 1px solid rgba(127, 127, 127, 0.25);
+    vertical-align: middle;
+  }
+  .case-table th {
+    text-align: left;
+    vertical-align: bottom;
+  }
+  .case-table .num {
+    text-align: right;
+    white-space: nowrap;
+  }
+  .case-table th.num {
+    white-space: normal;
+    max-width: 10ch;
+  }
+  .case-table .all {
+    font-weight: 600;
+  }
+  .case-table tr.sub .case-text {
+    padding-left: 1.5rem;
+  }
+  .case-table tr.muted {
+    opacity: 0.5;
+  }
+  .case-table td.chip-cell {
+    width: 1.6rem;
+  }
+  .legend-more {
+    margin-top: 0.6rem;
   }
   .index .cov-tree-root {
     line-height: 1.9;

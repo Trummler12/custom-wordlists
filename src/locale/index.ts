@@ -370,6 +370,29 @@ export interface CoveragePageStrings {
   title: string;
   /** The index page's prompt to pick a topic. */
   intro: string;
+  /** The case count page (#40 step 7b, `coverage/cases`): its link (index, legend), heading,
+   *  lead, the two views and the subcase switch, the table heads, a base case's "plain
+   *  (total)", a count's hover (its share of the topic's cells) and the stand-in while a
+   *  topic loads. */
+  cases: {
+    link: string;
+    title: string;
+    lead: string;
+    view: string;
+    byCase: string;
+    byCombo: string;
+    subcases: string;
+    subOff: string;
+    subOn: string;
+    subBoth: string;
+    cell: string;
+    case: string;
+    all: string;
+    plainTotal: (plain: string, total: string) => string;
+    plainHint: string;
+    share: (share: string, cells: string) => string;
+    loading: string;
+  };
   /** The table view's lead paragraph: where the data comes from and what the table shows.
    *  Carries a [Wikidata](url) link, so it renders through html/Msg. */
   lead: string;
