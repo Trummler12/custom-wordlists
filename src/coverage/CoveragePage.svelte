@@ -518,11 +518,12 @@
   const closeFilterOutside = (e: PointerEvent) => {
     if (filterOpen && !(e.target as Element | null)?.closest?.(".filter-host")) filterOpen = false;
   };
-  /** The case texts' column as narrow as lets every text fit in two lines (most need two at
-   *  any sensible width): each text's narrowest two-line width, found by halving, the widest
-   *  of them wins. Measured on the cases only, again when their texts change; the
+  /** The case texts' column as narrow as lets every text fit in `TEXT_LINES` lines (a few
+   *  texts are long enough that two would make it wide): each text's narrowest such width,
+   *  found by halving, the widest of them wins. Measured on the cases only, again when their texts change; the
    *  combinations keep that width, since their joined texts would ask for far more. */
-  function twoLines(table: HTMLTableElement, deps: [view: string, ...rest: unknown[]]) {
+  const TEXT_LINES = 3;
+  function fitLines(table: HTMLTableElement, deps: [view: string, ...rest: unknown[]]) {
     let view = deps[0];
     const fit = () => {
       if (view !== "case") return;
@@ -546,7 +547,7 @@
         while (hi - lo > 1) {
           const mid = (lo + hi) / 2;
           probe.style.width = `${mid}px`;
-          if (probe.getBoundingClientRect().height <= 2 * line + 1) hi = mid;
+          if (probe.getBoundingClientRect().height <= TEXT_LINES * line + 1) hi = mid;
           else lo = mid;
         }
         need = Math.max(need, hi + pad);
@@ -656,7 +657,7 @@
   <tr class:sub>
     <td class="chip-cell">{@render chipOf(chipItem, missing)}</td>
     <td class="case-text" title={own ? ownCellsHint : undefined}
-      >{text}{#if own}{" "}<span class="own-cells">({plain(ui.cases.ownShort)})</span>{/if}</td
+      ><span class="case-text-in">{text}{#if own}{" "}<span class="own-cells">({plain(ui.cases.ownShort)})</span>{/if}</span></td
     >
     <td class="num all" title={total ? shareText(total, allCells) : ""}>
       {@render countCell(
@@ -725,7 +726,7 @@
       </label>
     </div>
     <div class="case-scroll" style:--group-row-h={`${groupRowH}px`}>
-    <table class="case-table" use:twoLines={[caseView, subMode, cosmetic, uiLang]}>
+    <table class="case-table" use:fitLines={[caseView, subMode, cosmetic, uiLang]}>
       <thead>
         <tr bind:clientHeight={groupRowH}>
           <th rowspan="2" class="chip-cell">{plain(ui.cases.cell)}</th>
@@ -1237,6 +1238,7 @@
     border-left: var(--group-edge);
   }
   .case-table .num {
+    width: auto; /* not the topic table's slack column (.num below) */
     text-align: right;
     white-space: nowrap;
   }
@@ -1258,11 +1260,15 @@
   .own-cells {
     color: var(--muted);
   }
-  /* The case texts in at most two lines (`twoLines`), on a phone narrower still. */
+  /* The case texts in at most three lines (`fitLines`), on a phone narrower still. The width
+     sits on a block inside the cell: a cell's own width is only its least, and the table
+     would hand the window's spare room to the columns. */
   .case-table .case-text {
-    width: min(var(--case-text-w, 28rem), 48rem, 60vw);
-    min-width: min(var(--case-text-w, 28rem), 48rem, 60vw);
     white-space: normal;
+  }
+  .case-table .case-text-in {
+    display: block;
+    width: min(var(--case-text-w, 28rem), 48rem, 60vw);
   }
   .case-table .all {
     font-weight: 600;
