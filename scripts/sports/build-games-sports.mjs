@@ -33,6 +33,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { writeCoverage } from "../geography/coverage.mjs";
+import { capitalize } from "../lib/entries.mjs";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
 import { NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
 
@@ -57,12 +58,6 @@ const ICON = { summer: "☀️", winter: "❄️" };
 
 const sameWord = (a, b) => a.toLowerCase() === b.toLowerCase();
 
-/** A name as the list shows it: Wikidata lower-cases its labels by house rule, and an
- *  entry is a whole card. See build-elements.mjs. */
-function capitalize(name) {
-  const [first, ...rest] = Array.from(name);
-  return first === undefined ? name : first.toUpperCase() + rest.join("");
-}
 
 /** A sport's names as a list entry: English, plus every language that differs from it. */
 function entryOf(sport) {
@@ -73,7 +68,7 @@ function entryOf(sport) {
   for (const tag of NAME_LANGS.slice(1)) {
     const value = labelFor(names, tag);
     if (!value) unknown.push(tag);
-    else if (!sameWord(value, en)) out[tag] = capitalize(value);
+    else if (!sameWord(value, en)) out[tag] = capitalize(value, tag);
   }
   if (unknown.length) out["?"] = unknown;
   return Object.keys(out).length === 1 ? en : out;
@@ -86,8 +81,8 @@ function titleOf({ names, season }) {
   for (const tag of NAME_LANGS) {
     const long = labelFor(names, tag);
     const short = labelFor(season, tag);
-    if (long && short) out[tag] = { short: capitalize(short), long: capitalize(long) };
-    else if (long ?? short) out[tag] = capitalize(long ?? short);
+    if (long && short) out[tag] = { short: capitalize(short, tag), long: capitalize(long, tag) };
+    else if (long ?? short) out[tag] = capitalize(long ?? short, tag);
   }
   return out;
 }

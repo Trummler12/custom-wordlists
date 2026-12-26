@@ -218,7 +218,7 @@ async function main() {
       const seed =
         cfg.category.title ??
         Object.fromEntries(
-          NAME_LANGS.map((tag) => [tag, labelFor(dump.category?.names, tag)]).filter(([, v]) => v).map(([t, v]) => [t, capitalize(v)]),
+          NAME_LANGS.map((tag) => [tag, labelFor(dump.category?.names, tag)]).filter(([, v]) => v).map(([t, v]) => [t, capitalize(v, t)]),
         );
       const next = { ...cat, title: fillTitle(cat?.title, seed) };
       if (!cat && cfg.category.icon) next.icon = cfg.category.icon;

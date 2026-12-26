@@ -51,6 +51,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { writeCoverage } from "../geography/coverage.mjs";
+import { capitalize } from "../lib/entries.mjs";
 import { serializeTopic } from "../lib/serialize.mjs";
 import { LANG_SRC, NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
 
@@ -67,12 +68,6 @@ const englishOf = (entry) => (typeof entry === "string" ? entry : entry.en);
  *  are its own labelling rule rather than anything a language does. */
 const sameWord = (a, b) => a.toLowerCase() === b.toLowerCase();
 
-/** A name as the list shows it. `Array.from` rather than `[0]`, so a first
- *  character outside the basic plane is taken whole instead of by half. */
-function capitalize(name) {
-  const [first, ...rest] = Array.from(name);
-  return first === undefined ? name : first.toUpperCase() + rest.join("");
-}
 
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 const LANTHANIDES = new Set(range(57, 71));
@@ -185,7 +180,7 @@ async function main() {
       }
       if (!value) unknown.push(tag);
       // An absent key already says "same as en" — see the schema's langMapEntry.
-      else if (!sameWord(value, name)) out[tag] = capitalize(value);
+      else if (!sameWord(value, name)) out[tag] = capitalize(value, tag);
     }
     if (unknown.length) {
       out["?"] = unknown;
