@@ -494,6 +494,8 @@ export interface CoveragePageStrings {
       title: string;
       /** The ⏱ line: a preferred value with an end time. */
       clock: string;
+      /** Why a cell of several values has its colour: what the colour counts of them. */
+      colour: { preferred: (c: number, n: number) => string; none: (n: number) => string; ended: (c: number, n: number) => string };
     };
   };
   /** The first column's header. */

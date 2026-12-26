@@ -516,6 +516,11 @@ export const en: UIStrings = {
         until: (date) => `until ${date}`,
         title: "the Wikipedia title standing in",
         clock: "A preferred value has ended: preferred marks the current one, so the rank or the end time wants fixing on Wikidata",
+        colour: {
+          preferred: (c, n) => `${n} values, ${c} preferred: the colour counts the preferred`,
+          none: (n) => `${n} values, none preferred: the colour counts all`,
+          ended: (c, n) => `${n} values, ${c} ending together: the colour counts those`,
+        },
       },
     },
     item: "Item",

@@ -415,6 +415,12 @@
     if (!vals.length) return [head, `- ${plain(names.none)}`].join("\n");
     const lines = vals.length === 1 ? [head, `${plain(names.one)}: ${vals[0]}`] : [head, `${plain(names.many)}:`, ...vals.map((v) => `- ${v}`)];
     if (variant !== "primary" && clockOf(variantByQid.get(item.qid), lang, variant)) lines.push(`⏱ ${plain(ui.variant.hover.clock)}`);
+    // Several values: why the colour follows the number it does (variants.ts, variantCell).
+    if (cell.n > 1) {
+      const preferredN = cell.values.filter((v) => v.r === "+").length;
+      const ended = variant === "old" || variant === "shold";
+      lines.push(plain(ended ? h.colour.ended(cell.c, cell.n) : preferredN ? h.colour.preferred(cell.c, cell.n) : h.colour.none(cell.n)));
+    }
     if (lang !== SHARED) {
       const label = hoverOf(item, lang).find((f) => f.kind === "label")?.value;
       lines.push(label === undefined ? `- ${plain(ui.cellHover.none.label)}` : `${plain(ui.cellHover.fields.label)}: ${label}`);

@@ -541,6 +541,11 @@ export const de: UIStrings = {
         until: (date) => `bis ${date}`,
         title: "der Wikipedia-Titel springt ein",
         clock: "Ein bevorzugter Wert ist beendet: bevorzugt markiert den aktuellen, also gehört der Rang oder der Endzeitpunkt auf Wikidata korrigiert",
+        colour: {
+          preferred: (c, n) => `${n} Werte, ${c} bevorzugt: die Farbe zählt die bevorzugten`,
+          none: (n) => `${n} Werte, keiner bevorzugt: die Farbe zählt alle`,
+          ended: (c, n) => `${n} Werte, ${c} mit demselben Ende: die Farbe zählt diese`,
+        },
       },
     },
     item: "Eintrag",
