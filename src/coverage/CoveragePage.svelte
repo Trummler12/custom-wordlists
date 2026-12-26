@@ -1167,18 +1167,21 @@
   }
   /* One fill per state, from how much work the cell takes (green: none, through yellow and
      orange, to red), plus the kinds off that scale (marks.ts). The sign carries the meaning,
-     so the table reads without the colours. Every sign is white, the fills dark enough for it. */
+     so the table reads without the colours: white, dark on the lighter fills (themes.css). */
   .fill-in {
     background: var(--fill-in);
   }
   .fill-mul {
     background: var(--fill-mul);
+    color: var(--sign-on-mul);
   }
   .fill-title {
     background: var(--fill-title);
+    color: var(--sign-on-title);
   }
   .fill-suggest {
     background: var(--fill-suggest);
+    color: var(--sign-on-suggest);
   }
   .fill-out {
     background: var(--fill-out);
@@ -1199,15 +1202,18 @@
      yellow and orange to red for 4 or more. */
   .count-0 {
     background: var(--color-gray-500);
+    color: var(--sign-on-none);
   }
   .count-1 {
     background: var(--fill-in);
   }
   .count-2 {
     background: var(--fill-title);
+    color: var(--sign-on-title);
   }
   .count-3 {
     background: var(--fill-suggest);
+    color: var(--sign-on-suggest);
   }
   .count-4 {
     background: var(--fill-out);

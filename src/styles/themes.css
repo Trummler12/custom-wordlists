@@ -34,7 +34,7 @@
   --fill-in: var(--color-green-700);
   --fill-out: var(--color-red-600);
   /* The coverage table's further states, from little work to much (see src/coverage/
-     states.ts), each dark enough for the white sign on top. */
+     states.ts). */
   --fill-mul: var(--color-lime-600);
   --fill-title: var(--color-yellow-500);
   --fill-suggest: var(--color-orange-600);
@@ -45,6 +45,11 @@
   --fill-redirect: var(--color-blue-600);
   --fill-form: var(--color-teal-600);
   --fill-hole: Canvas;
+  /* The sign on the lighter fills is dark: white on them stays under 4.5:1 (yellow 1.9). */
+  --sign-on-mul: var(--color-ink-900);
+  --sign-on-title: var(--color-ink-900);
+  --sign-on-suggest: var(--color-ink-900);
+  --sign-on-none: var(--color-ink-900);
 }
 
 @media (prefers-color-scheme: dark) {

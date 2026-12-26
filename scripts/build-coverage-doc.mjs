@@ -36,6 +36,8 @@ for (const [, fill, value] of themes.matchAll(/--fill-([a-z]+):\s*([^;]+);/g)) {
   const ref = value.match(/var\(--([a-z0-9-]+)\)/)?.[1];
   HEX[fill] = ref ? hexOf(ref) : "#ffffff"; // "Canvas": the page's own background
 }
+const SIGN = {}; // the dark signs on the lighter fills; white elsewhere
+for (const [, fill, ref] of themes.matchAll(/--sign-on-([a-z]+):\s*var\(--([a-z0-9-]+)\)/g)) SIGN[fill] ??= hexOf(ref);
 
 // --- one cell as an image -----------------------------------------------------------------
 const xml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -55,7 +57,7 @@ function cellSvg(c) {
     })
     .join("");
   const size = d.fill === "out" ? 46 : 58;
-  const sign = `<text x="50" y="52" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="${size}" fill="#fff">${xml(signOf(it, "x"))}</text>`;
+  const sign = `<text x="50" y="52" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="${size}" fill="${SIGN[d.fill] ?? "#fff"}">${xml(signOf(it, "x"))}</text>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 100 100"><rect width="100" height="100" fill="${HEX[d.fill]}"/>${body}${sign}</svg>\n`;
 }
 
