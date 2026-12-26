@@ -21,7 +21,8 @@ const IMG = join(ROOT, "docs", "assets", "coverage");
 register("./lib/ts-hooks.mjs", import.meta.url);
 const src = (p) => import(pathToFileURL(join(ROOT, "src", p)).href);
 const { CASES } = await src("coverage/legend.ts");
-const { drawingOf, enTitleOnly, hasMarks, isCosmetic, shapesOf } = await src("coverage/marks.ts");
+const { drawingOf, hasMarks, shapesOf } = await src("coverage/marks.ts");
+const { caseCosmetic, countCases } = await src("coverage/cases.ts");
 const { signOf } = await src("coverage/states.ts");
 const ui = (await src("locale/en.ts")).en.coveragePage;
 
@@ -58,39 +59,21 @@ function cellSvg(c) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 100 100"><rect width="100" height="100" fill="${HEX[d.fill]}"/>${body}${sign}</svg>\n`;
 }
 
-// --- the counts -----------------------------------------------------------------------------
-/** Whether a cell falls under a case, read from the case's sample cell. */
-function inCase(c, item, lang) {
-  const missing = !!item.miss?.includes(lang);
-  if (c.miss || missing) return !!c.miss && missing;
-  const cell = item.c?.[lang];
-  if ((c.cell?.s ?? null) !== (cell?.s ?? null)) return false;
-  const want = c.cell?.k ?? [];
-  if (!want.length) return true;
-  const k = cell?.k ?? [];
-  if (c.id === "Mspell") return k.some((m) => ["sc", "sd", "sp"].includes(m));
-  if (c.id === "wEn") return enTitleOnly(cell);
-  if (c.id === "w") return k.includes("w") && !enTitleOnly(cell);
-  if (c.id === "wL1") return k.includes("l1") || k.includes("l2");
-  return want.every((m) => k.includes(m));
-}
+// --- the counts (src/coverage/cases.ts, as the case count page counts) ----------------------
 const counts = Object.fromEntries(CASES.map((c) => [c.id, 0]));
 let cells = 0;
 const topics = (await readdir(join(ROOT, "data", "coverage"))).filter((f) => f.endsWith(".json") && !f.endsWith(".variants.json")).sort();
 for (const f of topics) {
   const { meta, items } = JSON.parse(await readFile(join(ROOT, "data", "coverage", f), "utf8"));
-  for (const item of items) {
-    for (const lang of meta.langs) {
-      cells++;
-      for (const c of CASES) if (inCase(c, item, lang)) counts[c.id]++;
-    }
-  }
+  const n = countCases(meta.langs, items);
+  cells += n.cells;
+  for (const c of CASES) counts[c.id] += n.byCase[c.id];
 }
 
 // --- the document ---------------------------------------------------------------------------
 const plain = (s) => s.replace(/\{\/?[a-z]+\}/g, "");
 const num = (n) => n.toLocaleString("en-US");
-const cosmeticCase = (c) => !!c.cell?.k?.length && (enTitleOnly(c.cell) || c.cell.k.every((m) => isCosmetic(m, c.cell)));
+const cosmeticCase = caseCosmetic;
 const t = ui.legend.table;
 function caseTable(special) {
   const rows = [`| Cell | Case | ${t.columns.label} | ${t.columns.mul} | ${t.columns.wiki} | ${t.columns.special} | Cells |`, "| :-: | --- | :-: | :-: | :-: | --- | --: |"];
