@@ -10,12 +10,13 @@ Each topic built from Wikidata has a coverage page (for example [Sports](https:/
 - **Bands, corners and notches** mark the subcases. A mark is *cosmetic* when fixing it changes nothing a word list shows; the page hides those until its **Cosmetic** box is ticked.
 - **The hover** names the label, then `mul`, the aliases and the Wikipedia title where the case involves them, each followed by what is wrong with it.
 - **A purple frame** around a row: its `mul` label is in a non-Latin script, so no Latin-script language can take it.
+- **The Variant menu** beside the row count switches the cells from the label states to a name form (official, short, old, old short): each cell counts the form's values in that language, its colour how many compete, its hover lists them with their rank and dates.
 
 "✓" and "M" don't need any action (their cosmetic subcases at most a cosmetic one); every other sign does: "¿" also on a label, "~", "?", "✗" and the Special Cases.
 
 ## The cases
 
-Cells per case across 8 topics and 102,060 cells, from the coverage data as last built. A subcase (↳) counts within its case; one cell can carry several marks.
+Cells per case across 8 topics and 102,060 cells, from the coverage data as last built. A subcase (↳) counts within its case; one cell can carry several marks. The [case count page](https://trummler12.github.io/custom-wordlists/coverage/cases) shows the same numbers per topic, and every combination of marks.
 
 ### Core states
 
