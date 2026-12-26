@@ -388,7 +388,8 @@ export interface CoveragePageStrings {
     cell: string;
     case: string;
     all: string;
-    /** The caption of the top categories' checkboxes. */
+    /** The button of the panel that hides top categories, and the panel's heading. */
+    filter: string;
     topics: string;
     /** "All"'s hover while topics are hidden. */
     selHint: string;

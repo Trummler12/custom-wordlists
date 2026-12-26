@@ -102,7 +102,10 @@
   // its button, as its ✕ does.
   const closeOnEscape = (e: KeyboardEvent) => {
     if (e.key !== "Escape") return;
-    if (legendOpen) closeLegend();
+    if (filterOpen) {
+      filterOpen = false;
+      filterBtn?.focus();
+    } else if (legendOpen) closeLegend();
     else if (navOpen) {
       navOpen = false;
       navBtn?.focus();
@@ -508,6 +511,49 @@
   const groupStart = $derived(new Set(shownGroups.map((g) => g.pages[0])));
   const partial = $derived(shownTopics.length < COVERAGE_TOPICS.length);
   let groupRowH = $state(0);
+  // The filter: a button with a panel of the top categories, so the bar stays one line
+  // however many categories come; it closes as the legend does.
+  let filterOpen = $state(false);
+  let filterBtn = $state<HTMLButtonElement>();
+  const closeFilterOutside = (e: PointerEvent) => {
+    if (filterOpen && !(e.target as Element | null)?.closest?.(".filter-host")) filterOpen = false;
+  };
+  /** The case texts' column as narrow as lets every text fit in two lines (most need two at
+   *  any sensible width): each text's narrowest two-line width, found by halving, the widest
+   *  of them wins. Measured again when the texts change. */
+  function twoLines(table: HTMLTableElement, _texts: unknown) {
+    const fit = () => {
+      const cells = [...table.querySelectorAll<HTMLElement>("tbody td.case-text")];
+      if (!cells.length) return;
+      const probe = document.createElement("div");
+      probe.style.cssText = "position:absolute;visibility:hidden;left:-9999px;top:0;white-space:normal";
+      document.body.append(probe);
+      probe.style.font = getComputedStyle(cells[0]).font;
+      probe.textContent = "x";
+      const line = probe.getBoundingClientRect().height;
+      let need = 0;
+      for (const td of cells) {
+        const cs = getComputedStyle(td);
+        const pad = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight);
+        probe.innerHTML = td.innerHTML;
+        probe.style.width = "max-content";
+        let hi = probe.getBoundingClientRect().width;
+        if (hi + pad <= need) continue;
+        let lo = 0;
+        while (hi - lo > 1) {
+          const mid = (lo + hi) / 2;
+          probe.style.width = `${mid}px`;
+          if (probe.getBoundingClientRect().height <= 2 * line + 1) hi = mid;
+          else lo = mid;
+        }
+        need = Math.max(need, hi + pad);
+      }
+      probe.remove();
+      table.style.setProperty("--case-text-w", `${Math.ceil(need)}px`);
+    };
+    fit();
+    return { update: () => requestAnimationFrame(fit) };
+  }
   const selHint = $derived(plain(ui.cases.selHint));
   const ownCellsHint = $derived(plain(ui.cases.ownCells));
   const sumOver = (ts: readonly string[], f: (t: string) => number): number => ts.reduce((a, t) => a + (caseCounts[t] ? f(t) : 0), 0);
@@ -533,6 +579,7 @@
   onpointerdown={(e) => {
     closeLegendOutside(e);
     closeNavOutside(e);
+    closeFilterOutside(e);
   }}
   onkeydown={closeOnEscape}
 />
@@ -646,14 +693,22 @@
           >
         {/if}
         {#if caseGroups.some((g) => g.path)}
-          <span class="control groups"
-            ><span><Msg text={ui.cases.topics} /></span>
-            {#each caseGroups.filter((g) => g.path) as g (g.path)}
-              <label class="group-toggle"
-                ><input type="checkbox" checked={!hiddenGroups.includes(g.path)} onchange={(e) => showGroup(g.path, e.currentTarget.checked)} />{g.name}</label
-              >
-            {/each}</span
-          >
+          {@const hidden = caseGroups.filter((g) => g.path && hiddenGroups.includes(g.path)).length}
+          <span class="filter-host">
+            <button bind:this={filterBtn} type="button" aria-expanded={filterOpen} aria-controls="cases-filter" onclick={() => (filterOpen = !filterOpen)}
+              >{plain(ui.cases.filter)}{#if hidden}{" "}({hidden}){/if} ▾</button
+            >
+            {#if filterOpen}
+              <div id="cases-filter" class="filter-panel" use:placement={{ trigger: filterBtn, horizontal: "trigger-right", vertical: "below" }}>
+                <strong><Msg text={ui.cases.topics} /></strong>
+                {#each caseGroups.filter((g) => g.path) as g (g.path)}
+                  <label class="group-toggle"
+                    ><input type="checkbox" checked={!hiddenGroups.includes(g.path)} onchange={(e) => showGroup(g.path, e.currentTarget.checked)} />{g.name}</label
+                  >
+                {/each}
+              </div>
+            {/if}
+          </span>
         {/if}
       </span>
       <label class="uionly" title={plain(ui.cosmeticHint)}>
@@ -662,7 +717,7 @@
       </label>
     </div>
     <div class="case-scroll" style:--group-row-h={`${groupRowH}px`}>
-    <table class="case-table">
+    <table class="case-table" use:twoLines={[caseView, subMode, cosmetic, uiLang]}>
       <thead>
         <tr bind:clientHeight={groupRowH}>
           <th rowspan="2" class="chip-cell">{plain(ui.cases.cell)}</th>
@@ -1142,7 +1197,7 @@
     /* `separate`: collapsed borders belong to the table and scroll away under sticky cells. */
     --grid: rgba(127, 127, 127, 0.25);
     --group-edge: 3px solid rgba(128, 128, 128, 0.85);
-    width: 100%;
+    width: auto; /* as wide as its columns, as the legend's table */
     border-collapse: separate;
     border-spacing: 0;
     font-variant-numeric: tabular-nums;
@@ -1195,10 +1250,10 @@
   .own-cells {
     color: var(--muted);
   }
-  /* The case texts take the room the counts leave, wide enough to stay readable. */
+  /* The case texts in at most two lines (`twoLines`), on a phone narrower still. */
   .case-table .case-text {
-    width: 100%;
-    min-width: 16rem;
+    width: min(var(--case-text-w, 28rem), 48rem, 60vw);
+    min-width: min(var(--case-text-w, 28rem), 48rem, 60vw);
     white-space: normal;
   }
   .case-table .all {
@@ -1219,9 +1274,20 @@
   .case-table thead .chip-cell {
     z-index: 3;
   }
-  .groups {
-    flex-wrap: wrap;
-    gap: 0.6rem;
+  .filter-host {
+    position: relative;
+  }
+  .filter-panel {
+    position: absolute; /* top, left and the caps written by `placement` */
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.5rem 0.8rem 0.6rem;
+    background: Canvas;
+    border: 1px solid var(--panel-border);
+    border-radius: var(--radius);
+    box-shadow: 0 0.3rem 1rem rgba(0, 0, 0, 0.25);
   }
   .group-toggle {
     display: inline-flex;
