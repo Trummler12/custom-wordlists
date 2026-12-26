@@ -326,6 +326,7 @@ export const en: UIStrings = {
       all: "All",
       plainTotal: (plain, total) => `${plain} (${total})`,
       plainHint: "Without any of its subcases, then in brackets all its cells. A subcase counts every cell that carries its mark, whatever sign the cell shows, and a cell with several counts in each. \"✓\" counts the cells that show it.",
+      ownShort: "own cells",
       ownCells: "Cells of their own, in another state than the case above: listed with it for what they share, not counted within it.",
       share: (share, cells) => `${share} of ${cells} cells`,
       loading: "…",

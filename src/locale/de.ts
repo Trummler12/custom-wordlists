@@ -344,6 +344,7 @@ export const de: UIStrings = {
       all: "Alle",
       plainTotal: (plain, total) => `${plain} (${total})`,
       plainHint: "Ohne jeden seiner Unterfälle, dann in Klammern alle seine Zellen. Ein Unterfall zählt jede Zelle mit seiner Markierung, welches Zeichen sie auch zeigt, und eine Zelle mit mehreren zählt in jedem. „✓“ zählt die Zellen, die es zeigen.",
+      ownShort: "eigene Zellen",
       ownCells: "Eigene Zellen, in einem anderen Zustand als der Fall darüber: dort aufgeführt für das, was sie teilen, aber nicht darin mitgezählt.",
       share: (share, cells) => `${share} von ${cells} Zellen`,
       loading: "…",

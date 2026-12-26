@@ -539,7 +539,7 @@
   {@const total = COVERAGE_TOPICS.reduce((a, t) => a + (caseCounts[t] ? count(t) : 0), 0)}
   <tr class:sub class:muted>
     <td class="chip-cell">{@render chipOf(chipItem, missing)}</td>
-    <td class="case-text" title={textHover}>{text}</td>
+    <td class="case-text" title={textHover}>{text}{#if textHover}<span class="own-cells"> ({plain(ui.cases.ownShort)})</span>{/if}</td>
     {#each COVERAGE_TOPICS as t (t)}
       {@const tc = caseCounts[t]}
       <td class="num">
@@ -1040,7 +1040,7 @@
   }
   /* The case count page: one row per case or combination, one column per topic. */
   .cases {
-    max-width: 120ch;
+    max-width: 90rem; /* the table with every topic column fits from about 1280px on */
     margin-inline: auto;
   }
   .bar-left {
@@ -1077,6 +1077,9 @@
     max-width: 10ch;
   }
   /* The case texts wrap (the page's table cells don't), wide enough to stay readable. */
+  .own-cells {
+    color: var(--muted);
+  }
   .case-table .case-text {
     white-space: normal;
     min-width: 16rem;

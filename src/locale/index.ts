@@ -392,6 +392,8 @@ export interface CoveragePageStrings {
     plainHint: string;
     /** The hover of a subcase listed under a case it doesn't refine. */
     ownCells: string;
+    /** Its visible note beside the case text. */
+    ownShort: string;
     share: (share: string, cells: string) => string;
     loading: string;
   };
