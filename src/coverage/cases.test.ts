@@ -1,6 +1,9 @@
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { countCases, mergeCombos } from "./cases";
-import type { CoverageItem } from "./states";
+import { countCases, mergeCombos, nested } from "./cases";
+import { CASES } from "./legend";
+import { type CoverageItem, signOf } from "./states";
 
 // Two items in two languages: a missing label, a plain label, a label with a non-cosmetic
 // subcase (sc) and one with only a cosmetic one (case).
@@ -50,4 +53,23 @@ describe("mergeCombos", () => {
       ["✓", [0, 2], 2],
     ]);
   });
+});
+
+describe("the counts of the built coverage data", () => {
+  const dir = join(__dirname, "..", "..", "data", "coverage");
+  const topics = readdirSync(dir).filter((f) => f.endsWith(".json") && !f.endsWith(".variants.json"));
+  for (const f of topics) {
+    const { meta, items } = JSON.parse(readFileSync(join(dir, f), "utf8")) as { meta: { langs: string[] }; items: CoverageItem[] };
+    it(`${f}: "✓" counts the cells that show it, a base case's plain cells stay within it`, () => {
+      const n = countCases(meta.langs, items);
+      for (const c of CASES.filter((x) => !x.parent && n.plain.on[x.id] !== undefined)) {
+        expect(n.plain.on[c.id], c.id).toBeLessThanOrEqual(n.byCase[c.id]);
+        expect(n.plain.off[c.id], c.id).toBeLessThanOrEqual(n.byCase[c.id]);
+      }
+      // A refining subcase of a case read from marks alone ("w", "~") stays within it.
+      for (const c of CASES.filter((x) => x.parent && x.parent !== "check" && nested(x))) expect(n.byCase[c.id], c.id).toBeLessThanOrEqual(n.byCase[c.parent!]);
+      const shown = items.reduce((a, it) => a + meta.langs.filter((l) => !it.miss?.includes(l) && signOf(it, l) === "✓").length, 0);
+      expect(n.byCase.check).toBe(shown);
+    });
+  }
 });

@@ -16,13 +16,13 @@ Each topic built from Wikidata has a coverage page (for example [Sports](https:/
 
 ## The cases
 
-Cells per case across 8 topics and 102,060 cells, from the coverage data as last built. A subcase (↳) counts within its case; one cell can carry several marks. The [case count page](https://trummler12.github.io/custom-wordlists/coverage/cases) shows the same numbers per topic, and every combination of marks.
+Cells per case across 8 topics and 102,060 cells, from the coverage data as last built. "✓" counts the cells that show it. A subcase (↳) counts every cell that carries its mark, whatever sign the cell shows; the subcases of "M", the subcases of "¿" and some subcases of ")(" are cells in another state, listed with their case for what they share. One cell can carry several marks. The [case count page](https://trummler12.github.io/custom-wordlists/coverage/cases) shows the same numbers per topic, and every combination of marks.
 
 ### Core states
 
 | Cell | Case | Label | mul | Wikipedia | Special | Cells |
 | :-: | --- | :-: | :-: | :-: | --- | --: |
-| <img src="assets/coverage/check.svg" width="22" height="22" alt="✓"> | has a label in that language | ✓ | - | - |  | 59,386 |
+| <img src="assets/coverage/check.svg" width="22" height="22" alt="✓"> | has a label in that language | ✓ | - | - |  | 57,585 |
 | <img src="assets/coverage/invis.svg" width="22" height="22" alt="✓"> | ↳ holds invisible characters or too much space (cosmetic) | !chars | - | - | Cosmetic | 0 |
 | <img src="assets/coverage/invisAlias.svg" width="22" height="22" alt="✓"> | ↳ an alias holds invisible characters or too much space (cosmetic) | ✓ | - | - | C, A. !chars | 1 |
 | <img src="assets/coverage/invisTitle.svg" width="22" height="22" alt="✓"> | ↳ the Wikipedia title holds invisible characters or too much space (cosmetic) | ✓ | - | !chars | Cosmetic | 0 |

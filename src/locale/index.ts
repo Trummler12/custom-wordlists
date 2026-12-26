@@ -390,6 +390,8 @@ export interface CoveragePageStrings {
     all: string;
     plainTotal: (plain: string, total: string) => string;
     plainHint: string;
+    /** The hover of a subcase listed under a case it doesn't refine. */
+    ownCells: string;
     share: (share: string, cells: string) => string;
     loading: string;
   };

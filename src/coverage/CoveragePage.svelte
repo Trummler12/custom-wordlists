@@ -22,7 +22,7 @@
   import { CASES, type Case } from "./legend";
   import { drawingOf, hasMarks } from "./marks";
   import CellMarks from "./CellMarks.svelte";
-  import { caseCosmetic as cosmeticCase, countCases, mergeCombos, type CaseCounts } from "./cases";
+  import { caseCosmetic as cosmeticCase, countCases, mergeCombos, nested, type CaseCounts } from "./cases";
   import { cellOf, clockOf, scaleOf, SHARED, valueLine, type VariantCell, type VariantForm, type VariantItem, type Variants } from "./variants";
   interface Coverage {
     /** `variants`: the name forms the variant view offers (`shared`: the language of one
@@ -448,8 +448,10 @@
   const cosmeticKey = $derived(cosmetic ? "on" : "off");
   const allCells = $derived(COVERAGE_TOPICS.reduce((a, t) => a + (caseCounts[t]?.cells ?? 0), 0));
   const caseRows = $derived(CASES.filter((c) => subMode !== "off" || !c.parent));
-  /** Whether "both" splits a base case: it has subcases, the cosmetic ones only while shown. */
-  const splits = (c: Case): boolean => subMode === "both" && !c.parent && CASES.some((s) => s.parent === c.id && (cosmetic || !caseCosmetic(s)));
+  /** Whether "both" splits a base case: it has refining subcases, the cosmetic ones only
+   *  while shown. The others (a label in another script under "¿") are cells of their own. */
+  const splits = (c: Case): boolean =>
+    subMode === "both" && !c.parent && CASES.some((s) => s.parent === c.id && nested(s) && (cosmetic || !caseCosmetic(s)));
   const comboRows = $derived(caseView === "combo" ? mergeCombos(COVERAGE_TOPICS.map((t) => caseCounts[t]?.combos[cosmeticKey] ?? [])) : []);
   /** A count's text: "–" for none, or under "both" its plain cells with the total in brackets. */
   const countText = (n: number, plainN?: number): string =>
@@ -513,11 +515,11 @@
   <span class="cell chip fill-{d.fill}">{#if hasMarks(cell, true)}<CellMarks {d} />{/if}<span class="sign">{signOf(it, "x")}</span></span>
 {/snippet}
 
-{#snippet countRow(chipItem: CoverageItem, missing: boolean, text: string, muted: boolean, sub: boolean, count: (t: string) => number, plainOf?: (t: string) => number)}
+{#snippet countRow(chipItem: CoverageItem, missing: boolean, text: string, muted: boolean, sub: boolean, count: (t: string) => number, plainOf?: (t: string) => number, textHover = "")}
   {@const total = COVERAGE_TOPICS.reduce((a, t) => a + (caseCounts[t] ? count(t) : 0), 0)}
   <tr class:sub class:muted>
     <td class="chip-cell">{@render chipOf(chipItem, missing)}</td>
-    <td class="case-text">{text}</td>
+    <td class="case-text" title={textHover}>{text}</td>
     {#each COVERAGE_TOPICS as t (t)}
       {@const tc = caseCounts[t]}
       <td class="num">
@@ -579,6 +581,7 @@
               !!c.parent,
               (t) => caseCounts[t].byCase[c.id],
               splits(c) ? (t) => caseCounts[t].plain[cosmeticKey][c.id] : undefined,
+              c.parent && !nested(c) ? plain(ui.cases.ownCells) : "",
             )}
           {/each}
         {:else}

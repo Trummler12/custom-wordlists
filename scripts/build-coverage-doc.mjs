@@ -22,7 +22,7 @@ register("./lib/ts-hooks.mjs", import.meta.url);
 const src = (p) => import(pathToFileURL(join(ROOT, "src", p)).href);
 const { CASES } = await src("coverage/legend.ts");
 const { drawingOf, hasMarks, shapesOf } = await src("coverage/marks.ts");
-const { caseCosmetic, countCases } = await src("coverage/cases.ts");
+const { caseCosmetic, countCases, nested } = await src("coverage/cases.ts");
 const { signOf } = await src("coverage/states.ts");
 const ui = (await src("locale/en.ts")).en.coveragePage;
 
@@ -127,6 +127,16 @@ const NOT_DEFINED = [
   ],
 ];
 
+// The cases whose subcases are (partly) cells of another state, named by sign: "the subcases
+// of "¿"", "some subcases of ")("".
+const ownSubs = [...new Set(CASES.filter((c) => c.parent && !nested(c)).map((c) => c.parent))]
+  .map((p) => {
+    const subs = CASES.filter((c) => c.parent === p);
+    const sign = signOf(sample(CASES.find((c) => c.id === p)), "x");
+    return `${subs.every((c) => !nested(c)) ? "the" : "some"} subcases of "${sign}"`;
+  })
+  .join(", ")
+  .replace(/, ([^,]*)$/, " and $1");
 const doc = [
   "# Language coverage",
   "",
@@ -146,7 +156,7 @@ const doc = [
   "",
   `## The cases`,
   "",
-  `Cells per case across ${topics.length} topics and ${num(cells)} cells, from the coverage data as last built. A subcase (↳) counts within its case; one cell can carry several marks. The [case count page](https://trummler12.github.io/custom-wordlists/coverage/cases) shows the same numbers per topic, and every combination of marks.`,
+  `Cells per case across ${topics.length} topics and ${num(cells)} cells, from the coverage data as last built. "✓" counts the cells that show it. A subcase (↳) counts every cell that carries its mark, whatever sign the cell shows; ${ownSubs} are cells in another state, listed with their case for what they share. One cell can carry several marks. The [case count page](https://trummler12.github.io/custom-wordlists/coverage/cases) shows the same numbers per topic, and every combination of marks.`,
   "",
   "### Core states",
   "",

@@ -3,14 +3,14 @@
 
 import { CASES, MARK_CASE, STATE_CASE, type Case } from "./legend";
 import { enTitleOnly, isCosmetic } from "./marks";
-import type { Cell, CoverageItem } from "./states";
+import { type Cell, type CoverageItem, signOf } from "./states";
 
 /** A case is cosmetic when all its marks are (or it is the en-title band alone). */
 export const caseCosmetic = (c: Case): boolean =>
   !!c.cell?.k?.length && (enTitleOnly(c.cell) || c.cell.k.every((m) => isCosmetic(m, c.cell)));
 
-/** Whether a cell falls under a case, read from the case's sample cell. A cell counts in
- *  every case whose marks it carries, so a subcase overlaps its base case. */
+/** Whether a cell falls under a case, read from the case's sample cell, by its state and
+ *  marks alone (`countCases` narrows "✓" to the cells that show it). */
 export function inCase(c: Case, item: CoverageItem, lang: string): boolean {
   const missing = !!item.miss?.includes(lang);
   if (c.miss || missing) return !!c.miss && missing;
@@ -36,7 +36,8 @@ export interface Combo {
   n: number;
 }
 
-/** What a topic's cells count to. `plain` is a base case's cells in none of its subcases,
+/** What a topic's cells count to: a case its cells, a subcase every cell carrying its mark.
+ *  `plain` is a base case's cells in none of its refining subcases (`nested`),
  *  with the cosmetic subcases counted (`on`) or folded into the base (`off`); `combos` is
  *  every cell once, likewise with or without its cosmetic marks. */
 export interface CaseCounts {
@@ -46,7 +47,19 @@ export interface CaseCounts {
   combos: { on: Combo[]; off: Combo[] };
 }
 
-const SUBS = new Map(CASES.filter((c) => !c.parent).map((c) => [c.id, CASES.filter((s) => s.parent === c.id)]));
+const sampleOf = (c: Case): CoverageItem => ({ qid: c.id, ...(c.miss ? { miss: ["x"] } : c.cell ? { c: { x: c.cell } } : {}) });
+const BY_ID = new Map(CASES.map((c) => [c.id, c]));
+
+/** Whether a subcase refines its case: its own sample cell falls under the case. Most do; the
+ *  label subcases of "¿" and ")(" (a label in another script, a bracket at its start) and "M"
+ *  spelt slightly otherwise are cells of another state, listed there for what they share. */
+export const nested = (sub: Case): boolean => {
+  const parent = sub.parent ? BY_ID.get(sub.parent) : undefined;
+  return !!parent && inCase(parent, sampleOf(sub), "x") && (parent.id !== "check" || signOf(sampleOf(sub), "x") === "✓");
+};
+
+/** Per base case, the subcases that refine it. */
+const SUBS = new Map(CASES.filter((c) => !c.parent).map((c) => [c.id, CASES.filter((s) => s.parent === c.id && nested(s))]));
 
 /** The marks a cell shows: all, or without the cosmetic ones (the en-title band whole). */
 function shownMarks(cell: Cell | undefined, cosmetic: boolean): string[] {
@@ -84,6 +97,10 @@ export function countCases(langs: readonly string[], items: readonly CoverageIte
     for (const lang of langs) {
       cells++;
       const hit = new Set(CASES.filter((c) => inCase(c, item, lang)).map((c) => c.id));
+      // "✓" holds the cells that show it: a label with another sign ("w", ")(") counts under
+      // that sign's case. A mark counts wherever it is drawn, so "= alias" also counts the
+      // cells where it sits beside a "w".
+      if (hit.has("check") && signOf(item, lang) !== "✓") hit.delete("check");
       for (const id of hit) byCase[id]++;
       for (const [id, subs] of SUBS) {
         if (!hit.has(id)) continue;
