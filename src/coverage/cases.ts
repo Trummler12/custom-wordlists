@@ -88,30 +88,55 @@ function addCombo(map: Map<string, Combo>, c: Omit<Combo, "n">) {
   else map.set(c.key, { ...c, n: 1 });
 }
 
-/** Every cell of a topic (its items × its languages) counted per case and per combination. */
+/** Every cell of a topic (its items × its languages) counted per case and per combination.
+ *  A cell's cases depend on its state and marks alone, so each distinct pair is worked out
+ *  once: a few hundred kinds against some 100,000 cells (the page counts them all on load). */
 export function countCases(langs: readonly string[], items: readonly CoverageItem[]): CaseCounts {
   const byCase: Record<string, number> = Object.fromEntries(CASES.map((c) => [c.id, 0]));
   const on: Record<string, number> = Object.fromEntries([...SUBS.keys()].map((id) => [id, 0]));
   const off = { ...on };
   const comboOn = new Map<string, Combo>();
   const comboOff = new Map<string, Combo>();
+  interface Kind {
+    hit: string[];
+    plainOn: string[];
+    plainOff: string[];
+    comboOn: Omit<Combo, "n">;
+    comboOff: Omit<Combo, "n">;
+  }
+  const kinds = new Map<string, Kind>();
+  const kindOf = (item: CoverageItem, lang: string): Kind => {
+    const missing = !!item.miss?.includes(lang);
+    const cell = missing ? undefined : item.c?.[lang];
+    const key = missing ? "\u0000" : `${cell?.s ?? ""}|${(cell?.k ?? []).join(",")}`;
+    const had = kinds.get(key);
+    if (had) return had;
+    const hit = new Set(CASES.filter((c) => inCase(c, item, lang)).map((c) => c.id));
+    // "✓" holds the cells that show it: a label with another sign ("w", ")(") counts under
+    // that sign's case. A mark counts wherever it is drawn, so "= alias" also counts the
+    // cells where it sits beside a "w".
+    if (hit.has("check") && signOf(item, lang) !== "✓") hit.delete("check");
+    const plainOn: string[] = [];
+    const plainOff: string[] = [];
+    for (const [id, subs] of SUBS) {
+      if (!hit.has(id)) continue;
+      if (!subs.some((s) => hit.has(s.id))) plainOn.push(id);
+      if (!subs.some((s) => hit.has(s.id) && !caseCosmetic(s))) plainOff.push(id);
+    }
+    const kind = { hit: [...hit], plainOn, plainOff, comboOn: comboOf(item, lang, true), comboOff: comboOf(item, lang, false) };
+    kinds.set(key, kind);
+    return kind;
+  };
   let cells = 0;
   for (const item of items) {
     for (const lang of langs) {
       cells++;
-      const hit = new Set(CASES.filter((c) => inCase(c, item, lang)).map((c) => c.id));
-      // "✓" holds the cells that show it: a label with another sign ("w", ")(") counts under
-      // that sign's case. A mark counts wherever it is drawn, so "= alias" also counts the
-      // cells where it sits beside a "w".
-      if (hit.has("check") && signOf(item, lang) !== "✓") hit.delete("check");
-      for (const id of hit) byCase[id]++;
-      for (const [id, subs] of SUBS) {
-        if (!hit.has(id)) continue;
-        if (!subs.some((s) => hit.has(s.id))) on[id]++;
-        if (!subs.some((s) => hit.has(s.id) && !caseCosmetic(s))) off[id]++;
-      }
-      addCombo(comboOn, comboOf(item, lang, true));
-      addCombo(comboOff, comboOf(item, lang, false));
+      const k = kindOf(item, lang);
+      for (const id of k.hit) byCase[id]++;
+      for (const id of k.plainOn) on[id]++;
+      for (const id of k.plainOff) off[id]++;
+      addCombo(comboOn, k.comboOn);
+      addCombo(comboOff, k.comboOff);
     }
   }
   const sorted = (m: Map<string, Combo>) => [...m.values()].sort((a, b) => b.n - a.n || a.key.localeCompare(b.key));
