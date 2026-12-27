@@ -488,6 +488,23 @@
     }
   };
   let hiddenGroups = $state<string[]>(readHidden());
+  // The case texts' column, off for a reader who knows the signs; remembered like the groups.
+  const TEXT_KEY = "wordlists:coverageCasesText";
+  const readShowText = (): boolean => {
+    try {
+      return localStorage.getItem(TEXT_KEY) !== "off";
+    } catch {
+      return true;
+    }
+  };
+  let showText = $state(readShowText());
+  $effect(() => {
+    try {
+      localStorage.setItem(TEXT_KEY, showText ? "on" : "off");
+    } catch {
+      /* storage blocked: the choice lasts for this visit */
+    }
+  });
   function showGroup(path: string, shown: boolean) {
     hiddenGroups = shown ? hiddenGroups.filter((p) => p !== path) : [...hiddenGroups, path];
     try {
@@ -565,6 +582,7 @@
   }
   const selHint = $derived(plain(ui.cases.selHint));
   const ownCellsHint = $derived(plain(ui.cases.ownCells));
+  const ownShortText = $derived(plain(ui.cases.ownShort));
   const sumOver = (ts: readonly string[], f: (t: string) => number): number => ts.reduce((a, t) => a + (caseCounts[t] ? f(t) : 0), 0);
   // Cosmetic cases only while the box shows them.
   const caseRows = $derived(CASES.filter((c) => (subMode !== "off" || !c.parent) && (cosmetic || !caseCosmetic(c))));
@@ -657,10 +675,13 @@
 {#snippet countRow(chipItem: CoverageItem, missing: boolean, text: string, sub: boolean, count: (t: string) => number, plainOf?: (t: string) => number, own = false)}
   {@const total = sumOver(COVERAGE_TOPICS, count)}
   <tr class:sub>
-    <td class="chip-cell">{@render chipOf(chipItem, missing)}</td>
-    <td class="case-text" title={own ? ownCellsHint : undefined}
-      ><span class="case-text-in">{text}{#if own}{" "}<span class="own-cells">({plain(ui.cases.ownShort)})</span>{/if}</span></td
-    >
+    <!-- The text as the cell's hover too, so the column can go. -->
+    <td class="chip-cell" title={own ? `${text} (${ownShortText}): ${ownCellsHint}` : text}>{@render chipOf(chipItem, missing)}</td>
+    {#if showText}
+      <td class="case-text" title={own ? ownCellsHint : undefined}
+        ><span class="case-text-in">{text}{#if own}{" "}<span class="own-cells">({ownShortText})</span>{/if}</span></td
+      >
+    {/if}
     <td class="num all" title={total ? shareText(total, allCells) : ""}>
       {@render countCell(
         total,
@@ -728,17 +749,23 @@
           </span>
         {/if}
       </span>
-      <label class="uionly" title={plain(ui.cosmeticHint)}>
-        <input type="checkbox" bind:checked={cosmetic} />
-        <div class="uionly-text"><Msg text={ui.cosmetic} /></div>
-      </label>
+      <span class="case-boxes">
+        <label class="uionly" title={plain(ui.cases.descriptionHint)}>
+          <input type="checkbox" bind:checked={showText} />
+          <div class="uionly-text"><Msg text={ui.cases.description} /></div>
+        </label>
+        <label class="uionly" title={plain(ui.cosmeticHint)}>
+          <input type="checkbox" bind:checked={cosmetic} />
+          <div class="uionly-text"><Msg text={ui.cosmetic} /></div>
+        </label>
+      </span>
     </div>
     <div class="case-scroll" style:--group-row-h={`${groupRowH}px`}>
-    <table class="case-table" use:fitLines={[caseView, subMode, cosmetic, uiLang]}>
+    <table class="case-table" class:no-text={!showText} use:fitLines={[caseView, subMode, cosmetic, uiLang, showText]}>
       <thead>
         <tr bind:clientHeight={groupRowH}>
           <th rowspan="2" class="chip-cell">{plain(ui.cases.cell)}</th>
-          <th rowspan="2" class="case-text">{plain(ui.cases.case)}</th>
+          {#if showText}<th rowspan="2" class="case-text">{plain(ui.cases.case)}</th>{/if}
           <th rowspan="2" class="num all" title={partial ? selHint : undefined}>{plain(ui.cases.all)}</th>
           {#each shownGroups as g (g.path)}<th colspan={g.pages.length} class="group group-start">{g.name}</th>{/each}
         </tr>
@@ -1286,6 +1313,15 @@
   }
   .case-table tr.sub .case-text {
     padding-left: 1.5rem;
+  }
+  /* Without the texts a subcase shows by its cell alone, set in a little. */
+  .case-table.no-text tr.sub .chip-cell {
+    padding-left: 1rem;
+  }
+  .case-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
   }
   /* The cell column stays put when the table scrolls sideways. */
   .case-table .chip-cell {

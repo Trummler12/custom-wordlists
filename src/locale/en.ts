@@ -326,6 +326,8 @@ export const en: UIStrings = {
       all: "All",
       filter: "Filter",
       topics: "Topics shown",
+      description: "Description",
+      descriptionHint: "Show the case texts as a column of their own; hovering a cell shows its text either way",
       selHint: "With topics hidden: in grey the count over the topics shown, then the count over all.",
       plainHint: "Without any of its subcases, then below in brackets all its cells, where they differ. A subcase counts every cell that carries its mark, whatever sign the cell shows, and a cell with several counts in each. \"✓\" counts the cells that show it.",
       ownShort: "own cells",

@@ -344,6 +344,8 @@ export const de: UIStrings = {
       all: "Alle",
       filter: "Filter",
       topics: "Gezeigte Themen",
+      description: "Beschreibung",
+      descriptionHint: "Die Falltexte als eigene Spalte zeigen; beim Überfahren einer Zelle erscheint ihr Text so oder so",
       selHint: "Mit ausgeblendeten Themen: grau die Zahl über die gezeigten Themen, dann die über alle.",
       plainHint: "Ohne jeden seiner Unterfälle, darunter in Klammern alle seine Zellen, wo sie abweichen. Ein Unterfall zählt jede Zelle mit seiner Markierung, welches Zeichen sie auch zeigt, und eine Zelle mit mehreren zählt in jedem. „✓“ zählt die Zellen, die es zeigen.",
       ownShort: "eigene Zellen",

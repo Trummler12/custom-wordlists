@@ -391,6 +391,10 @@ export interface CoveragePageStrings {
     /** The button of the panel that hides top categories, and the panel's heading. */
     filter: string;
     topics: string;
+    /** The box that shows or hides the case texts' column; the cell column's hover carries
+     *  the text either way. */
+    description: string;
+    descriptionHint: string;
     /** "All"'s hover while topics are hidden. */
     selHint: string;
     plainHint: string;
