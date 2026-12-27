@@ -61,7 +61,7 @@ Cells per case across 8 topics and 102,060 cells, from the coverage data as last
 | <img src="assets/coverage/Acodes.svg" width="22" height="22" alt="A"> | ↳ the aliases are only codes, no names | ✗ | - | - | codes | 381 |
 | <img src="assets/coverage/inv.svg" width="22" height="22" alt="¿"> | the "mul" label is in a non-Latin script this language doesn't use; the row is framed in purple | ✗ | foreign script | ✗ | row framed in purple | 6 |
 | <img src="assets/coverage/script.svg" width="22" height="22" alt="¿"> | ↳ the label is written (partly) in a script this language doesn't use | foreign script | - | - |  | 27 |
-| <img src="assets/coverage/scriptLook.svg" width="22" height="22" alt="¿"> | ↳ the label holds look-alike letters of another script, a sign in place of a letter (! for ǃ), or characters of the other Chinese script | !script | - | - |  | 5 |
+| <img src="assets/coverage/scriptLook.svg" width="22" height="22" alt="¿"> | ↳ the label holds look-alike letters of another script, a sign in place of a letter (an exclamation mark for the click ǃ), or characters of the other Chinese script | !script | - | - |  | 5 |
 | <img src="assets/coverage/aliasScript.svg" width="22" height="22" alt="✓"> | ↳ an alias is written in a script this language doesn't use (cosmetic) | - | - | - | C, A. foreign script | 139 |
 | <img src="assets/coverage/aliasLook.svg" width="22" height="22" alt="✓"> | ↳ an alias holds look-alike letters of another script (cosmetic) | - | - | - | C, A. !script | 18 |
 | <img src="assets/coverage/redirect.svg" width="22" height="22" alt="↪"> | no label, and the Wikipedia title only redirects to another page (needs checking) | ✗ | - | ↪ |  | 4 |
@@ -72,7 +72,7 @@ Cells per case across 8 topics and 102,060 cells, from the coverage data as last
 | <img src="assets/coverage/aliasBracket.svg" width="22" height="22" alt="✓"> | ↳ an alias carries a disambiguator in brackets (cosmetic) | ✓ | - | - | C, A. (*) | 456 |
 | <img src="assets/coverage/twoNames.svg" width="22" height="22" alt="/"> | ↳ the label holds two names, one of which belongs in the aliases | ✓/✓ | - | - |  | 4 |
 | <img src="assets/coverage/w.svg" width="22" height="22" alt="w"> | a label, but the Wikipedia page in this language uses another name (needs checking) | ✓ | - | ≠ label |  | 1,572 |
-| <img src="assets/coverage/wScript.svg" width="22" height="22" alt="w"> | ↳ the Wikipedia page writes it in another script | ✓ | - | !script |  | 33 |
+| <img src="assets/coverage/wScript.svg" width="22" height="22" alt="w"> | ↳ the Wikipedia page writes the name in another script | ✓ | - | !script |  | 33 |
 | <img src="assets/coverage/wL1.svg" width="22" height="22" alt="1"> | ↳ the Wikipedia page's name is 1 (or 2) letters apart | ✓ | - | ≈ label |  | 415 |
 | <img src="assets/coverage/wCrossed.svg" width="22" height="22" alt="⇄"> | ↳ the Wikipedia page's name is another item's label, whose own page goes by another name: labels or sitelinks crossed (needs fixing) | ⇄ | - | ⇄ |  | 0 |
 | <img src="assets/coverage/e.svg" width="22" height="22" alt="e"> | the label equals the English one while the Wikipedia page in this language uses another name: likely copied | = en | - | ≠ label |  | 216 |

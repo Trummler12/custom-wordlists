@@ -416,6 +416,8 @@ export interface CoveragePageStrings {
     detailsHint: string;
     /** The sentence above the cases: what the `mul` label is, which several of them read. */
     mul: string;
+    /** Beside it: the yellow corners on "✓" ask for nothing. */
+    corners: string;
     /** One text per case; the cell hovers reuse them for the state and the marks. */
     cases: Record<string, string>;
     /** Appended to a cosmetic case. */

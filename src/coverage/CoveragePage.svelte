@@ -848,7 +848,7 @@
               </span>
               <button type="button" class="legend-close" aria-label={plain(ui.legend.close)} title={plain(ui.legend.close)} onclick={closeLegend}>✕</button>
             </div>
-            <p class="legend-mul"><Msg text={ui.legend.mul} /></p>
+            <p class="legend-mul"><Msg text={ui.legend.mul} /> <Msg text={ui.legend.corners} /></p>
             {#snippet chip(c: Case)}
               {@const it = sample(c)}
               {@const cell = it.c?.x}
@@ -885,7 +885,10 @@
                   {#each legendCases(special) as c (c.id)}
                     <li class:sub={!!c.parent} class:muted={caseCosmetic(c) && !cosmetic}>
                       {@render chip(c)}<span
-                        ><Msg text={ui.legend.cases[c.id]} />{#if caseCosmetic(c)}{" "}{plain(ui.legend.cosmetic)}{/if}{#if c.id === "check" && !details}{" "}{plain(ui.legend.detailsHint)}{/if}</span
+                        ><Msg text={ui.legend.cases[c.id]} />{#if caseCosmetic(c)}{" "}{plain(ui.legend.cosmetic)}{/if}{#if c.id === "check" && !details}{" "}{plain(ui.legend.detailsHint)}{/if}{#if c.parent && !nested(c)}{" "}<span
+                            class="own-cells"
+                            title={ownCellsHint}>({plain(ui.cases.ownShort)})</span
+                          >{/if}</span
                       >
                     </li>
                   {/each}
