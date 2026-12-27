@@ -405,7 +405,7 @@ export const de: UIStrings = {
         brAlias: "die Klammer enthält einen anderen Namen des Items, der zu den Aliasen gehört",
         twoNames: "die Bezeichnung enthält zwei Namen, von denen einer zu den Aliasen gehört",
         w: "eine Bezeichnung, aber die Wikipedia-Seite in dieser Sprache nutzt einen anderen Namen (zu prüfen)",
-        e: "die Bezeichnung gleicht der englischen: vermutlich kopiert",
+        e: "die Bezeichnung gleicht der englischen, die Wikipedia-Seite in dieser Sprache nutzt aber einen anderen Namen: vermutlich kopiert",
         wScript: "die Wikipedia-Seite schreibt ihn in einer anderen Schrift",
         wL1: "der Name der Wikipedia-Seite liegt 1 (oder 2) Buchstaben daneben",
         wCrossed: "der Name der Wikipedia-Seite ist die Bezeichnung eines anderen Items, dessen eigene Seite anders heisst: Bezeichnungen oder Sitelinks vertauscht (zu korrigieren)",

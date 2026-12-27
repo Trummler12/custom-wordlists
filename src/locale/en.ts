@@ -387,7 +387,7 @@ export const en: UIStrings = {
         brAlias: "the bracket holds another name of the item, which belongs in the aliases",
         twoNames: "the label holds two names, one of which belongs in the aliases",
         w: "a label, but the Wikipedia page in this language uses another name (needs checking)",
-        e: "the label equals the English one: likely copied",
+        e: "the label equals the English one while the Wikipedia page in this language uses another name: likely copied",
         wScript: "the Wikipedia page writes it in another script",
         wL1: "the Wikipedia page's name is 1 (or 2) letters apart",
         wCrossed: "the Wikipedia page's name is another item's label, whose own page goes by another name: labels or sitelinks crossed (needs fixing)",

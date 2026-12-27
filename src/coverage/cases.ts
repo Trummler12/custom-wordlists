@@ -23,6 +23,7 @@ export function inCase(c: Case, item: CoverageItem, lang: string): boolean {
   if (c.id === "wEn") return enTitleOnly(cell);
   if (c.id === "w") return k.includes("w") && !enTitleOnly(cell);
   if (c.id === "wL1") return k.includes("l1") || k.includes("l2");
+  if (c.id === "e") return k.includes("e");
   return want.every((m) => k.includes(m));
 }
 

@@ -76,10 +76,11 @@ export const CASES: Case[] = [
   c("aliasBracket", { l: "", k: ["alb"] }, ["lYes", "any", "any", "sAliasBracket"], { special: true, parent: "brEnd" }),
   c("twoNames", { l: "", k: ["two"] }, ["lTwo", "any", "any"], { special: true, parent: "brEnd" }),
   c("w", { l: "", k: ["w"] }, ["lYes", "any", "wLabelOther"], { special: true }),
-  c("e", { l: "", k: ["w", "e"] }, ["lEn", "any", "wLabelOther"], { special: true, parent: "w" }),
   c("wScript", { l: "", k: ["w", "ws"] }, ["lYes", "any", "wScript"], { special: true, parent: "w" }),
   c("wL1", { l: "", k: ["w", "l1"] }, ["lYes", "any", "wLabelNear"], { special: true, parent: "w" }),
   c("wCrossed", { l: "", k: ["w", "x"] }, ["lCrossed", "any", "wCrossed"], { special: true, parent: "w" }),
+  // Not under "w": the mark comes with any other name of the page (an alias, another ending).
+  c("e", { l: "", k: ["w", "e"] }, ["lEn", "any", "wLabelOther"], { special: true }),
 ];
 
 /** The case a mark is explained by in a cell's hover. */
