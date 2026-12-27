@@ -25,13 +25,19 @@
 // name that another entry carries in some language would hide that entry too (Chinese *Net*
 // is Reticulum in Dutch). The build lists such an entry in the rule's `except`. An English
 // name twice over stops the build.
+//
+// AN OFFICIAL NAME IN `officialLanguage` (the constellations' Latin) is the entry's `official`
+// in every language, chosen among the item's values as the country build chooses; the labels
+// move under `pref`.
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { writeCoverage } from "../geography/coverage.mjs";
-import { capitalize, entryOf, formsOf } from "../lib/entries.mjs";
+import { bucketLangWiki, dissolvedAt } from "../geography/bucket-names.mjs";
+import { capitalize, entryOf } from "../lib/entries.mjs";
+import { entryForms } from "../lib/omissions.mjs";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
-import { LANG_SRC, NAME_LANGS, labelFor } from "../lib/wikidata.mjs";
+import { NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
 import { CLASS_TOPICS } from "./class-topics.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -50,6 +56,22 @@ function fillTitle(old, seed) {
 const readJson = async (path) => JSON.parse(await readFile(path, "utf8"));
 const link = (qs) => Object.values(qs).map((q) => `https://www.wikidata.org/wiki/${q}`).join(", ");
 
+/** An entry's English name, whether its labels stand alone or under `pref`. */
+const enOf = (e) => {
+  const v = typeof e === "string" ? e : (e.pref ?? e);
+  return typeof v === "string" ? v : v.en;
+};
+
+/** The labels' entry (entryOf) with an official name for every language: the labels go
+ *  under `pref`, and `?` stays on the entry, where the app reads it. */
+function withOfficial(entry, official) {
+  if (official === undefined) return entry;
+  if (typeof entry === "string") return { pref: entry, official };
+  const { "?": unknown, ...labels } = entry;
+  const pref = Object.keys(labels).length === 1 ? labels.en : labels;
+  return { pref, official, ...(unknown ? { "?": unknown } : {}) };
+}
+
 async function main() {
   const id = process.argv[2];
   const write = process.argv.includes("--write");
@@ -67,16 +89,22 @@ async function main() {
 
   const sources = Object.entries(dump)
     .filter(([q]) => /^Q\d+$/.test(q) && !(q in excluded))
-    .map(([q, it]) => ({ qid: q, ...it }))
+    // `names` with the checked `mul` fallback in, `hard` the labels as Wikidata has them: the
+    // coverage page counts only the latter.
+    .map(([q, it]) => ({ qid: q, ...it, names: withMul(it), hard: it.names }))
     .sort((a, b) => b.wikipedias - a.wikipedias || Number(a.qid.slice(1)) - Number(b.qid.slice(1)));
   const items = sources.filter((it) => labelFor(it.names, "en"));
   const unnamed = sources.filter((it) => !labelFor(it.names, "en")).map((it) => it.qid);
 
+  const officialOf = (it) => {
+    const b = bucketLangWiki(it.official?.[cfg.officialLanguage], undefined, { official: dissolvedAt(it.official) });
+    return typeof b === "object" ? b.official : undefined;
+  };
   const tiers = cfg.tiers.map(() => []);
   const members = Object.fromEntries(rules.map((r) => [r.id, []]));
   for (const it of items) {
-    const entry = entryOf(it.names);
-    const en = typeof entry === "string" ? entry : entry.en;
+    const entry = withOfficial(entryOf(it.names), officialOf(it));
+    const en = enOf(entry);
     tiers[cfg.tiers.findIndex((t) => t.test(it))].push(entry);
     for (const r of rules) if (r.test(it)) members[r.id].push(en);
   }
@@ -84,7 +112,7 @@ async function main() {
   const coverage = Object.fromEntries(
     sources.map((it) => {
       const tag = NAME_LANGS.find((t) => labelFor(it.names, t));
-      return [it.qid, { name: tag && labelFor(it.names, tag), wikipedias: it.wikipedias, names: it.names }];
+      return [it.qid, { name: tag && labelFor(it.names, tag), wikipedias: it.wikipedias, names: it.hard, ...(it.official ? { official: it.official } : {}) }];
     }),
   );
 
@@ -99,19 +127,20 @@ async function main() {
       return false;
     });
 
+  logMul(items.map((it) => [labelFor(it.names, "en"), it.names]));
   const entries = tiers.flat();
   const except = Object.fromEntries(rules.map((r) => [r.id, []]));
   for (const r of rules) {
     const own = new Set(members[r.id]);
     for (const e of entries) {
-      const en = typeof e === "string" ? e : e.en;
-      if (!own.has(en) && formsOf(e).some((f) => own.has(f))) except[r.id].push(en);
+      const en = enOf(e);
+      if (!own.has(en) && entryForms(e).some((f) => own.has(f))) except[r.id].push(en);
     }
   }
   const clashes = [];
   const seen = new Set();
   for (const e of entries) {
-    const en = typeof e === "string" ? e : e.en;
+    const en = enOf(e);
     if (seen.has(en)) clashes.push(`"${en}" twice`);
     seen.add(en);
   }
@@ -147,6 +176,9 @@ async function main() {
     sources: `Entries & names: Wikidata, ${memberText} (see scripts/science/class-topics.mjs)${cfg.sources ? `; ${cfg.sources}` : ""}`,
     lastUpdated: old?.lastUpdated ?? today,
     lastChecked: old?.lastChecked ?? today,
+    // The official name stands for every language (Latin), so the lists open on each
+    // language's own label; "long" would show "Gemini" in German.
+    ...(cfg.officialLanguage ? { defaultNames: "pref" } : {}),
     ...(ofKind("omitted").length ? { omitted: ofKind("omitted") } : {}),
     ...(ofKind("omittable").length ? { omittable: ofKind("omittable") } : {}),
     tiers,
@@ -170,7 +202,7 @@ async function main() {
   for (const w of cfg.check?.(items) ?? []) console.log(`  CHECK: ${w}`);
   if (unnamed.length) console.log(`  no English label, left out (${unnamed.length}): ${unnamed.join(", ")}`);
   const gaps = entries.filter((e) => typeof e !== "string" && e["?"]);
-  if (gaps.length) console.log(`  missing names (${gaps.length}): ${gaps.map((e) => `${e.en} [${e["?"].join(" ")}]`).join(", ")}`);
+  if (gaps.length) console.log(`  missing names (${gaps.length}): ${gaps.map((e) => `${enOf(e)} [${e["?"].join(" ")}]`).join(", ")}`);
   if (clashes.length) {
     console.error(`  ENGLISH NAMES TWICE (${clashes.length}), nothing written:\n    ${clashes.join("\n    ")}`);
     process.exitCode = 1;
@@ -186,14 +218,14 @@ async function main() {
       const seed =
         cfg.category.title ??
         Object.fromEntries(
-          NAME_LANGS.map((tag) => [tag, labelFor(dump.category?.names, tag)]).filter(([, v]) => v).map(([t, v]) => [t, capitalize(v)]),
+          NAME_LANGS.map((tag) => [tag, labelFor(dump.category?.names, tag)]).filter(([, v]) => v).map(([t, v]) => [t, capitalize(v, t)]),
         );
       const next = { ...cat, title: fillTitle(cat?.title, seed) };
       if (!cat && cfg.category.icon) next.icon = cfg.category.icon;
       if (serializeCategory(next) !== (cat && serializeCategory(cat))) await writeFile(catPath, serializeCategory(next), "utf8");
     }
   }
-  await writeCoverage(ROOT, id, coverage, NAME_LANGS, LANG_SRC, "wikipedias", write);
+  await writeCoverage(ROOT, id, coverage, NAME_LANGS, "wikipedias", write, cfg.officialLanguage ? { shared: cfg.officialLanguage } : undefined);
   console.log(write ? `  written => ${path}` : "  dry run - pass --write to save");
 }
 

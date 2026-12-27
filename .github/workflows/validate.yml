@@ -42,6 +42,11 @@ jobs:
       - name: Unit tests (src/lib)
         run: npm run test
 
+      # The coverage guide is generated from the legend, the locales and the built coverage
+      # data; a change to any of them that skips `build-coverage-doc.mjs` fails here.
+      - name: Coverage guide up to date
+        run: npm run check:coverage-doc
+
       # Advisory only, and it says so by construction: the script exits 0 whatever
       # it finds, so no `continue-on-error` has to promise what the exit code
       # already guarantees. Prose style is not something a build should fail over.

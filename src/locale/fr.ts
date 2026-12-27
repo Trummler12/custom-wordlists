@@ -217,7 +217,7 @@ export const fr: LocaleDict = {
     noteLabelLister: "Pour ajouter une langue qui n'apparaît pas du tout, allez dans vos [préférences Wikidata](https://www.wikidata.org/wiki/Special:Preferences#mw-prefsection-gadgets) et activez le gadget {i}labelLister{/i} dans l'onglet « Gadgets » ; chaque élément affiche alors une « Labels list » (en haut à droite, sous Outils) qui accepte n'importe quel code de langue.",
     noteProtected: "Certains éléments de Wikidata sont protégés et ne peuvent être modifiés qu'avec un compte âgé d'au moins quatre jours et comptant 100 modifications ou plus.",
     noteStale: "Notez que ce tableau provient d'un export manuel ; la couverture affichée ici peut donc accuser un retard de plusieurs semaines, voire de plusieurs mois, sur l'état actuel de Wikidata.",
-    itemCount: (n) => `${n.toLocaleString()} éléments`,
+    itemCount: (n) => `${n.toLocaleString("fr")} éléments`,
     uiOnly: "Langues de l'interface seulement",
     uiOnlyHint: "Les données brutes couvrent déjà toutes les langues prises en charge par skribbl.io,{br}plus quelques autres à nombreux utilisateurs.{br}Les données prennent donc déjà en charge toutes les langues prévues,{br}tandis que l'interface est entretenue par nous, les mainteneurs, et accuse donc naturellement un net retard.{br}Et il ne sert pas à grand-chose de vouloir ajouter une nouvelle langue d'interface{br}tant que presque aucun sujet ne couvre cette langue.{br}Mais plus il y a d'aide, plus vite de nouvelles langues sont validées !{br}=> N'hésitez pas à jeter un œil à la Contribution Guide ci-dessous !",
     item: "Élément",

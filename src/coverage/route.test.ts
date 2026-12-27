@@ -45,6 +45,10 @@ describe("segmentsToRoute", () => {
   it("returns an empty route for no segments", () => {
     expect(segmentsToRoute([])).toEqual({ topic: null, lang: null, uiLang: null });
   });
+  it("reads the case count page in place of a topic, keeping the languages after it", () => {
+    expect(segmentsToRoute(["cases"])).toEqual({ topic: null, lang: null, uiLang: null, cases: true });
+    expect(segmentsToRoute(["cases", "de", "en"])).toEqual({ topic: null, lang: "de", uiLang: "en", cases: true });
+  });
 });
 
 describe("coverageTopicOf", () => {

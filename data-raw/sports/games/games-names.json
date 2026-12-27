@@ -4313,6 +4313,16 @@
           "pref": true
         }
       ],
+      "lv": [
+        {
+          "name": "pasaules spēles",
+          "pref": true
+        },
+        {
+          "name": "vispasaules spēles",
+          "alias": true
+        }
+      ],
       "nb": [
         {
           "name": "Verdenslekene",

@@ -10,8 +10,8 @@
   "languages": ["en","de","es","fr","it","ja","ja-Latn","ko","zh-Hans","zh-Hant","pt","ru","tr","pl","nl","bg","cs","da","et","fi","el","he","hu","lv","mk","no","ro","sr","sk","sv","tl"],
   "generatedRomaji": true,
   "sources": ["Names & variants: Wikidata labels, official and short names of the capitals (P36) — https://www.wikidata.org/wiki/Property:P36 (see scripts/geography/dump-country-data.mjs)"],
-  "lastUpdated": "2026-11-12",
-  "lastChecked": "2026-11-12",
+  "lastUpdated": "2026-12-22",
+  "lastChecked": "2026-12-22",
   "defaultNames": "pref",
   "omittable": [
     {
@@ -33,28 +33,28 @@
     [],
 
     [
-      {"en":"Canberra","es":{"pref":"Canberra","others":["Camberra"]},"ja":"キャンベラ","ko":"캔버라","zh-Hans":"堪培拉","zh-Hant":"坎培拉","pt":"Camberra","ru":"Канберра","bg":"Канбера","el":"Καμπέρα","he":"קנברה","lv":"Kanbera","mk":"Канбера","sr":"Канбера","?":["no"]}
+      {"en":{"pref":"Canberra","official":"Canberra"},"de":"Canberra","es":{"pref":"Canberra","others":["Camberra"]},"fr":"Canberra","it":"Canberra","ja":"キャンベラ","ko":"캔버라","zh-Hans":"堪培拉","zh-Hant":"坎培拉","pt":"Camberra","ru":"Канберра","tr":"Canberra","pl":"Canberra","nl":"Canberra","bg":"Канбера","cs":"Canberra","da":"Canberra","et":"Canberra","fi":"Canberra","el":"Καμπέρα","he":"קנברה","hu":"Canberra","lv":"Kanbera","mk":"Канбера","no":"Canberra","ro":"Canberra","sr":"Канбера","sk":"Canberra","sv":"Canberra","tl":"Canberra"}
     ],
 
     [
-      {"en":"Port Moresby","es":"Puerto Moresby","ja":"ポートモレスビー","ko":"포트모르즈비","zh-Hans":"莫尔兹比港","zh-Hant":"莫士比港","pt":{"pref":"Port Moresby","others":["Porto Moresby"]},"ru":"Порт-Морсби","bg":"Порт Морсби","el":"Πορτ Μόρεσμπι","he":"פורט מורסבי","lv":"Portmorsbi","mk":"Порт Морсби","sr":"Порт Морсби","?":["no"]},
-      {"en":"Wellington","ja":"ウェリントン","ko":"웰링턴","zh-Hans":"惠灵顿","zh-Hant":"威靈頓","ru":"Веллингтон","bg":"Уелингтън","el":"Ουέλλινγκτον","he":"ולינגטון","lv":"Velingtona","mk":"Велингтон","sr":"Велингтон","?":["no"]}
+      {"en":"Port Moresby","es":"Puerto Moresby","ja":"ポートモレスビー","ko":"포트모르즈비","zh-Hans":"莫尔兹比港","zh-Hant":"莫士比港","pt":{"pref":"Port Moresby","others":["Porto Moresby"]},"ru":"Порт-Морсби","bg":"Порт Морсби","el":"Πορτ Μόρεσμπι","he":"פורט מורסבי","lv":"Portmorsbi","mk":"Порт Морсби","sr":"Порт Морсби"},
+      {"en":{"pref":"Wellington","official":"Wellington"},"de":"Wellington","es":"Wellington","fr":"Wellington","it":"Wellington","ja":"ウェリントン","ko":"웰링턴","zh-Hans":"惠灵顿","zh-Hant":"威靈頓","pt":"Wellington","ru":"Веллингтон","tr":"Wellington","pl":"Wellington","nl":"Wellington","bg":"Уелингтън","cs":"Wellington","da":"Wellington","et":"Wellington","fi":"Wellington","el":"Ουέλλινγκτον","he":"ולינגטון","hu":"Wellington","lv":"Velingtona","mk":"Велингтон","no":"Wellington","ro":"Wellington","sr":"Велингтон","sk":"Wellington","sv":"Wellington","tl":"Wellington"}
     ],
 
     [],
 
     [
-      {"en":"Suva","ja":"スバ","ko":"수바","zh-Hans":"苏瓦","zh-Hant":"蘇瓦","ru":"Сува","bg":"Сува","el":"Σούβα","he":"סובה","mk":"Сува","sr":"Сува","?":["no"]},
-      {"en":"Honiara","ja":"ホニアラ","ko":"호니아라","zh-Hans":"霍尼亚拉","zh-Hant":"荷尼阿拉","ru":"Хониара","bg":"Хониара","el":"Ονιάρα","he":"הוניארה","mk":"Хонијара","sr":"Хонијара","?":["no"]},
-      {"en":"Port Vila","fr":"Port-Vila","ja":"ポートビラ","ko":"포트빌라","zh-Hans":"维拉港","zh-Hant":"維拉港","pt":"Porto Vila","ru":"Порт-Вила","bg":"Порт Вила","el":"Πορτ Βίλα","he":"פורט וילה","lv":"Vila","mk":"Порт Вила","sr":"Порт Вила","?":["no","tl"]},
-      {"en":"Apia","ja":"アピア","ko":"아피아","zh-Hans":"阿皮亚","zh-Hant":"阿皮亞","ru":"Апиа","bg":"Апия","el":"Απία","he":"אפיה","lv":"Apija","mk":"Апија","sr":"Апија","?":["no"]},
-      {"en":"South Tarawa","es":"Tarawa Sur","fr":"Tarawa-Sud","it":"Tarawa Sud","ja":"サウス・タラワ","ko":"사우스타라와","zh-Hans":"南塔拉瓦","zh-Hant":"南塔拉瓦","pt":{"pref":"Tarawa do Sul","others":["Taraua do Sul"]},"ru":"Южная Тарава","tr":"Güney Tarava","nl":"Zuid-Tarawa","bg":"Южна Тарауа","cs":"Jižní Tarawa","et":"Tarawa South","he":"דרום טאראווה","lv":"Teinainano","mk":"Јужна Тарава","sr":"Јужна Тарава","tl":"Timog Tarawa","?":["el","no","sk"]},
-      {"en":"Nukuʻalofa","es":"Nukualofa","ja":"ヌクアロファ","ko":"누쿠알로파","zh-Hans":"努库阿洛法","zh-Hant":"努库阿洛法","pt":{"pref":"Nuku'alofa","short":"Nucualofa"},"ru":"Нукуалофа","tr":"Nuku'alofa","nl":"Nuku'alofa","bg":"Нукуалофа","cs":"Nuku'alofa","da":"Nuku'alofa","et":"Nuku‘alofa","el":"Νουκουαλόφα","he":"נוקואלופה","lv":"Nukualofa","mk":"Нукуалофа","ro":"Nuku'alofa","sr":"Нукуалофа","sk":"Nuku’alofa","sv":"Nuku'alofa","?":["no"]},
-      {"en":"Palikir","ja":"パリキール","ko":"팔리키르","zh-Hans":"帕利基尔","pt":"Paliquir","ru":"Паликир","bg":"Паликир","el":"Παλικίρ","he":"פליקיר","lv":"Palikira","mk":"Паликир","sr":"Паликир","?":["zh-Hant","no"]},
-      {"en":"Majuro","ja":"マジュロ","ko":"마주로","zh-Hans":"马朱罗","zh-Hant":"馬久羅","ru":"Маджуро","bg":"Маджуро","et":"Majuro atoll","el":"Ματζούρο","he":"מג'ורו","lv":"Madžuro","mk":"Маџуро","sr":"Маџуро","sk":{"pref":"Dalap-Uliga-Darrit","short":"Majuro"},"?":["no"]},
-      {"en":"Ngerulmud","ja":"ンゲルルムッド","ko":"응게룰무드","zh-Hans":"恩吉鲁穆德","zh-Hant":"恩吉魯穆德","ru":"Нгерулмуд","bg":"Нгерулмуд","el":"Νγκερουλμούντ","he":"נגרולמוד","lv":{"pref":"Ngerulmuda","short":"Nerulmuda"},"mk":"Нгерулмуд","sr":"Нгерулмуд","?":["no","tl"]},
-      {"en":{"pref":"Yaren District","short":"Yaren"},"de":"Yaren","es":{"pref":"Yaren","others":["Distrito de Yaren"]},"fr":"Yaren","it":"Yaren","ja":"ヤレン地区","ko":"야렌구","zh-Hans":"亚伦区","pt":{"pref":"Yaren","others":["Iarém"]},"ru":"Ярен","tr":"Yaren","pl":"Yaren","nl":"Yaren","bg":"Ярен","cs":"Yaren","da":"Yaren","et":"Yareni ringkond","fi":"Yaren","el":"Γιαρέν","he":"יארן","hu":"Yaren","lv":"Jarena","mk":"Јарен","ro":"Yaren","sr":"Јарен","sk":"Yaren","sv":"Yaren","tl":"Yaren","?":["zh-Hant","no"]},
-      {"en":"Funafuti","ja":"フナフティ島","ko":"푸나푸티","zh-Hans":"富纳富提","ru":"Фунафути","bg":"Фунафути","el":"Φουναφούτι","he":{"pref":"פנאפוטי","others":["פונאפוטי"]},"mk":"Фунафути","sr":"Фунафути","?":["zh-Hant","no"]}
+      {"en":{"pref":"Suva","official":"Suva"},"de":"Suva","es":"Suva","fr":"Suva","it":"Suva","ja":"スバ","ko":"수바","zh-Hans":"苏瓦","zh-Hant":"蘇瓦","pt":"Suva","ru":"Сува","tr":"Suva","pl":"Suva","nl":"Suva","bg":"Сува","cs":"Suva","da":"Suva","et":"Suva","fi":"Suva","el":"Σούβα","he":"סובה","hu":"Suva","lv":"Suva","mk":"Сува","no":"Suva","ro":"Suva","sr":"Сува","sk":"Suva","sv":"Suva","tl":"Suva"},
+      {"en":{"pref":"Honiara","official":"Honiara"},"de":"Honiara","es":"Honiara","fr":"Honiara","it":"Honiara","ja":"ホニアラ","ko":"호니아라","zh-Hans":"霍尼亚拉","zh-Hant":"荷尼阿拉","pt":"Honiara","ru":"Хониара","tr":"Honiara","pl":"Honiara","nl":"Honiara","bg":"Хониара","cs":"Honiara","da":"Honiara","et":"Honiara","fi":"Honiara","el":"Ονιάρα","he":"הוניארה","hu":"Honiara","lv":"Honiara","mk":"Хонијара","no":"Honiara","ro":"Honiara","sr":"Хонијара","sk":"Honiara","sv":"Honiara","tl":"Honiara"},
+      {"en":"Port Vila","fr":"Port-Vila","ja":"ポートビラ","ko":"포트빌라","zh-Hans":"维拉港","zh-Hant":"維拉港","pt":"Porto Vila","ru":"Порт-Вила","bg":"Порт Вила","el":"Πορτ Βίλα","he":"פורט וילה","lv":"Vila","mk":"Порт Вила","sr":"Порт Вила","?":["tl"]},
+      {"en":{"pref":"Apia","official":"Apia"},"de":"Apia","es":"Apia","fr":"Apia","it":"Apia","ja":"アピア","ko":"아피아","zh-Hans":"阿皮亚","zh-Hant":"阿皮亞","pt":"Apia","ru":"Апиа","tr":"Apia","pl":"Apia","nl":"Apia","bg":"Апия","cs":"Apia","da":"Apia","et":"Apia","fi":"Apia","el":"Απία","he":"אפיה","hu":"Apia","lv":"Apija","mk":"Апија","no":"Apia","ro":"Apia","sr":"Апија","sk":"Apia","sv":"Apia","tl":"Apia"},
+      {"en":{"pref":"South Tarawa","official":"South Tarawa"},"de":"South Tarawa","es":"Tarawa Sur","fr":"Tarawa-Sud","it":"Tarawa Sud","ja":"サウス・タラワ","ko":"사우스타라와","zh-Hans":"南塔拉瓦","zh-Hant":"南塔拉瓦","pt":{"pref":"Tarawa do Sul","others":["Taraua do Sul"]},"ru":"Южная Тарава","tr":"Güney Tarava","pl":"South Tarawa","nl":"Zuid-Tarawa","bg":"Южна Тарауа","cs":"Jižní Tarawa","da":"South Tarawa","et":"Tarawa South","fi":"South Tarawa","he":"דרום טאראווה","hu":"South Tarawa","lv":"Teinainano","mk":"Јужна Тарава","no":"South Tarawa","ro":"South Tarawa","sr":"Јужна Тарава","sv":"South Tarawa","tl":"Timog Tarawa","?":["el","sk"]},
+      {"en":"Nukuʻalofa","es":"Nukualofa","ja":"ヌクアロファ","ko":"누쿠알로파","zh-Hans":"努库阿洛法","zh-Hant":"努库阿洛法","pt":{"pref":"Nuku'alofa","short":"Nucualofa"},"ru":"Нукуалофа","tr":"Nuku'alofa","nl":"Nuku'alofa","bg":"Нукуалофа","cs":"Nuku'alofa","da":"Nuku'alofa","et":"Nuku‘alofa","el":"Νουκουαλόφα","he":"נוקואלופה","lv":"Nukualofa","mk":"Нукуалофа","no":"Nuku'alofa","ro":"Nuku'alofa","sr":"Нукуалофа","sk":"Nuku’alofa","sv":"Nuku'alofa"},
+      {"en":"Palikir","ja":"パリキール","ko":"팔리키르","zh-Hans":"帕利基尔","pt":"Paliquir","ru":"Паликир","bg":"Паликир","el":"Παλικίρ","he":"פליקיר","lv":"Palikira","mk":"Паликир","sr":"Паликир","?":["zh-Hant"]},
+      {"en":"Majuro","ja":"マジュロ","ko":"마주로","zh-Hans":"马朱罗","zh-Hant":"馬久羅","ru":"Маджуро","bg":"Маджуро","et":"Majuro atoll","el":"Ματζούρο","he":"מג'ורו","lv":"Madžuro","mk":"Маџуро","sr":"Маџуро","sk":{"pref":"Dalap-Uliga-Darrit","short":"Majuro"}},
+      {"en":{"pref":"Ngerulmud","official":"Ngerulmud"},"de":"Ngerulmud","es":"Ngerulmud","fr":"Ngerulmud","it":"Ngerulmud","ja":"ンゲルルムッド","ko":"응게룰무드","zh-Hans":"恩吉鲁穆德","zh-Hant":"恩吉魯穆德","pt":"Ngerulmud","ru":"Нгерулмуд","tr":"Ngerulmud","pl":"Ngerulmud","nl":"Ngerulmud","bg":"Нгерулмуд","cs":"Ngerulmud","da":"Ngerulmud","et":"Ngerulmud","fi":"Ngerulmud","el":"Νγκερουλμούντ","he":"נגרולמוד","hu":"Ngerulmud","lv":{"pref":"Ngerulmuda","short":"Nerulmuda"},"mk":"Нгерулмуд","ro":"Ngerulmud","sr":"Нгерулмуд","sk":"Ngerulmud","sv":"Ngerulmud","?":["no","tl"]},
+      {"en":{"pref":"Yaren District","short":"Yaren"},"de":"Yaren","es":{"pref":"Yaren","others":["Distrito de Yaren"]},"fr":"Yaren","it":"Yaren","ja":"ヤレン地区","ko":"야렌구","zh-Hans":"亚伦区","pt":{"pref":"Yaren","others":["Iarém"]},"ru":"Ярен","tr":"Yaren","pl":"Yaren","nl":"Yaren","bg":"Ярен","cs":"Yaren","da":"Yaren","et":"Yareni ringkond","fi":"Yaren","el":"Γιαρέν","he":"יארן","hu":"Yaren","lv":"Jarena","mk":"Јарен","no":"Yaren","ro":"Yaren","sr":"Јарен","sk":"Yaren","sv":"Yaren","tl":"Yaren","?":["zh-Hant"]},
+      {"en":"Funafuti","ja":"フナフティ島","ko":"푸나푸티","zh-Hans":"富纳富提","ru":"Фунафути","bg":"Фунафути","el":"Φουναφούτι","he":{"pref":"פנאפוטי","others":["פונאפוטי"]},"mk":"Фунафути","sr":"Фунафути","?":["zh-Hant"]}
     ]
   ],
   "tierConditions": [

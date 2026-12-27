@@ -3,7 +3,8 @@
 // passed in rather than read from state, so a component's derived counts
 // recompute on a language switch without any of this knowing about runes.
 
-import type { Group, LocalizedString, NamePair, NamesMode, Word, WordEntry } from "./types";
+import type { Group, LocalizedString, NamePair, NamesMode, ResolvedForms, Word, WordEntry } from "./types";
+import { FORM_KEYS, LIST_FORMS, isNamedForms, longForm, pickFirst, unmark } from "./nameForms";
 import { baseTag, matchTag } from "./languages";
 import { toRomaji } from "./languages/kana.mjs";
 import { lengthClass, limitsOf, type LengthRules } from "./lengths";
@@ -94,11 +95,13 @@ export function unknownLangs(e: WordEntry): readonly string[] {
   return Array.isArray(v) ? (v as string[]) : [];
 }
 
-/** Whether the list has no name for this entry in `lang`. An own key wins: a name
- *  filled in by hand outranks a gap the bulk source reported, so correcting one
- *  entry needs no edit to the `?` beside it. Except in English: every entry needs an
- *  `en`, so one the source has no English name for carries a stand-in there, and
- *  only the `?` tells it apart.
+/** Whether the list has no name for this entry in `lang`. An own key wins where it
+ *  carries a name (a `pref`): a name filled in by hand outranks a gap the bulk source
+ *  reported, so correcting one entry needs no edit to the `?` beside it. An own key with
+ *  other forms only (an official name, no label) leaves the gap: only `pref` speaks for it
+ *  (#40 step 6c), and `ownPart` keeps what else the entry has. Except in English: every
+ *  entry needs an `en`, so one the source has no English name for carries a stand-in
+ *  there, and only the `?` tells it apart.
  *
  *  The two halves ask about different things, which is why one takes the whole tag
  *  and the other only its language. Having a name is a property of the *language*:
@@ -110,8 +113,37 @@ export function unknownLangs(e: WordEntry): readonly string[] {
 export function isUnknownIn(e: WordEntry, lang: string): boolean {
   if (typeof e === "string") return false;
   const base = baseTag(lang);
-  const own = lang !== "en" && (e as Record<string, unknown>)[lang] !== undefined;
+  const v = (e as Record<string, unknown>)[lang];
+  const own = lang !== "en" && v !== undefined && (typeof v === "string" || (v as NamePair).pref !== undefined);
   return !own && unknownLangs(e).includes(base);
+}
+
+/** What an entry with no name in `lang` still carries of its own there: its other forms
+ *  written for that language or for every language (the constellations' Latin official
+ *  name), the stand-in `pref` left out; undefined where nothing is left. The list hiding
+ *  its gaps shows this instead, so a names mode that reads one of these forms still finds
+ *  the entry and one that doesn't renders nothing for it (#40 step 6c). English has none:
+ *  its block is the stand-in the `?` speaks of. */
+export function ownPart(e: WordEntry, lang: string): WordEntry | undefined {
+  const base = baseTag(lang);
+  if (typeof e === "string" || base === "en") return undefined;
+  const obj = e as Record<string, unknown>;
+  const forLang = (x: unknown) =>
+    typeof x === "string" || (typeof x === "object" && x !== null && Object.keys(x).some((k) => baseTag(k) === base));
+  const strip = (pair: Record<string, unknown>): WordEntry | undefined => {
+    const out: Record<string, unknown> = {};
+    for (const k of FORM_KEYS) {
+      const v = pair[k];
+      if (k === "pref" || v === undefined) continue;
+      const own = (Array.isArray(v) ? v : [v]).filter((x) => forLang(unmark(x).value));
+      if (own.length) out[k] = Array.isArray(v) ? own : own[0];
+    }
+    return Object.keys(out).length ? (out as WordEntry) : undefined;
+  };
+  if (isNamedForms(obj)) return strip(obj);
+  const tag = lang in obj ? lang : Object.keys(obj).find((k) => k !== UNKNOWN && baseTag(k) === base);
+  const block = tag !== undefined ? obj[tag] : undefined;
+  return typeof block === "object" && block !== null ? strip(block as Record<string, unknown>) : undefined;
 }
 
 /** Resolve an entry to `lang`. Two equivalent shapes are accepted: the preferred
@@ -128,19 +160,32 @@ export function isUnknownIn(e: WordEntry, lang: string): boolean {
 export function resolveWord(e: WordEntry, lang: string, derived = false): Word {
   if (typeof e === "string") return e;
   const obj = e as Record<string, unknown>;
-  if ("pref" in obj || "short" in obj || "long" in obj) {
-    // A name pair, possibly single-form: resolve each form the entry carries and
-    // leave the others absent, so `renderEntry` can bind or fall back per mode. Any
-    // `others` variants resolve to a flat list, for the `all` mode.
+  if (isNamedForms(obj)) {
+    // A named-forms entry, possibly single-form: resolve each form the entry carries and
+    // leave the others absent, so `renderEntry` can bind or fall back per mode. The list
+    // forms (old names, others) resolve to flat lists, for the `all` mode. A single form
+    // holding several values shows one (`pickFirst`); the rest join `others`, so `all` still
+    // shows them. Deprecated values stay out (the default threshold, #40 step 6c).
     const p = e as NamePair;
-    const w: { pref?: string; short?: string; long?: string; others?: string[] } = {};
-    if (p.pref !== undefined) w.pref = resolveStr(p.pref, lang, derived);
-    if (p.short !== undefined) w.short = resolveStr(p.short, lang, derived);
-    if (p.long !== undefined) w.long = resolveStr(p.long, lang, derived);
-    if (p.others !== undefined) {
-      const list = Array.isArray(p.others) ? p.others : [p.others];
-      w.others = list.map((o) => resolveStr(o, lang, derived));
+    const w: ResolvedForms = {};
+    const pref = p.pref !== undefined ? resolveStr(p.pref, lang, derived) : undefined;
+    const unshown: string[] = [];
+    for (const k of FORM_KEYS) {
+      const v = p[k];
+      if (v === undefined) continue;
+      const values = (Array.isArray(v) ? v : [v])
+        .map(unmark)
+        .filter((x) => x.rank !== "-")
+        .map((x) => ({ name: resolveStr(x.value as LocalizedString, lang, derived), rank: x.rank }));
+      if (!values.length) continue;
+      if (LIST_FORMS.has(k)) (w as Record<string, string[]>)[k] = values.map((x) => x.name);
+      else {
+        const [first, ...rest] = pickFirst(k, values, pref);
+        (w as Record<string, string>)[k] = first;
+        unshown.push(...rest);
+      }
     }
+    if (unshown.length) w.others = [...unshown, ...(w.others ?? [])];
     return w;
   }
   const map = e as Record<string, WordEntry>;
@@ -163,11 +208,13 @@ export function resolveWord(e: WordEntry, lang: string, derived = false): Word {
  *  modes exactly as it would for a sourced language. */
 function romanizeWord(w: Word): Word {
   if (typeof w === "string") return toRomaji(w) ?? w;
-  const out: { pref?: string; short?: string; long?: string; others?: string[] } = {};
-  if (w.pref !== undefined) out.pref = toRomaji(w.pref) ?? w.pref;
-  if (w.short !== undefined) out.short = toRomaji(w.short) ?? w.short;
-  if (w.long !== undefined) out.long = toRomaji(w.long) ?? w.long;
-  if (w.others !== undefined) out.others = w.others.map((o) => toRomaji(o) ?? o);
+  const out: ResolvedForms = {};
+  for (const k of FORM_KEYS) {
+    const v = w[k];
+    if (v === undefined) continue;
+    if (Array.isArray(v)) (out as Record<string, string[]>)[k] = v.map((o) => toRomaji(o) ?? o);
+    else (out as Record<string, string>)[k] = toRomaji(v) ?? v;
+  }
   return out;
 }
 
@@ -185,8 +232,11 @@ export function renderEntry(
 ): string[] {
   const w = resolveWord(e, lang, derived);
   if (typeof w === "string") return [w];
+  // The long mode's form is the official name, else a full one, else the curated long
+  // (nameForms.longForm); everything below reads it where it read `long`.
+  const long = longForm(w);
   if (mode === "pref") {
-    const v = w.pref ?? w.short ?? w.long;
+    const v = w.pref ?? w.short ?? long;
     return v !== undefined ? [v] : [];
   }
   if (mode === "short") {
@@ -194,12 +244,12 @@ export function renderEntry(
     return v !== undefined ? [v] : [];
   }
   if (mode === "long") {
-    const v = w.long ?? w.pref;
+    const v = long ?? w.pref;
     return v !== undefined ? [v] : [];
   }
   if (mode === "all") {
     const forms: string[] = [];
-    for (const v of [w.pref, w.short, w.long, ...(w.others ?? [])]) {
+    for (const v of [w.pref, w.short, w.official, w.full, w.long, ...(w.old ?? []), ...(w.shold ?? []), ...(w.others ?? [])]) {
       if (v !== undefined && !forms.includes(v)) forms.push(v);
     }
     return forms;
@@ -209,7 +259,7 @@ export function renderEntry(
   // yields just its one form. Where all three differ (a country with a distinct short)
   // it renders three, which is the point of the mode sitting below pref in the dropdown.
   const forms: string[] = [];
-  for (const v of [w.pref, w.short, w.long]) {
+  for (const v of [w.pref, w.short, long]) {
     if (v !== undefined && !forms.includes(v)) forms.push(v);
   }
   return forms;
@@ -342,13 +392,14 @@ export function groupHasPref(g: Group, lang: string): boolean {
   });
 }
 
-/** Whether any entry in the group carries an `others` variant — the condition for
- *  offering the `all` option in that group's names dropdown, the way the ruler
- *  tooltip appears only when it has something to say. */
+/** Whether any entry in the group carries a form only the `all` mode shows (an old
+ *  official name, an `others` variant) — the condition for offering that option in the
+ *  group's names dropdown, the way the ruler tooltip appears only when it has something
+ *  to say. */
 export function groupHasVariants(g: Group, lang: string): boolean {
   return groupEntries(g).some((e) => {
     const w = resolveWord(e, lang);
-    return typeof w !== "string" && w.others !== undefined && w.others.length > 0;
+    return typeof w !== "string" && ((w.others?.length ?? 0) > 0 || (w.old?.length ?? 0) > 0 || (w.shold?.length ?? 0) > 0);
   });
 }
 

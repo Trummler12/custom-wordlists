@@ -452,6 +452,14 @@ describe("entries with no name in a language", () => {
     expect(visibleGroup(g, ["?"], "de").words).toHaveLength(3);
   });
 
+  it("keeps what an entry has of its own there, so another form can bring it in", () => {
+    const gemini = { pref: { en: "Gemini", de: "Zwillinge" }, official: "Gemini", "?": ["tl"] };
+    const withLatin: Group = { id: "c", title: "C", words: [gemini, { en: "Ox", "?": ["tl"] }] };
+    expect(visibleGroup(withLatin, [], "tl").words).toEqual([{ official: "Gemini" }]);
+    expect(visibleGroup(withLatin, [], "tl").unknownByTier).toEqual([2]);
+    expect(visibleGroup(withLatin, ["?"], "tl").words).toEqual(withLatin.words);
+  });
+
   it("reports the size of the family in both positions", () => {
     expect(visibleGroup(g, [], "de").unknownByTier).toEqual([2]);
     expect(visibleGroup(g, ["?"], "de").unknownByTier).toEqual([2]);

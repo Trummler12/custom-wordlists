@@ -17,7 +17,7 @@
 // it; Eurasia (Q5401) is dropped, its one bearer already listed under both halves.
 //
 // NAMES COME FROM THE DUMP, BUCKETED. Each language's Wikidata forms bucket into
-// pref/short/long/others (see bucket-names.mjs). Where Wikidata's label is a formal or
+// pref/short/official/old/others (see bucket-names.mjs). Where Wikidata's label is a formal or
 // realm title (China, the Kingdoms of the Netherlands and Denmark) or missing (St. John's),
 // name-overrides.json asserts the common drawable name — the only hand-set names here.
 //
@@ -50,8 +50,8 @@ import { writeCoverage } from "./coverage.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serializeCategory, serializeTopic } from "../lib/serialize.mjs";
-import { bucketLangWiki } from "./bucket-names.mjs";
-import { NAME_LANGS, LANG_SRC, labelFor } from "../lib/wikidata.mjs";
+import { bucketWiki, namesOf } from "./bucket-names.mjs";
+import { NAME_LANGS, labelFor, logMul, mulOf, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const RAW = join(ROOT, "data-raw", "geography");
@@ -69,37 +69,22 @@ const LANGS = ["en", "de", "es", "fr", "it", "ja", "ko", "zh-Hans", "zh-Hant", "
 // until the interface grows into them (see docs/Language-Roadmap.md, src/locale CONTENT_LANGS).
 const TODAY = new Date().toISOString().slice(0, 10);
 
-const pickLang = (names, tag) => {
-  for (const s of LANG_SRC[tag]) if (names?.[s]?.length) return names[s];
-  return undefined;
-};
-
-/** One entity's dumped names (per Wikidata tag) bucketed into our content tags. `keep` is the
- *  abbreviation whitelist (USA, UK) that survives the code filter. */
-const bucketWiki = (names, keep) => {
-  const out = {};
-  for (const lang of NAME_LANGS) {
-    const v = bucketLangWiki(pickLang(names, lang), keep);
-    if (v !== undefined) out[lang] = v;
-  }
-  return out;
-};
 
 /** The English name a bucketed entity draws by, for matching the coverage/recognition lists. */
 const enNameOf = (b) => {
   const en = b?.en;
   if (en === undefined) return undefined;
-  return typeof en === "string" ? en : en.pref ?? en.short ?? en.long;
+  return typeof en === "string" ? en : en.pref ?? namesOf(en.short)[0] ?? namesOf(en.official)[0] ?? en.long;
 };
 
-/** Every English form of a bucketed entity — pref, short, long and others — since the
+/** Every English form of a bucketed entity — pref, short, official, long, old, shold and others — since the
  *  coverage lists spell a country however geohints happens to ({pref:"Czechia",
  *  long:"Czech Republic"} must still match the "Czech Republic" line). */
 const enForms = (b) => {
   const en = b?.en;
   if (en === undefined) return [];
   if (typeof en === "string") return [en];
-  return [en.pref, en.short, en.long, ...(en.others ?? [])].filter((s) => s !== undefined);
+  return [en.pref, ...namesOf(en.short), ...namesOf(en.official), en.long, ...namesOf(en.old), ...namesOf(en.shold), ...(en.others ?? [])].filter((s) => s !== undefined);
 };
 
 /** P30 item => our folder. Insular Oceania folds into Oceania (see header); Eurasia
@@ -354,7 +339,7 @@ async function readContinentNames() {
   for (const [qid, v] of Object.entries(raw)) {
     out[qid] = {};
     for (const lang of NAME_LANGS) {
-      const name = labelFor(v.names, lang);
+      const name = labelFor(withMul(v), lang);
       if (name) out[qid][lang] = name;
     }
   }
@@ -425,14 +410,17 @@ async function main() {
     ),
   );
 
-  // Every dumped entity's names bucketed into pref/short/long/others per content language.
+  // Every dumped entity's names bucketed into its forms per content language. The dump holds
+  // current states (no P576) and their capitals, so none takes a dissolved item's last name.
   const bucketByQid = new Map();
-  for (const [qid, v] of Object.entries(countryNames)) bucketByQid.set(qid, bucketWiki(v.names, KEEP));
+  for (const [qid, v] of Object.entries(countryNames)) bucketByQid.set(qid, bucketWiki(withMul(v), KEEP, { exists: true }));
   const capBucketByQid = new Map();
-  for (const [qid, v] of Object.entries(capitalNames)) capBucketByQid.set(qid, bucketWiki(v.names, KEEP));
+  for (const [qid, v] of Object.entries(capitalNames)) capBucketByQid.set(qid, bucketWiki(withMul(v), KEEP, { exists: true }));
+  logMul([...Object.values(countryNames), ...Object.values(capitalNames)].map((v) => [v.name ?? mulOf(v), withMul(v)]));
 
   /** A localized name map for one bucketed item: OVERRIDE wins, else the bucket; languages
-   *  equal to English dropped, the missing ones listed under `?`. */
+   *  equal to English dropped, those without a label listed under `?`, beside the other
+   *  forms they may still carry. */
   const localized = (qid, buckets) => {
     const b = buckets.get(qid) ?? {};
     const map = {};
@@ -443,6 +431,7 @@ async function main() {
         unknown.push(lang);
         continue;
       }
+      if (typeof v === "object" && v.pref === undefined) unknown.push(lang);
       map[lang] = v;
     }
     if (map.en === undefined) throw new Error(`no English name for ${qid}`);
@@ -499,6 +488,7 @@ async function main() {
         unknown.push(lang);
         continue;
       }
+      if (typeof v === "object" && v.pref === undefined) unknown.push(lang);
       map[lang] = v;
     }
     for (const lang of NAME_LANGS) {
@@ -508,8 +498,7 @@ async function main() {
     return map;
   };
 
-  /** A capital's localized entry: the same bucketing as a country — the Wikidata label the
-   *  pref, its official/short forms filling short/long, the rest `others`. */
+  /** A capital's localized entry: the same bucketing as a country (bucket-names.mjs). */
   const capitalEntry = (qid) => localized(qid, capBucketByQid);
   const capEnOf = (qid) => enNameOf(OVERRIDE[qid]?.en !== undefined ? { en: OVERRIDE[qid].en } : capBucketByQid.get(qid));
 
@@ -620,8 +609,8 @@ async function main() {
   for (const s of summary) console.log(s);
 
   const WRITE = process.argv.includes("--write");
-  await writeCoverage(ROOT, "countries", countryNames, NAME_LANGS, LANG_SRC, "population", WRITE);
-  await writeCoverage(ROOT, "capitals", capitalNames, NAME_LANGS, LANG_SRC, "population", WRITE);
+  await writeCoverage(ROOT, "countries", countryNames, NAME_LANGS, "population", WRITE, { keep: KEEP, exists: true });
+  await writeCoverage(ROOT, "capitals", capitalNames, NAME_LANGS, "population", WRITE, { keep: KEEP, exists: true });
 }
 
 const sumPop = (list) => list.reduce((n, c) => n + c.pop, 0);

@@ -57,3 +57,33 @@ describe("sortItems", () => {
     expect(ids(items)).toEqual(before);
   });
 });
+
+describe("sortItems with subcases", () => {
+  // All four are clean labels ("✓") in de; the marks are subcases of "✓" in the legend's
+  // order: case (cosmetic), spCase, abbr.
+  const rows: SortableItem[] = [
+    { qid: "Q1", name: "Alpha", c: { de: { k: ["ab"] } } },
+    { qid: "Q2", name: "Bravo", c: { de: { k: ["sc", "ab"] } } },
+    { qid: "Q3", name: "Charlie", c: { de: { k: ["case"] } } },
+    { qid: "Q4", name: "Delta" },
+  ];
+
+  it("without the box, the number of marks breaks a state's tie", () => {
+    expect(ids(sortItems(rows, { key: "de", dir: "desc" }))).toEqual(["Q2", "Q1", "Q3", "Q4"]);
+  });
+
+  it("groups a state's cells by their subcases in the legend's order, plain cells last", () => {
+    const opts = { subcases: { cosmetic: true } };
+    expect(ids(sortItems(rows, { key: "de", dir: "desc" }, opts))).toEqual(["Q3", "Q2", "Q1", "Q4"]);
+    expect(ids(sortItems(rows, { key: "de", dir: "asc" }, opts))).toEqual(["Q4", "Q1", "Q2", "Q3"]);
+  });
+
+  it("leaves hidden cosmetic marks out of the subcase order", () => {
+    expect(ids(sortItems(rows, { key: "de", dir: "desc" }, { subcases: { cosmetic: false } }))).toEqual(["Q2", "Q1", "Q3", "Q4"]);
+  });
+
+  it("keeps the state first", () => {
+    const withGap = [...rows, { qid: "Q5", name: "Echo", miss: ["de"] }];
+    expect(ids(sortItems(withGap, { key: "de", dir: "desc" }, { subcases: { cosmetic: true } }))[0]).toBe("Q5");
+  });
+});

@@ -216,7 +216,7 @@ export const it: LocaleDict = {
     noteLabelLister: "Per aggiungere una lingua non elencata affatto, vai nelle tue [preferenze di Wikidata](https://www.wikidata.org/wiki/Special:Preferences#mw-prefsection-gadgets) e attiva il gadget {i}labelLister{/i} nella scheda «Accessori»; ogni voce mostrerà allora una «Labels list» (in alto a destra, sotto Strumenti) che accetta qualsiasi codice lingua.",
     noteProtected: "Alcune voci di Wikidata sono protette e possono essere modificate solo con un account vecchio almeno quattro giorni e con 100 o più modifiche.",
     noteStale: "Tieni presente che questa tabella proviene da un dump manuale, quindi la copertura qui mostrata può essere indietro di diverse settimane o persino mesi rispetto allo stato attuale su Wikidata.",
-    itemCount: (n) => `${n.toLocaleString()} voci`,
+    itemCount: (n) => `${n.toLocaleString("it")} voci`,
     uiOnly: "Solo lingue dell'interfaccia",
     uiOnlyHint: "I dump di dati grezzi coprono già ogni lingua supportata da skribbl.io,{br}più qualcuna in più con molti utenti.{br}Quindi i dati supportano già ogni lingua prevista,{br}mentre l'interfaccia è curata da noi maintainer e naturalmente resta molto indietro.{br}E ha poco senso voler aggiungere una nuova lingua d'interfaccia{br}finché quasi nessun argomento copre quella lingua.{br}Ma più persone aiutano, prima vengono approvate nuove lingue.{br}=> Dai pure un'occhiata alla Contribution Guide qui sotto!",
     item: "Voce",

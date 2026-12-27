@@ -51,8 +51,9 @@ import { readFile, writeFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { writeCoverage } from "../geography/coverage.mjs";
+import { capitalize } from "../lib/entries.mjs";
 import { serializeTopic } from "../lib/serialize.mjs";
-import { LANG_SRC, NAME_LANGS, labelFor } from "../lib/wikidata.mjs";
+import { LANG_SRC, NAME_LANGS, labelFor, logMul, withMul } from "../lib/wikidata.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const DUMP = join(ROOT, "data-raw", "science", "elements", "element-names.json");
@@ -67,12 +68,6 @@ const englishOf = (entry) => (typeof entry === "string" ? entry : entry.en);
  *  are its own labelling rule rather than anything a language does. */
 const sameWord = (a, b) => a.toLowerCase() === b.toLowerCase();
 
-/** A name as the list shows it. `Array.from` rather than `[0]`, so a first
- *  character outside the basic plane is taken whole instead of by half. */
-function capitalize(name) {
-  const [first, ...rest] = Array.from(name);
-  return first === undefined ? name : first.toUpperCase() + rest.join("");
-}
 
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 const LANTHANIDES = new Set(range(57, 71));
@@ -155,7 +150,7 @@ async function main() {
   const dump = JSON.parse(await readFile(DUMP, "utf8"));
   // The English label is the bridge from a name in the file to an element in the dump.
   const byName = new Map(
-    Object.values(dump).map((el) => [(labelFor(el.names, "en") ?? "").toLowerCase(), el]),
+    Object.values(dump).map((el) => [(labelFor(withMul(el), "en") ?? "").toLowerCase(), el]),
   );
 
   const topic = JSON.parse(await readFile(TOPIC, "utf8"));
@@ -165,6 +160,7 @@ async function main() {
   const missing = [];
   const gaps = [];
   const fallbacks = [];
+  const fromMul = [];
 
   const enrich = (entry) => {
     const name = englishOf(entry);
@@ -173,18 +169,18 @@ async function main() {
       missing.push(name);
       return entry;
     }
+    const names = withMul(el);
+    fromMul.push([name, names]);
     const out = { en: name };
     const unknown = [];
     for (const tag of NAME_LANGS.slice(1)) {
-      // Labels can carry invisible format characters (a stray left-to-right mark before
-      // helium in Simplified Chinese), which no one types and the game would not match.
-      const value = labelFor(el.names, tag)?.replace(/\p{Cf}/gu, "").trim() || undefined;
-      if (tag === "zh-Hans" && value && !LANG_SRC[tag].slice(0, -1).some((s) => el.names[s])) {
-        fallbacks.push(`${name}: zh-Hans <= zh "${value}" (zh-Hant "${labelFor(el.names, "zh-Hant")}")`);
+      const value = labelFor(names, tag) || undefined;
+      if (tag === "zh-Hans" && value && !LANG_SRC[tag].slice(0, -1).some((s) => names[s])) {
+        fallbacks.push(`${name}: zh-Hans <= zh "${value}" (zh-Hant "${labelFor(names, "zh-Hant")}")`);
       }
       if (!value) unknown.push(tag);
       // An absent key already says "same as en" — see the schema's langMapEntry.
-      else if (!sameWord(value, name)) out[tag] = capitalize(value);
+      else if (!sameWord(value, name)) out[tag] = capitalize(value, tag);
     }
     if (unknown.length) {
       out["?"] = unknown;
@@ -196,6 +192,7 @@ async function main() {
   };
 
   group.tiers = group.tiers.map((tier) => tier.map(enrich));
+  logMul(fromMul);
   topic.languages = NAME_LANGS;
 
   const categories = JSON.parse(await readFile(CATEGORIES, "utf8")).byAtomicNumber;
@@ -227,7 +224,7 @@ async function main() {
   // The coverage page lists every element the dump holds, by atomic number.
   // Its first column capitalized like the list, not in the source's lower case.
   const listed = Object.fromEntries(Object.entries(dump).map(([q, el]) => [q, { ...el, name: capitalize(el.name) }]));
-  await writeCoverage(ROOT, "elements", listed, NAME_LANGS, LANG_SRC, "atomicNumber", process.argv.includes("--write"));
+  await writeCoverage(ROOT, "elements", listed, NAME_LANGS, "atomicNumber", process.argv.includes("--write"));
 
   if (process.argv.includes("--write")) {
     await writeFile(TOPIC, serializeTopic(topic), "utf8");

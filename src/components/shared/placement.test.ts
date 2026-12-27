@@ -39,6 +39,13 @@ describe("place, horizontally", () => {
     expect(p.maxWidth).toBe(415);
   });
 
+  it("keeps a scrollbar's room inside the viewport where the cap already fills it", () => {
+    const phone = { ...base, frame: undefined, viewport: { width: 390, height: 800, bottomInset: 30 }, size: { width: 900, height: 100 }, extraWidth: 15 };
+    const p = place(phone);
+    expect(p.maxWidth).toBe(390 - 16);
+    expect(p.left + p.maxWidth).toBeLessThanOrEqual(390 - 8);
+  });
+
   it("adds a scrollbar on the right of a popup hanging under its trigger, not the left", () => {
     const p = place({ ...base, size: { width: 165, height: 100 }, extraWidth: 15 });
     expect(p.left).toBe(320 - 150);
