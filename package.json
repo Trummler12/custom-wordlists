@@ -16,7 +16,8 @@
     "build:index": "node scripts/build-index.mjs",
     "validate": "node scripts/validate-data.mjs",
     "check:wraps": "node scripts/check-wraps.mjs",
-    "check:romaji": "node scripts/check-romaji.mjs"
+    "check:romaji": "node scripts/check-romaji.mjs",
+    "check:coverage-doc": "node scripts/build-coverage-doc.mjs && git diff --exit-code -- docs/Coverage.md docs/assets/coverage"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^5.0.3",
