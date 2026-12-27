@@ -568,11 +568,13 @@
   const sumOver = (ts: readonly string[], f: (t: string) => number): number => ts.reduce((a, t) => a + (caseCounts[t] ? f(t) : 0), 0);
   // Cosmetic cases only while the box shows them.
   const caseRows = $derived(CASES.filter((c) => (subMode !== "off" || !c.parent) && (cosmetic || !caseCosmetic(c))));
-  // A combination names each case once: a refining subcase says what its case says.
+  // A combination names each case once: a subcase of "✓" or "w" says what its case says. The
+  // other base cases stay, as their subcases leave the state unsaid ("A": no label at all).
   const caseById = new Map(CASES.map((c) => [c.id, c]));
+  const SAID_BY_SUBCASE = new Set(["check", "w"]);
   const comboText = (ids: string[]): string =>
     ids
-      .filter((id) => !ids.some((o) => caseById.get(o)?.parent === id && nested(caseById.get(o)!)))
+      .filter((id) => !SAID_BY_SUBCASE.has(id) || !ids.some((o) => caseById.get(o)?.parent === id && nested(caseById.get(o)!)))
       .map((id) => plain(ui.legend.cases[id] ?? id))
       .join(" + ");
   /** Whether "both" splits a base case: it has refining subcases, the cosmetic ones only
