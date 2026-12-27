@@ -711,8 +711,14 @@
               <div id="cases-filter" class="filter-panel" use:placement={{ trigger: filterBtn, horizontal: "trigger-right", vertical: "below" }}>
                 <strong><Msg text={ui.cases.topics} /></strong>
                 {#each caseGroups.filter((g) => g.path) as g (g.path)}
+                  <!-- The last category shown stays: a table of no topics only counts nothing. -->
                   <label class="group-toggle"
-                    ><input type="checkbox" checked={!hiddenGroups.includes(g.path)} onchange={(e) => showGroup(g.path, e.currentTarget.checked)} />{g.name}</label
+                    ><input
+                      type="checkbox"
+                      checked={!hiddenGroups.includes(g.path)}
+                      disabled={shownGroups.length === 1 && shownGroups[0].path === g.path}
+                      onchange={(e) => showGroup(g.path, e.currentTarget.checked)}
+                    />{g.name}</label
                   >
                 {/each}
               </div>
@@ -1200,7 +1206,7 @@
      and the sideways scrollbar sits at the window's foot, not the table's. */
   .case-scroll {
     overflow: auto;
-    max-height: calc(100vh - 2rem);
+    max-height: calc(100vh - 6rem); /* below the page's own header, also scrolled to the end */
   }
   .case-table {
     /* `separate`: collapsed borders belong to the table and scroll away under sticky cells. */
